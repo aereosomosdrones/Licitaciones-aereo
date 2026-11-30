@@ -1,26 +1,26 @@
 {
- "generado": "2026-11-30T17:05:14+00:00",
- "proxima_actualizacion": "2026-11-30T18:05:14+00:00",
+ "generado": "2026-11-30T18:05:11+00:00",
+ "proxima_actualizacion": "2026-11-30T19:05:11+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-11-30T17:05:14+00:00",
+   "ultima_ok": "2026-11-30T18:05:11+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 5122,
-   "detalles_consultados": 29,
+   "revisadas": 4807,
+   "detalles_consultados": 35,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-11-30T17:05:14+00:00",
+   "ultima_ok": "2026-11-30T18:05:11+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 2,
-   "detalles_consultados": 7,
+   "revisadas": 4,
+   "detalles_consultados": 8,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -76,7 +76,10 @@
    "categoria": "derivado"
   }
  ],
- "nuevas_en_esta_ejecucion": [],
+ "nuevas_en_esta_ejecucion": [
+  "CA:1483330-13-COT26",
+  "CA:2348-85-COT26"
+ ],
  "por_revisar": [
   {
    "id": "CA:1555165-115-COT26",
@@ -108,83 +111,6 @@
   }
  ],
  "items": [
-  {
-   "id": "CA:660-29-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "660-29-COT26",
-   "nombre": "SERVICIO DE CAPACITACIÓN EN OPERACIÓN DE DRON (RPAS) PARA FUNCIONARIOS DE LA SEREMI DE VIVIENDA Y URBANISMO, REGIÓN DE LA ARAUCANÍA",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-11-26T17:37:00-03:00",
-   "fecha_cierre": "2026-11-30T15:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-11-26 17:40",
-   "organismo": "Ministerio de Vivienda y Urbanismo",
-   "unidad": "SEREMI IX REGION",
-   "region": "Región de la Araucanía ",
-   "monto": 960000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=660-29-COT26",
-   "descripcion": "La Secretaría Regional Ministerial (SEREMI) de Vivienda y Urbanismo Región de La Araucanía requiere contratar el servicio de capacitación teórico-práctico en operación de aeronaves pilotadas a distancia (RPAS / Dron), dirigido a seis (6) funcionarios de la institución, con el propósito de fortalecer sus competencias técnicas en levantamiento visual, inspección en terreno y apoyo a labores institucionales en la región.",
-   "direccion_entrega": "MANUEL BULNES 853",
-   "plazo_entrega_dias": 5,
-   "productos": [
-    "Formación, capacitación y entrenamiento de personal — SE DETALLA EN EL DOCUMENTO ADJUNTO, LOS DETALLES DEL CURSO DE CAPACITACION."
-   ],
-   "adjuntos": [
-    "TDR_ BASE_capacitación de DRON.pdf"
-   ],
-   "terminos": [
-    "Dron",
-    "RPA / RPAS",
-    "Aeronave no tripulada"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-11-29T21:05:16+00:00",
-   "detalle_actualizado": "2026-11-29T21:05:16+00:00",
-   "primera_deteccion": "2026-11-26T21:05:11+00:00",
-   "area": "capacitacion",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
-  {
-   "id": "LIC:1388961-63-LE26",
-   "fuente": "licitacion",
-   "codigo": "1388961-63-LE26",
-   "nombre": "Adquisición de Drones Accesorios y Equipamiento.",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_cierre": "2026-11-30T15:01:00-03:00",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1388961-63-LE26",
-   "descripcion": "El objeto de la presente licitación es la adquisición de dos drones, junto con accesorios, repuestos, insumos y equipamiento complementario destinados tanto a las aeronaves adquiridas mediante esta licitación como a los drones y equipos actualmente utilizados por la Asociación. Esta adquisición tiene por finalidad apoyar y fortalecer las labores operativas de seguridad ciudadana desarrolladas por AMSZO, de conformidad con las especificaciones técnicas, cantidades y condiciones establecidas en las presentes Bases Administrativas, Bases Técnicas y sus anexos. \r\n\r\nEl requerimiento comprende los siguientes grupos de bienes, cuyas especificaciones y cantidades se detallan en el numeral 2 de estas Bases Técnicas:\r\n\r\n-\tTabla N°1: accesorios, repuestos, insumos y equipamiento destinados a apoyar la operación de los drones y equipos actualmente utilizados por AMSZO.\r\n\r\n-\tTabla N°2: dos drones con sus respectivos sistemas de cámaras, control remoto, software, baterías, sistema de carga y demás componentes y accesorios exigidos.\r\n\r\n-\tTabla N°3: accesorios e insumos compatibles con las aeronaves ofertadas en la Tabla N°2.\r\n\r\nTodos los bienes deberán ser nuevos, sin uso, encontrarse en perfecto estado y cumplir las especificaciones técnicas, cantidades y condiciones establecidas en estas bases y sus anexos. El suministro deberá incluir los componentes, cables, adaptadores, soportes y demás elementos exigidos para su correcto funcionamiento, sin costos adicionales para AMSZO.",
-   "organismo": "ASOCIACION DE MUNICIPALIDADES PARA LA SEGURIDAD CIUDADANA EN LA ZONA ORIENTE",
-   "unidad": "Asociación de Municipalidades para la Seguridad en la Zona Oriente",
-   "region": "Región Metropolitana de Santiago",
-   "comuna": "Lo Barnechea",
-   "fecha_publicacion": "2026-11-19T16:23:44-03:00",
-   "fecha_adjudicacion": "2026-12-08T17:00:00-03:00",
-   "monto": 66788520.0,
-   "moneda": "CLP",
-   "tipo": "LE",
-   "productos": [
-    "Aviones objetivo o de reconocimiento — El objeto de la presente licitación es la adquisición de dos drones, junto con accesorios, repuestos, insumos y equipamiento complementario destinados tanto a las aeronaves adquiridas mediante esta licitación como a los drones y equipos actualmente utiliz"
-   ],
-   "terminos": [
-    "Dron"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-11-30T17:05:14+00:00",
-   "detalle_actualizado": "2026-11-30T13:05:11+00:00",
-   "primera_deteccion": "2026-11-19T20:05:24+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
   {
    "id": "LIC:611669-27-LP26",
    "fuente": "licitacion",
@@ -223,7 +149,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-11-30T17:05:14+00:00",
+   "ultima_actualizacion": "2026-11-30T18:05:11+00:00",
    "detalle_actualizado": "2026-11-30T13:05:11+00:00",
    "primera_deteccion": "2026-11-16T21:05:19+00:00",
    "area": "tienda",
@@ -312,7 +238,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-11-30T17:05:14+00:00",
+   "ultima_actualizacion": "2026-11-30T18:05:11+00:00",
    "detalle_actualizado": "2026-11-30T13:05:11+00:00",
    "primera_deteccion": "2026-11-19T16:05:13+00:00",
    "area": "tienda",
@@ -395,8 +321,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-11-30T17:05:14+00:00",
-   "detalle_actualizado": "2026-11-30T17:05:14+00:00",
+   "ultima_actualizacion": "2026-11-30T18:05:11+00:00",
+   "detalle_actualizado": "2026-11-30T18:05:11+00:00",
    "primera_deteccion": "2026-11-27T19:05:10+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -526,6 +452,88 @@
    "coincide_en": "titulo"
   },
   {
+   "id": "CA:2348-85-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "2348-85-COT26",
+   "nombre": "CONTRATACIÓN DE SEGURO DE RESPONSABILIDAD CIVIL PARA SISTEMA DE AERONAVE PILOTADA A DISTANCIA",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-11-30T14:51:00-03:00",
+   "fecha_cierre": "2026-12-02T15:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-11-30 14:55",
+   "organismo": "I MUNICIPALIDAD DE PUNTA ARENAS",
+   "unidad": "Dirección de Administración y Finanzas",
+   "region": "Región de Magallanes y de la Antártica",
+   "monto": 450000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=2348-85-COT26",
+   "descripcion": "La Ilustre Municipalidad de Punta Arenas requiere contratar un seguro de Responsabilidad Civil para un Sistema de Aeronave Pilotada a Distancia (RPAS), destinado a las funciones de la Dirección de Seguridad Pública, con el objeto de proteger el interés municipal frente a eventuales daños materiales, lesiones corporales o muerte ocasionados a terceros durante la operación del equipo. La póliza deberá tener una vigencia de doce (12) meses.",
+   "direccion_entrega": "Avenida Independencia 825, interior",
+   "plazo_entrega_dias": 1,
+   "productos": [
+    "Seguro por responsabilidad civil — La Ilustre Municipalidad de Punta Arenas requiere contratar un seguro de Responsabilidad Civil para un Sistema de Aeronave Pilotada a Distancia (RPAS), destinado a las funciones de la Dirección de Seguridad Pública, con el objeto de proteger el interés municipal frente a eventuales daños materiales, lesiones corporales o muerte ocasionados a terceros durante la operación del equipo. La póliza deberá tener una vigencia de doce (12) meses.\n\n"
+   ],
+   "adjuntos": [
+    "TÉRMINOS DE REFERENCIA DRON SEGURIDAD PÚBLICA.pdf"
+   ],
+   "terminos": [
+    "Dron",
+    "RPA / RPAS",
+    "Aeronave no tripulada"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-11-30T18:05:11+00:00",
+   "detalle_actualizado": "2026-11-30T18:05:11+00:00",
+   "primera_deteccion": "2026-11-30T18:05:11+00:00",
+   "area": "otros",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:1483330-13-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "1483330-13-COT26",
+   "nombre": "Adquisición de dron profesional con cámara y capacitación",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-11-30T15:03:00-03:00",
+   "fecha_cierre": "2026-12-02T16:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-11-30 15:05",
+   "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA CHACABUCO",
+   "unidad": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA CHACABUCO",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 6700000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=1483330-13-COT26",
+   "descripcion": "Un dron profesional con cámara, con paracaídas de emergencia y accesorios, y capacitación para cinco (5) funcionarios.",
+   "direccion_entrega": "Av. Libertador Bernardo O'Higgins 1449 Torre 4 piso 5 oficina 1501",
+   "plazo_entrega_dias": 8,
+   "productos": [
+    "Aeronave de reconocimiento o vigilancia — Un dron profesional con cámara, con paracaídas de emergencia y accesorios, y capacitación para cinco (5) funcionarios, según especificaciones adjuntas."
+   ],
+   "adjuntos": [
+    "TR_COMPRA_AGIL_DRON_PROFESIONAL_Y_CAPACITACION.pdf"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-11-30T18:05:11+00:00",
+   "detalle_actualizado": "2026-11-30T18:05:11+00:00",
+   "primera_deteccion": "2026-11-30T18:05:11+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
    "id": "CA:1195-641-COT26",
    "fuente": "compra_agil",
    "origen": "api",
@@ -559,8 +567,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-11-30T17:05:14+00:00",
-   "detalle_actualizado": "2026-11-30T17:05:14+00:00",
+   "ultima_actualizacion": "2026-11-30T18:05:11+00:00",
+   "detalle_actualizado": "2026-11-30T18:05:11+00:00",
    "primera_deteccion": "2026-11-27T22:05:10+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -641,7 +649,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-11-30T17:05:14+00:00",
+   "ultima_actualizacion": "2026-11-30T18:05:11+00:00",
    "detalle_actualizado": "2026-11-30T13:05:11+00:00",
    "primera_deteccion": "2026-11-25T15:05:14+00:00",
    "area": "gestion",
@@ -675,7 +683,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-11-30T17:05:14+00:00",
+   "ultima_actualizacion": "2026-11-30T18:05:11+00:00",
    "detalle_actualizado": "2026-11-30T13:05:11+00:00",
    "primera_deteccion": "2026-11-19T19:05:11+00:00",
    "area": "tienda",
@@ -709,7 +717,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-11-30T17:05:14+00:00",
+   "ultima_actualizacion": "2026-11-30T18:05:11+00:00",
    "detalle_actualizado": "2026-11-30T16:05:13+00:00",
    "primera_deteccion": "2026-11-23T19:05:11+00:00",
    "area": "tienda",
@@ -745,7 +753,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-11-30T17:05:14+00:00",
+   "ultima_actualizacion": "2026-11-30T18:05:11+00:00",
    "detalle_actualizado": "2026-11-30T13:05:11+00:00",
    "primera_deteccion": "2026-11-13T16:05:12+00:00",
    "area": "servicios",
@@ -788,7 +796,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-11-30T17:05:14+00:00",
+   "ultima_actualizacion": "2026-11-30T18:05:11+00:00",
    "detalle_actualizado": "2026-11-30T16:05:13+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "tienda",
@@ -824,7 +832,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-11-30T17:05:14+00:00",
+   "ultima_actualizacion": "2026-11-30T18:05:11+00:00",
    "detalle_actualizado": "2026-11-30T13:05:11+00:00",
    "primera_deteccion": "2026-11-26T18:05:12+00:00",
    "area": "otros",
@@ -858,7 +866,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-11-30T17:05:14+00:00",
+   "ultima_actualizacion": "2026-11-30T18:05:11+00:00",
    "detalle_actualizado": "2026-11-30T13:05:11+00:00",
    "primera_deteccion": "2026-11-27T14:05:11+00:00",
    "area": "tienda",
@@ -893,7 +901,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-11-30T17:05:14+00:00",
+   "ultima_actualizacion": "2026-11-30T18:05:11+00:00",
    "detalle_actualizado": "2026-11-30T13:05:11+00:00",
    "primera_deteccion": "2026-11-16T20:05:10+00:00",
    "area": "servicios",
@@ -927,7 +935,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-11-30T17:05:14+00:00",
+   "ultima_actualizacion": "2026-11-30T18:05:11+00:00",
    "detalle_actualizado": "2026-11-30T16:05:13+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
@@ -16227,11 +16235,11 @@
    "origen": "api",
    "codigo": "1515304-338-COT26",
    "nombre": "CONTRATACIÓN DEL CURSO DE ELECTRICIDAD BÁSICA",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "adjudicada",
+   "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-11-16T15:25:00-03:00",
    "fecha_cierre": "2026-11-20T11:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-11-20 11:05",
+   "fecha_ultimo_cambio": "2026-11-30 11:35",
    "organismo": "Carabineros de Chile",
    "unidad": "Sec Compras Zona Frontera y Servicios Especiales",
    "region": "Región Metropolitana de Santiago",
@@ -16256,13 +16264,22 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-11-30T10:05:11+00:00",
-   "detalle_actualizado": "2026-11-30T10:05:11+00:00",
+   "ultima_actualizacion": "2026-11-30T18:05:11+00:00",
+   "detalle_actualizado": "2026-11-30T18:05:11+00:00",
    "primera_deteccion": "2026-11-16T20:05:10+00:00",
    "area": "capacitacion",
    "relevancia": "baja",
    "coincide_en": "mencion",
-   "cambio_estado": "2026-11-20T14:05:11+00:00"
+   "cambio_estado": "2026-11-30T18:05:11+00:00",
+   "resultado": {
+    "ofertas": 1,
+    "oferta_minima": 4400000.0,
+    "ganador": {
+     "nombre": "CHILENERGIA SPA",
+     "monto": 4400000.0,
+     "es_aereo": false
+    }
+   }
   },
   {
    "id": "CA:582-93-COT26",
@@ -18496,6 +18513,84 @@
    "relevancia": "alta",
    "coincide_en": "titulo",
    "cambio_estado": "2026-11-30T14:05:10+00:00"
+  },
+  {
+   "id": "CA:660-29-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "660-29-COT26",
+   "nombre": "SERVICIO DE CAPACITACIÓN EN OPERACIÓN DE DRON (RPAS) PARA FUNCIONARIOS DE LA SEREMI DE VIVIENDA Y URBANISMO, REGIÓN DE LA ARAUCANÍA",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-11-26T17:37:00-03:00",
+   "fecha_cierre": "2026-11-30T15:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-11-30 15:05",
+   "organismo": "Ministerio de Vivienda y Urbanismo",
+   "unidad": "SEREMI IX REGION",
+   "region": "Región de la Araucanía ",
+   "monto": 960000.0,
+   "moneda": "CLP",
+   "ofertas": 2,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=660-29-COT26",
+   "descripcion": "La Secretaría Regional Ministerial (SEREMI) de Vivienda y Urbanismo Región de La Araucanía requiere contratar el servicio de capacitación teórico-práctico en operación de aeronaves pilotadas a distancia (RPAS / Dron), dirigido a seis (6) funcionarios de la institución, con el propósito de fortalecer sus competencias técnicas en levantamiento visual, inspección en terreno y apoyo a labores institucionales en la región.",
+   "direccion_entrega": "MANUEL BULNES 853",
+   "plazo_entrega_dias": 5,
+   "productos": [
+    "Formación, capacitación y entrenamiento de personal — SE DETALLA EN EL DOCUMENTO ADJUNTO, LOS DETALLES DEL CURSO DE CAPACITACION."
+   ],
+   "adjuntos": [
+    "TDR_ BASE_capacitación de DRON.pdf"
+   ],
+   "terminos": [
+    "Dron",
+    "RPA / RPAS",
+    "Aeronave no tripulada"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-11-30T18:05:11+00:00",
+   "detalle_actualizado": "2026-11-30T18:05:11+00:00",
+   "primera_deteccion": "2026-11-26T21:05:11+00:00",
+   "area": "capacitacion",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-11-30T18:05:11+00:00"
+  },
+  {
+   "id": "LIC:1388961-63-LE26",
+   "fuente": "licitacion",
+   "codigo": "1388961-63-LE26",
+   "nombre": "Adquisición de Drones Accesorios y Equipamiento.",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada (plazo vencido)",
+   "fecha_cierre": "2026-11-30T15:01:00-03:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1388961-63-LE26",
+   "descripcion": "El objeto de la presente licitación es la adquisición de dos drones, junto con accesorios, repuestos, insumos y equipamiento complementario destinados tanto a las aeronaves adquiridas mediante esta licitación como a los drones y equipos actualmente utilizados por la Asociación. Esta adquisición tiene por finalidad apoyar y fortalecer las labores operativas de seguridad ciudadana desarrolladas por AMSZO, de conformidad con las especificaciones técnicas, cantidades y condiciones establecidas en las presentes Bases Administrativas, Bases Técnicas y sus anexos. \r\n\r\nEl requerimiento comprende los siguientes grupos de bienes, cuyas especificaciones y cantidades se detallan en el numeral 2 de estas Bases Técnicas:\r\n\r\n-\tTabla N°1: accesorios, repuestos, insumos y equipamiento destinados a apoyar la operación de los drones y equipos actualmente utilizados por AMSZO.\r\n\r\n-\tTabla N°2: dos drones con sus respectivos sistemas de cámaras, control remoto, software, baterías, sistema de carga y demás componentes y accesorios exigidos.\r\n\r\n-\tTabla N°3: accesorios e insumos compatibles con las aeronaves ofertadas en la Tabla N°2.\r\n\r\nTodos los bienes deberán ser nuevos, sin uso, encontrarse en perfecto estado y cumplir las especificaciones técnicas, cantidades y condiciones establecidas en estas bases y sus anexos. El suministro deberá incluir los componentes, cables, adaptadores, soportes y demás elementos exigidos para su correcto funcionamiento, sin costos adicionales para AMSZO.",
+   "organismo": "ASOCIACION DE MUNICIPALIDADES PARA LA SEGURIDAD CIUDADANA EN LA ZONA ORIENTE",
+   "unidad": "Asociación de Municipalidades para la Seguridad en la Zona Oriente",
+   "region": "Región Metropolitana de Santiago",
+   "comuna": "Lo Barnechea",
+   "fecha_publicacion": "2026-11-19T16:23:44-03:00",
+   "fecha_adjudicacion": "2026-12-08T17:00:00-03:00",
+   "monto": 66788520.0,
+   "moneda": "CLP",
+   "tipo": "LE",
+   "productos": [
+    "Aviones objetivo o de reconocimiento — El objeto de la presente licitación es la adquisición de dos drones, junto con accesorios, repuestos, insumos y equipamiento complementario destinados tanto a las aeronaves adquiridas mediante esta licitación como a los drones y equipos actualmente utiliz"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-11-30T17:05:14+00:00",
+   "detalle_actualizado": "2026-11-30T13:05:11+00:00",
+   "primera_deteccion": "2026-11-19T20:05:24+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
   }
  ]
 }
