@@ -1,27 +1,27 @@
 {
- "generado": "2026-12-01T13:05:15+00:00",
- "proxima_actualizacion": "2026-12-01T14:05:15+00:00",
+ "generado": "2026-12-01T14:05:13+00:00",
+ "proxima_actualizacion": "2026-12-01T15:05:13+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-01T13:05:15+00:00",
+   "ultima_ok": "2026-12-01T14:05:13+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 4503,
-   "detalles_consultados": 24,
+   "revisadas": 4523,
+   "detalles_consultados": 31,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-01T13:05:15+00:00",
+   "ultima_ok": "2026-12-01T14:05:13+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 5,
-   "detalles_consultados": 11,
-   "segunda_pasada": 0,
+   "revisadas": 8,
+   "detalles_consultados": 15,
+   "segunda_pasada": 1,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
   }
@@ -76,7 +76,12 @@
    "categoria": "derivado"
   }
  ],
- "nuevas_en_esta_ejecucion": [],
+ "nuevas_en_esta_ejecucion": [
+  "CA:4507-14-COT26",
+  "CA:3436-488-COT26",
+  "CA:1976-167-COT26",
+  "CA:1515304-372-COT26"
+ ],
  "por_revisar": [
   {
    "id": "CA:1555165-115-COT26",
@@ -232,6 +237,88 @@
    "coincide_en": "titulo"
   },
   {
+   "id": "CA:1976-167-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "1976-167-COT26",
+   "nombre": "CAPACITACION TECNICA Y PRACTICA",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-01T10:43:00-03:00",
+   "fecha_cierre": "2026-12-02T10:50:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-01 10:45",
+   "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DEL BIOBÍO",
+   "unidad": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DEL BIOBÍO",
+   "region": "Región del Biobío ",
+   "monto": 1250000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=1976-167-COT26",
+   "descripcion": "Capacitación técnica y práctica para funcionarios del Complejo Fronterizo Internacional Pichachén, que considere certificación para dos personas, materiales de estudio, tasa aeronáutica, traslados, uso de drones para la práctica en terreno, preparación y ensayo del examen DGAC, según detalle que se adjunta en anexo",
+   "direccion_entrega": "Caupolican 410",
+   "plazo_entrega_dias": 3,
+   "productos": [
+    "Capacitación a empleados — Capacitación técnica y práctica para funcionarios del Complejo Fronterizo Internacional Pichachén, que considere certificación para dos personas, materiales de estudio, tasa aeronáutica, traslados, uso de drones para la práctica en terreno, preparación y ensayo del examen DGAC, según detalle que se adjunta en anexo"
+   ],
+   "adjuntos": [
+    "ANEXO PARA COTIZAR CAPACITACION.docx",
+    "ANEXO EXPERIENCIA DEL OFERENTE.docx"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-01T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-01T14:05:13+00:00",
+   "primera_deteccion": "2026-12-01T14:05:13+00:00",
+   "area": "capacitacion",
+   "relevancia": "alta",
+   "coincide_en": "detalle"
+  },
+  {
+   "id": "CA:1515304-372-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "1515304-372-COT26",
+   "nombre": "CONTRATACIÓN DE CURSO MANTENIMIENTO OVERHAUL MOTORES TURBINA GAS PT6A-28, PARA MECÁNICOS DE LA PREFECTURA AÉREA DE CARABINEROS DE CHILE",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-01T10:44:00-03:00",
+   "fecha_cierre": "2026-12-02T11:30:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-01 10:45",
+   "organismo": "Carabineros de Chile",
+   "unidad": "Sec Compras Zona Frontera y Servicios Especiales",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 4890200.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=1515304-372-COT26",
+   "descripcion": "EL CURSO DEBERÁ CONTAR CON APROBACIÓN Y CERTIFICACIÓN VIGENTE CONFORME A NORMATIVA FAA Y/O ESTÁNDARES OACI, DEBIENDO ASIMISMO SER RECONOCIDO, VALIDADO O ACEPTADO POR LA DIRECCIÓN GENERAL DE AERONÁUTICA CIVIL DE CHILE (DGAC).EL CURSO CONSIDERA LA PARTICIPACIÓN DE 05 ALUMNOS. PROCESO EDUCACIONAL EXCLUÍDO DE IVA DURACIÓN: EL CURSO DEBERÁ CONTEMPLAR UNA DURACIÓN TOTAL DE 28 HORAS DE INSTRUCCIÓN.",
+   "direccion_entrega": " AVENIDA ALCALDE FERNANDO CASTILLO VELACO N°7941 INTERIOR AERÓDROMO TOBALABA, La Reina, Región Metropolitana de Santiago",
+   "plazo_entrega_dias": 10,
+   "productos": [
+    "Capacitación a empleados — EL CURSO DEBERÁ CONTAR CON APROBACIÓN Y CERTIFICACIÓN VIGENTE CONFORME A NORMATIVA FAA Y/O ESTÁNDARES OACI, DEBIENDO ASIMISMO SER RECONOCIDO, VALIDADO O ACEPTADO POR LA DIRECCIÓN GENERAL DE AERONÁUTICA CIVIL DE CHILE (DGAC).EL CURSO CONSIDERA LA PARTICIPACIÓN DE 05 ALUMNOS. PROCESO EDUCACIONAL EXCLUÍDO DE IVA DURACIÓN: EL CURSO DEBERÁ CONTEMPLAR UNA DURACIÓN TOTAL DE 28 HORAS DE INSTRUCCIÓN."
+   ],
+   "adjuntos": [
+    "REQUERIMIENTOS TÉCNICOS CARP. 273 (1).docx"
+   ],
+   "via": "segunda pasada",
+   "terminos": [
+    "Credencial / piloto"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-01T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-01T14:05:13+00:00",
+   "primera_deteccion": "2026-12-01T14:05:13+00:00",
+   "area": "capacitacion",
+   "relevancia": "alta",
+   "coincide_en": "detalle"
+  },
+  {
    "id": "CA:2348-85-COT26",
    "fuente": "compra_agil",
    "origen": "api",
@@ -266,8 +353,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-01T13:05:15+00:00",
-   "detalle_actualizado": "2026-12-01T13:05:15+00:00",
+   "ultima_actualizacion": "2026-12-01T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-01T14:05:13+00:00",
    "primera_deteccion": "2026-11-30T18:05:11+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -306,8 +393,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-01T13:05:15+00:00",
-   "detalle_actualizado": "2026-12-01T13:05:15+00:00",
+   "ultima_actualizacion": "2026-12-01T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-01T14:05:13+00:00",
    "primera_deteccion": "2026-11-30T18:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -347,8 +434,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-01T13:05:15+00:00",
-   "detalle_actualizado": "2026-12-01T13:05:15+00:00",
+   "ultima_actualizacion": "2026-12-01T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-01T14:05:13+00:00",
    "primera_deteccion": "2026-12-01T12:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -437,6 +524,99 @@
    "coincide_en": "titulo"
   },
   {
+   "id": "CA:4507-14-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "4507-14-COT26",
+   "nombre": "ESPECIFICACIONES TÉCNICAS Y ADMINISTRATIVAS COMPRA ÁGIL – CÓDIGO E1O2RT9  ADQUISICIÓN DE DRON",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-01T10:49:00-03:00",
+   "fecha_cierre": "2026-12-03T12:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-01 10:50",
+   "organismo": "SUBSECRETARIA DEL MINISTERIO DE AGRICULT",
+   "unidad": "SEREMI III Región",
+   "region": "Región de Atacama ",
+   "monto": 1300000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=4507-14-COT26",
+   "descripcion": "La Secretaría Regional Ministerial de Agricultura de la región de Atacama, a través de la Comisión Nacional de Riego, requiere para sus actividades, capacitaciones con autoridades, y agricultores de la región, la adquisición de Dron, con el objetivo de entregar apoyo logístico a los Profesionales CNR de la región, para la aplicación de la Ley N° 18.450 de Fomento a la Inversión Privada en Obras de Riego y Drenaje en la región.",
+   "direccion_entrega": "Chacabuco N° 546 depto. 32",
+   "plazo_entrega_dias": 3,
+   "productos": [
+    "Notebook, laptop o computador portátil excepto Tablet PC — La Secretaría Regional Ministerial de Agricultura de la región de Atacama, a través de la Comisión Nacional de Riego, requiere para sus actividades, capacitaciones con autoridades, y agricultores de la región, la adquisición de Dron, con el objetivo de entregar apoyo logístico a los Profesionales CNR de la región, para la aplicación de la Ley N° 18.450 de Fomento a la Inversión Privada en Obras de Riego y Drenaje en la región."
+   ],
+   "adjuntos": [
+    "Especificaciones técnicas  Dron .docx",
+    "ANEXO DE POSTULACIÓN  DRON (2).docx"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-01T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-01T14:05:13+00:00",
+   "primera_deteccion": "2026-12-01T14:05:13+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:3436-488-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "3436-488-COT26",
+   "nombre": "Adquisición de componentes para Dron para laboratorio de innovación de uso de los alumnos Cc 1100065012 SIC 356748",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-01T10:45:00-03:00",
+   "fecha_cierre": "2026-12-03T12:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-01 10:50",
+   "organismo": "Ejercito de Chile",
+   "unidad": "Escuela de Suboficiales",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 1147208.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=3436-488-COT26",
+   "descripcion": "Se debe ofertar por la totalidad de los bienes solicitados.\nSe debe adjuntar ficha técnica de los productos, tiempo de entrega y garantía mínima de 6 meses.\nSe debe anexar certificado de no tener inhabilidad para ofertar con el estado, conforme a modelo adjunto.\nNo se debe considerar costo de traslado o flete.",
+   "direccion_entrega": "Camino Rinconada de Maipú sin número.",
+   "plazo_entrega_dias": 10,
+   "productos": [
+    "Cámaras aéreas — Gafas FPV, conforme a especificaciones técnicas adjuntas.",
+    "Cámaras aéreas — Emisora / Radio Control ELRS, conforme a especificaciones técnicas adjuntas.",
+    "Cámaras aéreas — Cargador Inteligente de Baterías LiPo, conforme a especificaciones técnicas adjuntas.",
+    "Cámaras aéreas — Batería LiPo 4S, conforme a especificaciones técnicas adjuntas.",
+    "Cámaras aéreas — Controlador de Vuelo AIO (All-In-One), conforme a especificaciones técnicas adjuntas.",
+    "Cámaras aéreas — Receptor ELRS de Diversidad, conforme a especificaciones técnicas adjuntas.",
+    "Cámaras aéreas — Hélices para Dron FPV (Set de 4 unidades por pack), conforme a especificaciones técnicas adjuntas.",
+    "Cámaras aéreas — Motores Brushless (Sin Escobillas), conforme a especificaciones técnicas adjuntas.",
+    "Cámaras aéreas — Cámara FPV, conforme a especificaciones técnicas adjuntas.",
+    "Cámaras aéreas — Transmisor de Vídeo (VTX), conforme a especificaciones técnicas adjuntas.",
+    "Cámaras aéreas — Antena VTX, conforme a especificaciones técnicas adjuntas.",
+    "Cámaras aéreas — Módulo GPS con Brújula, conforme a especificaciones técnicas adjuntas."
+   ],
+   "adjuntos": [
+    "Bases_Tecnicas_Dron_FPV_.pdf",
+    "DECLARACIÓN JURADA DE AUSENCIA DE INHABILIDADES PARA CONTRATAR CO.docx"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-01T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-01T14:05:13+00:00",
+   "primera_deteccion": "2026-12-01T14:05:13+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
    "id": "LIC:728-16-L126",
    "fuente": "licitacion",
    "codigo": "728-16-L126",
@@ -470,7 +650,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-01T13:05:15+00:00",
+   "ultima_actualizacion": "2026-12-01T14:05:13+00:00",
    "detalle_actualizado": "2026-12-01T09:05:13+00:00",
    "primera_deteccion": "2026-11-25T15:05:14+00:00",
    "area": "gestion",
@@ -504,7 +684,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-01T13:05:15+00:00",
+   "ultima_actualizacion": "2026-12-01T14:05:13+00:00",
    "detalle_actualizado": "2026-12-01T09:05:13+00:00",
    "primera_deteccion": "2026-11-19T19:05:11+00:00",
    "area": "tienda",
@@ -538,7 +718,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-01T13:05:15+00:00",
+   "ultima_actualizacion": "2026-12-01T14:05:13+00:00",
    "detalle_actualizado": "2026-12-01T12:05:12+00:00",
    "primera_deteccion": "2026-11-23T19:05:11+00:00",
    "area": "tienda",
@@ -574,7 +754,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-01T13:05:15+00:00",
+   "ultima_actualizacion": "2026-12-01T14:05:13+00:00",
    "detalle_actualizado": "2026-12-01T09:05:13+00:00",
    "primera_deteccion": "2026-11-13T16:05:12+00:00",
    "area": "servicios",
@@ -612,8 +792,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-01T13:05:15+00:00",
-   "detalle_actualizado": "2026-12-01T13:05:15+00:00",
+   "ultima_actualizacion": "2026-12-01T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-01T14:05:13+00:00",
    "primera_deteccion": "2026-11-30T21:05:13+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -695,7 +875,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-01T13:05:15+00:00",
+   "ultima_actualizacion": "2026-12-01T14:05:13+00:00",
    "detalle_actualizado": "2026-12-01T12:05:12+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "tienda",
@@ -731,7 +911,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-01T13:05:15+00:00",
+   "ultima_actualizacion": "2026-12-01T14:05:13+00:00",
    "detalle_actualizado": "2026-12-01T09:05:13+00:00",
    "primera_deteccion": "2026-11-26T18:05:12+00:00",
    "area": "otros",
@@ -765,7 +945,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-01T13:05:15+00:00",
+   "ultima_actualizacion": "2026-12-01T14:05:13+00:00",
    "detalle_actualizado": "2026-12-01T09:05:13+00:00",
    "primera_deteccion": "2026-11-27T14:05:11+00:00",
    "area": "tienda",
@@ -805,8 +985,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-01T13:05:15+00:00",
-   "detalle_actualizado": "2026-12-01T13:05:15+00:00",
+   "ultima_actualizacion": "2026-12-01T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-01T14:05:13+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -840,7 +1020,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-01T13:05:15+00:00",
+   "ultima_actualizacion": "2026-12-01T14:05:13+00:00",
    "detalle_actualizado": "2026-12-01T09:05:13+00:00",
    "primera_deteccion": "2026-11-16T20:05:10+00:00",
    "area": "servicios",
@@ -878,7 +1058,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-01T13:05:15+00:00",
+   "ultima_actualizacion": "2026-12-01T14:05:13+00:00",
    "detalle_actualizado": "2026-12-01T09:05:13+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
@@ -915,7 +1095,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-01T13:05:15+00:00",
+   "ultima_actualizacion": "2026-12-01T14:05:13+00:00",
    "detalle_actualizado": "2026-12-01T09:05:13+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
@@ -949,7 +1129,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-01T13:05:15+00:00",
+   "ultima_actualizacion": "2026-12-01T14:05:13+00:00",
    "detalle_actualizado": "2026-12-01T12:05:12+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
