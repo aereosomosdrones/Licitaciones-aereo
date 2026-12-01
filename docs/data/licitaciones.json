@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-01T11:05:10+00:00",
- "proxima_actualizacion": "2026-12-01T12:05:10+00:00",
+ "generado": "2026-12-01T12:05:12+00:00",
+ "proxima_actualizacion": "2026-12-01T13:05:12+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-01T11:05:10+00:00",
+   "ultima_ok": "2026-12-01T12:05:12+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 4518,
-   "detalles_consultados": 1,
+   "revisadas": 4508,
+   "detalles_consultados": 17,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-01T11:05:10+00:00",
+   "ultima_ok": "2026-12-01T12:05:12+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 4,
-   "detalles_consultados": 5,
+   "revisadas": 5,
+   "detalles_consultados": 9,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -76,7 +76,9 @@
    "categoria": "derivado"
   }
  ],
- "nuevas_en_esta_ejecucion": [],
+ "nuevas_en_esta_ejecucion": [
+  "CA:3567-576-COT26"
+ ],
  "por_revisar": [
   {
    "id": "CA:1555165-115-COT26",
@@ -108,49 +110,6 @@
   }
  ],
  "items": [
-  {
-   "id": "CA:3920-33-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "3920-33-COT26",
-   "nombre": "Adquisición de DRONE para Dirección de SECPLAN, Municipalidad de Villarrica",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-11-26T12:13:00-03:00",
-   "fecha_cierre": "2026-12-01T09:05:00-03:00",
-   "fecha_ultimo_cambio": "2026-11-26 12:15",
-   "organismo": "I MUNICIPALIDAD DE VILLARRICA",
-   "unidad": "secplan",
-   "region": "Región de la Araucanía ",
-   "monto": 1000000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=3920-33-COT26",
-   "descripcion": "Se requiere la compra de DRONE y sus accesorios complementarios para la Dirección de SECPLAN, Municipalidad de Villarrica, según antecedentes adjuntos. Considerar despacho a dirección indicada.",
-   "direccion_entrega": "Av. Pedro de Valdivia N°810, piso 2, SECPLAN",
-   "plazo_entrega_dias": 5,
-   "productos": [
-    "Aviones objetivo o de reconocimiento — Se requiere la compra de DRONE y sus accesorios complementarios para la Dirección de SECPLAN, Municipalidad de Villarrica. Según antecedentes adjuntos, considerar envío a dirección indicada."
-   ],
-   "adjuntos": [
-    "Términos de referencia DRONE.pdf",
-    "SP 072897.pdf",
-    "Reglamento_N°6_Factoring.pdf",
-    "Ficha presupuestaria.pdf"
-   ],
-   "terminos": [
-    "Dron"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-11-30T22:05:12+00:00",
-   "detalle_actualizado": "2026-11-30T22:05:12+00:00",
-   "primera_deteccion": "2026-11-26T16:05:10+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
   {
    "id": "CA:1431841-1580-COT26",
    "fuente": "compra_agil",
@@ -349,8 +308,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-01T11:05:10+00:00",
-   "detalle_actualizado": "2026-12-01T11:05:10+00:00",
+   "ultima_actualizacion": "2026-12-01T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-01T12:05:12+00:00",
    "primera_deteccion": "2026-11-30T18:05:11+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -389,9 +348,50 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-01T11:05:10+00:00",
-   "detalle_actualizado": "2026-12-01T11:05:10+00:00",
+   "ultima_actualizacion": "2026-12-01T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-01T12:05:12+00:00",
    "primera_deteccion": "2026-11-30T18:05:11+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:3567-576-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "3567-576-COT26",
+   "nombre": "ADQUISICIÓN DE DRON",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-01T08:27:00-03:00",
+   "fecha_cierre": "2026-12-02T18:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-01 08:30",
+   "organismo": "I MUNICIPALIDAD DE FLORIDA",
+   "unidad": "Ilustre Municipalidad De Florida",
+   "region": "Región del Biobío ",
+   "monto": 3000000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=3567-576-COT26",
+   "descripcion": "ADQUISICIÓN DE DRON PARA DIRECCIÓN DE SEGURIDAD PÚBLICA Y PARA DEPARTAMENTO DE COMUNICACIONES",
+   "direccion_entrega": "ARTURO PRAT N° 675",
+   "plazo_entrega_dias": 4,
+   "productos": [
+    "Aviones objetivo o de reconocimiento — DRON PARA LA DIRECCIÓN DE SEGURIDAD PÚBLICA\nSE ADJUNTAN ESPECIFICACIONES TÉCNICAS\n\nCOTIZACIÓN FORMAL Y DETALLADA",
+    "Aviones objetivo o de reconocimiento — DRON PARA DEPARTAMENTO DE COMUNICACIONES\nSE ADJUNTAN ESPECIFICACIONES TÉCNICAS\n\nCOTIZACIÓN FORMAL Y DETALLADA"
+   ],
+   "adjuntos": [
+    "DRON.docx"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-01T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-01T12:05:12+00:00",
+   "primera_deteccion": "2026-12-01T12:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo"
@@ -512,7 +512,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-01T11:05:10+00:00",
+   "ultima_actualizacion": "2026-12-01T12:05:12+00:00",
    "detalle_actualizado": "2026-12-01T09:05:13+00:00",
    "primera_deteccion": "2026-11-25T15:05:14+00:00",
    "area": "gestion",
@@ -546,7 +546,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-01T11:05:10+00:00",
+   "ultima_actualizacion": "2026-12-01T12:05:12+00:00",
    "detalle_actualizado": "2026-12-01T09:05:13+00:00",
    "primera_deteccion": "2026-11-19T19:05:11+00:00",
    "area": "tienda",
@@ -580,8 +580,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-01T11:05:10+00:00",
-   "detalle_actualizado": "2026-12-01T05:05:14+00:00",
+   "ultima_actualizacion": "2026-12-01T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-01T12:05:12+00:00",
    "primera_deteccion": "2026-11-23T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -616,7 +616,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-01T11:05:10+00:00",
+   "ultima_actualizacion": "2026-12-01T12:05:12+00:00",
    "detalle_actualizado": "2026-12-01T09:05:13+00:00",
    "primera_deteccion": "2026-11-13T16:05:12+00:00",
    "area": "servicios",
@@ -654,8 +654,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-01T11:05:10+00:00",
-   "detalle_actualizado": "2026-12-01T11:05:10+00:00",
+   "ultima_actualizacion": "2026-12-01T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-01T12:05:12+00:00",
    "primera_deteccion": "2026-11-30T21:05:13+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -697,8 +697,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-01T11:05:10+00:00",
-   "detalle_actualizado": "2026-12-01T05:05:14+00:00",
+   "ultima_actualizacion": "2026-12-01T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-01T12:05:12+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -733,7 +733,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-01T11:05:10+00:00",
+   "ultima_actualizacion": "2026-12-01T12:05:12+00:00",
    "detalle_actualizado": "2026-12-01T09:05:13+00:00",
    "primera_deteccion": "2026-11-26T18:05:12+00:00",
    "area": "otros",
@@ -767,7 +767,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-01T11:05:10+00:00",
+   "ultima_actualizacion": "2026-12-01T12:05:12+00:00",
    "detalle_actualizado": "2026-12-01T09:05:13+00:00",
    "primera_deteccion": "2026-11-27T14:05:11+00:00",
    "area": "tienda",
@@ -807,8 +807,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-01T11:05:10+00:00",
-   "detalle_actualizado": "2026-12-01T11:05:10+00:00",
+   "ultima_actualizacion": "2026-12-01T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-01T12:05:12+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -842,7 +842,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-01T11:05:10+00:00",
+   "ultima_actualizacion": "2026-12-01T12:05:12+00:00",
    "detalle_actualizado": "2026-12-01T09:05:13+00:00",
    "primera_deteccion": "2026-11-16T20:05:10+00:00",
    "area": "servicios",
@@ -880,7 +880,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-01T11:05:10+00:00",
+   "ultima_actualizacion": "2026-12-01T12:05:12+00:00",
    "detalle_actualizado": "2026-12-01T09:05:13+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
@@ -917,7 +917,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-01T11:05:10+00:00",
+   "ultima_actualizacion": "2026-12-01T12:05:12+00:00",
    "detalle_actualizado": "2026-12-01T09:05:13+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
@@ -951,8 +951,8 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-01T11:05:10+00:00",
-   "detalle_actualizado": "2026-12-01T05:05:14+00:00",
+   "ultima_actualizacion": "2026-12-01T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-01T12:05:12+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -18754,6 +18754,49 @@
    "area": "tienda",
    "relevancia": "baja",
    "coincide_en": "mencion"
+  },
+  {
+   "id": "CA:3920-33-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "3920-33-COT26",
+   "nombre": "Adquisición de DRONE para Dirección de SECPLAN, Municipalidad de Villarrica",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada (plazo vencido)",
+   "fecha_publicacion": "2026-11-26T12:13:00-03:00",
+   "fecha_cierre": "2026-12-01T09:05:00-03:00",
+   "fecha_ultimo_cambio": "2026-11-26 12:15",
+   "organismo": "I MUNICIPALIDAD DE VILLARRICA",
+   "unidad": "secplan",
+   "region": "Región de la Araucanía ",
+   "monto": 1000000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=3920-33-COT26",
+   "descripcion": "Se requiere la compra de DRONE y sus accesorios complementarios para la Dirección de SECPLAN, Municipalidad de Villarrica, según antecedentes adjuntos. Considerar despacho a dirección indicada.",
+   "direccion_entrega": "Av. Pedro de Valdivia N°810, piso 2, SECPLAN",
+   "plazo_entrega_dias": 5,
+   "productos": [
+    "Aviones objetivo o de reconocimiento — Se requiere la compra de DRONE y sus accesorios complementarios para la Dirección de SECPLAN, Municipalidad de Villarrica. Según antecedentes adjuntos, considerar envío a dirección indicada."
+   ],
+   "adjuntos": [
+    "Términos de referencia DRONE.pdf",
+    "SP 072897.pdf",
+    "Reglamento_N°6_Factoring.pdf",
+    "Ficha presupuestaria.pdf"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-01T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-01T12:05:12+00:00",
+   "primera_deteccion": "2026-11-26T16:05:10+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
   }
  ]
 }
