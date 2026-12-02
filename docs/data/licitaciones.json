@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-02T11:05:14+00:00",
- "proxima_actualizacion": "2026-12-02T12:05:14+00:00",
+ "generado": "2026-12-02T12:05:15+00:00",
+ "proxima_actualizacion": "2026-12-02T13:05:15+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-02T11:05:14+00:00",
+   "ultima_ok": "2026-12-02T12:05:15+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 4588,
-   "detalles_consultados": 34,
+   "revisadas": 4583,
+   "detalles_consultados": 14,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-02T11:05:14+00:00",
+   "ultima_ok": "2026-12-02T12:05:15+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 21,
-   "detalles_consultados": 20,
+   "revisadas": 23,
+   "detalles_consultados": 23,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -76,22 +76,11 @@
    "categoria": "derivado"
   }
  ],
- "nuevas_en_esta_ejecucion": [],
+ "nuevas_en_esta_ejecucion": [
+  "CA:2852-338-COT26",
+  "CA:1088-138-COT26"
+ ],
  "por_revisar": [
-  {
-   "id": "CA:5751-79-COT26",
-   "codigo": "5751-79-COT26",
-   "nombre": "Capacitacion Sumario Administrativo",
-   "organismo": "SERVICIO DE VIVIENDA Y URBANIZACION DE V",
-   "region": "Región de Los Ríos",
-   "fecha_publicacion": "2026-11-30T09:55:00-03:00",
-   "fecha_cierre": "2026-12-02T09:00:00-03:00",
-   "monto": 1697000.0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=5751-79-COT26",
-   "adjuntos": [
-    "TDR SUMARIO ADMINISTRATIVO CONFORME AL ESTATUTO ADMINISTRATIVO.pdf"
-   ]
-  },
   {
    "id": "CA:2886-168-COT26",
    "codigo": "2886-168-COT26",
@@ -143,8 +132,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T11:05:14+00:00",
-   "detalle_actualizado": "2026-12-02T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-02T12:05:15+00:00",
+   "detalle_actualizado": "2026-12-02T12:05:15+00:00",
    "primera_deteccion": "2026-12-01T14:05:13+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -225,8 +214,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T11:05:14+00:00",
-   "detalle_actualizado": "2026-12-02T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-02T12:05:15+00:00",
+   "detalle_actualizado": "2026-12-02T12:05:15+00:00",
    "primera_deteccion": "2026-12-01T16:05:16+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -267,8 +256,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T11:05:14+00:00",
-   "detalle_actualizado": "2026-12-02T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-02T12:05:15+00:00",
+   "detalle_actualizado": "2026-12-02T12:05:15+00:00",
    "primera_deteccion": "2026-11-30T18:05:11+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -307,8 +296,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T11:05:14+00:00",
-   "detalle_actualizado": "2026-12-02T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-02T12:05:15+00:00",
+   "detalle_actualizado": "2026-12-02T12:05:15+00:00",
    "primera_deteccion": "2026-11-30T18:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -348,8 +337,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T11:05:14+00:00",
-   "detalle_actualizado": "2026-12-02T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-02T12:05:15+00:00",
+   "detalle_actualizado": "2026-12-02T12:05:15+00:00",
    "primera_deteccion": "2026-12-01T15:05:12+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -390,8 +379,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T11:05:14+00:00",
-   "detalle_actualizado": "2026-12-02T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-02T12:05:15+00:00",
+   "detalle_actualizado": "2026-12-02T12:05:15+00:00",
    "primera_deteccion": "2026-12-01T15:05:12+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -430,8 +419,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T11:05:14+00:00",
-   "detalle_actualizado": "2026-12-02T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-02T12:05:15+00:00",
+   "detalle_actualizado": "2026-12-02T12:05:15+00:00",
    "primera_deteccion": "2026-12-01T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -471,8 +460,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T11:05:14+00:00",
-   "detalle_actualizado": "2026-12-02T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-02T12:05:15+00:00",
+   "detalle_actualizado": "2026-12-02T12:05:15+00:00",
    "primera_deteccion": "2026-12-01T21:05:19+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -512,8 +501,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T11:05:14+00:00",
-   "detalle_actualizado": "2026-12-02T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-02T12:05:15+00:00",
+   "detalle_actualizado": "2026-12-02T12:05:15+00:00",
    "primera_deteccion": "2026-12-01T12:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -554,8 +543,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T11:05:14+00:00",
-   "detalle_actualizado": "2026-12-02T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-02T12:05:15+00:00",
+   "detalle_actualizado": "2026-12-02T12:05:15+00:00",
    "primera_deteccion": "2026-12-01T22:05:13+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -676,8 +665,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T11:05:14+00:00",
-   "detalle_actualizado": "2026-12-02T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-02T12:05:15+00:00",
+   "detalle_actualizado": "2026-12-02T12:05:15+00:00",
    "primera_deteccion": "2026-12-01T17:05:19+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -717,8 +706,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T11:05:14+00:00",
-   "detalle_actualizado": "2026-12-02T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-02T12:05:15+00:00",
+   "detalle_actualizado": "2026-12-02T12:05:15+00:00",
    "primera_deteccion": "2026-12-01T14:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -769,8 +758,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T11:05:14+00:00",
-   "detalle_actualizado": "2026-12-02T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-02T12:05:15+00:00",
+   "detalle_actualizado": "2026-12-02T12:05:15+00:00",
    "primera_deteccion": "2026-12-01T14:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -810,7 +799,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-02T12:05:15+00:00",
    "detalle_actualizado": "2026-12-02T11:05:14+00:00",
    "primera_deteccion": "2026-11-25T15:05:14+00:00",
    "area": "gestion",
@@ -844,7 +833,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-02T12:05:15+00:00",
    "detalle_actualizado": "2026-12-02T11:05:14+00:00",
    "primera_deteccion": "2026-11-19T19:05:11+00:00",
    "area": "tienda",
@@ -878,7 +867,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-02T12:05:15+00:00",
    "detalle_actualizado": "2026-12-02T07:05:14+00:00",
    "primera_deteccion": "2026-11-23T19:05:11+00:00",
    "area": "tienda",
@@ -919,8 +908,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T11:05:14+00:00",
-   "detalle_actualizado": "2026-12-02T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-02T12:05:15+00:00",
+   "detalle_actualizado": "2026-12-02T12:05:15+00:00",
    "primera_deteccion": "2026-12-01T17:05:19+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -955,7 +944,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-02T12:05:15+00:00",
    "detalle_actualizado": "2026-12-02T11:05:14+00:00",
    "primera_deteccion": "2026-11-13T16:05:12+00:00",
    "area": "servicios",
@@ -997,8 +986,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T11:05:14+00:00",
-   "detalle_actualizado": "2026-12-02T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-02T12:05:15+00:00",
+   "detalle_actualizado": "2026-12-02T12:05:15+00:00",
    "primera_deteccion": "2026-12-01T22:05:13+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -1035,12 +1024,63 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T11:05:14+00:00",
-   "detalle_actualizado": "2026-12-02T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-02T12:05:15+00:00",
+   "detalle_actualizado": "2026-12-02T12:05:15+00:00",
    "primera_deteccion": "2026-11-30T21:05:13+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
    "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:2852-338-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "2852-338-COT26",
+   "nombre": "Adquirir equipamiento operativo, de seguridad, comunicaciones, iluminación y apoyo técnico para el Departamento de Gestión del Riesgo de Desastres”",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-02T08:56:00-03:00",
+   "fecha_cierre": "2026-12-04T10:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-02 09:00",
+   "organismo": "I MUNICIPALIDAD DE PUERTO VARAS",
+   "unidad": "Adquisiciones Municipalidad",
+   "region": "Región de los Lagos ",
+   "monto": 6100000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=2852-338-COT26",
+   "descripcion": "Adquirir equipamiento operativo, de seguridad, comunicaciones, iluminación y apoyo técnico destinado a fortalecer las capacidades de respuesta, coordinación y despliegue del Departamento de Gestión del Riesgo y Desastres, permitiendo mejorar la preparación, atención y respuesta ante emergencias, desastres y otras situaciones que requieran la intervención de equipos municipales en terreno.\nDEBE REVISAR DOCUMENTO ADJUNTO.",
+   "direccion_entrega": "Colón N° 251, esquina Del Huemul, Dirección de Seguridad Pública, Puerto Varas.",
+   "plazo_entrega_dias": 20,
+   "productos": [
+    "Aviones objetivo o de reconocimiento — Helipuerto RPA / Dron: Compatible con DJI Flip, Mavic 3, Matrice 4T, DJI Avata, DJI FPV y drones pequeños\nSuperficie con peso integrado para mayor       estabilidad, medidas de (65x65)\nMaterial impermeable y resistente al desgaste\nFormato plegable y fácil de transportar\nDiseño doble cara para mejor visibilidad\n",
+    "Linternas de queroseno, propano o butano — Linterna Portátil Morral, 2 niveles de iluminación: Alto: 4.700 candelas (intensidad máxima del haz), 1500 lúmenes, hasta 8 horas, mínimo\nBajo: 1.000 candelas (intensidad máxima del haz), 350 lúmenes, hasta 20 horas. mínimo\nAro de la óptica y empuñadura revestidos de caucho de protección contra impactos.\n\n",
+    "Linternas de queroseno, propano o butano — Linterna Portátil Manual: Linterna de Ángulo recto\nPotencia lumínica: Hasta 175 lúmenes en modo alto y 60 lúmenes en modo bajo.\nAlcance del haz: Hasta 400 metros en potencia máxima, como mínimo\nAutonomía: Aproximadamente 4 horas en modo alto y 15 horas en modo bajo, como mínimo.\nResistencia: Certificación IPX4\n\n",
+    "Stand de iluminación — Torres de Iluminación Portátiles + Baterías de Reemplazo: Torre iluminación inalámbrica\n6.000 lúmenes de luz multidireccional.\n3 Cabezales de luz pivotantes independientes.\nCabezal de iluminación extensible y multidireccional\n2,1 Mts de Altura máxima extendida.\nBolso de Transporte\nFuncionamiento del cabezal en 3 modos.\n",
+    "Anemómetros — Anemómetro: Digital \nPantalla LCD retroiluminada\nMedición temperatura del aire\nApagado automático\nIndicador de batería baja\nRetención de Datos\nFunción Máx./Min/AVG\nMedición humedad del aire\nTemperatura: °C - °F\n",
+    "Aparatos radiosonda — Radios UHF: Rangos de frecuencia:\nVHF: 136–174 MHz como mínimo\nUHF: 400–520 MHz como mínimo\nResistencia: Mínimo IP67 o superior\nPotencia de transmisión 5 W nominales o superior\nCanales 128 Programables\nProgramable mediante computador\nPantalla LCD Retroiluminada\nBatería Recargable de ion-litio\n",
+    "Estuches o bolsas de primeros auxilios para los servicios médicos de urgencias o accesorios — Botiquín Aeronáutico DGAC: Gasas de 15 x 15 (5 unidades)\nAntiséptico (alcohol, bialcohol o clorhexidina)\nTela/cinta Adhesiva o equivalente\nTijera 10 cm\nApósito 20 x 10 (2 unidades)\nSuero fisiológico 20 ml (5 ampollas)\nCaja transportadora\n",
+    "Delimitadores o conos de tráfico — Conos: Base de Polipropileno\nCuerpo de tela Reflectante\nVisible desde todas las direcciones hasta 1000metros\nAltura máxima 40cm\nPlegable\n",
+    "Extintores — Extintor Portátil Seguridad CO2: Potencial de Extinción 2-B:C\nTemperatura Limite de Operación 40°C / 49°C\nPresión de Trabajo 174 Bar\nAgente de extinción: dióxido de carbono (CO2)\nConstrucción de válvula totalmente metálica\nContenido nominal: 2 Kg.\n",
+    "Equipo de paracaídas — Paracaídas para Dron: Modelos compatibles: DJI Matrice 4T, DJI Mavic 3\nVelocidad de caída: 5,5 m/s\nTiempo de resistencia: 4,5 h\nDistancia de reacción: 8 m\nOperación hasta 4.000 m de altitud.\nEnergía cinética de aterrizaje: 5,1198 J\nActivación automática con sensores APS 3.0.\n"
+   ],
+   "adjuntos": [
+    "Compra Ágil Iluminación y Accesorios Puesto de Mando Móvil_V3.docx"
+   ],
+   "terminos": [
+    "Dron",
+    "RPA / RPAS",
+    "Marcas (DJI, Autel…)"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-02T12:05:15+00:00",
+   "detalle_actualizado": "2026-12-02T12:05:15+00:00",
+   "primera_deteccion": "2026-12-02T12:05:15+00:00",
+   "area": "tienda",
+   "relevancia": "baja",
+   "coincide_en": "mencion"
   },
   {
    "id": "CA:5586-3401-COT26",
@@ -1078,8 +1118,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T11:05:14+00:00",
-   "detalle_actualizado": "2026-12-02T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-02T12:05:15+00:00",
+   "detalle_actualizado": "2026-12-02T12:05:15+00:00",
    "primera_deteccion": "2026-12-01T17:05:19+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -1126,6 +1166,44 @@
    "relevancia": "alta",
    "coincide_en": "titulo",
    "cambio_estado": "2026-12-01T22:05:13+00:00"
+  },
+  {
+   "id": "CA:1088-138-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "1088-138-COT26",
+   "nombre": "DRONE",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-02T08:51:00-03:00",
+   "fecha_cierre": "2026-12-04T12:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-02 08:55",
+   "organismo": "CORP NACIONAL FORESTAL",
+   "unidad": "III  Región - Oficina Regional de Atacama",
+   "region": "Región de Atacama ",
+   "monto": 4649990.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=1088-138-COT26",
+   "descripcion": "E102RT9\n\nCARACTERÍSTICAS MÍNIMAS A CUMPLIR \n\nDJI Mavic 4 Pro 512GB\nCreator Combo (DJI RC Pro 2)\n\n• Peso despegue: ~1.063 g |Clase C2 (UE)\n• Cámara Hasselblad CMOS 4/3 (100 MP, 6K/60fps) + doble telecámara\n• Memoria interna: 512 GB (~460 GB disp.)\n• Vuelo: hasta 51 min | Alcance: 41 km\n• Incluye 3 baterías, RC Pro 2 y cargador 100 W\n\n\nCriterio general: Se privilegiará un equipo tecnológico de alta durabilidad, eficiente energéticamente y reparable, con baterías recargables de larga vida",
+   "direccion_entrega": "JUAN MARTINEZ 55",
+   "plazo_entrega_dias": 3,
+   "productos": [
+    "Aeronave a reacción de carga — DRON \n\nCARACTERÍSTICAS Y MODELOS  MÍNIMOS A CUMPLIR \n\nDJI Mavic 4 Pro 512GB\nCreator Combo (DJI RC Pro 2)\n\n• Peso despegue: ~1.063 g |\nClase C2 (UE)\n• Cámara Hasselblad CMOS\n4/3 (100 MP, 6K/60fps) + doble telecámara\n• Memoria interna: 512 GB (~460 GB disp.)\n• Vuelo: hasta 51 min | Alcance: 41 km\n• Incluye 3 baterías, RC Pro 2 y cargador 100 W"
+   ],
+   "terminos": [
+    "Dron",
+    "Marcas (DJI, Autel…)"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-02T12:05:15+00:00",
+   "detalle_actualizado": "2026-12-02T12:05:15+00:00",
+   "primera_deteccion": "2026-12-02T12:05:15+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
   },
   {
    "id": "CA:1431841-1580-COT26",
@@ -1203,7 +1281,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-02T12:05:15+00:00",
    "detalle_actualizado": "2026-12-02T07:05:14+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "tienda",
@@ -1239,7 +1317,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-02T12:05:15+00:00",
    "detalle_actualizado": "2026-12-02T11:05:14+00:00",
    "primera_deteccion": "2026-11-26T18:05:12+00:00",
    "area": "otros",
@@ -1273,7 +1351,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-02T12:05:15+00:00",
    "detalle_actualizado": "2026-12-02T11:05:14+00:00",
    "primera_deteccion": "2026-11-27T14:05:11+00:00",
    "area": "tienda",
@@ -1313,8 +1391,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T11:05:14+00:00",
-   "detalle_actualizado": "2026-12-02T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-02T12:05:15+00:00",
+   "detalle_actualizado": "2026-12-02T12:05:15+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -1348,7 +1426,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-02T12:05:15+00:00",
    "detalle_actualizado": "2026-12-02T11:05:14+00:00",
    "primera_deteccion": "2026-11-16T20:05:10+00:00",
    "area": "servicios",
@@ -1386,7 +1464,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-02T12:05:15+00:00",
    "detalle_actualizado": "2026-12-02T11:05:14+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
@@ -1423,7 +1501,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-02T12:05:15+00:00",
    "detalle_actualizado": "2026-12-02T11:05:14+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
@@ -1459,7 +1537,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-02T12:05:15+00:00",
    "detalle_actualizado": "2026-12-02T09:05:15+00:00",
    "primera_deteccion": "2026-12-01T20:05:21+00:00",
    "area": "tienda",
@@ -1495,7 +1573,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-02T12:05:15+00:00",
    "detalle_actualizado": "2026-12-02T11:05:14+00:00",
    "primera_deteccion": "2026-12-01T16:05:16+00:00",
    "area": "tienda",
@@ -1529,7 +1607,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-02T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-02T12:05:15+00:00",
    "detalle_actualizado": "2026-12-02T07:05:14+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
@@ -19562,8 +19640,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T11:05:14+00:00",
-   "detalle_actualizado": "2026-12-02T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-02T12:05:15+00:00",
+   "detalle_actualizado": "2026-12-02T12:05:15+00:00",
    "primera_deteccion": "2026-12-01T22:05:13+00:00",
    "area": "otros",
    "relevancia": "alta",
