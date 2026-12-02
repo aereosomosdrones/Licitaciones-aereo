@@ -1,28 +1,30 @@
 {
- "generado": "2026-12-02T18:05:12+00:00",
- "proxima_actualizacion": "2026-12-02T19:05:12+00:00",
+ "generado": "2026-12-02T19:05:13+00:00",
+ "proxima_actualizacion": "2026-12-02T20:05:13+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-02T18:05:12+00:00",
+   "ultima_ok": "2026-12-02T19:05:13+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 4639,
-   "detalles_consultados": 69,
+   "revisadas": 4616,
+   "detalles_consultados": 60,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-02T18:05:12+00:00",
+   "ultima_ok": "2026-12-02T19:05:13+00:00",
    "errores_detalle": 0,
-   "advertencias": [],
+   "advertencias": [
+    "La API limitó las consultas (HTTP 429). Se continuará en la próxima ejecución."
+   ],
    "revisadas": 28,
-   "detalles_consultados": 31,
+   "detalles_consultados": 11,
    "segunda_pasada": 0,
-   "pendientes_segunda_pasada": 0,
+   "pendientes_segunda_pasada": 5,
    "modo": "recientes"
   }
  },
@@ -110,129 +112,6 @@
  ],
  "items": [
   {
-   "id": "CA:1483330-13-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "1483330-13-COT26",
-   "nombre": "Adquisición de dron profesional con cámara y capacitación",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-11-30T15:03:00-03:00",
-   "fecha_cierre": "2026-12-02T16:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-11-30 15:05",
-   "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA CHACABUCO",
-   "unidad": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA CHACABUCO",
-   "region": "Región Metropolitana de Santiago",
-   "monto": 6700000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=1483330-13-COT26",
-   "descripcion": "Un dron profesional con cámara, con paracaídas de emergencia y accesorios, y capacitación para cinco (5) funcionarios.",
-   "direccion_entrega": "Av. Libertador Bernardo O'Higgins 1449 Torre 4 piso 5 oficina 1501",
-   "plazo_entrega_dias": 8,
-   "productos": [
-    "Aeronave de reconocimiento o vigilancia — Un dron profesional con cámara, con paracaídas de emergencia y accesorios, y capacitación para cinco (5) funcionarios, según especificaciones adjuntas."
-   ],
-   "adjuntos": [
-    "TR_COMPRA_AGIL_DRON_PROFESIONAL_Y_CAPACITACION.pdf"
-   ],
-   "terminos": [
-    "Dron"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-02T18:05:12+00:00",
-   "detalle_actualizado": "2026-12-02T18:05:12+00:00",
-   "primera_deteccion": "2026-11-30T18:05:11+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
-  {
-   "id": "CA:2981-505-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "2981-505-COT26",
-   "nombre": "CONTRATACION DE SEGURO PARA 16 EQUIPO RPA DRON",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-01T11:15:00-03:00",
-   "fecha_cierre": "2026-12-02T16:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-01 11:20",
-   "organismo": "POLICIA DE INVESTIGACIONES DE CHILE",
-   "unidad": "DEPARTAMENTO ADMINISTRATIVO",
-   "region": "Región Metropolitana de Santiago",
-   "monto": 4000000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=2981-505-COT26",
-   "descripcion": "Se requiere contratar seguros para 16 equipos RPA DRONE, descripcion en archivo adjunto. Para ofertar adjuntar cotizacion formal indicando claramente la oferta",
-   "direccion_entrega": "Av. General velasquez 6061 CERRILLOS",
-   "plazo_entrega_dias": 5,
-   "productos": [
-    "Seguro por responsabilidad civil — Se requiere contratar seguros para 16 equipos RPA DRONE, descripcion en archivo adjunto. Para ofertar adjuntar cotizacion formal indicando claramente la oferta"
-   ],
-   "adjuntos": [
-    "REQUERIMIENTO.pdf"
-   ],
-   "terminos": [
-    "Dron",
-    "RPA / RPAS"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-02T18:05:12+00:00",
-   "detalle_actualizado": "2026-12-02T18:05:12+00:00",
-   "primera_deteccion": "2026-12-01T15:05:12+00:00",
-   "area": "otros",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
-  {
-   "id": "CA:3764-703-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "3764-703-COT26",
-   "nombre": "SERVICIO CAPACITACION DRONES - DIRECCION DE OBRAS",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-01T11:44:00-03:00",
-   "fecha_cierre": "2026-12-02T16:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-01 11:45",
-   "organismo": "I MUNICIPALIDAD DE NANCAGUA",
-   "unidad": "I MUNICIPALIDAD DE NANCAGUA",
-   "region": "Región del Libertador General Bernardo O´Higgins",
-   "monto": 1300000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=3764-703-COT26",
-   "descripcion": "SE REQUIERE ENVIAR COTIZACION FORMAL Y OFERTA TECNICA COMPLETA Y DETALLADA.",
-   "direccion_entrega": "A CONVENIR",
-   "plazo_entrega_dias": 1,
-   "productos": [
-    "Formación, capacitación y entrenamiento de personal — SERVICIO DE CAPACITACION PARA 3 FUNCIONARIOS DE LA DOM, PARA OPERACION DE AERONAVES NO TRIPULADAS (DRONES) Y OBTENCION DE LICENCIA ANTE LA DGAC. DEBE INCLUIR CAPACITACION TEORICA Y PRACTICA Y TRAMITACION DE LICENCIA ANTE LA DGAC. VER ADJUNTO CON ESPECIFICACIONES TECNICAS REQUERIDAS."
-   ],
-   "adjuntos": [
-    "MEMO 622 DOM.pdf"
-   ],
-   "terminos": [
-    "Dron",
-    "Aeronave no tripulada",
-    "Credencial / piloto"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-02T18:05:12+00:00",
-   "detalle_actualizado": "2026-12-02T18:05:12+00:00",
-   "primera_deteccion": "2026-12-01T15:05:12+00:00",
-   "area": "capacitacion",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
-  {
    "id": "CA:2321-314-COT26",
    "fuente": "compra_agil",
    "origen": "api",
@@ -242,7 +121,7 @@
    "estado_glosa": "Publicada",
    "fecha_publicacion": "2026-12-01T16:05:00-03:00",
    "fecha_cierre": "2026-12-02T16:30:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-01 16:10",
+   "fecha_ultimo_cambio": "2026-12-01T16:10:01.010Z",
    "organismo": "I MUNICIPALIDAD DE SAN JAVIER",
    "unidad": "ADQUISICIONES EDUCACION MUNICIPAL",
    "region": "Región del Maule ",
@@ -265,7 +144,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-12-01T19:05:11+00:00",
    "area": "tienda",
@@ -282,7 +161,7 @@
    "estado_glosa": "Publicada",
    "fecha_publicacion": "2026-12-01T17:24:00-03:00",
    "fecha_cierre": "2026-12-02T17:30:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-01 17:25",
+   "fecha_ultimo_cambio": "2026-12-01T17:25:00.967Z",
    "organismo": "I MUNICIPALIDAD DE PUERTO VARAS",
    "unidad": "Adquisiciones Municipalidad",
    "region": "Región de los Lagos ",
@@ -306,7 +185,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-12-01T21:05:19+00:00",
    "area": "otros",
@@ -323,7 +202,7 @@
    "estado_glosa": "Publicada",
    "fecha_publicacion": "2026-12-01T08:27:00-03:00",
    "fecha_cierre": "2026-12-02T18:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-01 08:30",
+   "fecha_ultimo_cambio": "2026-12-01T08:30:00.753Z",
    "organismo": "I MUNICIPALIDAD DE FLORIDA",
    "unidad": "Ilustre Municipalidad De Florida",
    "region": "Región del Biobío ",
@@ -347,7 +226,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-12-01T12:05:12+00:00",
    "area": "tienda",
@@ -389,8 +268,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T18:05:12+00:00",
-   "detalle_actualizado": "2026-12-02T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T19:05:13+00:00",
    "primera_deteccion": "2026-12-01T22:05:13+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -511,8 +390,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T18:05:12+00:00",
-   "detalle_actualizado": "2026-12-02T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T19:05:13+00:00",
    "primera_deteccion": "2026-12-01T17:05:19+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -551,8 +430,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T18:05:12+00:00",
-   "detalle_actualizado": "2026-12-02T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T19:05:13+00:00",
    "primera_deteccion": "2026-12-02T13:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -568,7 +447,7 @@
    "estado_glosa": "Publicada",
    "fecha_publicacion": "2026-12-01T10:49:00-03:00",
    "fecha_cierre": "2026-12-03T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-01 10:50",
+   "fecha_ultimo_cambio": "2026-12-01T10:50:00.353Z",
    "organismo": "SUBSECRETARIA DEL MINISTERIO DE AGRICULT",
    "unidad": "SEREMI III Región",
    "region": "Región de Atacama ",
@@ -592,7 +471,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-12-01T14:05:13+00:00",
    "area": "tienda",
@@ -609,7 +488,7 @@
    "estado_glosa": "Publicada",
    "fecha_publicacion": "2026-12-01T10:45:00-03:00",
    "fecha_cierre": "2026-12-03T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-01 10:50",
+   "fecha_ultimo_cambio": "2026-12-01T10:50:00.353Z",
    "organismo": "Ejercito de Chile",
    "unidad": "Escuela de Suboficiales",
    "region": "Región Metropolitana de Santiago",
@@ -644,7 +523,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-12-01T14:05:13+00:00",
    "area": "tienda",
@@ -727,8 +606,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T18:05:12+00:00",
-   "detalle_actualizado": "2026-12-02T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T19:05:13+00:00",
    "primera_deteccion": "2026-12-02T16:05:14+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -768,8 +647,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T18:05:12+00:00",
-   "detalle_actualizado": "2026-12-02T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T19:05:13+00:00",
    "primera_deteccion": "2026-12-01T16:05:16+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -809,7 +688,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-11-25T15:05:14+00:00",
    "area": "gestion",
@@ -843,7 +722,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-11-19T19:05:11+00:00",
    "area": "tienda",
@@ -877,7 +756,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
    "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-11-23T19:05:11+00:00",
    "area": "tienda",
@@ -918,8 +797,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T18:05:12+00:00",
-   "detalle_actualizado": "2026-12-02T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T19:05:13+00:00",
    "primera_deteccion": "2026-12-01T17:05:19+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -954,7 +833,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-11-13T16:05:12+00:00",
    "area": "servicios",
@@ -971,7 +850,7 @@
    "estado_glosa": "Publicada",
    "fecha_publicacion": "2026-12-02T12:09:00-03:00",
    "fecha_cierre": "2026-12-03T17:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-02 12:10",
+   "fecha_ultimo_cambio": "2026-12-02T12:10:00.487Z",
    "organismo": "SECCIÓN COMPRAS III ZONA",
    "unidad": "SECCIÓN COMPRAS ZONA DE CARABINEROS ATACAMA",
    "region": "Región de Atacama ",
@@ -994,7 +873,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-12-02T16:05:14+00:00",
    "area": "tienda",
@@ -1036,8 +915,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T18:05:12+00:00",
-   "detalle_actualizado": "2026-12-02T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T19:05:13+00:00",
    "primera_deteccion": "2026-12-01T22:05:13+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -1053,7 +932,7 @@
    "estado_glosa": "Publicada",
    "fecha_publicacion": "2026-11-30T17:17:00-03:00",
    "fecha_cierre": "2026-12-04T10:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-11-30 17:20",
+   "fecha_ultimo_cambio": "2026-11-30T17:20:00.760Z",
    "organismo": "I MUNICIPALIDAD DE COPIAPO",
    "unidad": "DEPARTAMENTO DE ABASTECIMIENTO",
    "region": "Región de Atacama ",
@@ -1074,7 +953,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-11-30T21:05:13+00:00",
    "area": "capacitacion",
@@ -1091,7 +970,7 @@
    "estado_glosa": "Publicada",
    "fecha_publicacion": "2026-12-02T08:56:00-03:00",
    "fecha_cierre": "2026-12-04T10:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-02 09:00",
+   "fecha_ultimo_cambio": "2026-12-02T09:00:00.617Z",
    "organismo": "I MUNICIPALIDAD DE PUERTO VARAS",
    "unidad": "Adquisiciones Municipalidad",
    "region": "Región de los Lagos ",
@@ -1125,7 +1004,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-12-02T12:05:15+00:00",
    "area": "tienda",
@@ -1166,8 +1045,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T18:05:12+00:00",
-   "detalle_actualizado": "2026-12-02T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T19:05:13+00:00",
    "primera_deteccion": "2026-12-02T16:05:14+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -1209,8 +1088,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T18:05:12+00:00",
-   "detalle_actualizado": "2026-12-02T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T19:05:13+00:00",
    "primera_deteccion": "2026-12-01T17:05:19+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -1268,7 +1147,7 @@
    "estado_glosa": "Publicada",
    "fecha_publicacion": "2026-12-02T08:51:00-03:00",
    "fecha_cierre": "2026-12-04T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-02 08:55",
+   "fecha_ultimo_cambio": "2026-12-02T08:55:00.293Z",
    "organismo": "CORP NACIONAL FORESTAL",
    "unidad": "III  Región - Oficina Regional de Atacama",
    "region": "Región de Atacama ",
@@ -1289,7 +1168,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-12-02T12:05:15+00:00",
    "area": "tienda",
@@ -1372,7 +1251,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
    "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "tienda",
@@ -1408,7 +1287,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-11-26T18:05:12+00:00",
    "area": "otros",
@@ -1442,7 +1321,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-11-27T14:05:11+00:00",
    "area": "tienda",
@@ -1459,7 +1338,7 @@
    "estado_glosa": "Publicada",
    "fecha_publicacion": "2026-11-30T16:58:00-03:00",
    "fecha_cierre": "2026-12-09T06:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-11-30 17:00",
+   "fecha_ultimo_cambio": "2026-11-30T17:00:01.240Z",
    "organismo": "Juzgado de Familia de Quilpue",
    "unidad": "Jdo de Familia de Quilpue",
    "region": "Región de Valparaíso ",
@@ -1482,7 +1361,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "servicios",
@@ -1517,7 +1396,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-11-16T20:05:10+00:00",
    "area": "servicios",
@@ -1555,7 +1434,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
@@ -1592,7 +1471,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
@@ -1628,7 +1507,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
    "detalle_actualizado": "2026-12-02T15:05:17+00:00",
    "primera_deteccion": "2026-12-01T20:05:21+00:00",
    "area": "tienda",
@@ -1664,7 +1543,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-12-01T16:05:16+00:00",
    "area": "tienda",
@@ -1698,7 +1577,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-02T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
    "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
@@ -19712,7 +19591,7 @@
    "estado_glosa": "Cerrada",
    "fecha_publicacion": "2026-12-01T10:43:00-03:00",
    "fecha_cierre": "2026-12-02T10:50:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-02 10:55",
+   "fecha_ultimo_cambio": "2026-12-02T10:55:00.670Z",
    "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DEL BIOBÍO",
    "unidad": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DEL BIOBÍO",
    "region": "Región del Biobío ",
@@ -19736,7 +19615,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-12-01T14:05:13+00:00",
    "area": "capacitacion",
@@ -19754,7 +19633,7 @@
    "estado_glosa": "Cerrada",
    "fecha_publicacion": "2026-11-30T14:51:00-03:00",
    "fecha_cierre": "2026-12-02T15:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-02 15:05",
+   "fecha_ultimo_cambio": "2026-12-02T15:05:02.027Z",
    "organismo": "I MUNICIPALIDAD DE PUNTA ARENAS",
    "unidad": "Dirección de Administración y Finanzas",
    "region": "Región de Magallanes y de la Antártica",
@@ -19779,13 +19658,139 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-11-30T18:05:11+00:00",
    "area": "otros",
    "relevancia": "alta",
    "coincide_en": "titulo",
    "cambio_estado": "2026-12-02T18:05:12+00:00"
+  },
+  {
+   "id": "CA:1483330-13-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "1483330-13-COT26",
+   "nombre": "Adquisición de dron profesional con cámara y capacitación",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-11-30T15:03:00-03:00",
+   "fecha_cierre": "2026-12-02T16:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-02T16:05:01.590Z",
+   "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA CHACABUCO",
+   "unidad": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA CHACABUCO",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 6700000.0,
+   "moneda": "CLP",
+   "ofertas": 1,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=1483330-13-COT26",
+   "descripcion": "Un dron profesional con cámara, con paracaídas de emergencia y accesorios, y capacitación para cinco (5) funcionarios.",
+   "direccion_entrega": "Av. Libertador Bernardo O'Higgins 1449 Torre 4 piso 5 oficina 1501",
+   "plazo_entrega_dias": 8,
+   "productos": [
+    "Aeronave de reconocimiento o vigilancia — Un dron profesional con cámara, con paracaídas de emergencia y accesorios, y capacitación para cinco (5) funcionarios, según especificaciones adjuntas."
+   ],
+   "adjuntos": [
+    "TR_COMPRA_AGIL_DRON_PROFESIONAL_Y_CAPACITACION.pdf"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T18:05:12+00:00",
+   "primera_deteccion": "2026-11-30T18:05:11+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-02T19:05:13+00:00"
+  },
+  {
+   "id": "CA:2981-505-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "2981-505-COT26",
+   "nombre": "CONTRATACION DE SEGURO PARA 16 EQUIPO RPA DRON",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-01T11:15:00-03:00",
+   "fecha_cierre": "2026-12-02T16:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-02T16:05:01.590Z",
+   "organismo": "POLICIA DE INVESTIGACIONES DE CHILE",
+   "unidad": "DEPARTAMENTO ADMINISTRATIVO",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 4000000.0,
+   "moneda": "CLP",
+   "ofertas": 2,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=2981-505-COT26",
+   "descripcion": "Se requiere contratar seguros para 16 equipos RPA DRONE, descripcion en archivo adjunto. Para ofertar adjuntar cotizacion formal indicando claramente la oferta",
+   "direccion_entrega": "Av. General velasquez 6061 CERRILLOS",
+   "plazo_entrega_dias": 5,
+   "productos": [
+    "Seguro por responsabilidad civil — Se requiere contratar seguros para 16 equipos RPA DRONE, descripcion en archivo adjunto. Para ofertar adjuntar cotizacion formal indicando claramente la oferta"
+   ],
+   "adjuntos": [
+    "REQUERIMIENTO.pdf"
+   ],
+   "terminos": [
+    "Dron",
+    "RPA / RPAS"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T18:05:12+00:00",
+   "primera_deteccion": "2026-12-01T15:05:12+00:00",
+   "area": "otros",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-02T19:05:13+00:00"
+  },
+  {
+   "id": "CA:3764-703-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "3764-703-COT26",
+   "nombre": "SERVICIO CAPACITACION DRONES - DIRECCION DE OBRAS",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-01T11:44:00-03:00",
+   "fecha_cierre": "2026-12-02T16:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-02T16:05:01.590Z",
+   "organismo": "I MUNICIPALIDAD DE NANCAGUA",
+   "unidad": "I MUNICIPALIDAD DE NANCAGUA",
+   "region": "Región del Libertador General Bernardo O´Higgins",
+   "monto": 1300000.0,
+   "moneda": "CLP",
+   "ofertas": 7,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=3764-703-COT26",
+   "descripcion": "SE REQUIERE ENVIAR COTIZACION FORMAL Y OFERTA TECNICA COMPLETA Y DETALLADA.",
+   "direccion_entrega": "A CONVENIR",
+   "plazo_entrega_dias": 1,
+   "productos": [
+    "Formación, capacitación y entrenamiento de personal — SERVICIO DE CAPACITACION PARA 3 FUNCIONARIOS DE LA DOM, PARA OPERACION DE AERONAVES NO TRIPULADAS (DRONES) Y OBTENCION DE LICENCIA ANTE LA DGAC. DEBE INCLUIR CAPACITACION TEORICA Y PRACTICA Y TRAMITACION DE LICENCIA ANTE LA DGAC. VER ADJUNTO CON ESPECIFICACIONES TECNICAS REQUERIDAS."
+   ],
+   "adjuntos": [
+    "MEMO 622 DOM.pdf"
+   ],
+   "terminos": [
+    "Dron",
+    "Aeronave no tripulada",
+    "Credencial / piloto"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T18:05:12+00:00",
+   "primera_deteccion": "2026-12-01T15:05:12+00:00",
+   "area": "capacitacion",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-02T19:05:13+00:00"
   },
   {
    "id": "CA:606-116-COT26",
@@ -19819,8 +19824,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T18:05:12+00:00",
-   "detalle_actualizado": "2026-12-02T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T19:05:13+00:00",
    "primera_deteccion": "2026-12-01T22:05:13+00:00",
    "area": "otros",
    "relevancia": "alta",
