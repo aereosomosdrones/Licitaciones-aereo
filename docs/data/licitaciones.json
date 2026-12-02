@@ -1,30 +1,28 @@
 {
- "generado": "2026-12-02T19:05:13+00:00",
- "proxima_actualizacion": "2026-12-02T20:05:13+00:00",
+ "generado": "2026-12-02T20:05:13+00:00",
+ "proxima_actualizacion": "2026-12-02T21:05:13+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-02T19:05:13+00:00",
+   "ultima_ok": "2026-12-02T20:05:13+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 4616,
-   "detalles_consultados": 60,
+   "revisadas": 4643,
+   "detalles_consultados": 73,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-02T19:05:13+00:00",
+   "ultima_ok": "2026-12-02T20:05:13+00:00",
    "errores_detalle": 0,
-   "advertencias": [
-    "La API limitó las consultas (HTTP 429). Se continuará en la próxima ejecución."
-   ],
-   "revisadas": 28,
-   "detalles_consultados": 11,
+   "advertencias": [],
+   "revisadas": 29,
+   "detalles_consultados": 27,
    "segunda_pasada": 0,
-   "pendientes_segunda_pasada": 5,
+   "pendientes_segunda_pasada": 0,
    "modo": "recientes"
   }
  },
@@ -78,7 +76,9 @@
    "categoria": "derivado"
   }
  ],
- "nuevas_en_esta_ejecucion": [],
+ "nuevas_en_esta_ejecucion": [
+  "CA:5513-48-COT26"
+ ],
  "por_revisar": [
   {
    "id": "CA:2886-168-COT26",
@@ -111,46 +111,6 @@
   }
  ],
  "items": [
-  {
-   "id": "CA:2321-314-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "2321-314-COT26",
-   "nombre": "Adquisición de drones para taller de agropecuaria del Liceo Manuel Bicentenario Manuel Montt, de San Javier, según detalle adjunto.",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-01T16:05:00-03:00",
-   "fecha_cierre": "2026-12-02T16:30:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-01T16:10:01.010Z",
-   "organismo": "I MUNICIPALIDAD DE SAN JAVIER",
-   "unidad": "ADQUISICIONES EDUCACION MUNICIPAL",
-   "region": "Región del Maule ",
-   "monto": 1159800.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=2321-314-COT26",
-   "descripcion": "Adquisición de drones para taller de agropecuaria del Liceo Manuel Bicentenario Manuel Montt, de San Javier, según detalle adjunto.",
-   "direccion_entrega": "AV BALMACEDA 1880, SAN JAVIER",
-   "plazo_entrega_dias": 1,
-   "productos": [
-    "Dispositivos de medición de altura — Adquisición de drones para taller de agropecuaria del Liceo Manuel Bicentenario Manuel Montt, de San Javier, según detalle adjunto."
-   ],
-   "adjuntos": [
-    "Terminos de referencia Compra Agil c.docx"
-   ],
-   "terminos": [
-    "Dron"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T18:05:12+00:00",
-   "primera_deteccion": "2026-12-01T19:05:11+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
   {
    "id": "CA:2852-337-COT26",
    "fuente": "compra_agil",
@@ -185,7 +145,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T20:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-12-01T21:05:19+00:00",
    "area": "otros",
@@ -226,7 +186,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T20:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-12-01T12:05:12+00:00",
    "area": "tienda",
@@ -268,8 +228,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T19:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T20:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T20:05:13+00:00",
    "primera_deteccion": "2026-12-01T22:05:13+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -390,8 +350,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T19:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T20:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T20:05:13+00:00",
    "primera_deteccion": "2026-12-01T17:05:19+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -430,8 +390,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T19:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T20:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T20:05:13+00:00",
    "primera_deteccion": "2026-12-02T13:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -471,7 +431,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T20:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-12-01T14:05:13+00:00",
    "area": "tienda",
@@ -523,7 +483,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T20:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-12-01T14:05:13+00:00",
    "area": "tienda",
@@ -606,8 +566,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T19:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T20:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T20:05:13+00:00",
    "primera_deteccion": "2026-12-02T16:05:14+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -647,8 +607,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T19:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T20:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T20:05:13+00:00",
    "primera_deteccion": "2026-12-01T16:05:16+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -688,7 +648,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T20:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-11-25T15:05:14+00:00",
    "area": "gestion",
@@ -722,7 +682,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T20:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-11-19T19:05:11+00:00",
    "area": "tienda",
@@ -756,8 +716,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T20:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T20:05:13+00:00",
    "primera_deteccion": "2026-11-23T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -797,8 +757,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T19:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T20:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T20:05:13+00:00",
    "primera_deteccion": "2026-12-01T17:05:19+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -833,7 +793,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T20:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-11-13T16:05:12+00:00",
    "area": "servicios",
@@ -873,7 +833,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T20:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-12-02T16:05:14+00:00",
    "area": "tienda",
@@ -915,8 +875,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T19:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T20:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T20:05:13+00:00",
    "primera_deteccion": "2026-12-01T22:05:13+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -953,7 +913,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T20:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-11-30T21:05:13+00:00",
    "area": "capacitacion",
@@ -1004,7 +964,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T20:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-12-02T12:05:15+00:00",
    "area": "tienda",
@@ -1045,8 +1005,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T19:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T20:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T20:05:13+00:00",
    "primera_deteccion": "2026-12-02T16:05:14+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -1088,8 +1048,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T19:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T20:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T20:05:13+00:00",
    "primera_deteccion": "2026-12-01T17:05:19+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -1168,7 +1128,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T20:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-12-02T12:05:15+00:00",
    "area": "tienda",
@@ -1216,6 +1176,48 @@
    "coincide_en": "titulo"
   },
   {
+   "id": "CA:5513-48-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "5513-48-COT26",
+   "nombre": "ADQUISICIÓN DE DRON Y ACCESORIOS – CONVENIO CNR–SEREMI DE AGRICULTURA DE TARAPACÁ",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-02T16:37:00-03:00",
+   "fecha_cierre": "2026-12-07T15:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-02 16:40",
+   "organismo": "SUBSECRETARIA DEL MINISTERIO DE AGRICULT",
+   "unidad": "SEREMI I Región",
+   "region": "Región de Tarapacá  ",
+   "monto": 1350000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=5513-48-COT26",
+   "descripcion": "La Secretaría Regional Ministerial de Agricultura de Tarapacá requiere adquirir un dron y su kit de accesorios, en el marco del convenio suscrito con la Comisión Nacional de Riego (CNR), para el registro fotográfico y audiovisual de actividades institucionales y visitas a terreno. Los oferentes deberán cumplir las especificaciones técnicas y administrativas adjuntas, presentar cotización comercial, ficha técnica y Anexo N.º 1 de Postulación obligatorio.",
+   "direccion_entrega": "Playa blanca N°2328",
+   "plazo_entrega_dias": 7,
+   "productos": [
+    "Aviones objetivo o de reconocimiento — Dron DJI Mini 5 Pro Fly More Combo (DJI RC 2), o técnicamente equivalente o superior. Peso nominal hasta 250 g, admitiendo tolerancias del fabricante, sensor CMOS mínimo 1/1,3”, video 4K/60 fps HDR, detección omnidireccional, gimbal de 3 ejes, 3 baterías de mínimo 34 minutos cada una, control con pantalla FHD, centro de carga, hélices, filtros ND, cable y bolso. Garantía mínima de 6 meses y servicio técnico en Chile. Según especificaciones técnicas adjuntas."
+   ],
+   "adjuntos": [
+    "Anexo_1_Postulacion.docx",
+    "Especificaciones técnicas.pdf"
+   ],
+   "terminos": [
+    "Dron",
+    "Marcas (DJI, Autel…)"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-02T20:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T20:05:13+00:00",
+   "primera_deteccion": "2026-12-02T20:05:13+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
    "id": "LIC:3269-22-LE26",
    "fuente": "licitacion",
    "codigo": "3269-22-LE26",
@@ -1251,8 +1253,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T20:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T20:05:13+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -1287,7 +1289,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T20:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-11-26T18:05:12+00:00",
    "area": "otros",
@@ -1321,7 +1323,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T20:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-11-27T14:05:11+00:00",
    "area": "tienda",
@@ -1361,7 +1363,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T20:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "servicios",
@@ -1396,7 +1398,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T20:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-11-16T20:05:10+00:00",
    "area": "servicios",
@@ -1434,7 +1436,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T20:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
@@ -1471,7 +1473,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T20:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
@@ -1507,7 +1509,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T20:05:13+00:00",
    "detalle_actualizado": "2026-12-02T15:05:17+00:00",
    "primera_deteccion": "2026-12-01T20:05:21+00:00",
    "area": "tienda",
@@ -1543,7 +1545,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T20:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-12-01T16:05:16+00:00",
    "area": "tienda",
@@ -1577,8 +1579,8 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T20:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T20:05:13+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -8726,8 +8728,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T11:05:14+00:00",
-   "detalle_actualizado": "2026-12-02T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-02T20:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T20:05:13+00:00",
    "primera_deteccion": "2026-10-15T20:05:12+00:00",
    "cambio_estado": "2026-10-17T20:05:10+00:00",
    "origen": "api",
@@ -19615,7 +19617,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T20:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-12-01T14:05:13+00:00",
    "area": "capacitacion",
@@ -19658,7 +19660,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T20:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-11-30T18:05:11+00:00",
    "area": "otros",
@@ -19699,7 +19701,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T20:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-11-30T18:05:11+00:00",
    "area": "tienda",
@@ -19741,7 +19743,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T20:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-12-01T15:05:12+00:00",
    "area": "otros",
@@ -19784,13 +19786,54 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T20:05:13+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-12-01T15:05:12+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
    "coincide_en": "titulo",
    "cambio_estado": "2026-12-02T19:05:13+00:00"
+  },
+  {
+   "id": "CA:2321-314-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "2321-314-COT26",
+   "nombre": "Adquisición de drones para taller de agropecuaria del Liceo Manuel Bicentenario Manuel Montt, de San Javier, según detalle adjunto.",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-01T16:05:00-03:00",
+   "fecha_cierre": "2026-12-02T16:30:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-02 16:35",
+   "organismo": "I MUNICIPALIDAD DE SAN JAVIER",
+   "unidad": "ADQUISICIONES EDUCACION MUNICIPAL",
+   "region": "Región del Maule ",
+   "monto": 1159800.0,
+   "moneda": "CLP",
+   "ofertas": 5,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=2321-314-COT26",
+   "descripcion": "Adquisición de drones para taller de agropecuaria del Liceo Manuel Bicentenario Manuel Montt, de San Javier, según detalle adjunto.",
+   "direccion_entrega": "AV BALMACEDA 1880, SAN JAVIER",
+   "plazo_entrega_dias": 1,
+   "productos": [
+    "Dispositivos de medición de altura — Adquisición de drones para taller de agropecuaria del Liceo Manuel Bicentenario Manuel Montt, de San Javier, según detalle adjunto."
+   ],
+   "adjuntos": [
+    "Terminos de referencia Compra Agil c.docx"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-02T20:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T20:05:13+00:00",
+   "primera_deteccion": "2026-12-01T19:05:11+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-02T20:05:13+00:00"
   },
   {
    "id": "CA:606-116-COT26",
@@ -19824,8 +19867,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T19:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T19:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T20:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T20:05:13+00:00",
    "primera_deteccion": "2026-12-01T22:05:13+00:00",
    "area": "otros",
    "relevancia": "alta",
