@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-02T13:05:13+00:00",
- "proxima_actualizacion": "2026-12-02T14:05:13+00:00",
+ "generado": "2026-12-02T14:05:13+00:00",
+ "proxima_actualizacion": "2026-12-02T15:05:13+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-02T13:05:13+00:00",
+   "ultima_ok": "2026-12-02T14:05:13+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 4587,
-   "detalles_consultados": 30,
+   "revisadas": 4616,
+   "detalles_consultados": 38,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-02T13:05:13+00:00",
+   "ultima_ok": "2026-12-02T14:05:13+00:00",
    "errores_detalle": 0,
    "advertencias": [],
    "revisadas": 24,
-   "detalles_consultados": 31,
+   "detalles_consultados": 42,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -76,9 +76,7 @@
    "categoria": "derivado"
   }
  ],
- "nuevas_en_esta_ejecucion": [
-  "CA:1469-4580-COT26"
- ],
+ "nuevas_en_esta_ejecucion": [],
  "por_revisar": [
   {
    "id": "CA:2886-168-COT26",
@@ -97,47 +95,6 @@
   }
  ],
  "items": [
-  {
-   "id": "CA:1976-167-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "1976-167-COT26",
-   "nombre": "CAPACITACION TECNICA Y PRACTICA",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-01T10:43:00-03:00",
-   "fecha_cierre": "2026-12-02T10:50:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-01 10:45",
-   "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DEL BIOBÍO",
-   "unidad": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DEL BIOBÍO",
-   "region": "Región del Biobío ",
-   "monto": 1250000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=1976-167-COT26",
-   "descripcion": "Capacitación técnica y práctica para funcionarios del Complejo Fronterizo Internacional Pichachén, que considere certificación para dos personas, materiales de estudio, tasa aeronáutica, traslados, uso de drones para la práctica en terreno, preparación y ensayo del examen DGAC, según detalle que se adjunta en anexo",
-   "direccion_entrega": "Caupolican 410",
-   "plazo_entrega_dias": 3,
-   "productos": [
-    "Capacitación a empleados — Capacitación técnica y práctica para funcionarios del Complejo Fronterizo Internacional Pichachén, que considere certificación para dos personas, materiales de estudio, tasa aeronáutica, traslados, uso de drones para la práctica en terreno, preparación y ensayo del examen DGAC, según detalle que se adjunta en anexo"
-   ],
-   "adjuntos": [
-    "ANEXO PARA COTIZAR CAPACITACION.docx",
-    "ANEXO EXPERIENCIA DEL OFERENTE.docx"
-   ],
-   "terminos": [
-    "Dron"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-02T13:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T13:05:13+00:00",
-   "primera_deteccion": "2026-12-01T14:05:13+00:00",
-   "area": "capacitacion",
-   "relevancia": "alta",
-   "coincide_en": "detalle"
-  },
   {
    "id": "CA:1515304-372-COT26",
    "fuente": "compra_agil",
@@ -213,8 +170,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T13:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T13:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-12-01T16:05:16+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -255,8 +212,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T13:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T13:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-11-30T18:05:11+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -295,8 +252,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T13:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T13:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-11-30T18:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -336,8 +293,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T13:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T13:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-12-01T15:05:12+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -378,8 +335,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T13:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T13:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-12-01T15:05:12+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -418,8 +375,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T13:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T13:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-12-01T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -459,8 +416,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T13:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T13:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-12-01T21:05:19+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -500,8 +457,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T13:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T13:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-12-01T12:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -542,8 +499,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T13:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T13:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-12-01T22:05:13+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -664,8 +621,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T13:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T13:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-12-01T17:05:19+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -704,8 +661,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T13:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T13:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-12-02T13:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -745,8 +702,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T13:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T13:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-12-01T14:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -797,8 +754,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T13:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T13:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-12-01T14:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -838,7 +795,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T13:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
    "detalle_actualizado": "2026-12-02T11:05:14+00:00",
    "primera_deteccion": "2026-11-25T15:05:14+00:00",
    "area": "gestion",
@@ -872,7 +829,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T13:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
    "detalle_actualizado": "2026-12-02T11:05:14+00:00",
    "primera_deteccion": "2026-11-19T19:05:11+00:00",
    "area": "tienda",
@@ -906,8 +863,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T13:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T07:05:14+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-11-23T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -947,8 +904,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T13:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T13:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-12-01T17:05:19+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -983,7 +940,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T13:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
    "detalle_actualizado": "2026-12-02T11:05:14+00:00",
    "primera_deteccion": "2026-11-13T16:05:12+00:00",
    "area": "servicios",
@@ -1025,8 +982,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T13:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T13:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-12-01T22:05:13+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -1063,8 +1020,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T13:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T13:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-11-30T21:05:13+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -1114,8 +1071,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T13:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T13:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-12-02T12:05:15+00:00",
    "area": "tienda",
    "relevancia": "baja",
@@ -1157,8 +1114,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T13:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T13:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-12-01T17:05:19+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -1237,8 +1194,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T13:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T13:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-12-02T12:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -1320,8 +1277,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T13:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T07:05:14+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -1356,7 +1313,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T13:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
    "detalle_actualizado": "2026-12-02T11:05:14+00:00",
    "primera_deteccion": "2026-11-26T18:05:12+00:00",
    "area": "otros",
@@ -1390,7 +1347,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T13:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
    "detalle_actualizado": "2026-12-02T11:05:14+00:00",
    "primera_deteccion": "2026-11-27T14:05:11+00:00",
    "area": "tienda",
@@ -1430,8 +1387,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T13:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T13:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -1465,7 +1422,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T13:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
    "detalle_actualizado": "2026-12-02T11:05:14+00:00",
    "primera_deteccion": "2026-11-16T20:05:10+00:00",
    "area": "servicios",
@@ -1503,7 +1460,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T13:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
    "detalle_actualizado": "2026-12-02T11:05:14+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
@@ -1540,7 +1497,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T13:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
    "detalle_actualizado": "2026-12-02T11:05:14+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
@@ -1576,7 +1533,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T13:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
    "detalle_actualizado": "2026-12-02T09:05:15+00:00",
    "primera_deteccion": "2026-12-01T20:05:21+00:00",
    "area": "tienda",
@@ -1612,7 +1569,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T13:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
    "detalle_actualizado": "2026-12-02T11:05:14+00:00",
    "primera_deteccion": "2026-12-01T16:05:16+00:00",
    "area": "tienda",
@@ -1646,8 +1603,8 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-02T13:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T07:05:14+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -18113,8 +18070,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T06:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T06:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-11-23T14:05:11+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -18261,8 +18218,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T06:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T06:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-11-24T18:05:12+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -18475,8 +18432,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T06:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T06:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-11-24T18:05:12+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -18575,8 +18532,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T06:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T06:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-11-25T16:05:17+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -18616,8 +18573,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T06:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T06:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-11-25T19:05:12+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -18761,8 +18718,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T06:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T06:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-11-26T20:05:20+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -18866,11 +18823,11 @@
    "origen": "api",
    "codigo": "2273-1023-COT26",
    "nombre": "EX. 16466  MANTENCION Y REPARACION DRONE  MEMORANDUM 31065   SGL.",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "desierta",
+   "estado_glosa": "Desierta",
    "fecha_publicacion": "2026-11-18T15:25:00-03:00",
    "fecha_cierre": "2026-11-28T06:34:00-03:00",
-   "fecha_ultimo_cambio": "2026-11-28 06:40",
+   "fecha_ultimo_cambio": "2026-12-02 11:10",
    "organismo": "I MUNICIPALIDAD DE LA PINTANA",
    "unidad": "DEPARTAMENTO ADQUISICIONES MUNICIPAL",
    "region": "Región Metropolitana de Santiago",
@@ -18898,13 +18855,13 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T06:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T06:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-11-18T19:05:12+00:00",
    "area": "gestion",
    "relevancia": "alta",
    "coincide_en": "titulo",
-   "cambio_estado": "2026-11-28T10:05:12+00:00"
+   "cambio_estado": "2026-12-02T14:05:13+00:00"
   },
   {
    "id": "CA:2348-83-COT26",
@@ -18983,8 +18940,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T06:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T06:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-11-18T15:05:14+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19029,8 +18986,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T06:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T06:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-11-25T21:05:20+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19159,8 +19116,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T06:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T06:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-11-27T16:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19200,8 +19157,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T06:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T06:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-11-25T21:05:20+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19242,8 +19199,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T06:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T06:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-11-25T21:05:20+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19394,11 +19351,11 @@
    "origen": "api",
    "codigo": "2852-312-COT26",
    "nombre": "SEGURO RESPONSABILIDAD CIVIL PARA CUATRO DRONES- SEGURIDAD PÚBLICA",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "desierta",
+   "estado_glosa": "Desierta",
    "fecha_publicacion": "2026-11-20T13:03:00-03:00",
    "fecha_cierre": "2026-11-30T16:56:00-03:00",
-   "fecha_ultimo_cambio": "2026-11-30 17:00",
+   "fecha_ultimo_cambio": "2026-12-02 10:20",
    "organismo": "I MUNICIPALIDAD DE PUERTO VARAS",
    "unidad": "Adquisiciones Municipalidad",
    "region": "Región de los Lagos ",
@@ -19422,13 +19379,13 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T06:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T06:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-11-20T16:05:11+00:00",
    "area": "otros",
    "relevancia": "alta",
    "coincide_en": "titulo",
-   "cambio_estado": "2026-11-30T20:05:20+00:00"
+   "cambio_estado": "2026-12-02T14:05:13+00:00"
   },
   {
    "id": "LIC:4019-35-LE26",
@@ -19514,8 +19471,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T06:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T06:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-11-26T16:05:10+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19555,8 +19512,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T06:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T06:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-11-27T16:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19598,8 +19555,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T06:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T06:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-11-27T17:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19639,13 +19596,55 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T06:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T06:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-11-27T17:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo",
    "cambio_estado": "2026-12-01T18:05:11+00:00"
+  },
+  {
+   "id": "CA:1976-167-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "1976-167-COT26",
+   "nombre": "CAPACITACION TECNICA Y PRACTICA",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-01T10:43:00-03:00",
+   "fecha_cierre": "2026-12-02T10:50:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-02 10:55",
+   "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DEL BIOBÍO",
+   "unidad": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DEL BIOBÍO",
+   "region": "Región del Biobío ",
+   "monto": 1250000.0,
+   "moneda": "CLP",
+   "ofertas": 2,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=1976-167-COT26",
+   "descripcion": "Capacitación técnica y práctica para funcionarios del Complejo Fronterizo Internacional Pichachén, que considere certificación para dos personas, materiales de estudio, tasa aeronáutica, traslados, uso de drones para la práctica en terreno, preparación y ensayo del examen DGAC, según detalle que se adjunta en anexo",
+   "direccion_entrega": "Caupolican 410",
+   "plazo_entrega_dias": 3,
+   "productos": [
+    "Capacitación a empleados — Capacitación técnica y práctica para funcionarios del Complejo Fronterizo Internacional Pichachén, que considere certificación para dos personas, materiales de estudio, tasa aeronáutica, traslados, uso de drones para la práctica en terreno, preparación y ensayo del examen DGAC, según detalle que se adjunta en anexo"
+   ],
+   "adjuntos": [
+    "ANEXO PARA COTIZAR CAPACITACION.docx",
+    "ANEXO EXPERIENCIA DEL OFERENTE.docx"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
+   "primera_deteccion": "2026-12-01T14:05:13+00:00",
+   "area": "capacitacion",
+   "relevancia": "alta",
+   "coincide_en": "detalle",
+   "cambio_estado": "2026-12-02T14:05:13+00:00"
   },
   {
    "id": "CA:606-116-COT26",
@@ -19679,8 +19678,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-02T13:05:13+00:00",
-   "detalle_actualizado": "2026-12-02T13:05:13+00:00",
+   "ultima_actualizacion": "2026-12-02T14:05:13+00:00",
+   "detalle_actualizado": "2026-12-02T14:05:13+00:00",
    "primera_deteccion": "2026-12-01T22:05:13+00:00",
    "area": "otros",
    "relevancia": "alta",
