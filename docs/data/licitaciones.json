@@ -1,28 +1,30 @@
 {
- "generado": "2026-12-03T14:05:17+00:00",
- "proxima_actualizacion": "2026-12-03T15:05:17+00:00",
+ "generado": "2026-12-03T15:05:12+00:00",
+ "proxima_actualizacion": "2026-12-03T16:05:12+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-03T14:05:17+00:00",
+   "ultima_ok": "2026-12-03T15:05:12+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 4695,
-   "detalles_consultados": 23,
+   "revisadas": 4717,
+   "detalles_consultados": 41,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-03T14:05:17+00:00",
+   "ultima_ok": "2026-12-03T15:05:12+00:00",
    "errores_detalle": 0,
-   "advertencias": [],
-   "revisadas": 34,
-   "detalles_consultados": 33,
+   "advertencias": [
+    "La API limitó las consultas (HTTP 429). Se continuará en la próxima ejecución."
+   ],
+   "revisadas": 36,
+   "detalles_consultados": 6,
    "segunda_pasada": 0,
-   "pendientes_segunda_pasada": 0,
+   "pendientes_segunda_pasada": 4,
    "modo": "recientes"
   }
  },
@@ -77,7 +79,8 @@
   }
  ],
  "nuevas_en_esta_ejecucion": [
-  "CA:1079659-517-COT26"
+  "CA:2585-1704-COT26",
+  "CA:2585-1703-COT26"
  ],
  "por_revisar": [
   {
@@ -96,99 +99,6 @@
   }
  ],
  "items": [
-  {
-   "id": "CA:4507-14-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "4507-14-COT26",
-   "nombre": "ESPECIFICACIONES TÉCNICAS Y ADMINISTRATIVAS COMPRA ÁGIL – CÓDIGO E1O2RT9  ADQUISICIÓN DE DRON",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-01T10:49:00-03:00",
-   "fecha_cierre": "2026-12-03T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-01T10:50:00.353Z",
-   "organismo": "SUBSECRETARIA DEL MINISTERIO DE AGRICULT",
-   "unidad": "SEREMI III Región",
-   "region": "Región de Atacama ",
-   "monto": 1300000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=4507-14-COT26",
-   "descripcion": "La Secretaría Regional Ministerial de Agricultura de la región de Atacama, a través de la Comisión Nacional de Riego, requiere para sus actividades, capacitaciones con autoridades, y agricultores de la región, la adquisición de Dron, con el objetivo de entregar apoyo logístico a los Profesionales CNR de la región, para la aplicación de la Ley N° 18.450 de Fomento a la Inversión Privada en Obras de Riego y Drenaje en la región.",
-   "direccion_entrega": "Chacabuco N° 546 depto. 32",
-   "plazo_entrega_dias": 3,
-   "productos": [
-    "Notebook, laptop o computador portátil excepto Tablet PC — La Secretaría Regional Ministerial de Agricultura de la región de Atacama, a través de la Comisión Nacional de Riego, requiere para sus actividades, capacitaciones con autoridades, y agricultores de la región, la adquisición de Dron, con el objetivo de entregar apoyo logístico a los Profesionales CNR de la región, para la aplicación de la Ley N° 18.450 de Fomento a la Inversión Privada en Obras de Riego y Drenaje en la región."
-   ],
-   "adjuntos": [
-    "Especificaciones técnicas  Dron .docx",
-    "ANEXO DE POSTULACIÓN  DRON (2).docx"
-   ],
-   "terminos": [
-    "Dron"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
-   "detalle_actualizado": "2026-12-02T18:05:12+00:00",
-   "primera_deteccion": "2026-12-01T14:05:13+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
-  {
-   "id": "CA:3436-488-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "3436-488-COT26",
-   "nombre": "Adquisición de componentes para Dron para laboratorio de innovación de uso de los alumnos Cc 1100065012 SIC 356748",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-01T10:45:00-03:00",
-   "fecha_cierre": "2026-12-03T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-01T10:50:00.353Z",
-   "organismo": "Ejercito de Chile",
-   "unidad": "Escuela de Suboficiales",
-   "region": "Región Metropolitana de Santiago",
-   "monto": 1147208.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=3436-488-COT26",
-   "descripcion": "Se debe ofertar por la totalidad de los bienes solicitados.\nSe debe adjuntar ficha técnica de los productos, tiempo de entrega y garantía mínima de 6 meses.\nSe debe anexar certificado de no tener inhabilidad para ofertar con el estado, conforme a modelo adjunto.\nNo se debe considerar costo de traslado o flete.",
-   "direccion_entrega": "Camino Rinconada de Maipú sin número.",
-   "plazo_entrega_dias": 10,
-   "productos": [
-    "Cámaras aéreas — Gafas FPV, conforme a especificaciones técnicas adjuntas.",
-    "Cámaras aéreas — Emisora / Radio Control ELRS, conforme a especificaciones técnicas adjuntas.",
-    "Cámaras aéreas — Cargador Inteligente de Baterías LiPo, conforme a especificaciones técnicas adjuntas.",
-    "Cámaras aéreas — Batería LiPo 4S, conforme a especificaciones técnicas adjuntas.",
-    "Cámaras aéreas — Controlador de Vuelo AIO (All-In-One), conforme a especificaciones técnicas adjuntas.",
-    "Cámaras aéreas — Receptor ELRS de Diversidad, conforme a especificaciones técnicas adjuntas.",
-    "Cámaras aéreas — Hélices para Dron FPV (Set de 4 unidades por pack), conforme a especificaciones técnicas adjuntas.",
-    "Cámaras aéreas — Motores Brushless (Sin Escobillas), conforme a especificaciones técnicas adjuntas.",
-    "Cámaras aéreas — Cámara FPV, conforme a especificaciones técnicas adjuntas.",
-    "Cámaras aéreas — Transmisor de Vídeo (VTX), conforme a especificaciones técnicas adjuntas.",
-    "Cámaras aéreas — Antena VTX, conforme a especificaciones técnicas adjuntas.",
-    "Cámaras aéreas — Módulo GPS con Brújula, conforme a especificaciones técnicas adjuntas."
-   ],
-   "adjuntos": [
-    "Bases_Tecnicas_Dron_FPV_.pdf",
-    "DECLARACIÓN JURADA DE AUSENCIA DE INHABILIDADES PARA CONTRATAR CO.docx"
-   ],
-   "terminos": [
-    "Dron"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
-   "detalle_actualizado": "2026-12-02T18:05:12+00:00",
-   "primera_deteccion": "2026-12-01T14:05:13+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
   {
    "id": "CA:1515304-372-COT26",
    "fuente": "compra_agil",
@@ -240,7 +150,7 @@
    "estado_glosa": "Publicada",
    "fecha_publicacion": "2026-12-02T12:15:00-03:00",
    "fecha_cierre": "2026-12-03T12:30:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-02 12:20",
+   "fecha_ultimo_cambio": "2026-12-02T12:20:01.240Z",
    "organismo": "I MUNICIPALIDAD DE LEBU",
    "unidad": "Administración y Finanzas",
    "region": "Región del Biobío ",
@@ -265,7 +175,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-12-02T16:05:14+00:00",
    "area": "tienda",
@@ -282,7 +192,7 @@
    "estado_glosa": "Publicada",
    "fecha_publicacion": "2026-12-01T12:09:00-03:00",
    "fecha_cierre": "2026-12-03T12:50:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-02 12:35",
+   "fecha_ultimo_cambio": "2026-12-02T12:35:00.537Z",
    "organismo": "I MUNICIPALIDAD DE LAMPA",
    "unidad": "Adquisiciones",
    "region": "Región Metropolitana de Santiago",
@@ -306,7 +216,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-12-01T16:05:16+00:00",
    "area": "gestion",
@@ -347,7 +257,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
    "detalle_actualizado": "2026-12-03T13:05:16+00:00",
    "primera_deteccion": "2026-11-25T15:05:14+00:00",
    "area": "gestion",
@@ -381,7 +291,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
    "detalle_actualizado": "2026-12-03T13:05:16+00:00",
    "primera_deteccion": "2026-11-19T19:05:11+00:00",
    "area": "tienda",
@@ -415,8 +325,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
-   "detalle_actualizado": "2026-12-03T09:05:11+00:00",
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
+   "detalle_actualizado": "2026-12-03T15:05:12+00:00",
    "primera_deteccion": "2026-11-23T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -432,7 +342,7 @@
    "estado_glosa": "Publicada",
    "fecha_publicacion": "2026-12-01T13:33:00-03:00",
    "fecha_cierre": "2026-12-03T15:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-01 13:35",
+   "fecha_ultimo_cambio": "2026-12-01T13:35:00.953Z",
    "organismo": "SERVICIO AGRICOLA Y GANADERO",
    "unidad": "SAG - Antofagasta",
    "region": "Región de Antofagasta ",
@@ -456,7 +366,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-12-01T17:05:19+00:00",
    "area": "tienda",
@@ -492,7 +402,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
    "detalle_actualizado": "2026-12-03T13:05:16+00:00",
    "primera_deteccion": "2026-11-13T16:05:12+00:00",
    "area": "servicios",
@@ -532,7 +442,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-12-02T16:05:14+00:00",
    "area": "tienda",
@@ -549,7 +459,7 @@
    "estado_glosa": "Publicada",
    "fecha_publicacion": "2026-12-01T17:24:00-03:00",
    "fecha_cierre": "2026-12-03T17:35:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-02 17:35",
+   "fecha_ultimo_cambio": "2026-12-02T17:35:00.350Z",
    "organismo": "I MUNICIPALIDAD DE PUERTO VARAS",
    "unidad": "Adquisiciones Municipalidad",
    "region": "Región de los Lagos ",
@@ -573,7 +483,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-12-01T21:05:19+00:00",
    "area": "otros",
@@ -590,7 +500,7 @@
    "estado_glosa": "Publicada",
    "fecha_publicacion": "2026-12-01T18:42:00-03:00",
    "fecha_cierre": "2026-12-03T18:45:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-01 18:45",
+   "fecha_ultimo_cambio": "2026-12-01T18:45:00.073Z",
    "organismo": "I MUNICIPALIDAD LO BARNECHEA",
    "unidad": "Municipalidad de lo Barnechea - Adquisiciones - Consistorial",
    "region": "Región Metropolitana de Santiago",
@@ -615,7 +525,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-12-01T22:05:13+00:00",
    "area": "otros",
@@ -656,8 +566,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
-   "detalle_actualizado": "2026-12-03T14:05:17+00:00",
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
+   "detalle_actualizado": "2026-12-03T15:05:12+00:00",
    "primera_deteccion": "2026-12-03T13:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -694,7 +604,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-11-30T21:05:13+00:00",
    "area": "capacitacion",
@@ -745,7 +655,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-12-02T12:05:15+00:00",
    "area": "tienda",
@@ -786,8 +696,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
-   "detalle_actualizado": "2026-12-03T14:05:17+00:00",
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
+   "detalle_actualizado": "2026-12-03T15:05:12+00:00",
    "primera_deteccion": "2026-12-02T16:05:14+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -803,7 +713,7 @@
    "estado_glosa": "Publicada",
    "fecha_publicacion": "2026-12-01T13:20:00-03:00",
    "fecha_cierre": "2026-12-04T11:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-01 13:20",
+   "fecha_ultimo_cambio": "2026-12-01T13:20:00.700Z",
    "organismo": "UNIVERSIDAD DE LA FRONTERA",
    "unidad": "Universidad de la Frontera",
    "region": "Región de los Lagos ",
@@ -829,7 +739,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-12-01T17:05:19+00:00",
    "area": "tienda",
@@ -870,8 +780,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
-   "detalle_actualizado": "2026-12-03T14:05:17+00:00",
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
+   "detalle_actualizado": "2026-12-03T15:05:12+00:00",
    "primera_deteccion": "2026-12-03T13:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -887,7 +797,7 @@
    "estado_glosa": "Publicada",
    "fecha_publicacion": "2026-12-03T10:11:00-03:00",
    "fecha_cierre": "2026-12-04T11:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-03 10:15",
+   "fecha_ultimo_cambio": "2026-12-03T10:15:00.917Z",
    "organismo": "SECCIÓN COMPRAS ZONA CARAB ARAUCANÍA CONT ORD PUBL",
    "unidad": "SEC COM ZONA CARA ARAUCANÍA CONT ORD PUB E INT SUR",
    "region": "Región de la Araucanía ",
@@ -910,7 +820,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-12-03T14:05:17+00:00",
    "area": "tienda",
@@ -969,7 +879,7 @@
    "estado_glosa": "Publicada",
    "fecha_publicacion": "2026-12-01T18:17:00-03:00",
    "fecha_cierre": "2026-12-04T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-03 09:50",
+   "fecha_ultimo_cambio": "2026-12-03T09:50:00.677Z",
    "organismo": "SUBSECRETARIA DE TELECOMUNICACIONES",
    "unidad": "Subsecretaría de Telecomunicaciones",
    "region": "Región Metropolitana de Santiago",
@@ -994,7 +904,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-12-01T22:05:13+00:00",
    "area": "otros",
@@ -1032,7 +942,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-12-02T12:05:15+00:00",
    "area": "tienda",
@@ -1049,7 +959,7 @@
    "estado_glosa": "Publicada",
    "fecha_publicacion": "2026-12-01T11:15:00-03:00",
    "fecha_cierre": "2026-12-04T14:30:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-03 09:50",
+   "fecha_ultimo_cambio": "2026-12-03T09:50:00.677Z",
    "organismo": "POLICIA DE INVESTIGACIONES DE CHILE",
    "unidad": "DEPARTAMENTO ADMINISTRATIVO",
    "region": "Región Metropolitana de Santiago",
@@ -1073,7 +983,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-12-01T15:05:12+00:00",
    "area": "otros",
@@ -1122,6 +1032,36 @@
    "coincide_en": "titulo"
   },
   {
+   "id": "CA:2585-1704-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "2585-1704-COT26",
+   "nombre": "ADQ. SEGUROS RESPONSABILIDAD CIVIL POR DAÑOS A TERCEROS A DRONES MEMO. N° 110/2026 PRENSA, IMA, SRR",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-03T11:44:00-03:00",
+   "fecha_cierre": "2026-12-07T08:45:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-03T11:45:00.220Z",
+   "organismo": "I MUNICIPALIDAD DE ARICA",
+   "unidad": "FINANZAS IMA",
+   "region": "Región de Arica y Parinacota",
+   "monto": 1190000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=2585-1704-COT26",
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
+   "primera_deteccion": "2026-12-03T15:05:12+00:00",
+   "area": "otros",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
    "id": "CA:1561172-1-COT26",
    "fuente": "compra_agil",
    "origen": "api",
@@ -1156,8 +1096,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
-   "detalle_actualizado": "2026-12-03T14:05:17+00:00",
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
+   "detalle_actualizado": "2026-12-03T15:05:12+00:00",
    "primera_deteccion": "2026-12-02T21:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -1198,8 +1138,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
-   "detalle_actualizado": "2026-12-03T14:05:17+00:00",
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
+   "detalle_actualizado": "2026-12-03T15:05:12+00:00",
    "primera_deteccion": "2026-12-02T20:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -1241,8 +1181,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
-   "detalle_actualizado": "2026-12-03T09:05:11+00:00",
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
+   "detalle_actualizado": "2026-12-03T15:05:12+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -1277,7 +1217,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
    "detalle_actualizado": "2026-12-03T13:05:16+00:00",
    "primera_deteccion": "2026-11-26T18:05:12+00:00",
    "area": "otros",
@@ -1311,7 +1251,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
    "detalle_actualizado": "2026-12-03T13:05:16+00:00",
    "primera_deteccion": "2026-11-27T14:05:11+00:00",
    "area": "tienda",
@@ -1351,7 +1291,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "servicios",
@@ -1386,7 +1326,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
    "detalle_actualizado": "2026-12-03T13:05:16+00:00",
    "primera_deteccion": "2026-11-16T20:05:10+00:00",
    "area": "servicios",
@@ -1424,7 +1364,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
    "detalle_actualizado": "2026-12-03T13:05:16+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
@@ -1461,7 +1401,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
    "detalle_actualizado": "2026-12-03T13:05:16+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
@@ -1497,7 +1437,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
    "detalle_actualizado": "2026-12-03T11:05:26+00:00",
    "primera_deteccion": "2026-12-01T20:05:21+00:00",
    "area": "tienda",
@@ -1533,7 +1473,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
    "detalle_actualizado": "2026-12-03T13:05:16+00:00",
    "primera_deteccion": "2026-12-01T16:05:16+00:00",
    "area": "tienda",
@@ -1567,8 +1507,8 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
-   "detalle_actualizado": "2026-12-03T09:05:11+00:00",
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
+   "detalle_actualizado": "2026-12-03T15:05:12+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -19591,7 +19531,7 @@
    "estado_glosa": "Cerrada",
    "fecha_publicacion": "2026-12-01T10:43:00-03:00",
    "fecha_cierre": "2026-12-02T10:50:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-02 10:55",
+   "fecha_ultimo_cambio": "2026-12-02T10:55:00.670Z",
    "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DEL BIOBÍO",
    "unidad": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DEL BIOBÍO",
    "region": "Región del Biobío ",
@@ -19615,7 +19555,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-12-01T14:05:13+00:00",
    "area": "capacitacion",
@@ -19633,7 +19573,7 @@
    "estado_glosa": "Desierta",
    "fecha_publicacion": "2026-11-30T14:51:00-03:00",
    "fecha_cierre": "2026-12-02T15:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-03 10:45",
+   "fecha_ultimo_cambio": "2026-12-03T10:45:00.613Z",
    "organismo": "I MUNICIPALIDAD DE PUNTA ARENAS",
    "unidad": "Dirección de Administración y Finanzas",
    "region": "Región de Magallanes y de la Antártica",
@@ -19658,7 +19598,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-11-30T18:05:11+00:00",
    "area": "otros",
@@ -19680,7 +19620,7 @@
    "estado_glosa": "Cerrada",
    "fecha_publicacion": "2026-11-30T15:03:00-03:00",
    "fecha_cierre": "2026-12-02T16:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-02 16:05",
+   "fecha_ultimo_cambio": "2026-12-02T16:05:01.590Z",
    "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA CHACABUCO",
    "unidad": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA CHACABUCO",
    "region": "Región Metropolitana de Santiago",
@@ -19703,7 +19643,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-11-30T18:05:11+00:00",
    "area": "tienda",
@@ -19721,7 +19661,7 @@
    "estado_glosa": "Cerrada",
    "fecha_publicacion": "2026-12-01T11:44:00-03:00",
    "fecha_cierre": "2026-12-02T16:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-02 16:05",
+   "fecha_ultimo_cambio": "2026-12-02T16:05:01.590Z",
    "organismo": "I MUNICIPALIDAD DE NANCAGUA",
    "unidad": "I MUNICIPALIDAD DE NANCAGUA",
    "region": "Región del Libertador General Bernardo O´Higgins",
@@ -19746,7 +19686,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-12-01T15:05:12+00:00",
    "area": "capacitacion",
@@ -19764,7 +19704,7 @@
    "estado_glosa": "Cerrada",
    "fecha_publicacion": "2026-12-01T16:05:00-03:00",
    "fecha_cierre": "2026-12-02T16:30:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-02 16:35",
+   "fecha_ultimo_cambio": "2026-12-02T16:35:01.420Z",
    "organismo": "I MUNICIPALIDAD DE SAN JAVIER",
    "unidad": "ADQUISICIONES EDUCACION MUNICIPAL",
    "region": "Región del Maule ",
@@ -19787,7 +19727,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-12-01T19:05:11+00:00",
    "area": "tienda",
@@ -19805,7 +19745,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-01T08:27:00-03:00",
    "fecha_cierre": "2026-12-02T18:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-03 09:40",
+   "fecha_ultimo_cambio": "2026-12-03T09:40:00.760Z",
    "organismo": "I MUNICIPALIDAD DE FLORIDA",
    "unidad": "Ilustre Municipalidad De Florida",
    "region": "Región del Biobío ",
@@ -19829,7 +19769,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-12-01T12:05:12+00:00",
    "area": "tienda",
@@ -19856,7 +19796,7 @@
    "estado_glosa": "Cancelada",
    "fecha_publicacion": "2026-12-01T18:12:00-03:00",
    "fecha_cierre": "2026-12-02T18:13:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-01 18:15",
+   "fecha_ultimo_cambio": "2026-12-01T18:15:00.760Z",
    "organismo": "SUBSECRETARIA DE TELECOMUNICACIONES",
    "unidad": "Subsecretaría de Telecomunicaciones",
    "region": "Región Metropolitana de Santiago",
@@ -19878,7 +19818,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-12-01T22:05:13+00:00",
    "area": "otros",
@@ -19982,7 +19922,7 @@
    "estado_glosa": "Cerrada",
    "fecha_publicacion": "2026-12-01T13:14:00-03:00",
    "fecha_cierre": "2026-12-03T10:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-03 10:05",
+   "fecha_ultimo_cambio": "2026-12-03T10:05:02.860Z",
    "organismo": "ASOCIACION DE MUNICIPALIDADES PARQUE CORDILLERA",
    "unidad": "Compras Parque Cordillera",
    "region": "Región Metropolitana de Santiago",
@@ -20005,7 +19945,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-12-01T17:05:19+00:00",
    "area": "tienda",
@@ -20023,7 +19963,7 @@
    "estado_glosa": "Cerrada",
    "fecha_publicacion": "2026-12-02T10:01:00-03:00",
    "fecha_cierre": "2026-12-03T10:05:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-03 10:10",
+   "fecha_ultimo_cambio": "2026-12-03T10:10:00.537Z",
    "organismo": "UNIVERSIDAD DE TALCA",
    "unidad": "Universidad de Talca",
    "region": "Región del Maule ",
@@ -20046,13 +19986,138 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T14:05:17+00:00",
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-12-02T13:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo",
    "cambio_estado": "2026-12-03T13:05:16+00:00"
+  },
+  {
+   "id": "CA:4507-14-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "4507-14-COT26",
+   "nombre": "ESPECIFICACIONES TÉCNICAS Y ADMINISTRATIVAS COMPRA ÁGIL – CÓDIGO E1O2RT9  ADQUISICIÓN DE DRON",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-01T10:49:00-03:00",
+   "fecha_cierre": "2026-12-03T12:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-03T12:05:02.320Z",
+   "organismo": "SUBSECRETARIA DEL MINISTERIO DE AGRICULT",
+   "unidad": "SEREMI III Región",
+   "region": "Región de Atacama ",
+   "monto": 1300000.0,
+   "moneda": "CLP",
+   "ofertas": 7,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=4507-14-COT26",
+   "descripcion": "La Secretaría Regional Ministerial de Agricultura de la región de Atacama, a través de la Comisión Nacional de Riego, requiere para sus actividades, capacitaciones con autoridades, y agricultores de la región, la adquisición de Dron, con el objetivo de entregar apoyo logístico a los Profesionales CNR de la región, para la aplicación de la Ley N° 18.450 de Fomento a la Inversión Privada en Obras de Riego y Drenaje en la región.",
+   "direccion_entrega": "Chacabuco N° 546 depto. 32",
+   "plazo_entrega_dias": 3,
+   "productos": [
+    "Notebook, laptop o computador portátil excepto Tablet PC — La Secretaría Regional Ministerial de Agricultura de la región de Atacama, a través de la Comisión Nacional de Riego, requiere para sus actividades, capacitaciones con autoridades, y agricultores de la región, la adquisición de Dron, con el objetivo de entregar apoyo logístico a los Profesionales CNR de la región, para la aplicación de la Ley N° 18.450 de Fomento a la Inversión Privada en Obras de Riego y Drenaje en la región."
+   ],
+   "adjuntos": [
+    "Especificaciones técnicas  Dron .docx",
+    "ANEXO DE POSTULACIÓN  DRON (2).docx"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
+   "detalle_actualizado": "2026-12-02T18:05:12+00:00",
+   "primera_deteccion": "2026-12-01T14:05:13+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-03T15:05:12+00:00"
+  },
+  {
+   "id": "CA:3436-488-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "3436-488-COT26",
+   "nombre": "Adquisición de componentes para Dron para laboratorio de innovación de uso de los alumnos Cc 1100065012 SIC 356748",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-01T10:45:00-03:00",
+   "fecha_cierre": "2026-12-03T12:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-03T12:05:02.320Z",
+   "organismo": "Ejercito de Chile",
+   "unidad": "Escuela de Suboficiales",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 1147208.0,
+   "moneda": "CLP",
+   "ofertas": 2,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=3436-488-COT26",
+   "descripcion": "Se debe ofertar por la totalidad de los bienes solicitados.\nSe debe adjuntar ficha técnica de los productos, tiempo de entrega y garantía mínima de 6 meses.\nSe debe anexar certificado de no tener inhabilidad para ofertar con el estado, conforme a modelo adjunto.\nNo se debe considerar costo de traslado o flete.",
+   "direccion_entrega": "Camino Rinconada de Maipú sin número.",
+   "plazo_entrega_dias": 10,
+   "productos": [
+    "Cámaras aéreas — Gafas FPV, conforme a especificaciones técnicas adjuntas.",
+    "Cámaras aéreas — Emisora / Radio Control ELRS, conforme a especificaciones técnicas adjuntas.",
+    "Cámaras aéreas — Cargador Inteligente de Baterías LiPo, conforme a especificaciones técnicas adjuntas.",
+    "Cámaras aéreas — Batería LiPo 4S, conforme a especificaciones técnicas adjuntas.",
+    "Cámaras aéreas — Controlador de Vuelo AIO (All-In-One), conforme a especificaciones técnicas adjuntas.",
+    "Cámaras aéreas — Receptor ELRS de Diversidad, conforme a especificaciones técnicas adjuntas.",
+    "Cámaras aéreas — Hélices para Dron FPV (Set de 4 unidades por pack), conforme a especificaciones técnicas adjuntas.",
+    "Cámaras aéreas — Motores Brushless (Sin Escobillas), conforme a especificaciones técnicas adjuntas.",
+    "Cámaras aéreas — Cámara FPV, conforme a especificaciones técnicas adjuntas.",
+    "Cámaras aéreas — Transmisor de Vídeo (VTX), conforme a especificaciones técnicas adjuntas.",
+    "Cámaras aéreas — Antena VTX, conforme a especificaciones técnicas adjuntas.",
+    "Cámaras aéreas — Módulo GPS con Brújula, conforme a especificaciones técnicas adjuntas."
+   ],
+   "adjuntos": [
+    "Bases_Tecnicas_Dron_FPV_.pdf",
+    "DECLARACIÓN JURADA DE AUSENCIA DE INHABILIDADES PARA CONTRATAR CO.docx"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
+   "detalle_actualizado": "2026-12-02T18:05:12+00:00",
+   "primera_deteccion": "2026-12-01T14:05:13+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-03T15:05:12+00:00"
+  },
+  {
+   "id": "CA:2585-1703-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "2585-1703-COT26",
+   "nombre": "ADQ. SEGUROS RESPONSABILIDAD CIVIL POR DAÑOS A TERCEROS A DRONES MEMO. N° 110/2026 PRENSA, IMA, SRR",
+   "estado": "cancelada",
+   "estado_glosa": "Cancelada",
+   "fecha_publicacion": "2026-12-03T11:35:00-03:00",
+   "fecha_cierre": "2026-12-07T09:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-03T11:40:00.847Z",
+   "organismo": "I MUNICIPALIDAD DE ARICA",
+   "unidad": "FINANZAS IMA",
+   "region": "Región de Arica y Parinacota",
+   "monto": 1190000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=2585-1703-COT26",
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-03T15:05:12+00:00",
+   "primera_deteccion": "2026-12-03T15:05:12+00:00",
+   "area": "otros",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
   }
  ]
 }
