@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-03T20:05:11+00:00",
- "proxima_actualizacion": "2026-12-03T21:05:11+00:00",
+ "generado": "2026-12-03T21:05:11+00:00",
+ "proxima_actualizacion": "2026-12-03T22:05:11+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-03T20:05:11+00:00",
+   "ultima_ok": "2026-12-03T21:05:11+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 4662,
-   "detalles_consultados": 96,
+   "revisadas": 4689,
+   "detalles_consultados": 49,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-03T20:05:11+00:00",
+   "ultima_ok": "2026-12-03T21:05:11+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 35,
-   "detalles_consultados": 23,
+   "revisadas": 34,
+   "detalles_consultados": 17,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -76,50 +76,11 @@
    "categoria": "derivado"
   }
  ],
- "nuevas_en_esta_ejecucion": [],
+ "nuevas_en_esta_ejecucion": [
+  "LIC:3020-20-LE26"
+ ],
  "por_revisar": [],
  "items": [
-  {
-   "id": "CA:2852-337-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "2852-337-COT26",
-   "nombre": "Seguro, Seguridad Pública",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-01T17:24:00-03:00",
-   "fecha_cierre": "2026-12-03T17:35:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-02T17:35:00.350Z",
-   "organismo": "I MUNICIPALIDAD DE PUERTO VARAS",
-   "unidad": "Adquisiciones Municipalidad",
-   "region": "Región de los Lagos ",
-   "monto": 1200000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=2852-337-COT26",
-   "descripcion": "La Municipalidad de Puerto Varas, necesita contratar Póliza anual para DJI Matrice 4T, DJI Mavic 3 Pro, DJI Mini 4 Pro y DJI FPV. Monto asegurado mínimo: UF 500 como límite único y combinado por evento y agregado anual de la póliza. Cobertura de siniestros ocurridos en la República de Chile, reclamados conforme a las leyes chilenas ante tribunales chilenos, Vigencia de 12 meses que cubra los 4 Drones Municipales, Adjuntar Cotización Formal o Propuesta del Seguro y Revisar ARCHIVO ADJUNTO.-",
-   "direccion_entrega": "Colón #251",
-   "plazo_entrega_dias": 5,
-   "productos": [
-    "Seguro por responsabilidad civil — Póliza anual para DJI Matrice 4T, DJI Mavic 3 Pro, DJI Mini 4 Pro y DJI FPV. Monto asegurado mínimo: UF 500 como límite único y combinado por evento y agregado anual de la póliza. Cobertura de siniestros ocurridos en la República de Chile, reclamados conforme a las leyes chilenas ante tribunales chilenos. Vigencia 12 meses para los 4 Drones Municipales\nSe solicita revisar el ARCHIVO ADJUNTO"
-   ],
-   "adjuntos": [
-    "Compra Ágil, Seguro Responsabilidad Civil para Drones.docx"
-   ],
-   "terminos": [
-    "Dron",
-    "Marcas (DJI, Autel…)"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-03T20:05:11+00:00",
-   "detalle_actualizado": "2026-12-03T14:05:17+00:00",
-   "primera_deteccion": "2026-12-01T21:05:19+00:00",
-   "area": "otros",
-   "relevancia": "alta",
-   "coincide_en": "detalle"
-  },
   {
    "id": "CA:2735-1522-COT26",
    "fuente": "compra_agil",
@@ -155,7 +116,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T20:05:11+00:00",
+   "ultima_actualizacion": "2026-12-03T21:05:11+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-12-01T22:05:13+00:00",
    "area": "otros",
@@ -196,8 +157,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T20:05:11+00:00",
-   "detalle_actualizado": "2026-12-03T20:05:11+00:00",
+   "ultima_actualizacion": "2026-12-03T21:05:11+00:00",
+   "detalle_actualizado": "2026-12-03T21:05:11+00:00",
    "primera_deteccion": "2026-12-03T13:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -285,7 +246,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T20:05:11+00:00",
+   "ultima_actualizacion": "2026-12-03T21:05:11+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-12-02T12:05:15+00:00",
    "area": "tienda",
@@ -326,8 +287,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T20:05:11+00:00",
-   "detalle_actualizado": "2026-12-03T20:05:11+00:00",
+   "ultima_actualizacion": "2026-12-03T21:05:11+00:00",
+   "detalle_actualizado": "2026-12-03T21:05:11+00:00",
    "primera_deteccion": "2026-12-02T16:05:14+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -369,7 +330,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T20:05:11+00:00",
+   "ultima_actualizacion": "2026-12-03T21:05:11+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-12-01T17:05:19+00:00",
    "area": "tienda",
@@ -410,8 +371,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T20:05:11+00:00",
-   "detalle_actualizado": "2026-12-03T20:05:11+00:00",
+   "ultima_actualizacion": "2026-12-03T21:05:11+00:00",
+   "detalle_actualizado": "2026-12-03T21:05:11+00:00",
    "primera_deteccion": "2026-12-03T13:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -450,7 +411,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T20:05:11+00:00",
+   "ultima_actualizacion": "2026-12-03T21:05:11+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-12-03T14:05:17+00:00",
    "area": "tienda",
@@ -534,7 +495,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T20:05:11+00:00",
+   "ultima_actualizacion": "2026-12-03T21:05:11+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-12-01T22:05:13+00:00",
    "area": "otros",
@@ -572,7 +533,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T20:05:11+00:00",
+   "ultima_actualizacion": "2026-12-03T21:05:11+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-12-02T12:05:15+00:00",
    "area": "tienda",
@@ -613,7 +574,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T20:05:11+00:00",
+   "ultima_actualizacion": "2026-12-03T21:05:11+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-12-01T15:05:12+00:00",
    "area": "otros",
@@ -687,7 +648,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T20:05:11+00:00",
+   "ultima_actualizacion": "2026-12-03T21:05:11+00:00",
    "primera_deteccion": "2026-12-03T15:05:12+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -701,7 +662,7 @@
    "adjuntos": [
     "ESPECIFICACIONES TECNICAS.pdf"
    ],
-   "detalle_actualizado": "2026-12-03T20:05:11+00:00"
+   "detalle_actualizado": "2026-12-03T21:05:11+00:00"
   },
   {
    "id": "CA:4507-16-COT26",
@@ -737,8 +698,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T20:05:11+00:00",
-   "detalle_actualizado": "2026-12-03T20:05:11+00:00",
+   "ultima_actualizacion": "2026-12-03T21:05:11+00:00",
+   "detalle_actualizado": "2026-12-03T21:05:11+00:00",
    "primera_deteccion": "2026-12-03T19:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -779,8 +740,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T20:05:11+00:00",
-   "detalle_actualizado": "2026-12-03T20:05:11+00:00",
+   "ultima_actualizacion": "2026-12-03T21:05:11+00:00",
+   "detalle_actualizado": "2026-12-03T21:05:11+00:00",
    "primera_deteccion": "2026-12-02T21:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -821,8 +782,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T20:05:11+00:00",
-   "detalle_actualizado": "2026-12-03T20:05:11+00:00",
+   "ultima_actualizacion": "2026-12-03T21:05:11+00:00",
+   "detalle_actualizado": "2026-12-03T21:05:11+00:00",
    "primera_deteccion": "2026-12-02T20:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -864,7 +825,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T20:05:11+00:00",
+   "ultima_actualizacion": "2026-12-03T21:05:11+00:00",
    "detalle_actualizado": "2026-12-03T15:05:12+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "tienda",
@@ -900,7 +861,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T20:05:11+00:00",
+   "ultima_actualizacion": "2026-12-03T21:05:11+00:00",
    "detalle_actualizado": "2026-12-03T20:05:11+00:00",
    "primera_deteccion": "2026-11-26T18:05:12+00:00",
    "area": "otros",
@@ -934,7 +895,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T20:05:11+00:00",
+   "ultima_actualizacion": "2026-12-03T21:05:11+00:00",
    "detalle_actualizado": "2026-12-03T20:05:11+00:00",
    "primera_deteccion": "2026-11-27T14:05:11+00:00",
    "area": "tienda",
@@ -1009,7 +970,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T20:05:11+00:00",
+   "ultima_actualizacion": "2026-12-03T21:05:11+00:00",
    "detalle_actualizado": "2026-12-03T20:05:11+00:00",
    "primera_deteccion": "2026-11-16T20:05:10+00:00",
    "area": "servicios",
@@ -1047,7 +1008,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T20:05:11+00:00",
+   "ultima_actualizacion": "2026-12-03T21:05:11+00:00",
    "detalle_actualizado": "2026-12-03T20:05:11+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
@@ -1084,7 +1045,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T20:05:11+00:00",
+   "ultima_actualizacion": "2026-12-03T21:05:11+00:00",
    "detalle_actualizado": "2026-12-03T20:05:11+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
@@ -1120,7 +1081,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T20:05:11+00:00",
+   "ultima_actualizacion": "2026-12-03T21:05:11+00:00",
    "detalle_actualizado": "2026-12-03T18:05:14+00:00",
    "primera_deteccion": "2026-12-01T20:05:21+00:00",
    "area": "tienda",
@@ -1156,10 +1117,50 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T20:05:11+00:00",
+   "ultima_actualizacion": "2026-12-03T21:05:11+00:00",
    "detalle_actualizado": "2026-12-03T20:05:11+00:00",
    "primera_deteccion": "2026-12-01T16:05:16+00:00",
    "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
+   "id": "LIC:3020-20-LE26",
+   "fuente": "licitacion",
+   "codigo": "3020-20-LE26",
+   "nombre": "SISTEMA DE VIGILANCIA ÁEREA Y TERRESTRE INTEGRADA",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_cierre": "2026-12-16T11:45:00-03:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3020-20-LE26",
+   "descripcion": "Contempla la adquisición de: -Dos motocicletas todo terreno multipropósito 300cc+ Equipamiento asociado, parrilla de carga trasera (2), Maleta trasera 32L (2) +Baliza (2), Radio (2), Instalación y provisión gráfica motocicletas, Instalación accesorios moto (parrilla y baliza). Sistema GPS Motos (2). Adquisición de elementos de protección personal, Casco moto (2) Jofa moto (4) Guantes (4) Botas (4) Rodilleras (4) Coderas (4) Chaqueta moto (4) Pantalón moto (4) -Cámara portátil de cuerpo (visión nocturna, 2 baterías, soporte arnés) y Contempla: -Dron 4T (Maleta de transporte, cargador, control, y accesorios, Baterías inteligentes ( 3 unid.) Curso certificación piloto RPAS (3) — Credencial DGAC, Sistema de paracaídas de emergencia.",
+   "organismo": "I MUNICIPALIDAD DE LOTA",
+   "unidad": "Departamento SECPLAN",
+   "region": "Región del Biobío",
+   "comuna": "Lota",
+   "fecha_publicacion": "2026-12-03T18:04:01-03:00",
+   "fecha_adjudicacion": "2027-01-15T17:30:00-03:00",
+   "monto": 27586864.0,
+   "moneda": "CLP",
+   "tipo": "LE",
+   "productos": [
+    "Cámaras aéreas — -Dron 4T (Maleta de transporte, cargador, control, y accesorios, Baterías inteligentes ( 3 unid.) Curso certificación piloto RPAS (3) — Credencial DGAC, Sistema de paracaídas de emergencia",
+    "Motocicletas — Contempla la adquisición de: -Dos motocicletas todo terreno multipropósito 300cc+ Equipamiento asociado, parrilla de carga trasera (2), Maleta trasera 32L (2) +Baliza (2), Radio (2), Instalación y provisión gráfica motocicletas, Instalación accesorios mot"
+   ],
+   "terminos": [
+    "Dron",
+    "RPA / RPAS",
+    "Credencial / piloto",
+    "Servicios aéreos"
+   ],
+   "categorias": [
+    "derivado",
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-03T21:05:11+00:00",
+   "detalle_actualizado": "2026-12-03T21:05:11+00:00",
+   "primera_deteccion": "2026-12-03T21:05:11+00:00",
+   "area": "servicios",
    "relevancia": "alta",
    "coincide_en": "titulo"
   },
@@ -1190,7 +1191,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-03T20:05:11+00:00",
+   "ultima_actualizacion": "2026-12-03T21:05:11+00:00",
    "detalle_actualizado": "2026-12-03T15:05:12+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
@@ -19259,7 +19260,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T20:05:11+00:00",
+   "ultima_actualizacion": "2026-12-03T21:05:11+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-12-01T14:05:13+00:00",
    "area": "capacitacion",
@@ -19390,7 +19391,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T20:05:11+00:00",
+   "ultima_actualizacion": "2026-12-03T21:05:11+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-12-01T15:05:12+00:00",
    "area": "capacitacion",
@@ -19431,7 +19432,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T20:05:11+00:00",
+   "ultima_actualizacion": "2026-12-03T21:05:11+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-12-01T19:05:11+00:00",
    "area": "tienda",
@@ -19473,7 +19474,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T20:05:11+00:00",
+   "ultima_actualizacion": "2026-12-03T21:05:11+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-12-01T12:05:12+00:00",
    "area": "tienda",
@@ -19522,7 +19523,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T20:05:11+00:00",
+   "ultima_actualizacion": "2026-12-03T21:05:11+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-12-01T22:05:13+00:00",
    "area": "otros",
@@ -19649,7 +19650,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T20:05:11+00:00",
+   "ultima_actualizacion": "2026-12-03T21:05:11+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-12-01T17:05:19+00:00",
    "area": "tienda",
@@ -19690,7 +19691,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T20:05:11+00:00",
+   "ultima_actualizacion": "2026-12-03T21:05:11+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-12-02T13:05:13+00:00",
    "area": "tienda",
@@ -19732,8 +19733,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T20:05:11+00:00",
-   "detalle_actualizado": "2026-12-03T20:05:11+00:00",
+   "ultima_actualizacion": "2026-12-03T21:05:11+00:00",
+   "detalle_actualizado": "2026-12-03T21:05:11+00:00",
    "primera_deteccion": "2026-12-01T14:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19785,8 +19786,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T20:05:11+00:00",
-   "detalle_actualizado": "2026-12-03T20:05:11+00:00",
+   "ultima_actualizacion": "2026-12-03T21:05:11+00:00",
+   "detalle_actualizado": "2026-12-03T21:05:11+00:00",
    "primera_deteccion": "2026-12-01T14:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19870,8 +19871,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T20:05:11+00:00",
-   "detalle_actualizado": "2026-12-03T20:05:11+00:00",
+   "ultima_actualizacion": "2026-12-03T21:05:11+00:00",
+   "detalle_actualizado": "2026-12-03T21:05:11+00:00",
    "primera_deteccion": "2026-12-02T16:05:14+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19912,8 +19913,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T20:05:11+00:00",
-   "detalle_actualizado": "2026-12-03T20:05:11+00:00",
+   "ultima_actualizacion": "2026-12-03T21:05:11+00:00",
+   "detalle_actualizado": "2026-12-03T21:05:11+00:00",
    "primera_deteccion": "2026-12-01T16:05:16+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -20067,8 +20068,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T20:05:11+00:00",
-   "detalle_actualizado": "2026-12-03T20:05:11+00:00",
+   "ultima_actualizacion": "2026-12-03T21:05:11+00:00",
+   "detalle_actualizado": "2026-12-03T21:05:11+00:00",
    "primera_deteccion": "2026-12-01T17:05:19+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -20144,13 +20145,59 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T20:05:11+00:00",
-   "detalle_actualizado": "2026-12-03T20:05:11+00:00",
+   "ultima_actualizacion": "2026-12-03T21:05:11+00:00",
+   "detalle_actualizado": "2026-12-03T21:05:11+00:00",
    "primera_deteccion": "2026-12-02T16:05:14+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo",
    "cambio_estado": "2026-12-03T20:05:11+00:00"
+  },
+  {
+   "id": "CA:2852-337-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "2852-337-COT26",
+   "nombre": "Seguro, Seguridad Pública",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-01T17:24:00-03:00",
+   "fecha_cierre": "2026-12-03T17:35:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-03 17:40",
+   "organismo": "I MUNICIPALIDAD DE PUERTO VARAS",
+   "unidad": "Adquisiciones Municipalidad",
+   "region": "Región de los Lagos ",
+   "monto": 1200000.0,
+   "moneda": "CLP",
+   "ofertas": 1,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=2852-337-COT26",
+   "descripcion": "La Municipalidad de Puerto Varas, necesita contratar Póliza anual para DJI Matrice 4T, DJI Mavic 3 Pro, DJI Mini 4 Pro y DJI FPV. Monto asegurado mínimo: UF 500 como límite único y combinado por evento y agregado anual de la póliza. Cobertura de siniestros ocurridos en la República de Chile, reclamados conforme a las leyes chilenas ante tribunales chilenos, Vigencia de 12 meses que cubra los 4 Drones Municipales, Adjuntar Cotización Formal o Propuesta del Seguro y Revisar ARCHIVO ADJUNTO.-",
+   "direccion_entrega": "Colón #251",
+   "plazo_entrega_dias": 5,
+   "productos": [
+    "Seguro por responsabilidad civil — Póliza anual para DJI Matrice 4T, DJI Mavic 3 Pro, DJI Mini 4 Pro y DJI FPV. Monto asegurado mínimo: UF 500 como límite único y combinado por evento y agregado anual de la póliza. Cobertura de siniestros ocurridos en la República de Chile, reclamados conforme a las leyes chilenas ante tribunales chilenos. Vigencia 12 meses para los 4 Drones Municipales\nSe solicita revisar el ARCHIVO ADJUNTO"
+   ],
+   "adjuntos": [
+    "Compra Ágil, Seguro Responsabilidad Civil para Drones.docx"
+   ],
+   "terminos": [
+    "Dron",
+    "Marcas (DJI, Autel…)"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-03T21:05:11+00:00",
+   "detalle_actualizado": "2026-12-03T21:05:11+00:00",
+   "primera_deteccion": "2026-12-01T21:05:19+00:00",
+   "area": "otros",
+   "relevancia": "alta",
+   "coincide_en": "detalle",
+   "resultado": {
+    "ofertas": 1,
+    "oferta_minima": 1184113.0
+   },
+   "cambio_estado": "2026-12-03T21:05:11+00:00"
   },
   {
    "id": "CA:2585-1703-COT26",
@@ -20178,7 +20225,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-03T20:05:11+00:00",
+   "ultima_actualizacion": "2026-12-03T21:05:11+00:00",
    "primera_deteccion": "2026-12-03T15:05:12+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -20189,7 +20236,7 @@
    "productos": [
     "Seguros contra accidentes — CONTRATACIÓN DE DOS (2) PÓLIZAS DE SEGURO DE RESPONSABILIDAD CIVIL POR DAÑOS A TERCEROS PARA DRONES MUNICIPALES, AERONAVES ASEGURADAS: (1) DJI AIR 3S Y (2) DJI\nMINI 4 PRO, AMBAS DE PROPIEDAD DE LA ILUSTRE MUNICIPALIDAD DE ARICA. CADA PÓLIZA DEBERÁ IDENTIFICAR EXPRESAMENTE LA AERONAVE ASEGURADA, INCLUYENDO MARCA, MODELO Y NÚMERO DE SERIE SEGÚN LOS REGISTROS RPA PROPORCIONADOS POR LA MUNICIPALIDAD, SEGUN ESPECIFICACIONES TECNICAS ADJUNTAS, ADJUNTAR COTIZACION DETALLADA Y CONTAR CON RUBRO REQUERIDO"
    ],
-   "detalle_actualizado": "2026-12-03T20:05:11+00:00"
+   "detalle_actualizado": "2026-12-03T21:05:11+00:00"
   }
  ]
 }
