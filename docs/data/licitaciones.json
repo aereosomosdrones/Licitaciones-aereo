@@ -1,28 +1,30 @@
 {
- "generado": "2026-12-04T13:05:12+00:00",
- "proxima_actualizacion": "2026-12-04T14:05:12+00:00",
+ "generado": "2026-12-04T14:05:12+00:00",
+ "proxima_actualizacion": "2026-12-04T15:05:12+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-04T13:05:12+00:00",
+   "ultima_ok": "2026-12-04T14:05:12+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 4684,
-   "detalles_consultados": 30,
+   "revisadas": 4720,
+   "detalles_consultados": 55,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-04T13:05:12+00:00",
+   "ultima_ok": "2026-12-04T14:05:12+00:00",
    "errores_detalle": 0,
-   "advertencias": [],
-   "revisadas": 36,
-   "detalles_consultados": 30,
+   "advertencias": [
+    "La API limitó las consultas (HTTP 429). Se continuará en la próxima ejecución."
+   ],
+   "revisadas": 33,
+   "detalles_consultados": 17,
    "segunda_pasada": 0,
-   "pendientes_segunda_pasada": 0,
+   "pendientes_segunda_pasada": 6,
    "modo": "recientes"
   }
  },
@@ -94,130 +96,6 @@
   }
  ],
  "items": [
-  {
-   "id": "CA:5586-3401-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "5586-3401-COT26",
-   "nombre": "J/G Adquisición de equipamiento para la docencia ( dron, tablet y monitor )",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-01T13:20:00-03:00",
-   "fecha_cierre": "2026-12-04T11:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-01T13:20:00.700Z",
-   "organismo": "UNIVERSIDAD DE LA FRONTERA",
-   "unidad": "Universidad de la Frontera",
-   "region": "Región de los Lagos ",
-   "monto": 5000000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=5586-3401-COT26",
-   "descripcion": "Adquisición de equipamiento para la docencia ( dron, tablet y monitor ) según EETT adjuntas",
-   "direccion_entrega": "Av. Hertha Fuchslocher 1305",
-   "plazo_entrega_dias": 5,
-   "productos": [
-    "Registradores visuales digitales — Dron equivalente a DJI Mini según EETT ADJUNTAS",
-    "Tabletas gráficas — Dos dispositivos tipo Tablet con pantalla de 11\" a 11.5\", resolución mínima de 2000 x 1200 (2K) según EETT ADJUNTAS",
-    "Monitores de pantalla táctil — Monitor de 19,5\" a 20\" con panel TN, resolución nativa HD ($1366 \\times 768$) o HD+ ($1600 \\times 900$), tasa de refresco de 75 Hz, tiempo de respuesta de 2 a 5 ms, protección antiparpadeo (Flicker Safe) y filtro de luz azul, conectividad HDMI y VGA, junto con compatibilidad para montaje VESA (75x75 mm o 100x100 mm), complementado por un kit de teclado en español y mouse óptico ergonómico, ambos con interfaz USB cableada, según EETT ADJUNTAS"
-   ],
-   "adjuntos": [
-    "FICHA COMPRA AGIL SEC 5653.docx"
-   ],
-   "terminos": [
-    "Dron",
-    "Marcas (DJI, Autel…)"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-04T13:05:12+00:00",
-   "detalle_actualizado": "2026-12-03T14:05:17+00:00",
-   "primera_deteccion": "2026-12-01T17:05:19+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
-  {
-   "id": "CA:1485217-191-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "1485217-191-COT26",
-   "nombre": "ARF// ADQUISICIÓN DE EQUIPO DE VUELO CON MANDO PARA ESCUELA ALEMANIA",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-03T09:55:00-03:00",
-   "fecha_cierre": "2026-12-04T11:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-03 10:00",
-   "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA SANTIAGO CENTR",
-   "unidad": "ESTABLECIMIENTOS EDUCACIONALES P02",
-   "region": "Región Metropolitana de Santiago",
-   "monto": 700000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=1485217-191-COT26",
-   "descripcion": "Adquirir de Dron para Escuela Republica de Alemania dependiente del Servicio\nLocal de Educación Pública de Santiago Centro. El equipo permitirá obtener\nmaterial audiovisual desde distintas perspectivas, apoyar la difusión de\nexperiencias y proyectos educativos y fortalecer las herramientas tecnológicas\ndisponibles para el desarrollo de actividades de aprendizaje y participación de la\ncomunidad educativa, considerando su utilización de manera responsable y\nconforme a las normas de seguridad.",
-   "direccion_entrega": "LIBERTAD 1242",
-   "plazo_entrega_dias": 3,
-   "productos": [
-    "Aviones objetivo o de reconocimiento — Dron DJI Neo 2 Fly More o Similar Combo con mando de control "
-   ],
-   "adjuntos": [
-    "TDR.pdf"
-   ],
-   "terminos": [
-    "Dron",
-    "Marcas (DJI, Autel…)"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-04T13:05:12+00:00",
-   "detalle_actualizado": "2026-12-04T13:05:12+00:00",
-   "primera_deteccion": "2026-12-03T13:05:16+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "detalle"
-  },
-  {
-   "id": "CA:1079659-517-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "1079659-517-COT26",
-   "nombre": "ADQUISICION Y DESPACHO DE MATERIALES PARA REPARACIÓN Y MEJORAMIENTO DE DEPENDENCIAS RPAS ARAUCANÍA",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-03T10:11:00-03:00",
-   "fecha_cierre": "2026-12-04T11:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-03T10:15:00.917Z",
-   "organismo": "SECCIÓN COMPRAS ZONA CARAB ARAUCANÍA CONT ORD PUBL",
-   "unidad": "SEC COM ZONA CARA ARAUCANÍA CONT ORD PUB E INT SUR",
-   "region": "Región de la Araucanía ",
-   "monto": 6990314.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=1079659-517-COT26",
-   "descripcion": "LOS OFERENTES DEBERÁN POSTULAR POR LA TOTALIDAD DE LOS PRODUCTOS Y ADJUNTAR COTIZACIÓN FORMAL, DETALLADA Y VALORIZADA, CON CONTACTO TELEFÓNICO. LOS PRODUCTOS DEBERÁN SER NUEVOS Y CUMPLIR LAS ESPECIFICACIONES TÉCNICAS. LAS MARCAS SON REFERENCIALES, ACEPTÁNDOSE EQUIVALENTES. EL ADJUDICADO ASUMIRÁ LOS COSTOS DE ADQUISICIÓN, TRANSPORTE, FLETE Y ENTREGA EN LA DIRECCIÓN INDICADA.",
-   "direccion_entrega": "RUTA 5 SUR, KM 598, SECTOR PAILAHUEQUE, ERCILLA, IX",
-   "plazo_entrega_dias": 5,
-   "productos": [
-    "Perfiles de montaje — \nADQUISICION Y DESPACHO DE MATERIALES PARA REPARACIÓN Y MEJORAMIENTO DE DEPENDENCIAS RPAS ARAUCANÍA"
-   ],
-   "adjuntos": [
-    "SOLICITUD DE COMPRA MATERIALES RPAS.pdf"
-   ],
-   "terminos": [
-    "RPA / RPAS"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-04T13:05:12+00:00",
-   "detalle_actualizado": "2026-12-03T14:05:17+00:00",
-   "primera_deteccion": "2026-12-03T14:05:17+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
   {
    "id": "CA:4629-67-COT26",
    "fuente": "compra_agil",
@@ -295,7 +173,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T13:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-12-01T22:05:13+00:00",
    "area": "otros",
@@ -333,7 +211,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T13:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-12-02T12:05:15+00:00",
    "area": "tienda",
@@ -374,7 +252,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T13:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-12-01T15:05:12+00:00",
    "area": "otros",
@@ -457,8 +335,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T13:05:12+00:00",
-   "detalle_actualizado": "2026-12-04T13:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
+   "detalle_actualizado": "2026-12-04T14:05:12+00:00",
    "primera_deteccion": "2026-12-04T12:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -474,7 +352,7 @@
    "estado_glosa": "Publicada",
    "fecha_publicacion": "2026-12-03T11:44:00-03:00",
    "fecha_cierre": "2026-12-07T08:45:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-03 11:45",
+   "fecha_ultimo_cambio": "2026-12-03T11:45:00.220Z",
    "organismo": "I MUNICIPALIDAD DE ARICA",
    "unidad": "FINANZAS IMA",
    "region": "Región de Arica y Parinacota",
@@ -490,7 +368,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T13:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
    "primera_deteccion": "2026-12-03T15:05:12+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -540,8 +418,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T13:05:12+00:00",
-   "detalle_actualizado": "2026-12-04T13:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
+   "detalle_actualizado": "2026-12-04T14:05:12+00:00",
    "primera_deteccion": "2026-12-03T19:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -582,8 +460,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T13:05:12+00:00",
-   "detalle_actualizado": "2026-12-04T13:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
+   "detalle_actualizado": "2026-12-04T14:05:12+00:00",
    "primera_deteccion": "2026-12-02T21:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -622,8 +500,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T13:05:12+00:00",
-   "detalle_actualizado": "2026-12-04T13:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
+   "detalle_actualizado": "2026-12-04T14:05:12+00:00",
    "primera_deteccion": "2026-12-04T12:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -664,8 +542,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T13:05:12+00:00",
-   "detalle_actualizado": "2026-12-04T13:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
+   "detalle_actualizado": "2026-12-04T14:05:12+00:00",
    "primera_deteccion": "2026-12-02T20:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -707,7 +585,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T13:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
    "detalle_actualizado": "2026-12-04T11:05:17+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "tienda",
@@ -743,7 +621,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T13:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
    "detalle_actualizado": "2026-12-04T09:05:11+00:00",
    "primera_deteccion": "2026-11-26T18:05:12+00:00",
    "area": "otros",
@@ -777,7 +655,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T13:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
    "detalle_actualizado": "2026-12-04T09:05:11+00:00",
    "primera_deteccion": "2026-11-27T14:05:11+00:00",
    "area": "tienda",
@@ -860,8 +738,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T13:05:12+00:00",
-   "detalle_actualizado": "2026-12-04T13:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
+   "detalle_actualizado": "2026-12-04T14:05:12+00:00",
    "primera_deteccion": "2026-12-04T01:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -895,7 +773,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T13:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
    "detalle_actualizado": "2026-12-04T09:05:11+00:00",
    "primera_deteccion": "2026-11-16T20:05:10+00:00",
    "area": "servicios",
@@ -933,7 +811,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T13:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
    "detalle_actualizado": "2026-12-04T09:05:11+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
@@ -970,7 +848,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T13:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
    "detalle_actualizado": "2026-12-04T09:05:11+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
@@ -1006,8 +884,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T13:05:12+00:00",
-   "detalle_actualizado": "2026-12-04T07:05:13+00:00",
+   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
+   "detalle_actualizado": "2026-12-04T14:05:12+00:00",
    "primera_deteccion": "2026-12-01T20:05:21+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -1042,7 +920,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T13:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
    "detalle_actualizado": "2026-12-04T09:05:11+00:00",
    "primera_deteccion": "2026-12-01T16:05:16+00:00",
    "area": "tienda",
@@ -1082,7 +960,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T13:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
    "detalle_actualizado": "2026-12-04T10:05:11+00:00",
    "primera_deteccion": "2026-12-03T21:05:11+00:00",
    "area": "servicios",
@@ -1116,7 +994,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-04T13:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
    "detalle_actualizado": "2026-12-04T11:05:17+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
@@ -19292,7 +19170,7 @@
    "estado_glosa": "Cerrada",
    "fecha_publicacion": "2026-12-01T11:44:00-03:00",
    "fecha_cierre": "2026-12-02T16:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-02 16:05",
+   "fecha_ultimo_cambio": "2026-12-02T16:05:01.590Z",
    "organismo": "I MUNICIPALIDAD DE NANCAGUA",
    "unidad": "I MUNICIPALIDAD DE NANCAGUA",
    "region": "Región del Libertador General Bernardo O´Higgins",
@@ -19317,7 +19195,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T13:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
    "detalle_actualizado": "2026-12-04T13:05:12+00:00",
    "primera_deteccion": "2026-12-01T15:05:12+00:00",
    "area": "capacitacion",
@@ -19335,7 +19213,7 @@
    "estado_glosa": "Cerrada",
    "fecha_publicacion": "2026-12-01T16:05:00-03:00",
    "fecha_cierre": "2026-12-02T16:30:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-02 16:35",
+   "fecha_ultimo_cambio": "2026-12-02T16:35:01.420Z",
    "organismo": "I MUNICIPALIDAD DE SAN JAVIER",
    "unidad": "ADQUISICIONES EDUCACION MUNICIPAL",
    "region": "Región del Maule ",
@@ -19358,7 +19236,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T13:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
    "detalle_actualizado": "2026-12-04T13:05:12+00:00",
    "primera_deteccion": "2026-12-01T19:05:11+00:00",
    "area": "tienda",
@@ -19449,7 +19327,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T13:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-12-01T22:05:13+00:00",
    "area": "otros",
@@ -19576,8 +19454,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T13:05:12+00:00",
-   "detalle_actualizado": "2026-12-04T13:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
+   "detalle_actualizado": "2026-12-04T14:05:12+00:00",
    "primera_deteccion": "2026-12-01T17:05:19+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19617,8 +19495,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T13:05:12+00:00",
-   "detalle_actualizado": "2026-12-04T13:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
+   "detalle_actualizado": "2026-12-04T14:05:12+00:00",
    "primera_deteccion": "2026-12-02T13:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19797,8 +19675,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T13:05:12+00:00",
-   "detalle_actualizado": "2026-12-04T13:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
+   "detalle_actualizado": "2026-12-04T14:05:12+00:00",
    "primera_deteccion": "2026-12-02T16:05:14+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19839,8 +19717,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T13:05:12+00:00",
-   "detalle_actualizado": "2026-12-04T13:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
+   "detalle_actualizado": "2026-12-04T14:05:12+00:00",
    "primera_deteccion": "2026-12-01T16:05:16+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -19994,8 +19872,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T13:05:12+00:00",
-   "detalle_actualizado": "2026-12-04T13:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
+   "detalle_actualizado": "2026-12-04T14:05:12+00:00",
    "primera_deteccion": "2026-12-01T17:05:19+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -20048,7 +19926,7 @@
    "estado_glosa": "Cerrada",
    "fecha_publicacion": "2026-12-02T12:09:00-03:00",
    "fecha_cierre": "2026-12-03T17:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-03 17:05",
+   "fecha_ultimo_cambio": "2026-12-03T17:05:02.580Z",
    "organismo": "SECCIÓN COMPRAS III ZONA",
    "unidad": "SECCIÓN COMPRAS ZONA DE CARABINEROS ATACAMA",
    "region": "Región de Atacama ",
@@ -20071,7 +19949,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T13:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
    "detalle_actualizado": "2026-12-04T13:05:12+00:00",
    "primera_deteccion": "2026-12-02T16:05:14+00:00",
    "area": "tienda",
@@ -20089,7 +19967,7 @@
    "estado_glosa": "Cerrada",
    "fecha_publicacion": "2026-12-01T17:24:00-03:00",
    "fecha_cierre": "2026-12-03T17:35:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-03 17:40",
+   "fecha_ultimo_cambio": "2026-12-03T17:40:00.967Z",
    "organismo": "I MUNICIPALIDAD DE PUERTO VARAS",
    "unidad": "Adquisiciones Municipalidad",
    "region": "Región de los Lagos ",
@@ -20113,7 +19991,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T13:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
    "detalle_actualizado": "2026-12-04T13:05:12+00:00",
    "primera_deteccion": "2026-12-01T21:05:19+00:00",
    "area": "otros",
@@ -20160,8 +20038,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T13:05:12+00:00",
-   "detalle_actualizado": "2026-12-04T13:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
+   "detalle_actualizado": "2026-12-04T14:05:12+00:00",
    "primera_deteccion": "2026-12-01T22:05:13+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -20174,11 +20052,11 @@
    "origen": "api",
    "codigo": "1195-649-COT26",
    "nombre": "Accesorios Aeronave No Tripulada",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "adjudicada",
+   "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-03T09:35:00-03:00",
    "fecha_cierre": "2026-12-04T09:40:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-04 09:45",
+   "fecha_ultimo_cambio": "2026-12-04 10:20",
    "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
    "unidad": "Ilustre Municipalidad de Coyhaique",
    "region": "Región Aysén del General Carlos Ibáñez del Campo",
@@ -20202,13 +20080,22 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T13:05:12+00:00",
-   "detalle_actualizado": "2026-12-04T13:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
+   "detalle_actualizado": "2026-12-04T14:05:12+00:00",
    "primera_deteccion": "2026-12-03T13:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo",
-   "cambio_estado": "2026-12-04T13:05:12+00:00"
+   "cambio_estado": "2026-12-04T14:05:12+00:00",
+   "resultado": {
+    "ofertas": 2,
+    "oferta_minima": 4389000.0,
+    "ganador": {
+     "nombre": "ESENERGY SPA",
+     "monto": 4389000.0,
+     "es_aereo": false
+    }
+   }
   },
   {
    "id": "CA:2380-2623-COT26",
@@ -20259,7 +20146,7 @@
    "estado_glosa": "Cerrada",
    "fecha_publicacion": "2026-12-02T08:56:00-03:00",
    "fecha_cierre": "2026-12-04T10:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-04 10:05",
+   "fecha_ultimo_cambio": "2026-12-04T10:05:06.173Z",
    "organismo": "I MUNICIPALIDAD DE PUERTO VARAS",
    "unidad": "Adquisiciones Municipalidad",
    "region": "Región de los Lagos ",
@@ -20293,7 +20180,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T13:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
    "detalle_actualizado": "2026-12-04T13:05:12+00:00",
    "primera_deteccion": "2026-12-02T12:05:15+00:00",
    "area": "tienda",
@@ -20335,13 +20222,140 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T13:05:12+00:00",
-   "detalle_actualizado": "2026-12-04T13:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
+   "detalle_actualizado": "2026-12-04T14:05:12+00:00",
    "primera_deteccion": "2026-12-02T16:05:14+00:00",
    "area": "gestion",
    "relevancia": "alta",
    "coincide_en": "titulo",
    "cambio_estado": "2026-12-04T13:05:12+00:00"
+  },
+  {
+   "id": "CA:5586-3401-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "5586-3401-COT26",
+   "nombre": "J/G Adquisición de equipamiento para la docencia ( dron, tablet y monitor )",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-01T13:20:00-03:00",
+   "fecha_cierre": "2026-12-04T11:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-04 11:05",
+   "organismo": "UNIVERSIDAD DE LA FRONTERA",
+   "unidad": "Universidad de la Frontera",
+   "region": "Región de los Lagos ",
+   "monto": 5000000.0,
+   "moneda": "CLP",
+   "ofertas": 17,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=5586-3401-COT26",
+   "descripcion": "Adquisición de equipamiento para la docencia ( dron, tablet y monitor ) según EETT adjuntas",
+   "direccion_entrega": "Av. Hertha Fuchslocher 1305",
+   "plazo_entrega_dias": 5,
+   "productos": [
+    "Registradores visuales digitales — Dron equivalente a DJI Mini según EETT ADJUNTAS",
+    "Tabletas gráficas — Dos dispositivos tipo Tablet con pantalla de 11\" a 11.5\", resolución mínima de 2000 x 1200 (2K) según EETT ADJUNTAS",
+    "Monitores de pantalla táctil — Monitor de 19,5\" a 20\" con panel TN, resolución nativa HD ($1366 \\times 768$) o HD+ ($1600 \\times 900$), tasa de refresco de 75 Hz, tiempo de respuesta de 2 a 5 ms, protección antiparpadeo (Flicker Safe) y filtro de luz azul, conectividad HDMI y VGA, junto con compatibilidad para montaje VESA (75x75 mm o 100x100 mm), complementado por un kit de teclado en español y mouse óptico ergonómico, ambos con interfaz USB cableada, según EETT ADJUNTAS"
+   ],
+   "adjuntos": [
+    "FICHA COMPRA AGIL SEC 5653.docx"
+   ],
+   "terminos": [
+    "Dron",
+    "Marcas (DJI, Autel…)"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
+   "detalle_actualizado": "2026-12-04T14:05:12+00:00",
+   "primera_deteccion": "2026-12-01T17:05:19+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-04T14:05:12+00:00"
+  },
+  {
+   "id": "CA:1485217-191-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "1485217-191-COT26",
+   "nombre": "ARF// ADQUISICIÓN DE EQUIPO DE VUELO CON MANDO PARA ESCUELA ALEMANIA",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-03T09:55:00-03:00",
+   "fecha_cierre": "2026-12-04T11:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-04 11:05",
+   "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA SANTIAGO CENTR",
+   "unidad": "ESTABLECIMIENTOS EDUCACIONALES P02",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 700000.0,
+   "moneda": "CLP",
+   "ofertas": 4,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=1485217-191-COT26",
+   "descripcion": "Adquirir de Dron para Escuela Republica de Alemania dependiente del Servicio\nLocal de Educación Pública de Santiago Centro. El equipo permitirá obtener\nmaterial audiovisual desde distintas perspectivas, apoyar la difusión de\nexperiencias y proyectos educativos y fortalecer las herramientas tecnológicas\ndisponibles para el desarrollo de actividades de aprendizaje y participación de la\ncomunidad educativa, considerando su utilización de manera responsable y\nconforme a las normas de seguridad.",
+   "direccion_entrega": "LIBERTAD 1242",
+   "plazo_entrega_dias": 3,
+   "productos": [
+    "Aviones objetivo o de reconocimiento — Dron DJI Neo 2 Fly More o Similar Combo con mando de control "
+   ],
+   "adjuntos": [
+    "TDR.pdf"
+   ],
+   "terminos": [
+    "Dron",
+    "Marcas (DJI, Autel…)"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
+   "detalle_actualizado": "2026-12-04T14:05:12+00:00",
+   "primera_deteccion": "2026-12-03T13:05:16+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "detalle",
+   "cambio_estado": "2026-12-04T14:05:12+00:00"
+  },
+  {
+   "id": "CA:1079659-517-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "1079659-517-COT26",
+   "nombre": "ADQUISICION Y DESPACHO DE MATERIALES PARA REPARACIÓN Y MEJORAMIENTO DE DEPENDENCIAS RPAS ARAUCANÍA",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-03T10:11:00-03:00",
+   "fecha_cierre": "2026-12-04T11:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-04T11:05:04.020Z",
+   "organismo": "SECCIÓN COMPRAS ZONA CARAB ARAUCANÍA CONT ORD PUBL",
+   "unidad": "SEC COM ZONA CARA ARAUCANÍA CONT ORD PUB E INT SUR",
+   "region": "Región de la Araucanía ",
+   "monto": 6990314.0,
+   "moneda": "CLP",
+   "ofertas": 4,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=1079659-517-COT26",
+   "descripcion": "LOS OFERENTES DEBERÁN POSTULAR POR LA TOTALIDAD DE LOS PRODUCTOS Y ADJUNTAR COTIZACIÓN FORMAL, DETALLADA Y VALORIZADA, CON CONTACTO TELEFÓNICO. LOS PRODUCTOS DEBERÁN SER NUEVOS Y CUMPLIR LAS ESPECIFICACIONES TÉCNICAS. LAS MARCAS SON REFERENCIALES, ACEPTÁNDOSE EQUIVALENTES. EL ADJUDICADO ASUMIRÁ LOS COSTOS DE ADQUISICIÓN, TRANSPORTE, FLETE Y ENTREGA EN LA DIRECCIÓN INDICADA.",
+   "direccion_entrega": "RUTA 5 SUR, KM 598, SECTOR PAILAHUEQUE, ERCILLA, IX",
+   "plazo_entrega_dias": 5,
+   "productos": [
+    "Perfiles de montaje — \nADQUISICION Y DESPACHO DE MATERIALES PARA REPARACIÓN Y MEJORAMIENTO DE DEPENDENCIAS RPAS ARAUCANÍA"
+   ],
+   "adjuntos": [
+    "SOLICITUD DE COMPRA MATERIALES RPAS.pdf"
+   ],
+   "terminos": [
+    "RPA / RPAS"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
+   "detalle_actualizado": "2026-12-03T14:05:17+00:00",
+   "primera_deteccion": "2026-12-03T14:05:17+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-04T14:05:12+00:00"
   },
   {
    "id": "CA:2585-1703-COT26",
@@ -20353,7 +20367,7 @@
    "estado_glosa": "Cancelada",
    "fecha_publicacion": "2026-12-03T11:35:00-03:00",
    "fecha_cierre": "2026-12-07T09:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-03 11:40",
+   "fecha_ultimo_cambio": "2026-12-03T11:40:00.847Z",
    "organismo": "I MUNICIPALIDAD DE ARICA",
    "unidad": "FINANZAS IMA",
    "region": "Región de Arica y Parinacota",
@@ -20369,7 +20383,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T13:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
    "primera_deteccion": "2026-12-03T15:05:12+00:00",
    "area": "otros",
    "relevancia": "alta",
