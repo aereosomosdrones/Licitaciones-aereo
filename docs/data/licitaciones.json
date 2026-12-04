@@ -1,30 +1,28 @@
 {
- "generado": "2026-12-04T14:05:12+00:00",
- "proxima_actualizacion": "2026-12-04T15:05:12+00:00",
+ "generado": "2026-12-04T15:05:11+00:00",
+ "proxima_actualizacion": "2026-12-04T16:05:11+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-04T14:05:12+00:00",
+   "ultima_ok": "2026-12-04T15:05:11+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 4720,
-   "detalles_consultados": 55,
+   "revisadas": 4737,
+   "detalles_consultados": 87,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-04T14:05:12+00:00",
+   "ultima_ok": "2026-12-04T15:05:11+00:00",
    "errores_detalle": 0,
-   "advertencias": [
-    "La API limitó las consultas (HTTP 429). Se continuará en la próxima ejecución."
-   ],
-   "revisadas": 33,
-   "detalles_consultados": 17,
+   "advertencias": [],
+   "revisadas": 31,
+   "detalles_consultados": 36,
    "segunda_pasada": 0,
-   "pendientes_segunda_pasada": 6,
+   "pendientes_segunda_pasada": 0,
    "modo": "recientes"
   }
  },
@@ -96,128 +94,6 @@
   }
  ],
  "items": [
-  {
-   "id": "CA:4629-67-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "4629-67-COT26",
-   "nombre": "Adquisición por renovación de pólizas de seguro de responsabilidad civil para la operación de 2 drones modelo Dron DJI Mini 4 Pro Fly More Combo Plus institucionales.",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-11-23T15:33:00-03:00",
-   "fecha_cierre": "2026-12-04T11:45:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-01 13:20",
-   "organismo": "DIRECCION DEL TRABAJO",
-   "unidad": "Nivel Central Santiago",
-   "region": "Región Metropolitana de Santiago",
-   "monto": 12.0,
-   "moneda": "CLF",
-   "ofertas": 1,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=4629-67-COT26",
-   "descripcion": "La Dirección del Trabajo, requiere adquirir (renovar) póliza de seguro de responsabilidad civil para 2 drones institucionales modelo Dron DJI Mini 4 Pro Fly More Combo Plus, para operar sobre áreas pobladas, debido a que resulta ser obligatorio contar con una póliza de seguro de responsabilidad civil por daños a terceros.",
-   "direccion_entrega": "Agustinas N°1253",
-   "plazo_entrega_dias": 2,
-   "productos": [
-    "Seguro por responsabilidad civil — Las 2 pólizas de seguro, deben cumplir con las características señaladas en el numeral III. del Requerimiento Tecnico adjunto."
-   ],
-   "adjuntos": [
-    "RT Seguros Drones.pdf"
-   ],
-   "terminos": [
-    "Dron",
-    "Marcas (DJI, Autel…)"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-03T23:05:14+00:00",
-   "detalle_actualizado": "2026-12-03T23:05:14+00:00",
-   "primera_deteccion": "2026-11-23T19:05:11+00:00",
-   "area": "otros",
-   "relevancia": "alta",
-   "coincide_en": "titulo",
-   "cambio_estado": "2026-12-01T22:05:13+00:00"
-  },
-  {
-   "id": "CA:606-117-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "606-117-COT26",
-   "nombre": "Contratación de Seguro de Responsabilidad Civil por Daños a Terceros para Dron Institucional Utilizado en Labores de Fiscalización de la Subsecretaría de Telecomunicaciones",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-01T18:17:00-03:00",
-   "fecha_cierre": "2026-12-04T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-03T09:50:00.677Z",
-   "organismo": "SUBSECRETARIA DE TELECOMUNICACIONES",
-   "unidad": "Subsecretaría de Telecomunicaciones",
-   "region": "Región Metropolitana de Santiago",
-   "monto": 1500000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=606-117-COT26",
-   "descripcion": "1. ANTECEDENTES DEL EQUIPO ASEGURADO:• Tipo de equipo: Aeronave Pilotada a Distancia (RPA).• Marca: ROBOMOTIC.• Modelo: HEXACUBE940.• Registro DGAC: RPA-4063.• Número de serie: RBM62140H.• Peso operacional aproximado: 6,3 kg.• Año de fabricación: 2023.• Uso institucional: Fiscalización y medición de servicios móviles de telecomunicaciones.• Cobertura geográfica: Todo el territorio nacional.COBERTURAS REQUERIDAS: La póliza deberá contemplar, como mínimo, (VER FICHA ADJUNTA DE COMPRA ÁGIL)",
-   "direccion_entrega": "Amunategui 139",
-   "plazo_entrega_dias": 2,
-   "productos": [
-    "Seguro de equipo electrónico — 1. ANTECEDENTES DEL EQUIPO ASEGURADO:• Tipo de equipo: Aeronave Pilotada a Distancia (RPA).• Marca: ROBOMOTIC.• Modelo: HEXACUBE940.• Registro DGAC: RPA-4063.• Número de serie: RBM62140H.• Peso operacional aproximado: 6,3 kg.• Año de fabricación: 2023.• Uso institucional: Fiscalización y medición de servicios móviles de telecomunicaciones.• Cobertura geográfica: Todo el territorio nacional.COBERTURAS REQUERIDAS: La póliza deberá contemplar, como mínimo, (VER FICHA ADJUNTA DE COMPRA ÁGIL)"
-   ],
-   "adjuntos": [
-    "Ficha-Compra-Agil seguro Dron.pdf"
-   ],
-   "terminos": [
-    "Dron",
-    "RPA / RPAS",
-    "Aeronave no tripulada"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
-   "detalle_actualizado": "2026-12-03T14:05:17+00:00",
-   "primera_deteccion": "2026-12-01T22:05:13+00:00",
-   "area": "otros",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
-  {
-   "id": "CA:1088-138-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "1088-138-COT26",
-   "nombre": "DRONE",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-02T08:51:00-03:00",
-   "fecha_cierre": "2026-12-04T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-02T08:55:00.293Z",
-   "organismo": "CORP NACIONAL FORESTAL",
-   "unidad": "III  Región - Oficina Regional de Atacama",
-   "region": "Región de Atacama ",
-   "monto": 4649990.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=1088-138-COT26",
-   "descripcion": "E102RT9\n\nCARACTERÍSTICAS MÍNIMAS A CUMPLIR \n\nDJI Mavic 4 Pro 512GB\nCreator Combo (DJI RC Pro 2)\n\n• Peso despegue: ~1.063 g |Clase C2 (UE)\n• Cámara Hasselblad CMOS 4/3 (100 MP, 6K/60fps) + doble telecámara\n• Memoria interna: 512 GB (~460 GB disp.)\n• Vuelo: hasta 51 min | Alcance: 41 km\n• Incluye 3 baterías, RC Pro 2 y cargador 100 W\n\n\nCriterio general: Se privilegiará un equipo tecnológico de alta durabilidad, eficiente energéticamente y reparable, con baterías recargables de larga vida",
-   "direccion_entrega": "JUAN MARTINEZ 55",
-   "plazo_entrega_dias": 3,
-   "productos": [
-    "Aeronave a reacción de carga — DRON \n\nCARACTERÍSTICAS Y MODELOS  MÍNIMOS A CUMPLIR \n\nDJI Mavic 4 Pro 512GB\nCreator Combo (DJI RC Pro 2)\n\n• Peso despegue: ~1.063 g |\nClase C2 (UE)\n• Cámara Hasselblad CMOS\n4/3 (100 MP, 6K/60fps) + doble telecámara\n• Memoria interna: 512 GB (~460 GB disp.)\n• Vuelo: hasta 51 min | Alcance: 41 km\n• Incluye 3 baterías, RC Pro 2 y cargador 100 W"
-   ],
-   "terminos": [
-    "Dron",
-    "Marcas (DJI, Autel…)"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
-   "detalle_actualizado": "2026-12-02T18:05:12+00:00",
-   "primera_deteccion": "2026-12-02T12:05:15+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
   {
    "id": "CA:2981-505-COT26",
    "fuente": "compra_agil",
@@ -335,8 +211,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
-   "detalle_actualizado": "2026-12-04T14:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
+   "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-12-04T12:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -368,7 +244,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-12-03T15:05:12+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -418,8 +294,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
-   "detalle_actualizado": "2026-12-04T14:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
+   "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-12-03T19:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -460,8 +336,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
-   "detalle_actualizado": "2026-12-04T14:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
+   "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-12-02T21:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -500,8 +376,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
-   "detalle_actualizado": "2026-12-04T14:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
+   "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-12-04T12:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -542,8 +418,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
-   "detalle_actualizado": "2026-12-04T14:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
+   "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-12-02T20:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -585,7 +461,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
    "detalle_actualizado": "2026-12-04T11:05:17+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "tienda",
@@ -621,8 +497,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
-   "detalle_actualizado": "2026-12-04T09:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
+   "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-11-26T18:05:12+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -655,8 +531,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
-   "detalle_actualizado": "2026-12-04T09:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
+   "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-11-27T14:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -738,8 +614,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
-   "detalle_actualizado": "2026-12-04T14:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
+   "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-12-04T01:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -773,8 +649,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
-   "detalle_actualizado": "2026-12-04T09:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
+   "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-11-16T20:05:10+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -811,8 +687,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
-   "detalle_actualizado": "2026-12-04T09:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
+   "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -848,8 +724,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
-   "detalle_actualizado": "2026-12-04T09:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
+   "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -884,7 +760,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
    "detalle_actualizado": "2026-12-04T14:05:12+00:00",
    "primera_deteccion": "2026-12-01T20:05:21+00:00",
    "area": "tienda",
@@ -920,8 +796,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
-   "detalle_actualizado": "2026-12-04T09:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
+   "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-12-01T16:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -960,7 +836,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
    "detalle_actualizado": "2026-12-04T10:05:11+00:00",
    "primera_deteccion": "2026-12-03T21:05:11+00:00",
    "area": "servicios",
@@ -994,7 +870,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
    "detalle_actualizado": "2026-12-04T11:05:17+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
@@ -6630,8 +6506,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T09:05:11+00:00",
-   "detalle_actualizado": "2026-12-04T09:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
+   "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-10-06T23:05:12+00:00",
    "area": "tienda",
    "relevancia": "baja",
@@ -8143,8 +8019,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T06:05:13+00:00",
-   "detalle_actualizado": "2026-12-04T06:05:13+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
+   "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-10-15T20:05:12+00:00",
    "cambio_estado": "2026-10-17T20:05:10+00:00",
    "origen": "api",
@@ -11338,8 +11214,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T09:05:11+00:00",
-   "detalle_actualizado": "2026-12-04T09:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
+   "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-10-20T20:05:09+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -11703,8 +11579,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T09:05:11+00:00",
-   "detalle_actualizado": "2026-12-04T09:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
+   "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-10-05T18:28:09+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -12020,8 +11896,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T09:05:11+00:00",
-   "detalle_actualizado": "2026-12-04T09:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
+   "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-10-15T14:05:14+00:00",
    "cambio_estado": "2026-11-04T18:05:16+00:00",
    "area": "tienda",
@@ -12443,8 +12319,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T09:05:11+00:00",
-   "detalle_actualizado": "2026-12-04T09:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
+   "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-10-26T21:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -12901,8 +12777,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T09:05:11+00:00",
-   "detalle_actualizado": "2026-12-04T09:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
+   "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-10-27T14:05:10+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -15034,8 +14910,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T09:05:11+00:00",
-   "detalle_actualizado": "2026-12-04T09:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
+   "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-11-04T19:05:12+00:00",
    "area": "tienda",
    "relevancia": "baja",
@@ -15265,8 +15141,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T09:05:11+00:00",
-   "detalle_actualizado": "2026-12-04T09:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
+   "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-11-02T16:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -15624,8 +15500,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T09:05:11+00:00",
-   "detalle_actualizado": "2026-12-04T09:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
+   "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-11-03T21:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -16256,8 +16132,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T09:05:11+00:00",
-   "detalle_actualizado": "2026-12-04T09:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
+   "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-11-05T15:05:11+00:00",
    "area": "otros",
    "relevancia": "baja",
@@ -16299,8 +16175,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T09:05:11+00:00",
-   "detalle_actualizado": "2026-12-04T09:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
+   "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-11-02T21:05:10+00:00",
    "area": "tienda",
    "relevancia": "baja",
@@ -19209,11 +19085,11 @@
    "origen": "api",
    "codigo": "2321-314-COT26",
    "nombre": "Adquisición de drones para taller de agropecuaria del Liceo Manuel Bicentenario Manuel Montt, de San Javier, según detalle adjunto.",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "adjudicada",
+   "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-01T16:05:00-03:00",
    "fecha_cierre": "2026-12-02T16:30:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-02T16:35:01.420Z",
+   "fecha_ultimo_cambio": "2026-12-04 11:50",
    "organismo": "I MUNICIPALIDAD DE SAN JAVIER",
    "unidad": "ADQUISICIONES EDUCACION MUNICIPAL",
    "region": "Región del Maule ",
@@ -19236,13 +19112,22 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
-   "detalle_actualizado": "2026-12-04T13:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
+   "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-12-01T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo",
-   "cambio_estado": "2026-12-02T20:05:13+00:00"
+   "cambio_estado": "2026-12-04T15:05:11+00:00",
+   "resultado": {
+    "ofertas": 5,
+    "oferta_minima": 1159798.0,
+    "ganador": {
+     "nombre": "INVERSIONES ANDES IBÉRICOS SPA",
+     "monto": 1449420.0,
+     "es_aereo": false
+    }
+   }
   },
   {
    "id": "CA:3567-576-COT26",
@@ -19327,7 +19212,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-12-01T22:05:13+00:00",
    "area": "otros",
@@ -19454,8 +19339,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
-   "detalle_actualizado": "2026-12-04T14:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
+   "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-12-01T17:05:19+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19495,8 +19380,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
-   "detalle_actualizado": "2026-12-04T14:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
+   "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-12-02T13:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19675,8 +19560,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
-   "detalle_actualizado": "2026-12-04T14:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
+   "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-12-02T16:05:14+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19717,8 +19602,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
-   "detalle_actualizado": "2026-12-04T14:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
+   "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-12-01T16:05:16+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -19872,8 +19757,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
-   "detalle_actualizado": "2026-12-04T14:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
+   "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-12-01T17:05:19+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19949,7 +19834,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
    "detalle_actualizado": "2026-12-04T13:05:12+00:00",
    "primera_deteccion": "2026-12-02T16:05:14+00:00",
    "area": "tienda",
@@ -19991,7 +19876,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
    "detalle_actualizado": "2026-12-04T13:05:12+00:00",
    "primera_deteccion": "2026-12-01T21:05:19+00:00",
    "area": "otros",
@@ -20038,8 +19923,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
-   "detalle_actualizado": "2026-12-04T14:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
+   "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-12-01T22:05:13+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -20080,8 +19965,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
-   "detalle_actualizado": "2026-12-04T14:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
+   "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-12-03T13:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -20180,7 +20065,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
    "detalle_actualizado": "2026-12-04T13:05:12+00:00",
    "primera_deteccion": "2026-12-02T12:05:15+00:00",
    "area": "tienda",
@@ -20222,8 +20107,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
-   "detalle_actualizado": "2026-12-04T14:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
+   "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-12-02T16:05:14+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -20266,8 +20151,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
-   "detalle_actualizado": "2026-12-04T14:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
+   "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-12-01T17:05:19+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -20308,8 +20193,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
-   "detalle_actualizado": "2026-12-04T14:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
+   "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-12-03T13:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -20326,7 +20211,7 @@
    "estado_glosa": "Cerrada",
    "fecha_publicacion": "2026-12-03T10:11:00-03:00",
    "fecha_cierre": "2026-12-04T11:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-04T11:05:04.020Z",
+   "fecha_ultimo_cambio": "2026-12-04 11:05",
    "organismo": "SECCIÓN COMPRAS ZONA CARAB ARAUCANÍA CONT ORD PUBL",
    "unidad": "SEC COM ZONA CARA ARAUCANÍA CONT ORD PUB E INT SUR",
    "region": "Región de la Araucanía ",
@@ -20349,13 +20234,145 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
-   "detalle_actualizado": "2026-12-03T14:05:17+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
+   "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-12-03T14:05:17+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo",
    "cambio_estado": "2026-12-04T14:05:12+00:00"
+  },
+  {
+   "id": "CA:4629-67-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "4629-67-COT26",
+   "nombre": "Adquisición por renovación de pólizas de seguro de responsabilidad civil para la operación de 2 drones modelo Dron DJI Mini 4 Pro Fly More Combo Plus institucionales.",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-11-23T15:33:00-03:00",
+   "fecha_cierre": "2026-12-04T11:45:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-04 11:50",
+   "organismo": "DIRECCION DEL TRABAJO",
+   "unidad": "Nivel Central Santiago",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 12.0,
+   "moneda": "CLF",
+   "ofertas": 2,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=4629-67-COT26",
+   "descripcion": "La Dirección del Trabajo, requiere adquirir (renovar) póliza de seguro de responsabilidad civil para 2 drones institucionales modelo Dron DJI Mini 4 Pro Fly More Combo Plus, para operar sobre áreas pobladas, debido a que resulta ser obligatorio contar con una póliza de seguro de responsabilidad civil por daños a terceros.",
+   "direccion_entrega": "Agustinas N°1253",
+   "plazo_entrega_dias": 2,
+   "productos": [
+    "Seguro por responsabilidad civil — Las 2 pólizas de seguro, deben cumplir con las características señaladas en el numeral III. del Requerimiento Tecnico adjunto."
+   ],
+   "adjuntos": [
+    "RT Seguros Drones.pdf"
+   ],
+   "terminos": [
+    "Dron",
+    "Marcas (DJI, Autel…)"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
+   "detalle_actualizado": "2026-12-04T15:05:11+00:00",
+   "primera_deteccion": "2026-11-23T19:05:11+00:00",
+   "area": "otros",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-04T15:05:11+00:00",
+   "resultado": {
+    "ofertas": 1,
+    "oferta_minima": 11.9
+   }
+  },
+  {
+   "id": "CA:606-117-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "606-117-COT26",
+   "nombre": "Contratación de Seguro de Responsabilidad Civil por Daños a Terceros para Dron Institucional Utilizado en Labores de Fiscalización de la Subsecretaría de Telecomunicaciones",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-01T18:17:00-03:00",
+   "fecha_cierre": "2026-12-04T12:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-04 12:05",
+   "organismo": "SUBSECRETARIA DE TELECOMUNICACIONES",
+   "unidad": "Subsecretaría de Telecomunicaciones",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 1500000.0,
+   "moneda": "CLP",
+   "ofertas": 3,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=606-117-COT26",
+   "descripcion": "1. ANTECEDENTES DEL EQUIPO ASEGURADO:• Tipo de equipo: Aeronave Pilotada a Distancia (RPA).• Marca: ROBOMOTIC.• Modelo: HEXACUBE940.• Registro DGAC: RPA-4063.• Número de serie: RBM62140H.• Peso operacional aproximado: 6,3 kg.• Año de fabricación: 2023.• Uso institucional: Fiscalización y medición de servicios móviles de telecomunicaciones.• Cobertura geográfica: Todo el territorio nacional.COBERTURAS REQUERIDAS: La póliza deberá contemplar, como mínimo, (VER FICHA ADJUNTA DE COMPRA ÁGIL)",
+   "direccion_entrega": "Amunategui 139",
+   "plazo_entrega_dias": 2,
+   "productos": [
+    "Seguro de equipo electrónico — 1. ANTECEDENTES DEL EQUIPO ASEGURADO:• Tipo de equipo: Aeronave Pilotada a Distancia (RPA).• Marca: ROBOMOTIC.• Modelo: HEXACUBE940.• Registro DGAC: RPA-4063.• Número de serie: RBM62140H.• Peso operacional aproximado: 6,3 kg.• Año de fabricación: 2023.• Uso institucional: Fiscalización y medición de servicios móviles de telecomunicaciones.• Cobertura geográfica: Todo el territorio nacional.COBERTURAS REQUERIDAS: La póliza deberá contemplar, como mínimo, (VER FICHA ADJUNTA DE COMPRA ÁGIL)"
+   ],
+   "adjuntos": [
+    "Ficha-Compra-Agil seguro Dron.pdf"
+   ],
+   "terminos": [
+    "Dron",
+    "RPA / RPAS",
+    "Aeronave no tripulada"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
+   "detalle_actualizado": "2026-12-04T15:05:11+00:00",
+   "primera_deteccion": "2026-12-01T22:05:13+00:00",
+   "area": "otros",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "resultado": {
+    "ofertas": 3,
+    "oferta_minima": 796540.0
+   },
+   "cambio_estado": "2026-12-04T15:05:11+00:00"
+  },
+  {
+   "id": "CA:1088-138-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "1088-138-COT26",
+   "nombre": "DRONE",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-02T08:51:00-03:00",
+   "fecha_cierre": "2026-12-04T12:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-04 12:05",
+   "organismo": "CORP NACIONAL FORESTAL",
+   "unidad": "III  Región - Oficina Regional de Atacama",
+   "region": "Región de Atacama ",
+   "monto": 4649990.0,
+   "moneda": "CLP",
+   "ofertas": 8,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=1088-138-COT26",
+   "descripcion": "E102RT9\n\nCARACTERÍSTICAS MÍNIMAS A CUMPLIR \n\nDJI Mavic 4 Pro 512GB\nCreator Combo (DJI RC Pro 2)\n\n• Peso despegue: ~1.063 g |Clase C2 (UE)\n• Cámara Hasselblad CMOS 4/3 (100 MP, 6K/60fps) + doble telecámara\n• Memoria interna: 512 GB (~460 GB disp.)\n• Vuelo: hasta 51 min | Alcance: 41 km\n• Incluye 3 baterías, RC Pro 2 y cargador 100 W\n\n\nCriterio general: Se privilegiará un equipo tecnológico de alta durabilidad, eficiente energéticamente y reparable, con baterías recargables de larga vida",
+   "direccion_entrega": "JUAN MARTINEZ 55",
+   "plazo_entrega_dias": 3,
+   "productos": [
+    "Aeronave a reacción de carga — DRON \n\nCARACTERÍSTICAS Y MODELOS  MÍNIMOS A CUMPLIR \n\nDJI Mavic 4 Pro 512GB\nCreator Combo (DJI RC Pro 2)\n\n• Peso despegue: ~1.063 g |\nClase C2 (UE)\n• Cámara Hasselblad CMOS\n4/3 (100 MP, 6K/60fps) + doble telecámara\n• Memoria interna: 512 GB (~460 GB disp.)\n• Vuelo: hasta 51 min | Alcance: 41 km\n• Incluye 3 baterías, RC Pro 2 y cargador 100 W"
+   ],
+   "terminos": [
+    "Dron",
+    "Marcas (DJI, Autel…)"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
+   "detalle_actualizado": "2026-12-04T15:05:11+00:00",
+   "primera_deteccion": "2026-12-02T12:05:15+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-04T15:05:11+00:00"
   },
   {
    "id": "CA:2585-1703-COT26",
@@ -20383,7 +20400,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T14:05:12+00:00",
+   "ultima_actualizacion": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-12-03T15:05:12+00:00",
    "area": "otros",
    "relevancia": "alta",
