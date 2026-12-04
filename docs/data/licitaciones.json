@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-04T11:05:17+00:00",
- "proxima_actualizacion": "2026-12-04T12:05:17+00:00",
+ "generado": "2026-12-04T12:05:12+00:00",
+ "proxima_actualizacion": "2026-12-04T13:05:12+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-04T11:05:17+00:00",
+   "ultima_ok": "2026-12-04T12:05:12+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 4709,
-   "detalles_consultados": 6,
+   "revisadas": 4703,
+   "detalles_consultados": 11,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-04T11:05:17+00:00",
+   "ultima_ok": "2026-12-04T12:05:12+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 35,
-   "detalles_consultados": 23,
+   "revisadas": 36,
+   "detalles_consultados": 27,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -76,7 +76,10 @@
    "categoria": "derivado"
   }
  ],
- "nuevas_en_esta_ejecucion": [],
+ "nuevas_en_esta_ejecucion": [
+  "CA:1483311-46-COT26",
+  "CA:2324-1361-COT26"
+ ],
  "por_revisar": [],
  "items": [
   {
@@ -113,8 +116,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T11:05:17+00:00",
-   "detalle_actualizado": "2026-12-04T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-04T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-04T12:05:12+00:00",
    "primera_deteccion": "2026-12-03T13:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -202,7 +205,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-04T12:05:12+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-12-02T12:05:15+00:00",
    "area": "tienda",
@@ -243,8 +246,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T11:05:17+00:00",
-   "detalle_actualizado": "2026-12-04T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-04T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-04T12:05:12+00:00",
    "primera_deteccion": "2026-12-02T16:05:14+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -286,7 +289,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-04T12:05:12+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-12-01T17:05:19+00:00",
    "area": "tienda",
@@ -327,8 +330,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T11:05:17+00:00",
-   "detalle_actualizado": "2026-12-04T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-04T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-04T12:05:12+00:00",
    "primera_deteccion": "2026-12-03T13:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -367,7 +370,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-04T12:05:12+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-12-03T14:05:17+00:00",
    "area": "tienda",
@@ -451,7 +454,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-04T12:05:12+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-12-01T22:05:13+00:00",
    "area": "otros",
@@ -489,7 +492,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-04T12:05:12+00:00",
    "detalle_actualizado": "2026-12-02T18:05:12+00:00",
    "primera_deteccion": "2026-12-02T12:05:15+00:00",
    "area": "tienda",
@@ -530,7 +533,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-04T12:05:12+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-12-01T15:05:12+00:00",
    "area": "otros",
@@ -579,6 +582,48 @@
    "coincide_en": "titulo"
   },
   {
+   "id": "CA:2324-1361-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "2324-1361-COT26",
+   "nombre": "DRON, IMPLEMENTACION OFICINA RR.PP / ALCALDIA",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-04T08:25:00-03:00",
+   "fecha_cierre": "2026-12-05T15:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-04 08:30",
+   "organismo": "I MUNICIPALIDAD DE PUERTO MONTT",
+   "unidad": "Departamento de Licitaciones y gestión de Abastecimiento",
+   "region": "Región de los Lagos ",
+   "monto": 1000000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=2324-1361-COT26",
+   "descripcion": "DRON, IMPLEMENTACION OFICINA RR.PP / ALCALDIA\nRESPONSABLE: Robert Aguayo Rubio\nFONO:652-261705",
+   "direccion_entrega": "PARQUE INDUSTRIAL EL TENIENTE N°65",
+   "plazo_entrega_dias": 5,
+   "productos": [
+    "Aeronave de reconocimiento o vigilancia — DRON DJI Lito X1 Fly More Combo, o equivalente, SEGUN BASES TECNICAS ADJUNTAS, ADJUNTAR ANEXO N°1 OBLIGATORIO CON DESCRIPCION TECNICA DE LA OFERTA."
+   ],
+   "adjuntos": [
+    "BASES TECNICAS DRONE RRPP.pdf",
+    "ANEXO N°1    COMPRA AGIL 2324-1361-COT26.docx"
+   ],
+   "terminos": [
+    "Dron",
+    "Marcas (DJI, Autel…)"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-04T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-04T12:05:12+00:00",
+   "primera_deteccion": "2026-12-04T12:05:12+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
    "id": "CA:2585-1704-COT26",
    "fuente": "compra_agil",
    "origen": "api",
@@ -604,7 +649,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-04T12:05:12+00:00",
    "primera_deteccion": "2026-12-03T15:05:12+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -618,7 +663,7 @@
    "adjuntos": [
     "ESPECIFICACIONES TECNICAS.pdf"
    ],
-   "detalle_actualizado": "2026-12-04T11:05:17+00:00"
+   "detalle_actualizado": "2026-12-04T12:05:12+00:00"
   },
   {
    "id": "CA:4507-16-COT26",
@@ -654,8 +699,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T11:05:17+00:00",
-   "detalle_actualizado": "2026-12-04T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-04T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-04T12:05:12+00:00",
    "primera_deteccion": "2026-12-03T19:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -696,9 +741,49 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T11:05:17+00:00",
-   "detalle_actualizado": "2026-12-04T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-04T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-04T12:05:12+00:00",
    "primera_deteccion": "2026-12-02T21:05:13+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:1483311-46-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "1483311-46-COT26",
+   "nombre": "Adquisición de Dron",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-04T08:27:00-03:00",
+   "fecha_cierre": "2026-12-07T12:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-04 08:30",
+   "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA LOS VIÑEDOS",
+   "unidad": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA LOS VIÑEDOS",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 3000000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=1483311-46-COT26",
+   "descripcion": "El SLEP Requiere de la adquisición de un Dron para el equipo de Infraestructura según especificaciones técnicas.",
+   "direccion_entrega": "Alameda 1449, Torre 4, piso 5, Santiago.",
+   "plazo_entrega_dias": 3,
+   "productos": [
+    "Aviones objetivo o de reconocimiento — Equipo Dron según especificaciones técnicas adjuntas"
+   ],
+   "adjuntos": [
+    "Especificaciones Técnicas Dron Infra_ final.pdf"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-04T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-04T12:05:12+00:00",
+   "primera_deteccion": "2026-12-04T12:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo"
@@ -738,8 +823,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T11:05:17+00:00",
-   "detalle_actualizado": "2026-12-04T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-04T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-04T12:05:12+00:00",
    "primera_deteccion": "2026-12-02T20:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -781,7 +866,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-04T12:05:12+00:00",
    "detalle_actualizado": "2026-12-04T11:05:17+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "tienda",
@@ -817,7 +902,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-04T12:05:12+00:00",
    "detalle_actualizado": "2026-12-04T09:05:11+00:00",
    "primera_deteccion": "2026-11-26T18:05:12+00:00",
    "area": "otros",
@@ -851,7 +936,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-04T12:05:12+00:00",
    "detalle_actualizado": "2026-12-04T09:05:11+00:00",
    "primera_deteccion": "2026-11-27T14:05:11+00:00",
    "area": "tienda",
@@ -934,8 +1019,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T11:05:17+00:00",
-   "detalle_actualizado": "2026-12-04T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-04T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-04T12:05:12+00:00",
    "primera_deteccion": "2026-12-04T01:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -969,7 +1054,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-04T12:05:12+00:00",
    "detalle_actualizado": "2026-12-04T09:05:11+00:00",
    "primera_deteccion": "2026-11-16T20:05:10+00:00",
    "area": "servicios",
@@ -1007,7 +1092,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-04T12:05:12+00:00",
    "detalle_actualizado": "2026-12-04T09:05:11+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
@@ -1044,7 +1129,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-04T12:05:12+00:00",
    "detalle_actualizado": "2026-12-04T09:05:11+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
@@ -1080,7 +1165,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-04T12:05:12+00:00",
    "detalle_actualizado": "2026-12-04T07:05:13+00:00",
    "primera_deteccion": "2026-12-01T20:05:21+00:00",
    "area": "tienda",
@@ -1116,7 +1201,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-04T12:05:12+00:00",
    "detalle_actualizado": "2026-12-04T09:05:11+00:00",
    "primera_deteccion": "2026-12-01T16:05:16+00:00",
    "area": "tienda",
@@ -1156,7 +1241,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-04T12:05:12+00:00",
    "detalle_actualizado": "2026-12-04T10:05:11+00:00",
    "primera_deteccion": "2026-12-03T21:05:11+00:00",
    "area": "servicios",
@@ -1190,7 +1275,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-04T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-04T12:05:12+00:00",
    "detalle_actualizado": "2026-12-04T11:05:17+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
@@ -19260,8 +19345,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T11:05:17+00:00",
-   "detalle_actualizado": "2026-12-04T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-04T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-04T12:05:12+00:00",
    "primera_deteccion": "2026-12-01T14:05:13+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -19391,8 +19476,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T11:05:17+00:00",
-   "detalle_actualizado": "2026-12-04T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-04T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-04T12:05:12+00:00",
    "primera_deteccion": "2026-12-01T15:05:12+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -19432,8 +19517,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T11:05:17+00:00",
-   "detalle_actualizado": "2026-12-04T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-04T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-04T12:05:12+00:00",
    "primera_deteccion": "2026-12-01T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19523,7 +19608,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-04T12:05:12+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-12-01T22:05:13+00:00",
    "area": "otros",
@@ -19650,8 +19735,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T11:05:17+00:00",
-   "detalle_actualizado": "2026-12-04T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-04T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-04T12:05:12+00:00",
    "primera_deteccion": "2026-12-01T17:05:19+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19691,8 +19776,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T11:05:17+00:00",
-   "detalle_actualizado": "2026-12-04T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-04T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-04T12:05:12+00:00",
    "primera_deteccion": "2026-12-02T13:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19733,8 +19818,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T11:05:17+00:00",
-   "detalle_actualizado": "2026-12-04T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-04T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-04T12:05:12+00:00",
    "primera_deteccion": "2026-12-01T14:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19786,8 +19871,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T11:05:17+00:00",
-   "detalle_actualizado": "2026-12-04T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-04T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-04T12:05:12+00:00",
    "primera_deteccion": "2026-12-01T14:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19871,8 +19956,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T11:05:17+00:00",
-   "detalle_actualizado": "2026-12-04T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-04T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-04T12:05:12+00:00",
    "primera_deteccion": "2026-12-02T16:05:14+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19913,8 +19998,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T11:05:17+00:00",
-   "detalle_actualizado": "2026-12-04T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-04T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-04T12:05:12+00:00",
    "primera_deteccion": "2026-12-01T16:05:16+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -20068,8 +20153,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T11:05:17+00:00",
-   "detalle_actualizado": "2026-12-04T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-04T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-04T12:05:12+00:00",
    "primera_deteccion": "2026-12-01T17:05:19+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -20145,8 +20230,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T11:05:17+00:00",
-   "detalle_actualizado": "2026-12-04T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-04T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-04T12:05:12+00:00",
    "primera_deteccion": "2026-12-02T16:05:14+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -20187,8 +20272,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T11:05:17+00:00",
-   "detalle_actualizado": "2026-12-04T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-04T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-04T12:05:12+00:00",
    "primera_deteccion": "2026-12-01T21:05:19+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -20234,8 +20319,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T11:05:17+00:00",
-   "detalle_actualizado": "2026-12-04T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-04T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-04T12:05:12+00:00",
    "primera_deteccion": "2026-12-01T22:05:13+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -20268,7 +20353,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-04T12:05:12+00:00",
    "primera_deteccion": "2026-12-03T15:05:12+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -20279,7 +20364,7 @@
    "productos": [
     "Seguros contra accidentes — CONTRATACIÓN DE DOS (2) PÓLIZAS DE SEGURO DE RESPONSABILIDAD CIVIL POR DAÑOS A TERCEROS PARA DRONES MUNICIPALES, AERONAVES ASEGURADAS: (1) DJI AIR 3S Y (2) DJI\nMINI 4 PRO, AMBAS DE PROPIEDAD DE LA ILUSTRE MUNICIPALIDAD DE ARICA. CADA PÓLIZA DEBERÁ IDENTIFICAR EXPRESAMENTE LA AERONAVE ASEGURADA, INCLUYENDO MARCA, MODELO Y NÚMERO DE SERIE SEGÚN LOS REGISTROS RPA PROPORCIONADOS POR LA MUNICIPALIDAD, SEGUN ESPECIFICACIONES TECNICAS ADJUNTAS, ADJUNTAR COTIZACION DETALLADA Y CONTAR CON RUBRO REQUERIDO"
    ],
-   "detalle_actualizado": "2026-12-04T11:05:17+00:00"
+   "detalle_actualizado": "2026-12-04T12:05:12+00:00"
   }
  ]
 }
