@@ -1,25 +1,25 @@
 {
- "generado": "2026-12-04T19:05:11+00:00",
- "proxima_actualizacion": "2026-12-04T20:05:11+00:00",
+ "generado": "2026-12-04T20:05:09+00:00",
+ "proxima_actualizacion": "2026-12-04T21:05:09+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-04T19:05:11+00:00",
+   "ultima_ok": "2026-12-04T20:05:09+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 4756,
-   "detalles_consultados": 84,
+   "revisadas": 4804,
+   "detalles_consultados": 73,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-04T19:05:11+00:00",
+   "ultima_ok": "2026-12-04T20:05:09+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 30,
+   "revisadas": 29,
    "detalles_consultados": 16,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
@@ -77,8 +77,7 @@
   }
  ],
  "nuevas_en_esta_ejecucion": [
-  "CA:975-121-COT26",
-  "CA:696954-93-COT26"
+  "CA:645-51-COT26"
  ],
  "por_revisar": [
   {
@@ -172,8 +171,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T19:05:11+00:00",
-   "detalle_actualizado": "2026-12-04T19:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T20:05:09+00:00",
+   "detalle_actualizado": "2026-12-04T20:05:09+00:00",
    "primera_deteccion": "2026-12-04T12:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -205,7 +204,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T19:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T20:05:09+00:00",
    "primera_deteccion": "2026-12-03T15:05:12+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -255,9 +254,50 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T19:05:11+00:00",
-   "detalle_actualizado": "2026-12-04T19:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T20:05:09+00:00",
+   "detalle_actualizado": "2026-12-04T20:05:09+00:00",
    "primera_deteccion": "2026-12-03T19:05:12+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:645-51-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "645-51-COT26",
+   "nombre": "ADQUISICION EQUIPO DE DRON",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-04T16:21:00-03:00",
+   "fecha_cierre": "2026-12-07T10:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-04 16:25",
+   "organismo": "Ministerio de Vivienda y Urbanismo",
+   "unidad": "SEREMI MINVU III REGION",
+   "region": "Región de Atacama ",
+   "monto": 2000000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=645-51-COT26",
+   "descripcion": "ADQUISICION EQUIPO DE DRON",
+   "direccion_entrega": "ATACAMA 711",
+   "plazo_entrega_dias": 5,
+   "productos": [
+    "Aeronave de reconocimiento o vigilancia — Los accesorios requeridos son los siguientes:\n\n02 juegos de hélices compatibles con DJI Air 3 o equivalente.\n02 Landing Pad para operaciones de despegue y aterrizaje. \n01 tarjeta de memoria microSD de 64 GB como mínimo.\n01 sistema de paracaídas compatible con DJI Air 3 o equivalente técnicamente.\n02 juegos de baterías originales DJI  Air 3 o equivalentes, certificadas y compatibles con el equipo.\nJustificación Técnica\n"
+   ],
+   "adjuntos": [
+    "TERMINOS DE REFERENCIA - ACCESORIOS PARA DRON.pdf"
+   ],
+   "terminos": [
+    "Dron",
+    "Marcas (DJI, Autel…)"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-04T20:05:09+00:00",
+   "detalle_actualizado": "2026-12-04T20:05:09+00:00",
+   "primera_deteccion": "2026-12-04T20:05:09+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo"
@@ -297,7 +337,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T19:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T20:05:09+00:00",
    "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-12-02T21:05:13+00:00",
    "area": "tienda",
@@ -337,8 +377,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T19:05:11+00:00",
-   "detalle_actualizado": "2026-12-04T19:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T20:05:09+00:00",
+   "detalle_actualizado": "2026-12-04T20:05:09+00:00",
    "primera_deteccion": "2026-12-04T12:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -379,7 +419,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T19:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T20:05:09+00:00",
    "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-12-02T20:05:13+00:00",
    "area": "tienda",
@@ -422,7 +462,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T19:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T20:05:09+00:00",
    "detalle_actualizado": "2026-12-04T18:05:12+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "tienda",
@@ -458,7 +498,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T19:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T20:05:09+00:00",
    "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-11-26T18:05:12+00:00",
    "area": "otros",
@@ -492,7 +532,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T19:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T20:05:09+00:00",
    "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-11-27T14:05:11+00:00",
    "area": "tienda",
@@ -570,8 +610,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T19:05:11+00:00",
-   "detalle_actualizado": "2026-12-04T19:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T20:05:09+00:00",
+   "detalle_actualizado": "2026-12-04T20:05:09+00:00",
    "primera_deteccion": "2026-12-04T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -610,8 +650,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T19:05:11+00:00",
-   "detalle_actualizado": "2026-12-04T19:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T20:05:09+00:00",
+   "detalle_actualizado": "2026-12-04T20:05:09+00:00",
    "primera_deteccion": "2026-12-04T18:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -650,8 +690,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T19:05:11+00:00",
-   "detalle_actualizado": "2026-12-04T19:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T20:05:09+00:00",
+   "detalle_actualizado": "2026-12-04T20:05:09+00:00",
    "primera_deteccion": "2026-12-04T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -693,8 +733,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T19:05:11+00:00",
-   "detalle_actualizado": "2026-12-04T19:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T20:05:09+00:00",
+   "detalle_actualizado": "2026-12-04T20:05:09+00:00",
    "primera_deteccion": "2026-12-04T01:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -728,7 +768,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T19:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T20:05:09+00:00",
    "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-11-16T20:05:10+00:00",
    "area": "servicios",
@@ -766,7 +806,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T19:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T20:05:09+00:00",
    "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
@@ -803,7 +843,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T19:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T20:05:09+00:00",
    "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
@@ -839,7 +879,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T19:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T20:05:09+00:00",
    "detalle_actualizado": "2026-12-04T14:05:12+00:00",
    "primera_deteccion": "2026-12-01T20:05:21+00:00",
    "area": "tienda",
@@ -875,7 +915,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T19:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T20:05:09+00:00",
    "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-12-01T16:05:16+00:00",
    "area": "tienda",
@@ -915,7 +955,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T19:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T20:05:09+00:00",
    "detalle_actualizado": "2026-12-04T16:05:13+00:00",
    "primera_deteccion": "2026-12-03T21:05:11+00:00",
    "area": "servicios",
@@ -949,7 +989,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-04T19:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T20:05:09+00:00",
    "detalle_actualizado": "2026-12-04T18:05:12+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
@@ -8820,8 +8860,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T11:05:17+00:00",
-   "detalle_actualizado": "2026-12-04T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-04T20:05:09+00:00",
+   "detalle_actualizado": "2026-12-04T20:05:09+00:00",
    "primera_deteccion": "2026-10-19T12:05:13+00:00",
    "cambio_estado": "2026-10-21T12:05:12+00:00",
    "origen": "api",
@@ -19300,7 +19340,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T19:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T20:05:09+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-12-01T22:05:13+00:00",
    "area": "otros",
@@ -19468,7 +19508,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T19:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T20:05:09+00:00",
    "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-12-02T13:05:13+00:00",
    "area": "tienda",
@@ -19648,7 +19688,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T19:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T20:05:09+00:00",
    "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-12-02T16:05:14+00:00",
    "area": "tienda",
@@ -19922,7 +19962,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T19:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T20:05:09+00:00",
    "detalle_actualizado": "2026-12-04T13:05:12+00:00",
    "primera_deteccion": "2026-12-02T16:05:14+00:00",
    "area": "tienda",
@@ -19964,7 +20004,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T19:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T20:05:09+00:00",
    "detalle_actualizado": "2026-12-04T13:05:12+00:00",
    "primera_deteccion": "2026-12-01T21:05:19+00:00",
    "area": "otros",
@@ -20011,7 +20051,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T19:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T20:05:09+00:00",
    "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-12-01T22:05:13+00:00",
    "area": "otros",
@@ -20053,7 +20093,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T19:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T20:05:09+00:00",
    "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-12-03T13:05:16+00:00",
    "area": "tienda",
@@ -20153,7 +20193,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T19:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T20:05:09+00:00",
    "detalle_actualizado": "2026-12-04T13:05:12+00:00",
    "primera_deteccion": "2026-12-02T12:05:15+00:00",
    "area": "tienda",
@@ -20195,7 +20235,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T19:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T20:05:09+00:00",
    "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-12-02T16:05:14+00:00",
    "area": "gestion",
@@ -20253,11 +20293,11 @@
    "origen": "api",
    "codigo": "1485217-191-COT26",
    "nombre": "ARF// ADQUISICIÓN DE EQUIPO DE VUELO CON MANDO PARA ESCUELA ALEMANIA",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "adjudicada",
+   "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-03T09:55:00-03:00",
    "fecha_cierre": "2026-12-04T11:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-04T11:05:04.020Z",
+   "fecha_ultimo_cambio": "2026-12-04 16:40",
    "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA SANTIAGO CENTR",
    "unidad": "ESTABLECIMIENTOS EDUCACIONALES P02",
    "region": "Región Metropolitana de Santiago",
@@ -20281,13 +20321,22 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T19:05:11+00:00",
-   "detalle_actualizado": "2026-12-04T15:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T20:05:09+00:00",
+   "detalle_actualizado": "2026-12-04T20:05:09+00:00",
    "primera_deteccion": "2026-12-03T13:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "detalle",
-   "cambio_estado": "2026-12-04T14:05:12+00:00"
+   "cambio_estado": "2026-12-04T20:05:09+00:00",
+   "resultado": {
+    "ofertas": 4,
+    "oferta_minima": 630688.0,
+    "ganador": {
+     "nombre": "GIA NEXUS SPA",
+     "monto": 667401.0,
+     "es_aereo": false
+    }
+   }
   },
   {
    "id": "CA:1079659-517-COT26",
@@ -20322,8 +20371,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T19:05:11+00:00",
-   "detalle_actualizado": "2026-12-04T19:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T20:05:09+00:00",
+   "detalle_actualizado": "2026-12-04T20:05:09+00:00",
    "primera_deteccion": "2026-12-03T14:05:17+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -20420,8 +20469,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T19:05:11+00:00",
-   "detalle_actualizado": "2026-12-04T19:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T20:05:09+00:00",
+   "detalle_actualizado": "2026-12-04T20:05:09+00:00",
    "primera_deteccion": "2026-12-01T22:05:13+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -20468,7 +20517,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T19:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T20:05:09+00:00",
    "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-12-02T12:05:15+00:00",
    "area": "tienda",
@@ -20548,7 +20597,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-04T19:05:11+00:00",
+   "ultima_actualizacion": "2026-12-04T20:05:09+00:00",
    "primera_deteccion": "2026-12-03T15:05:12+00:00",
    "area": "otros",
    "relevancia": "alta",
