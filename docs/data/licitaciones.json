@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-07T13:05:16+00:00",
- "proxima_actualizacion": "2026-12-07T14:05:16+00:00",
+ "generado": "2026-12-07T14:05:11+00:00",
+ "proxima_actualizacion": "2026-12-07T15:05:11+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-07T13:05:16+00:00",
+   "ultima_ok": "2026-12-07T14:05:11+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 4876,
-   "detalles_consultados": 16,
+   "revisadas": 4898,
+   "detalles_consultados": 23,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-07T13:05:16+00:00",
+   "ultima_ok": "2026-12-07T14:05:11+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 6,
-   "detalles_consultados": 10,
+   "revisadas": 7,
+   "detalles_consultados": 11,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -77,7 +77,7 @@
   }
  ],
  "nuevas_en_esta_ejecucion": [
-  "CA:1574-110-COT26"
+  "CA:3784-491-COT26"
  ],
  "por_revisar": [],
  "items": [
@@ -241,7 +241,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T13:05:16+00:00",
+   "ultima_actualizacion": "2026-12-07T14:05:11+00:00",
    "detalle_actualizado": "2026-12-07T11:05:11+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "tienda",
@@ -277,7 +277,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T13:05:16+00:00",
+   "ultima_actualizacion": "2026-12-07T14:05:11+00:00",
    "detalle_actualizado": "2026-12-07T11:05:11+00:00",
    "primera_deteccion": "2026-11-26T18:05:12+00:00",
    "area": "otros",
@@ -311,7 +311,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T13:05:16+00:00",
+   "ultima_actualizacion": "2026-12-07T14:05:11+00:00",
    "detalle_actualizado": "2026-12-07T11:05:11+00:00",
    "primera_deteccion": "2026-11-27T14:05:11+00:00",
    "area": "tienda",
@@ -389,8 +389,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T13:05:16+00:00",
-   "detalle_actualizado": "2026-12-07T13:05:16+00:00",
+   "ultima_actualizacion": "2026-12-07T14:05:11+00:00",
+   "detalle_actualizado": "2026-12-07T14:05:11+00:00",
    "primera_deteccion": "2026-12-04T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -429,8 +429,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T13:05:16+00:00",
-   "detalle_actualizado": "2026-12-07T13:05:16+00:00",
+   "ultima_actualizacion": "2026-12-07T14:05:11+00:00",
+   "detalle_actualizado": "2026-12-07T14:05:11+00:00",
    "primera_deteccion": "2026-12-04T18:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -469,8 +469,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T13:05:16+00:00",
-   "detalle_actualizado": "2026-12-07T13:05:16+00:00",
+   "ultima_actualizacion": "2026-12-07T14:05:11+00:00",
+   "detalle_actualizado": "2026-12-07T14:05:11+00:00",
    "primera_deteccion": "2026-12-04T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -547,12 +547,53 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T13:05:16+00:00",
+   "ultima_actualizacion": "2026-12-07T14:05:11+00:00",
    "detalle_actualizado": "2026-12-07T09:05:11+00:00",
    "primera_deteccion": "2026-11-16T20:05:10+00:00",
    "area": "servicios",
    "relevancia": "alta",
    "coincide_en": "detalle"
+  },
+  {
+   "id": "CA:3784-491-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "3784-491-COT26",
+   "nombre": "SERVICIO DE ACREDITACION  DGAC - DRON DIRECCION SEGURIDAD PUBLICA",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-07T10:08:00-03:00",
+   "fecha_cierre": "2026-12-10T09:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-07 10:10",
+   "organismo": "I MUNICIPALIDAD DE COELEMU",
+   "unidad": "Adquisiciones",
+   "region": "Región del Ñuble",
+   "monto": 1600000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=3784-491-COT26",
+   "descripcion": "SE REQUIERE  SERVICIO DE ACREDITACION  PARA DRON DE SEGURIDAD PUBLICA, SEGUN DETALLE ADJUNTO. SE CONSIDERARAN LAS PROPUESTAS , SER CONOCEDORES DEL TERRITORIO A OPERAR.- COORDINACION CON SEGURIDAD PUBLICA  PARA CONSULTAS TECNICAS. 422500141 .-",
+   "direccion_entrega": "PEDRO LEON GALLO 609",
+   "plazo_entrega_dias": 2,
+   "productos": [
+    "Procedimientos o servicios administrativos — ACREDITACION DGAC CERTIFICADO ESPECIAL DE OPERACIONES. SEGUN ANEXO ADJUNTO ."
+   ],
+   "adjuntos": [
+    "ACREDITACION  DRON.pdf"
+   ],
+   "terminos": [
+    "Dron",
+    "Credencial / piloto"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-07T14:05:11+00:00",
+   "detalle_actualizado": "2026-12-07T14:05:11+00:00",
+   "primera_deteccion": "2026-12-07T14:05:11+00:00",
+   "area": "capacitacion",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
   },
   {
    "id": "CA:1574-110-COT26",
@@ -588,8 +629,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T13:05:16+00:00",
-   "detalle_actualizado": "2026-12-07T13:05:16+00:00",
+   "ultima_actualizacion": "2026-12-07T14:05:11+00:00",
+   "detalle_actualizado": "2026-12-07T14:05:11+00:00",
    "primera_deteccion": "2026-12-07T13:05:16+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -626,7 +667,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T13:05:16+00:00",
+   "ultima_actualizacion": "2026-12-07T14:05:11+00:00",
    "detalle_actualizado": "2026-12-07T09:05:11+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
@@ -663,7 +704,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T13:05:16+00:00",
+   "ultima_actualizacion": "2026-12-07T14:05:11+00:00",
    "detalle_actualizado": "2026-12-07T11:05:11+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
@@ -699,7 +740,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T13:05:16+00:00",
+   "ultima_actualizacion": "2026-12-07T14:05:11+00:00",
    "detalle_actualizado": "2026-12-07T09:05:11+00:00",
    "primera_deteccion": "2026-12-01T20:05:21+00:00",
    "area": "tienda",
@@ -735,7 +776,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T13:05:16+00:00",
+   "ultima_actualizacion": "2026-12-07T14:05:11+00:00",
    "detalle_actualizado": "2026-12-07T11:05:11+00:00",
    "primera_deteccion": "2026-12-01T16:05:16+00:00",
    "area": "tienda",
@@ -775,7 +816,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T13:05:16+00:00",
+   "ultima_actualizacion": "2026-12-07T14:05:11+00:00",
    "detalle_actualizado": "2026-12-07T09:05:11+00:00",
    "primera_deteccion": "2026-12-03T21:05:11+00:00",
    "area": "servicios",
@@ -809,7 +850,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-07T13:05:16+00:00",
+   "ultima_actualizacion": "2026-12-07T14:05:11+00:00",
    "detalle_actualizado": "2026-12-07T11:05:11+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
@@ -20660,8 +20701,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T13:05:16+00:00",
-   "detalle_actualizado": "2026-12-07T13:05:16+00:00",
+   "ultima_actualizacion": "2026-12-07T14:05:11+00:00",
+   "detalle_actualizado": "2026-12-07T14:05:11+00:00",
    "primera_deteccion": "2026-12-04T20:05:09+00:00",
    "area": "tienda",
    "relevancia": "alta",
