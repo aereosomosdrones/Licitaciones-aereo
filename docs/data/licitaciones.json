@@ -1,25 +1,25 @@
 {
- "generado": "2026-12-07T11:05:11+00:00",
- "proxima_actualizacion": "2026-12-07T12:05:11+00:00",
+ "generado": "2026-12-07T12:05:13+00:00",
+ "proxima_actualizacion": "2026-12-07T13:05:13+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-07T11:05:11+00:00",
+   "ultima_ok": "2026-12-07T12:05:13+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 4845,
-   "detalles_consultados": 9,
+   "revisadas": 4860,
+   "detalles_consultados": 16,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-07T11:05:11+00:00",
+   "ultima_ok": "2026-12-07T12:05:13+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 6,
+   "revisadas": 4,
    "detalles_consultados": 7,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
@@ -80,89 +80,6 @@
  "por_revisar": [],
  "items": [
   {
-   "id": "CA:2585-1704-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "2585-1704-COT26",
-   "nombre": "ADQ. SEGUROS RESPONSABILIDAD CIVIL POR DAÑOS A TERCEROS A DRONES MEMO. N° 110/2026 PRENSA, IMA, SRR",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-03T11:44:00-03:00",
-   "fecha_cierre": "2026-12-07T08:45:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-03T11:45:00.220Z",
-   "organismo": "I MUNICIPALIDAD DE ARICA",
-   "unidad": "FINANZAS IMA",
-   "region": "Región de Arica y Parinacota",
-   "monto": 1190000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=2585-1704-COT26",
-   "terminos": [
-    "Dron",
-    "RPA / RPAS",
-    "Marcas (DJI, Autel…)"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-07T00:05:11+00:00",
-   "primera_deteccion": "2026-12-03T15:05:12+00:00",
-   "area": "otros",
-   "relevancia": "alta",
-   "coincide_en": "titulo",
-   "descripcion": "ADQ. SEGUROS RESPONSABILIDAD CIVIL POR DAÑOS A TERCEROS Y A DRONES MUNICIPALES, AL COTIZAR AGREGAR LOS DATOS DE CONTACTO: NOMBRE, TELÉFONO Y CORREO ELECTRÓNICO EN EL CASO DE AGREGAR CARGOS, ESTOS DEBEN SER INCLUIDOS EN EL VALOR DE LOS PRODUCTOS Y/O SERVICIOS.\nEVALUACIÓN DE LAS OFERTAS, DEBERÁ CUMPLIR CON LA TOTALIDAD DEL REQUERIMIENTO, PRESUPUESTO DISPONIBLE, ESPECIFICACIONES TÉCNICAS,PERTENECER AL GIRO, RUBRO Y ACTIVIDAD ECONÓMICA DEL REQUERIMIENTO Y PLAZO MÁXIMO DE ENTREGA.",
-   "direccion_entrega": "BODEGA RENATO ROCCA N° 1585",
-   "plazo_entrega_dias": 3,
-   "productos": [
-    "Seguros contra accidentes — CONTRATACIÓN DE DOS (2) PÓLIZAS DE SEGURO DE RESPONSABILIDAD CIVIL POR DAÑOS A TERCEROS PARA DRONES MUNICIPALES, AERONAVES ASEGURADAS: (1) DJI AIR 3S Y (2) DJI MINI 4 PRO, AMBAS DE PROPIEDAD DE LA ILUSTRE MUNICIPALIDAD DE ARICA. CADA PÓLIZA DEBERÁ\nIDENTIFICAR EXPRESAMENTE LA AERONAVE ASEGURADA, INCLUYENDO MARCA, MODELO Y NÚMERO DE SERIE SEGÚN LOS REGISTROS RPA PROPORCIONADOS POR LA MUNICIPALIDAD, SEGUN ESPECIFICACIONES TECNICAS ADJUNTAS, ADJUNTAR COTIZACION DETALLADA, CUMPLIR CON GIRO COMERCIAL"
-   ],
-   "adjuntos": [
-    "ESPECIFICACIONES TECNICAS.pdf"
-   ],
-   "detalle_actualizado": "2026-12-04T13:05:12+00:00"
-  },
-  {
-   "id": "CA:4507-16-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "4507-16-COT26",
-   "nombre": "ESPECIFICACIONES TÉCNICAS Y ADMINISTRATIVAS COMPRA ÁGIL – CÓDIGO E1O2RT9  ADQUISICIÓN DE DRON",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-03T15:44:00-03:00",
-   "fecha_cierre": "2026-12-07T09:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-03 15:45",
-   "organismo": "SUBSECRETARIA DEL MINISTERIO DE AGRICULT",
-   "unidad": "SEREMI III Región",
-   "region": "Región de Atacama ",
-   "monto": 1300000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=4507-16-COT26",
-   "descripcion": "La Secretaría Regional Ministerial de Agricultura de la región de Atacama, a través de la Comisión Nacional de Riego, requiere para sus actividades, capacitaciones con autoridades, y agricultores de la región, la adquisición de Dron, con el objetivo de entregar apoyo logístico a los Profesionales CNR de la región, para la aplicación de la Ley N° 18.450 de Fomento a la Inversión Privada en Obras de Riego y Drenaje en la región.",
-   "direccion_entrega": "Chacabuco N° 546 depto. 32",
-   "plazo_entrega_dias": 3,
-   "productos": [
-    "Trazadores de grabador gráfico — La Secretaría Regional Ministerial de Agricultura de la región de Atacama, a través de la Comisión Nacional de Riego, requiere para sus actividades, capacitaciones con autoridades, y agricultores de la región, la adquisición de Dron, con el objetivo de entregar apoyo logístico a los Profesionales CNR de la región, para la aplicación de la Ley N° 18.450 de Fomento a la Inversión Privada en Obras de Riego y Drenaje en la región"
-   ],
-   "adjuntos": [
-    "Especificaciones técnicas  Dron .docx",
-    "ANEXO DE POSTULACIÓN  DRON (2).docx"
-   ],
-   "terminos": [
-    "Dron"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-07T00:05:11+00:00",
-   "detalle_actualizado": "2026-12-07T00:05:11+00:00",
-   "primera_deteccion": "2026-12-03T19:05:12+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
-  {
    "id": "CA:645-51-COT26",
    "fuente": "compra_agil",
    "origen": "api",
@@ -196,8 +113,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T11:05:11+00:00",
-   "detalle_actualizado": "2026-12-07T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-07T12:05:13+00:00",
+   "detalle_actualizado": "2026-12-07T12:05:13+00:00",
    "primera_deteccion": "2026-12-04T20:05:09+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -363,7 +280,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-07T12:05:13+00:00",
    "detalle_actualizado": "2026-12-07T11:05:11+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "tienda",
@@ -399,7 +316,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-07T12:05:13+00:00",
    "detalle_actualizado": "2026-12-07T11:05:11+00:00",
    "primera_deteccion": "2026-11-26T18:05:12+00:00",
    "area": "otros",
@@ -433,7 +350,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-07T12:05:13+00:00",
    "detalle_actualizado": "2026-12-07T11:05:11+00:00",
    "primera_deteccion": "2026-11-27T14:05:11+00:00",
    "area": "tienda",
@@ -511,8 +428,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T11:05:11+00:00",
-   "detalle_actualizado": "2026-12-07T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-07T12:05:13+00:00",
+   "detalle_actualizado": "2026-12-07T12:05:13+00:00",
    "primera_deteccion": "2026-12-04T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -551,8 +468,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T11:05:11+00:00",
-   "detalle_actualizado": "2026-12-07T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-07T12:05:13+00:00",
+   "detalle_actualizado": "2026-12-07T12:05:13+00:00",
    "primera_deteccion": "2026-12-04T18:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -591,8 +508,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T11:05:11+00:00",
-   "detalle_actualizado": "2026-12-07T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-07T12:05:13+00:00",
+   "detalle_actualizado": "2026-12-07T12:05:13+00:00",
    "primera_deteccion": "2026-12-04T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -669,7 +586,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-07T12:05:13+00:00",
    "detalle_actualizado": "2026-12-07T09:05:11+00:00",
    "primera_deteccion": "2026-11-16T20:05:10+00:00",
    "area": "servicios",
@@ -707,7 +624,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-07T12:05:13+00:00",
    "detalle_actualizado": "2026-12-07T09:05:11+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
@@ -744,7 +661,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-07T12:05:13+00:00",
    "detalle_actualizado": "2026-12-07T11:05:11+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
@@ -780,7 +697,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-07T12:05:13+00:00",
    "detalle_actualizado": "2026-12-07T09:05:11+00:00",
    "primera_deteccion": "2026-12-01T20:05:21+00:00",
    "area": "tienda",
@@ -816,7 +733,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-07T12:05:13+00:00",
    "detalle_actualizado": "2026-12-07T11:05:11+00:00",
    "primera_deteccion": "2026-12-01T16:05:16+00:00",
    "area": "tienda",
@@ -856,7 +773,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-07T12:05:13+00:00",
    "detalle_actualizado": "2026-12-07T09:05:11+00:00",
    "primera_deteccion": "2026-12-03T21:05:11+00:00",
    "area": "servicios",
@@ -890,7 +807,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-07T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-07T12:05:13+00:00",
    "detalle_actualizado": "2026-12-07T11:05:11+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
@@ -20582,6 +20499,91 @@
     "ofertas": 1,
     "oferta_minima": 1147208.0
    }
+  },
+  {
+   "id": "CA:2585-1704-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "2585-1704-COT26",
+   "nombre": "ADQ. SEGUROS RESPONSABILIDAD CIVIL POR DAÑOS A TERCEROS A DRONES MEMO. N° 110/2026 PRENSA, IMA, SRR",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-03T11:44:00-03:00",
+   "fecha_cierre": "2026-12-07T08:45:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-07 08:50",
+   "organismo": "I MUNICIPALIDAD DE ARICA",
+   "unidad": "FINANZAS IMA",
+   "region": "Región de Arica y Parinacota",
+   "monto": 1190000.0,
+   "moneda": "CLP",
+   "ofertas": 3,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=2585-1704-COT26",
+   "terminos": [
+    "Dron",
+    "RPA / RPAS",
+    "Marcas (DJI, Autel…)"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-07T12:05:13+00:00",
+   "primera_deteccion": "2026-12-03T15:05:12+00:00",
+   "area": "otros",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "descripcion": "ADQ. SEGUROS RESPONSABILIDAD CIVIL POR DAÑOS A TERCEROS Y A DRONES MUNICIPALES, AL COTIZAR AGREGAR LOS DATOS DE CONTACTO: NOMBRE, TELÉFONO Y CORREO ELECTRÓNICO EN EL CASO DE AGREGAR CARGOS, ESTOS DEBEN SER INCLUIDOS EN EL VALOR DE LOS PRODUCTOS Y/O SERVICIOS.\nEVALUACIÓN DE LAS OFERTAS, DEBERÁ CUMPLIR CON LA TOTALIDAD DEL REQUERIMIENTO, PRESUPUESTO DISPONIBLE, ESPECIFICACIONES TÉCNICAS,PERTENECER AL GIRO, RUBRO Y ACTIVIDAD ECONÓMICA DEL REQUERIMIENTO Y PLAZO MÁXIMO DE ENTREGA.",
+   "direccion_entrega": "BODEGA RENATO ROCCA N° 1585",
+   "plazo_entrega_dias": 3,
+   "productos": [
+    "Seguros contra accidentes — CONTRATACIÓN DE DOS (2) PÓLIZAS DE SEGURO DE RESPONSABILIDAD CIVIL POR DAÑOS A TERCEROS PARA DRONES MUNICIPALES, AERONAVES ASEGURADAS: (1) DJI AIR 3S Y (2) DJI MINI 4 PRO, AMBAS DE PROPIEDAD DE LA ILUSTRE MUNICIPALIDAD DE ARICA. CADA PÓLIZA DEBERÁ\nIDENTIFICAR EXPRESAMENTE LA AERONAVE ASEGURADA, INCLUYENDO MARCA, MODELO Y NÚMERO DE SERIE SEGÚN LOS REGISTROS RPA PROPORCIONADOS POR LA MUNICIPALIDAD, SEGUN ESPECIFICACIONES TECNICAS ADJUNTAS, ADJUNTAR COTIZACION DETALLADA, CUMPLIR CON GIRO COMERCIAL"
+   ],
+   "adjuntos": [
+    "ESPECIFICACIONES TECNICAS.pdf"
+   ],
+   "detalle_actualizado": "2026-12-07T12:05:13+00:00",
+   "cambio_estado": "2026-12-07T12:05:13+00:00"
+  },
+  {
+   "id": "CA:4507-16-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "4507-16-COT26",
+   "nombre": "ESPECIFICACIONES TÉCNICAS Y ADMINISTRATIVAS COMPRA ÁGIL – CÓDIGO E1O2RT9  ADQUISICIÓN DE DRON",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-03T15:44:00-03:00",
+   "fecha_cierre": "2026-12-07T09:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-07 09:05",
+   "organismo": "SUBSECRETARIA DEL MINISTERIO DE AGRICULT",
+   "unidad": "SEREMI III Región",
+   "region": "Región de Atacama ",
+   "monto": 1300000.0,
+   "moneda": "CLP",
+   "ofertas": 4,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=4507-16-COT26",
+   "descripcion": "La Secretaría Regional Ministerial de Agricultura de la región de Atacama, a través de la Comisión Nacional de Riego, requiere para sus actividades, capacitaciones con autoridades, y agricultores de la región, la adquisición de Dron, con el objetivo de entregar apoyo logístico a los Profesionales CNR de la región, para la aplicación de la Ley N° 18.450 de Fomento a la Inversión Privada en Obras de Riego y Drenaje en la región.",
+   "direccion_entrega": "Chacabuco N° 546 depto. 32",
+   "plazo_entrega_dias": 3,
+   "productos": [
+    "Trazadores de grabador gráfico — La Secretaría Regional Ministerial de Agricultura de la región de Atacama, a través de la Comisión Nacional de Riego, requiere para sus actividades, capacitaciones con autoridades, y agricultores de la región, la adquisición de Dron, con el objetivo de entregar apoyo logístico a los Profesionales CNR de la región, para la aplicación de la Ley N° 18.450 de Fomento a la Inversión Privada en Obras de Riego y Drenaje en la región"
+   ],
+   "adjuntos": [
+    "Especificaciones técnicas  Dron .docx",
+    "ANEXO DE POSTULACIÓN  DRON (2).docx"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-07T12:05:13+00:00",
+   "detalle_actualizado": "2026-12-07T12:05:13+00:00",
+   "primera_deteccion": "2026-12-03T19:05:12+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-07T12:05:13+00:00"
   },
   {
    "id": "CA:2585-1703-COT26",
