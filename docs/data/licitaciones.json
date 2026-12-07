@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-07T18:05:15+00:00",
- "proxima_actualizacion": "2026-12-07T19:05:15+00:00",
+ "generado": "2026-12-07T19:05:12+00:00",
+ "proxima_actualizacion": "2026-12-07T20:05:12+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-07T18:05:15+00:00",
+   "ultima_ok": "2026-12-07T19:05:12+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 4623,
-   "detalles_consultados": 19,
+   "revisadas": 4385,
+   "detalles_consultados": 34,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-07T18:05:15+00:00",
+   "ultima_ok": "2026-12-07T19:05:12+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 9,
-   "detalles_consultados": 22,
+   "revisadas": 8,
+   "detalles_consultados": 13,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -77,9 +77,7 @@
   }
  ],
  "nuevas_en_esta_ejecucion": [
-  "CA:660-35-COT26",
-  "CA:1232820-132-COT26",
-  "CA:1305544-112-COT26"
+  "CA:1391-781-COT26"
  ],
  "por_revisar": [
   {
@@ -98,76 +96,6 @@
   }
  ],
  "items": [
-  {
-   "id": "LIC:3553-47-LE26",
-   "fuente": "licitacion",
-   "codigo": "3553-47-LE26",
-   "nombre": "Seguros de responsabilidad civil para Drones",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_cierre": "2026-12-07T15:10:00-03:00",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3553-47-LE26",
-   "descripcion": "Que, con el objetivo de cumplir con la normativa regulada por la Dirección General de Aeronáutica Civil D.G.A.C, que involucra el funcionamiento habitual de los equipos dron RPAS Remotely Piloted Aircraft System, es necesaria la contratación de “Seguros de responsabilidad civil para los Equipos dron RPAS Remotely Piloted Aircraft System del Ministerio de Bienes Nacionales”, por 12 meses.",
-   "organismo": "MINISTERIO DE BIENES NACIONALES",
-   "unidad": "MINISTERIO DE BIENES NACIONALES",
-   "region": "Región Metropolitana de Santiago",
-   "comuna": "Santiago Centro",
-   "fecha_publicacion": "2026-11-26T14:13:25-03:00",
-   "fecha_adjudicacion": "2026-12-15T19:00:00-03:00",
-   "monto": 273.0,
-   "moneda": "CLF",
-   "tipo": "LE",
-   "productos": [
-    "Seguro por responsabilidad civil — Seguros de responsabilidad civil para los Equipos dron (RPAS Remotely Piloted Aircraft System) del Ministerio de Bienes Nacionales"
-   ],
-   "terminos": [
-    "Dron",
-    "RPA / RPAS"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-07T18:05:15+00:00",
-   "detalle_actualizado": "2026-12-07T17:05:12+00:00",
-   "primera_deteccion": "2026-11-26T18:05:12+00:00",
-   "area": "otros",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
-  {
-   "id": "LIC:1515304-252-LE26",
-   "fuente": "licitacion",
-   "codigo": "1515304-252-LE26",
-   "nombre": "ADQ. DE REPUESTOS PARA SIST. UAV CAMPCOPTER S-100",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_cierre": "2026-12-07T15:30:00-03:00",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1515304-252-LE26",
-   "descripcion": "ADQUISICIÓN DE REPUESTOS PARA SISTEMA UAV CAMPCOPTER S-100 DE LA PREFECTURA AEREA DE CARABINEROS",
-   "organismo": "DIRECCION DE LOGISTICA DE CARABINEROS",
-   "unidad": "Sec Compras Zona Frontera y Servicios Especiales",
-   "region": "Región Metropolitana de Santiago",
-   "comuna": "Santiago",
-   "fecha_publicacion": "2026-11-27T10:18:50-03:00",
-   "fecha_adjudicacion": "2027-02-08T12:00:00-03:00",
-   "moneda": "USD",
-   "tipo": "LE",
-   "productos": [
-    "Helicóptero de transporte militar — ADQUISICIÓN DE REPUESTOS PARA SISTEMA UAV CAMPCOPTER S-100 PARA LA PREFECTURA AEREA"
-   ],
-   "terminos": [
-    "UAV / UAS"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-07T18:05:15+00:00",
-   "detalle_actualizado": "2026-12-07T17:05:12+00:00",
-   "primera_deteccion": "2026-11-27T14:05:11+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
   {
    "id": "CA:682934-28-COT26",
    "fuente": "compra_agil",
@@ -243,8 +171,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T18:05:15+00:00",
-   "detalle_actualizado": "2026-12-07T18:05:15+00:00",
+   "ultima_actualizacion": "2026-12-07T19:05:12+00:00",
+   "detalle_actualizado": "2026-12-07T19:05:12+00:00",
    "primera_deteccion": "2026-12-07T18:05:15+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -322,8 +250,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T18:05:15+00:00",
-   "detalle_actualizado": "2026-12-07T18:05:15+00:00",
+   "ultima_actualizacion": "2026-12-07T19:05:12+00:00",
+   "detalle_actualizado": "2026-12-07T19:05:12+00:00",
    "primera_deteccion": "2026-12-07T18:05:15+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -410,6 +338,50 @@
    "coincide_en": "titulo"
   },
   {
+   "id": "CA:1391-781-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "1391-781-COT26",
+   "nombre": "DIRREG. // ADQUISICION DE EQUIPAMIENTO PARA TECNOVIGILANCIA",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-07T15:46:00-03:00",
+   "fecha_cierre": "2026-12-09T12:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-07 15:50",
+   "organismo": "Dirección Regional de Gendarmeria - Talca",
+   "unidad": "Región del Maule",
+   "region": "Región del Maule ",
+   "monto": 560000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=1391-781-COT26",
+   "descripcion": "El Área Operativa de la Dirección Regional del Maule de Gendarmería de Chile requiere adquirir elementos para el Área de Tecnovigilancia, tales como Discos Duros, Hélices Drone DJI y Baterías para Drone DJI, conforme a lo indicado en los requerimientos administrativos. Los proveedores deberán adjuntar a su cotización: el plazo de entrega, junto con la ficha técnica y/o características de los productos. Toda oferta que no cumpla con estos requisitos será declarada inadmisible.",
+   "direccion_entrega": "Calle 4 Norte Nº 1246",
+   "plazo_entrega_dias": 5,
+   "productos": [
+    "Avión de hélices privado o de negocios — Kit de helices de repuestos para Drone DJI Mavic 2 Enterprise Advanced",
+    "Discos duros — Disco Duro Externo de 1tb., Toshiba Canvio Basics",
+    "Kits de batería — Bateria para Drone DJI Mavic 2 Enterprise Advanced"
+   ],
+   "adjuntos": [
+    "ANEXO N° 01 (IMPACTO AMBIENTAL).docx",
+    "1391-781-COT26 ADQUISICION DE EQUIPAMIENTO TECNOVIGILANCIA.pdf"
+   ],
+   "terminos": [
+    "Dron",
+    "Marcas (DJI, Autel…)"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-07T19:05:12+00:00",
+   "detalle_actualizado": "2026-12-07T19:05:12+00:00",
+   "primera_deteccion": "2026-12-07T19:05:12+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "detalle"
+  },
+  {
    "id": "CA:1561172-2-COT26",
    "fuente": "compra_agil",
    "origen": "api",
@@ -480,7 +452,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T18:05:15+00:00",
+   "ultima_actualizacion": "2026-12-07T19:05:12+00:00",
    "detalle_actualizado": "2026-12-07T16:05:13+00:00",
    "primera_deteccion": "2026-11-16T20:05:10+00:00",
    "area": "servicios",
@@ -521,8 +493,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T18:05:15+00:00",
-   "detalle_actualizado": "2026-12-07T18:05:15+00:00",
+   "ultima_actualizacion": "2026-12-07T19:05:12+00:00",
+   "detalle_actualizado": "2026-12-07T19:05:12+00:00",
    "primera_deteccion": "2026-12-07T14:05:11+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -562,8 +534,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T18:05:15+00:00",
-   "detalle_actualizado": "2026-12-07T18:05:15+00:00",
+   "ultima_actualizacion": "2026-12-07T19:05:12+00:00",
+   "detalle_actualizado": "2026-12-07T19:05:12+00:00",
    "primera_deteccion": "2026-12-07T13:05:16+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -602,8 +574,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T18:05:15+00:00",
-   "detalle_actualizado": "2026-12-07T18:05:15+00:00",
+   "ultima_actualizacion": "2026-12-07T19:05:12+00:00",
+   "detalle_actualizado": "2026-12-07T19:05:12+00:00",
    "primera_deteccion": "2026-12-07T18:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -640,7 +612,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T18:05:15+00:00",
+   "ultima_actualizacion": "2026-12-07T19:05:12+00:00",
    "detalle_actualizado": "2026-12-07T16:05:13+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
@@ -677,7 +649,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T18:05:15+00:00",
+   "ultima_actualizacion": "2026-12-07T19:05:12+00:00",
    "detalle_actualizado": "2026-12-07T17:05:12+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
@@ -713,7 +685,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T18:05:15+00:00",
+   "ultima_actualizacion": "2026-12-07T19:05:12+00:00",
    "detalle_actualizado": "2026-12-07T16:05:13+00:00",
    "primera_deteccion": "2026-12-01T20:05:21+00:00",
    "area": "tienda",
@@ -749,7 +721,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T18:05:15+00:00",
+   "ultima_actualizacion": "2026-12-07T19:05:12+00:00",
    "detalle_actualizado": "2026-12-07T17:05:12+00:00",
    "primera_deteccion": "2026-12-01T16:05:16+00:00",
    "area": "tienda",
@@ -789,7 +761,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T18:05:15+00:00",
+   "ultima_actualizacion": "2026-12-07T19:05:12+00:00",
    "detalle_actualizado": "2026-12-07T16:05:13+00:00",
    "primera_deteccion": "2026-12-03T21:05:11+00:00",
    "area": "servicios",
@@ -823,7 +795,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-07T18:05:15+00:00",
+   "ultima_actualizacion": "2026-12-07T19:05:12+00:00",
    "detalle_actualizado": "2026-12-07T17:05:12+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
@@ -20460,8 +20432,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T11:05:11+00:00",
-   "detalle_actualizado": "2026-12-07T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-07T19:05:12+00:00",
+   "detalle_actualizado": "2026-12-07T19:05:12+00:00",
    "primera_deteccion": "2026-12-04T12:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -20688,8 +20660,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T18:05:15+00:00",
-   "detalle_actualizado": "2026-12-07T18:05:15+00:00",
+   "ultima_actualizacion": "2026-12-07T19:05:12+00:00",
+   "detalle_actualizado": "2026-12-07T19:05:12+00:00",
    "primera_deteccion": "2026-12-04T20:05:09+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -20746,16 +20718,16 @@
    "codigo": "1483311-46-COT26",
    "nombre": "Adquisición de Dron",
    "estado": "cerrada",
-   "estado_glosa": "Cerrada (plazo vencido)",
+   "estado_glosa": "Cerrada",
    "fecha_publicacion": "2026-12-04T08:27:00-03:00",
    "fecha_cierre": "2026-12-07T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-04 08:30",
+   "fecha_ultimo_cambio": "2026-12-07 12:05",
    "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA LOS VIÑEDOS",
    "unidad": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA LOS VIÑEDOS",
    "region": "Región Metropolitana de Santiago",
    "monto": 3000000.0,
    "moneda": "CLP",
-   "ofertas": 0,
+   "ofertas": 11,
    "url": "https://buscador.mercadopublico.cl/ficha?code=1483311-46-COT26",
    "descripcion": "El SLEP Requiere de la adquisición de un Dron para el equipo de Infraestructura según especificaciones técnicas.",
    "direccion_entrega": "Alameda 1449, Torre 4, piso 5, Santiago.",
@@ -20772,8 +20744,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T11:05:11+00:00",
-   "detalle_actualizado": "2026-12-07T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-07T19:05:12+00:00",
+   "detalle_actualizado": "2026-12-07T19:05:12+00:00",
    "primera_deteccion": "2026-12-04T12:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -20861,6 +20833,76 @@
    "ultima_actualizacion": "2026-12-07T17:05:12+00:00",
    "detalle_actualizado": "2026-12-07T17:05:12+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
+   "id": "LIC:3553-47-LE26",
+   "fuente": "licitacion",
+   "codigo": "3553-47-LE26",
+   "nombre": "Seguros de responsabilidad civil para Drones",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada (plazo vencido)",
+   "fecha_cierre": "2026-12-07T15:10:00-03:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3553-47-LE26",
+   "descripcion": "Que, con el objetivo de cumplir con la normativa regulada por la Dirección General de Aeronáutica Civil D.G.A.C, que involucra el funcionamiento habitual de los equipos dron RPAS Remotely Piloted Aircraft System, es necesaria la contratación de “Seguros de responsabilidad civil para los Equipos dron RPAS Remotely Piloted Aircraft System del Ministerio de Bienes Nacionales”, por 12 meses.",
+   "organismo": "MINISTERIO DE BIENES NACIONALES",
+   "unidad": "MINISTERIO DE BIENES NACIONALES",
+   "region": "Región Metropolitana de Santiago",
+   "comuna": "Santiago Centro",
+   "fecha_publicacion": "2026-11-26T14:13:25-03:00",
+   "fecha_adjudicacion": "2026-12-15T19:00:00-03:00",
+   "monto": 273.0,
+   "moneda": "CLF",
+   "tipo": "LE",
+   "productos": [
+    "Seguro por responsabilidad civil — Seguros de responsabilidad civil para los Equipos dron (RPAS Remotely Piloted Aircraft System) del Ministerio de Bienes Nacionales"
+   ],
+   "terminos": [
+    "Dron",
+    "RPA / RPAS"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-07T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-07T17:05:12+00:00",
+   "primera_deteccion": "2026-11-26T18:05:12+00:00",
+   "area": "otros",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
+   "id": "LIC:1515304-252-LE26",
+   "fuente": "licitacion",
+   "codigo": "1515304-252-LE26",
+   "nombre": "ADQ. DE REPUESTOS PARA SIST. UAV CAMPCOPTER S-100",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada (plazo vencido)",
+   "fecha_cierre": "2026-12-07T15:30:00-03:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1515304-252-LE26",
+   "descripcion": "ADQUISICIÓN DE REPUESTOS PARA SISTEMA UAV CAMPCOPTER S-100 DE LA PREFECTURA AEREA DE CARABINEROS",
+   "organismo": "DIRECCION DE LOGISTICA DE CARABINEROS",
+   "unidad": "Sec Compras Zona Frontera y Servicios Especiales",
+   "region": "Región Metropolitana de Santiago",
+   "comuna": "Santiago",
+   "fecha_publicacion": "2026-11-27T10:18:50-03:00",
+   "fecha_adjudicacion": "2027-02-08T12:00:00-03:00",
+   "moneda": "USD",
+   "tipo": "LE",
+   "productos": [
+    "Helicóptero de transporte militar — ADQUISICIÓN DE REPUESTOS PARA SISTEMA UAV CAMPCOPTER S-100 PARA LA PREFECTURA AEREA"
+   ],
+   "terminos": [
+    "UAV / UAS"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-07T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-07T17:05:12+00:00",
+   "primera_deteccion": "2026-11-27T14:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo"
