@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-07T12:05:13+00:00",
- "proxima_actualizacion": "2026-12-07T13:05:13+00:00",
+ "generado": "2026-12-07T13:05:16+00:00",
+ "proxima_actualizacion": "2026-12-07T14:05:16+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-07T12:05:13+00:00",
+   "ultima_ok": "2026-12-07T13:05:16+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 4860,
+   "revisadas": 4876,
    "detalles_consultados": 16,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-07T12:05:13+00:00",
+   "ultima_ok": "2026-12-07T13:05:16+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 4,
-   "detalles_consultados": 7,
+   "revisadas": 6,
+   "detalles_consultados": 10,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -76,50 +76,11 @@
    "categoria": "derivado"
   }
  ],
- "nuevas_en_esta_ejecucion": [],
+ "nuevas_en_esta_ejecucion": [
+  "CA:1574-110-COT26"
+ ],
  "por_revisar": [],
  "items": [
-  {
-   "id": "CA:645-51-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "645-51-COT26",
-   "nombre": "ADQUISICION EQUIPO DE DRON",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-04T16:21:00-03:00",
-   "fecha_cierre": "2026-12-07T10:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-04 16:25",
-   "organismo": "Ministerio de Vivienda y Urbanismo",
-   "unidad": "SEREMI MINVU III REGION",
-   "region": "Región de Atacama ",
-   "monto": 2000000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=645-51-COT26",
-   "descripcion": "ADQUISICION EQUIPO DE DRON",
-   "direccion_entrega": "ATACAMA 711",
-   "plazo_entrega_dias": 5,
-   "productos": [
-    "Aeronave de reconocimiento o vigilancia — Los accesorios requeridos son los siguientes:\n\n02 juegos de hélices compatibles con DJI Air 3 o equivalente.\n02 Landing Pad para operaciones de despegue y aterrizaje. \n01 tarjeta de memoria microSD de 64 GB como mínimo.\n01 sistema de paracaídas compatible con DJI Air 3 o equivalente técnicamente.\n02 juegos de baterías originales DJI  Air 3 o equivalentes, certificadas y compatibles con el equipo.\nJustificación Técnica\n"
-   ],
-   "adjuntos": [
-    "TERMINOS DE REFERENCIA - ACCESORIOS PARA DRON.pdf"
-   ],
-   "terminos": [
-    "Dron",
-    "Marcas (DJI, Autel…)"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-07T12:05:13+00:00",
-   "detalle_actualizado": "2026-12-07T12:05:13+00:00",
-   "primera_deteccion": "2026-12-04T20:05:09+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
   {
    "id": "CA:1561172-1-COT26",
    "fuente": "compra_agil",
@@ -280,7 +241,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T12:05:13+00:00",
+   "ultima_actualizacion": "2026-12-07T13:05:16+00:00",
    "detalle_actualizado": "2026-12-07T11:05:11+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "tienda",
@@ -316,7 +277,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T12:05:13+00:00",
+   "ultima_actualizacion": "2026-12-07T13:05:16+00:00",
    "detalle_actualizado": "2026-12-07T11:05:11+00:00",
    "primera_deteccion": "2026-11-26T18:05:12+00:00",
    "area": "otros",
@@ -350,7 +311,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T12:05:13+00:00",
+   "ultima_actualizacion": "2026-12-07T13:05:16+00:00",
    "detalle_actualizado": "2026-12-07T11:05:11+00:00",
    "primera_deteccion": "2026-11-27T14:05:11+00:00",
    "area": "tienda",
@@ -428,8 +389,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T12:05:13+00:00",
-   "detalle_actualizado": "2026-12-07T12:05:13+00:00",
+   "ultima_actualizacion": "2026-12-07T13:05:16+00:00",
+   "detalle_actualizado": "2026-12-07T13:05:16+00:00",
    "primera_deteccion": "2026-12-04T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -468,8 +429,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T12:05:13+00:00",
-   "detalle_actualizado": "2026-12-07T12:05:13+00:00",
+   "ultima_actualizacion": "2026-12-07T13:05:16+00:00",
+   "detalle_actualizado": "2026-12-07T13:05:16+00:00",
    "primera_deteccion": "2026-12-04T18:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -508,8 +469,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T12:05:13+00:00",
-   "detalle_actualizado": "2026-12-07T12:05:13+00:00",
+   "ultima_actualizacion": "2026-12-07T13:05:16+00:00",
+   "detalle_actualizado": "2026-12-07T13:05:16+00:00",
    "primera_deteccion": "2026-12-04T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -586,12 +547,53 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T12:05:13+00:00",
+   "ultima_actualizacion": "2026-12-07T13:05:16+00:00",
    "detalle_actualizado": "2026-12-07T09:05:11+00:00",
    "primera_deteccion": "2026-11-16T20:05:10+00:00",
    "area": "servicios",
    "relevancia": "alta",
    "coincide_en": "detalle"
+  },
+  {
+   "id": "CA:1574-110-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "1574-110-COT26",
+   "nombre": "Contratación de servicios de capacitación “Operación, Manejo y Seguridad en el uso de Drones\"- SC 62.014",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-07T09:09:00-03:00",
+   "fecha_cierre": "2026-12-10T12:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-07 09:10",
+   "organismo": "JUNTA NACIONAL DE JARDINES         INFANTILES",
+   "unidad": "Junji - IV Región",
+   "region": "Región de Coquimbo ",
+   "monto": 750000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=1574-110-COT26",
+   "descripcion": "Contratación de servicios de capacitación “Operación, Manejo y Seguridad en el uso de Drones\" para 3 participantes, ver documento adjunto con indicaciones y requisitos de postulación.",
+   "direccion_entrega": "Gregorio Cordovez 535",
+   "plazo_entrega_dias": 5,
+   "productos": [
+    "Capacitación a empleados — Contratación de servicios de capacitación “Operación, Manejo y Seguridad en el uso de Drones\", para 3 participantes."
+   ],
+   "adjuntos": [
+    "ET Capacitacion manejo dron.pdf",
+    "ANEXO - Programa de Integridad.docx"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-07T13:05:16+00:00",
+   "detalle_actualizado": "2026-12-07T13:05:16+00:00",
+   "primera_deteccion": "2026-12-07T13:05:16+00:00",
+   "area": "capacitacion",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
   },
   {
    "id": "LIC:2272-13-LE26",
@@ -624,7 +626,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T12:05:13+00:00",
+   "ultima_actualizacion": "2026-12-07T13:05:16+00:00",
    "detalle_actualizado": "2026-12-07T09:05:11+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
@@ -661,7 +663,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T12:05:13+00:00",
+   "ultima_actualizacion": "2026-12-07T13:05:16+00:00",
    "detalle_actualizado": "2026-12-07T11:05:11+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
@@ -697,7 +699,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T12:05:13+00:00",
+   "ultima_actualizacion": "2026-12-07T13:05:16+00:00",
    "detalle_actualizado": "2026-12-07T09:05:11+00:00",
    "primera_deteccion": "2026-12-01T20:05:21+00:00",
    "area": "tienda",
@@ -733,7 +735,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T12:05:13+00:00",
+   "ultima_actualizacion": "2026-12-07T13:05:16+00:00",
    "detalle_actualizado": "2026-12-07T11:05:11+00:00",
    "primera_deteccion": "2026-12-01T16:05:16+00:00",
    "area": "tienda",
@@ -773,7 +775,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T12:05:13+00:00",
+   "ultima_actualizacion": "2026-12-07T13:05:16+00:00",
    "detalle_actualizado": "2026-12-07T09:05:11+00:00",
    "primera_deteccion": "2026-12-03T21:05:11+00:00",
    "area": "servicios",
@@ -807,7 +809,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-07T12:05:13+00:00",
+   "ultima_actualizacion": "2026-12-07T13:05:16+00:00",
    "detalle_actualizado": "2026-12-07T11:05:11+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
@@ -8678,8 +8680,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T05:05:11+00:00",
-   "detalle_actualizado": "2026-12-07T05:05:11+00:00",
+   "ultima_actualizacion": "2026-12-07T13:05:16+00:00",
+   "detalle_actualizado": "2026-12-07T13:05:16+00:00",
    "primera_deteccion": "2026-10-19T12:05:13+00:00",
    "cambio_estado": "2026-10-21T12:05:12+00:00",
    "origen": "api",
@@ -19433,8 +19435,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-07T05:05:11+00:00",
-   "detalle_actualizado": "2026-12-07T05:05:11+00:00",
+   "ultima_actualizacion": "2026-12-07T13:05:16+00:00",
+   "detalle_actualizado": "2026-12-07T13:05:16+00:00",
    "primera_deteccion": "2026-12-01T14:05:13+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -20623,6 +20625,48 @@
     "Seguros contra accidentes — CONTRATACIÓN DE DOS (2) PÓLIZAS DE SEGURO DE RESPONSABILIDAD CIVIL POR DAÑOS A TERCEROS PARA DRONES MUNICIPALES, AERONAVES ASEGURADAS: (1) DJI AIR 3S Y (2) DJI\nMINI 4 PRO, AMBAS DE PROPIEDAD DE LA ILUSTRE MUNICIPALIDAD DE ARICA. CADA PÓLIZA DEBERÁ IDENTIFICAR EXPRESAMENTE LA AERONAVE ASEGURADA, INCLUYENDO MARCA, MODELO Y NÚMERO DE SERIE SEGÚN LOS REGISTROS RPA PROPORCIONADOS POR LA MUNICIPALIDAD, SEGUN ESPECIFICACIONES TECNICAS ADJUNTAS, ADJUNTAR COTIZACION DETALLADA Y CONTAR CON RUBRO REQUERIDO"
    ],
    "detalle_actualizado": "2026-12-04T13:05:12+00:00"
+  },
+  {
+   "id": "CA:645-51-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "645-51-COT26",
+   "nombre": "ADQUISICION EQUIPO DE DRON",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-04T16:21:00-03:00",
+   "fecha_cierre": "2026-12-07T10:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-07 10:05",
+   "organismo": "Ministerio de Vivienda y Urbanismo",
+   "unidad": "SEREMI MINVU III REGION",
+   "region": "Región de Atacama ",
+   "monto": 2000000.0,
+   "moneda": "CLP",
+   "ofertas": 2,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=645-51-COT26",
+   "descripcion": "ADQUISICION EQUIPO DE DRON",
+   "direccion_entrega": "ATACAMA 711",
+   "plazo_entrega_dias": 5,
+   "productos": [
+    "Aeronave de reconocimiento o vigilancia — Los accesorios requeridos son los siguientes:\n\n02 juegos de hélices compatibles con DJI Air 3 o equivalente.\n02 Landing Pad para operaciones de despegue y aterrizaje. \n01 tarjeta de memoria microSD de 64 GB como mínimo.\n01 sistema de paracaídas compatible con DJI Air 3 o equivalente técnicamente.\n02 juegos de baterías originales DJI  Air 3 o equivalentes, certificadas y compatibles con el equipo.\nJustificación Técnica\n"
+   ],
+   "adjuntos": [
+    "TERMINOS DE REFERENCIA - ACCESORIOS PARA DRON.pdf"
+   ],
+   "terminos": [
+    "Dron",
+    "Marcas (DJI, Autel…)"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-07T13:05:16+00:00",
+   "detalle_actualizado": "2026-12-07T13:05:16+00:00",
+   "primera_deteccion": "2026-12-04T20:05:09+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-07T13:05:16+00:00"
   }
  ]
 }
