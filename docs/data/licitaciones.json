@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-09T17:05:20+00:00",
- "proxima_actualizacion": "2026-12-09T18:05:20+00:00",
+ "generado": "2026-12-09T18:05:12+00:00",
+ "proxima_actualizacion": "2026-12-09T19:05:12+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-09T17:05:20+00:00",
+   "ultima_ok": "2026-12-09T18:05:12+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 4515,
-   "detalles_consultados": 33,
+   "revisadas": 4339,
+   "detalles_consultados": 19,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-09T17:05:20+00:00",
+   "ultima_ok": "2026-12-09T18:05:12+00:00",
    "errores_detalle": 0,
    "advertencias": [],
    "revisadas": 12,
-   "detalles_consultados": 14,
+   "detalles_consultados": 34,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -79,84 +79,6 @@
  "nuevas_en_esta_ejecucion": [],
  "por_revisar": [],
  "items": [
-  {
-   "id": "CA:1561172-2-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "1561172-2-COT26",
-   "nombre": "ADQUISICIÓN DE DRON PROFESIONAL CON CÁMARA ÓPTICA DE ALTA RESOLUCIÓN",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-03T21:05:00-03:00",
-   "fecha_cierre": "2026-12-09T15:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-03 21:10",
-   "organismo": "SERVICIO NACIONAL DE PESCA Y ACUICULTURA",
-   "unidad": "IV Sernapesca Coquimbo Cuenta Extrapresupuestaria",
-   "region": "Región de Coquimbo ",
-   "monto": 3443050.0,
-   "moneda": "CLP",
-   "ofertas": 1,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=1561172-2-COT26",
-   "descripcion": "ADQUISICIÓN DE DRON PROFESIONAL CON CÁMARA ÓPTICA DE ALTA RESOLUCIÓN PARA EL FORTALECIMIENTO DE LAS LABORES DE MONITOREO Y VIGILANCIA INSTITUCIONAL",
-   "direccion_entrega": "Avenida Videla N°340, Oficina N°709, Piso séptimo, Edificio Arenas, Coquimbo. (Horario de oficina de Lunes a Jueves de 08:30-16:30 y viernes de 08:30 – 15:30).",
-   "plazo_entrega_dias": 3,
-   "productos": [
-    "Aviones objetivo o de reconocimiento — aeronave pilotada a distancia (RPA o dron) Autel Robotics EVO Lite 6K Enterprise, nueva y sin uso previo. que incluye 1 paracaídas de seguridad FYFIRE Manti 3 Plus, o equivalente, cuya compatibilidad con la aeronave deberá ser acreditada por el proveedor. el plazo de entrega máximo es de tres días hábiles."
-   ],
-   "adjuntos": [
-    "Compra Agil_Dron Óptico.docx"
-   ],
-   "terminos": [
-    "Dron",
-    "RPA / RPAS",
-    "Aeronave no tripulada",
-    "Marcas (DJI, Autel…)"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-09T00:05:18+00:00",
-   "detalle_actualizado": "2026-12-09T00:05:18+00:00",
-   "primera_deteccion": "2026-12-04T01:05:12+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
-  {
-   "id": "LIC:2952-23-LP26",
-   "fuente": "licitacion",
-   "codigo": "2952-23-LP26",
-   "nombre": "SERVICIO DE DESARROLLO DE CONTROLADOR DE VUELO",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_cierre": "2026-12-09T15:01:00-03:00",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2952-23-LP26",
-   "descripcion": "LA NECESIDAD DE CONTRATAR EL “SERVICIO DE DESARROLLO, IMPLEMENTACIÓN E INTEGRACIÓN PROGRESIVA DE CONTROLADOR DE VUELO GENÉRICO, CON SUMINISTRO DE PLATAFORMAS RPAS Y SISTEMA DE DETECCIÓN ASOCIADO”, SEGÚN ESPECIFICACIONES TECNICAS DESCRITAS EN ANEXO A ADJUNTO.",
-   "organismo": "DIRECCION DE ABASTECIMIENTO DE LA ARMADA",
-   "unidad": "ARSENAL NAVAL TALCAHUANO",
-   "region": "Región del Biobío",
-   "comuna": "Talcahuano",
-   "fecha_publicacion": "2026-11-16T16:35:00-03:00",
-   "fecha_adjudicacion": "2026-12-11T17:00:00-03:00",
-   "monto": 235000.0,
-   "moneda": "USD",
-   "tipo": "LP",
-   "productos": [
-    "Servicios de cooperación técnica — LA NECESIDAD DE CONTRATAR EL“SERVICIO DE DESARROLLO, IMPLEMENTACIÓN E INTEGRACIÓN PROGRESIVA DE CONTROLADOR DE VUELO GENÉRICO, CON SUMINISTRO DE PLATAFORMAS RPAS Y SISTEMA DE DETECCIÓN ASOCIADO”, SEGÚN ESPECIFICACIONES TECNICAS DESCRITAS EN \"ANEXO A\""
-   ],
-   "terminos": [
-    "RPA / RPAS"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-09T17:05:20+00:00",
-   "detalle_actualizado": "2026-12-09T13:05:13+00:00",
-   "primera_deteccion": "2026-11-16T20:05:10+00:00",
-   "area": "servicios",
-   "relevancia": "alta",
-   "coincide_en": "detalle"
-  },
   {
    "id": "CA:2852-338-COT26",
    "fuente": "compra_agil",
@@ -243,8 +165,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T17:05:20+00:00",
-   "detalle_actualizado": "2026-12-09T17:05:20+00:00",
+   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
+   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
    "primera_deteccion": "2026-12-07T14:05:11+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -284,8 +206,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T17:05:20+00:00",
-   "detalle_actualizado": "2026-12-09T17:05:20+00:00",
+   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
+   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
    "primera_deteccion": "2026-12-07T13:05:16+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -324,8 +246,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T17:05:20+00:00",
-   "detalle_actualizado": "2026-12-09T17:05:20+00:00",
+   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
+   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
    "primera_deteccion": "2026-12-07T18:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -366,8 +288,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T17:05:20+00:00",
-   "detalle_actualizado": "2026-12-09T17:05:20+00:00",
+   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
+   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
    "primera_deteccion": "2026-12-09T15:05:15+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -411,8 +333,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T17:05:20+00:00",
-   "detalle_actualizado": "2026-12-09T17:05:20+00:00",
+   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
+   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
    "primera_deteccion": "2026-12-09T15:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -449,7 +371,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T17:05:20+00:00",
+   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
    "detalle_actualizado": "2026-12-09T13:05:13+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
@@ -486,7 +408,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T17:05:20+00:00",
+   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
    "detalle_actualizado": "2026-12-09T13:05:13+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
@@ -522,7 +444,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T17:05:20+00:00",
+   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
    "detalle_actualizado": "2026-12-09T13:05:13+00:00",
    "primera_deteccion": "2026-12-01T20:05:21+00:00",
    "area": "tienda",
@@ -564,8 +486,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T17:05:20+00:00",
-   "detalle_actualizado": "2026-12-09T17:05:20+00:00",
+   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
+   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
    "primera_deteccion": "2026-12-07T18:05:15+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -605,8 +527,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T17:05:20+00:00",
-   "detalle_actualizado": "2026-12-09T17:05:20+00:00",
+   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
+   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
    "primera_deteccion": "2026-12-07T18:05:15+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -649,8 +571,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T17:05:20+00:00",
-   "detalle_actualizado": "2026-12-09T17:05:20+00:00",
+   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
+   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
    "primera_deteccion": "2026-12-09T16:05:13+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -693,8 +615,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T17:05:20+00:00",
-   "detalle_actualizado": "2026-12-09T17:05:20+00:00",
+   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
+   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
    "primera_deteccion": "2026-12-09T15:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -729,7 +651,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T17:05:20+00:00",
+   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
    "detalle_actualizado": "2026-12-09T13:05:13+00:00",
    "primera_deteccion": "2026-12-01T16:05:16+00:00",
    "area": "tienda",
@@ -769,7 +691,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T17:05:20+00:00",
+   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
    "detalle_actualizado": "2026-12-09T13:05:13+00:00",
    "primera_deteccion": "2026-12-03T21:05:11+00:00",
    "area": "servicios",
@@ -804,7 +726,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T17:05:20+00:00",
+   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
    "detalle_actualizado": "2026-12-09T12:05:15+00:00",
    "primera_deteccion": "2026-12-07T21:05:12+00:00",
    "area": "capacitacion",
@@ -838,7 +760,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-09T17:05:20+00:00",
+   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
    "detalle_actualizado": "2026-12-09T13:05:13+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
@@ -19725,8 +19647,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T09:05:23+00:00",
-   "detalle_actualizado": "2026-12-09T09:05:23+00:00",
+   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
+   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
    "primera_deteccion": "2026-12-01T17:05:19+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19802,8 +19724,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T09:05:23+00:00",
-   "detalle_actualizado": "2026-12-09T09:05:23+00:00",
+   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
+   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
    "primera_deteccion": "2026-12-02T16:05:14+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19844,8 +19766,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T09:05:23+00:00",
-   "detalle_actualizado": "2026-12-09T09:05:23+00:00",
+   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
+   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
    "primera_deteccion": "2026-12-01T21:05:19+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -19862,11 +19784,11 @@
    "origen": "api",
    "codigo": "2735-1522-COT26",
    "nombre": "Contratación de Seguro Responsabilidad Civil para Dron",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "adjudicada",
+   "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-01T18:42:00-03:00",
    "fecha_cierre": "2026-12-03T18:45:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-03 18:50",
+   "fecha_ultimo_cambio": "2026-12-09 12:05",
    "organismo": "I MUNICIPALIDAD LO BARNECHEA",
    "unidad": "Municipalidad de lo Barnechea - Adquisiciones - Consistorial",
    "region": "Región Metropolitana de Santiago",
@@ -19891,13 +19813,22 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T09:05:23+00:00",
-   "detalle_actualizado": "2026-12-09T09:05:23+00:00",
+   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
+   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
    "primera_deteccion": "2026-12-01T22:05:13+00:00",
    "area": "otros",
    "relevancia": "alta",
    "coincide_en": "titulo",
-   "cambio_estado": "2026-12-03T22:05:13+00:00"
+   "cambio_estado": "2026-12-09T18:05:12+00:00",
+   "resultado": {
+    "ofertas": 4,
+    "oferta_minima": 299898.0,
+    "ganador": {
+     "nombre": "ALPHA ACCURACY SPA",
+     "monto": 299898.0,
+     "es_aereo": false
+    }
+   }
   },
   {
    "id": "CA:1195-649-COT26",
@@ -19981,8 +19912,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T09:05:23+00:00",
-   "detalle_actualizado": "2026-12-09T09:05:23+00:00",
+   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
+   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
    "primera_deteccion": "2026-11-30T21:05:13+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -20023,8 +19954,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T09:05:23+00:00",
-   "detalle_actualizado": "2026-12-09T09:05:23+00:00",
+   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
+   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
    "primera_deteccion": "2026-12-02T16:05:14+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -20037,11 +19968,11 @@
    "origen": "api",
    "codigo": "5586-3401-COT26",
    "nombre": "J/G Adquisición de equipamiento para la docencia ( dron, tablet y monitor )",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "adjudicada",
+   "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-01T13:20:00-03:00",
    "fecha_cierre": "2026-12-04T11:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-04 11:05",
+   "fecha_ultimo_cambio": "2026-12-09 10:05",
    "organismo": "UNIVERSIDAD DE LA FRONTERA",
    "unidad": "Universidad de la Frontera",
    "region": "Región de los Lagos ",
@@ -20067,13 +19998,22 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T09:05:23+00:00",
-   "detalle_actualizado": "2026-12-09T09:05:23+00:00",
+   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
+   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
    "primera_deteccion": "2026-12-01T17:05:19+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo",
-   "cambio_estado": "2026-12-04T14:05:12+00:00"
+   "cambio_estado": "2026-12-09T18:05:12+00:00",
+   "resultado": {
+    "ofertas": 17,
+    "oferta_minima": 1433081.0,
+    "ganador": {
+     "nombre": "COMERCIALIZADORA AMPLIA SPA",
+     "monto": 2646179.0,
+     "es_aereo": false
+    }
+   }
   },
   {
    "id": "CA:1485217-191-COT26",
@@ -20210,8 +20150,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T09:05:23+00:00",
-   "detalle_actualizado": "2026-12-09T09:05:23+00:00",
+   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
+   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
    "primera_deteccion": "2026-11-23T19:05:11+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -20305,8 +20245,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T09:05:23+00:00",
-   "detalle_actualizado": "2026-12-09T09:05:23+00:00",
+   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
+   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
    "primera_deteccion": "2026-12-02T12:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -20347,8 +20287,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T09:05:23+00:00",
-   "detalle_actualizado": "2026-12-09T09:05:23+00:00",
+   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
+   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
    "primera_deteccion": "2026-12-01T15:05:12+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -20365,11 +20305,11 @@
    "origen": "api",
    "codigo": "1431841-1580-COT26",
    "nombre": "SM 46958  MANTENCION CALIBRACION  CERTIFICADA   DRON",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "desierta",
+   "estado_glosa": "Desierta",
    "fecha_publicacion": "2026-11-27T15:50:00-03:00",
    "fecha_cierre": "2026-12-05T04:09:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-05 04:15",
+   "fecha_ultimo_cambio": "2026-12-09 10:50",
    "organismo": "MUNICIPALIDAD DE RECOLETA",
    "unidad": "DIRECCION  DE COMPRAS PUBLICAS",
    "region": "Región Metropolitana de Santiago",
@@ -20392,12 +20332,13 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T09:05:23+00:00",
-   "detalle_actualizado": "2026-12-09T09:05:23+00:00",
+   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
+   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
    "primera_deteccion": "2026-11-27T19:05:10+00:00",
    "area": "gestion",
    "relevancia": "alta",
-   "coincide_en": "titulo"
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-09T18:05:12+00:00"
   },
   {
    "id": "CA:2324-1361-COT26",
@@ -20434,8 +20375,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T09:05:23+00:00",
-   "detalle_actualizado": "2026-12-09T09:05:23+00:00",
+   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
+   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
    "primera_deteccion": "2026-12-04T12:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -20530,7 +20471,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T09:05:23+00:00",
+   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
    "primera_deteccion": "2026-12-03T15:05:12+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -20544,7 +20485,7 @@
    "adjuntos": [
     "ESPECIFICACIONES TECNICAS.pdf"
    ],
-   "detalle_actualizado": "2026-12-09T09:05:23+00:00",
+   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
    "cambio_estado": "2026-12-07T12:05:13+00:00"
   },
   {
@@ -20581,8 +20522,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T09:05:23+00:00",
-   "detalle_actualizado": "2026-12-09T09:05:23+00:00",
+   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
+   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
    "primera_deteccion": "2026-12-03T19:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -20662,8 +20603,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T09:05:23+00:00",
-   "detalle_actualizado": "2026-12-09T09:05:23+00:00",
+   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
+   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
    "primera_deteccion": "2026-12-04T20:05:09+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -20705,8 +20646,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T09:05:23+00:00",
-   "detalle_actualizado": "2026-12-09T09:05:23+00:00",
+   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
+   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
    "primera_deteccion": "2026-12-02T21:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -20746,8 +20687,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T09:05:23+00:00",
-   "detalle_actualizado": "2026-12-09T09:05:23+00:00",
+   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
+   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
    "primera_deteccion": "2026-12-04T12:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -20759,11 +20700,11 @@
    "origen": "api",
    "codigo": "5513-48-COT26",
    "nombre": "ADQUISICIÓN DE DRON Y ACCESORIOS – CONVENIO CNR–SEREMI DE AGRICULTURA DE TARAPACÁ",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "desierta",
+   "estado_glosa": "Desierta",
    "fecha_publicacion": "2026-12-02T16:37:00-03:00",
    "fecha_cierre": "2026-12-07T15:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-07 15:05",
+   "fecha_ultimo_cambio": "2026-12-09 13:10",
    "organismo": "SUBSECRETARIA DEL MINISTERIO DE AGRICULT",
    "unidad": "SEREMI I Región",
    "region": "Región de Tarapacá  ",
@@ -20788,13 +20729,17 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T09:05:23+00:00",
-   "detalle_actualizado": "2026-12-09T09:05:23+00:00",
+   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
+   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
    "primera_deteccion": "2026-12-02T20:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo",
-   "cambio_estado": "2026-12-07T18:05:15+00:00"
+   "cambio_estado": "2026-12-09T18:05:12+00:00",
+   "resultado": {
+    "ofertas": 8,
+    "oferta_minima": 1459000.0
+   }
   },
   {
    "id": "LIC:3269-22-LE26",
@@ -20942,8 +20887,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T09:05:23+00:00",
-   "detalle_actualizado": "2026-12-09T09:05:23+00:00",
+   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
+   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -21108,8 +21053,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T17:05:20+00:00",
-   "detalle_actualizado": "2026-12-09T17:05:20+00:00",
+   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
+   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
    "primera_deteccion": "2026-12-07T19:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21150,13 +21095,92 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T17:05:20+00:00",
-   "detalle_actualizado": "2026-12-09T17:05:20+00:00",
+   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
+   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
    "primera_deteccion": "2026-12-07T20:05:21+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo",
    "cambio_estado": "2026-12-09T15:05:15+00:00"
+  },
+  {
+   "id": "CA:1561172-2-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "1561172-2-COT26",
+   "nombre": "ADQUISICIÓN DE DRON PROFESIONAL CON CÁMARA ÓPTICA DE ALTA RESOLUCIÓN",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-03T21:05:00-03:00",
+   "fecha_cierre": "2026-12-09T15:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-09 15:05",
+   "organismo": "SERVICIO NACIONAL DE PESCA Y ACUICULTURA",
+   "unidad": "IV Sernapesca Coquimbo Cuenta Extrapresupuestaria",
+   "region": "Región de Coquimbo ",
+   "monto": 3443050.0,
+   "moneda": "CLP",
+   "ofertas": 7,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=1561172-2-COT26",
+   "descripcion": "ADQUISICIÓN DE DRON PROFESIONAL CON CÁMARA ÓPTICA DE ALTA RESOLUCIÓN PARA EL FORTALECIMIENTO DE LAS LABORES DE MONITOREO Y VIGILANCIA INSTITUCIONAL",
+   "direccion_entrega": "Avenida Videla N°340, Oficina N°709, Piso séptimo, Edificio Arenas, Coquimbo. (Horario de oficina de Lunes a Jueves de 08:30-16:30 y viernes de 08:30 – 15:30).",
+   "plazo_entrega_dias": 3,
+   "productos": [
+    "Aviones objetivo o de reconocimiento — aeronave pilotada a distancia (RPA o dron) Autel Robotics EVO Lite 6K Enterprise, nueva y sin uso previo. que incluye 1 paracaídas de seguridad FYFIRE Manti 3 Plus, o equivalente, cuya compatibilidad con la aeronave deberá ser acreditada por el proveedor. el plazo de entrega máximo es de tres días hábiles."
+   ],
+   "adjuntos": [
+    "Compra Agil_Dron Óptico.docx"
+   ],
+   "terminos": [
+    "Dron",
+    "RPA / RPAS",
+    "Aeronave no tripulada",
+    "Marcas (DJI, Autel…)"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
+   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
+   "primera_deteccion": "2026-12-04T01:05:12+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-09T18:05:12+00:00"
+  },
+  {
+   "id": "LIC:2952-23-LP26",
+   "fuente": "licitacion",
+   "codigo": "2952-23-LP26",
+   "nombre": "SERVICIO DE DESARROLLO DE CONTROLADOR DE VUELO",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada (plazo vencido)",
+   "fecha_cierre": "2026-12-09T15:01:00-03:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2952-23-LP26",
+   "descripcion": "LA NECESIDAD DE CONTRATAR EL “SERVICIO DE DESARROLLO, IMPLEMENTACIÓN E INTEGRACIÓN PROGRESIVA DE CONTROLADOR DE VUELO GENÉRICO, CON SUMINISTRO DE PLATAFORMAS RPAS Y SISTEMA DE DETECCIÓN ASOCIADO”, SEGÚN ESPECIFICACIONES TECNICAS DESCRITAS EN ANEXO A ADJUNTO.",
+   "organismo": "DIRECCION DE ABASTECIMIENTO DE LA ARMADA",
+   "unidad": "ARSENAL NAVAL TALCAHUANO",
+   "region": "Región del Biobío",
+   "comuna": "Talcahuano",
+   "fecha_publicacion": "2026-11-16T16:35:00-03:00",
+   "fecha_adjudicacion": "2026-12-11T17:00:00-03:00",
+   "monto": 235000.0,
+   "moneda": "USD",
+   "tipo": "LP",
+   "productos": [
+    "Servicios de cooperación técnica — LA NECESIDAD DE CONTRATAR EL“SERVICIO DE DESARROLLO, IMPLEMENTACIÓN E INTEGRACIÓN PROGRESIVA DE CONTROLADOR DE VUELO GENÉRICO, CON SUMINISTRO DE PLATAFORMAS RPAS Y SISTEMA DE DETECCIÓN ASOCIADO”, SEGÚN ESPECIFICACIONES TECNICAS DESCRITAS EN \"ANEXO A\""
+   ],
+   "terminos": [
+    "RPA / RPAS"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-09T17:05:20+00:00",
+   "detalle_actualizado": "2026-12-09T13:05:13+00:00",
+   "primera_deteccion": "2026-11-16T20:05:10+00:00",
+   "area": "servicios",
+   "relevancia": "alta",
+   "coincide_en": "detalle"
   }
  ]
 }
