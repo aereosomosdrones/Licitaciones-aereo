@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-09T14:05:14+00:00",
- "proxima_actualizacion": "2026-12-09T15:05:14+00:00",
+ "generado": "2026-12-09T15:05:15+00:00",
+ "proxima_actualizacion": "2026-12-09T16:05:15+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-09T14:05:14+00:00",
+   "ultima_ok": "2026-12-09T15:05:15+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 4431,
+   "revisadas": 4459,
    "detalles_consultados": 28,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-09T14:05:14+00:00",
+   "ultima_ok": "2026-12-09T15:05:15+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 8,
-   "detalles_consultados": 15,
+   "revisadas": 11,
+   "detalles_consultados": 18,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -76,189 +76,13 @@
    "categoria": "derivado"
   }
  ],
- "nuevas_en_esta_ejecucion": [],
- "por_revisar": [
-  {
-   "id": "CA:2737-876-COT26",
-   "codigo": "2737-876-COT26",
-   "nombre": "CURSO CLASE A4",
-   "organismo": "I MUNICIPALIDAD DE SAN FELIPE",
-   "region": "Región de Valparaíso ",
-   "fecha_publicacion": "2026-12-07T11:58:00-03:00",
-   "fecha_cierre": "2026-12-09T12:00:00-03:00",
-   "monto": 1000000.0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=2737-876-COT26",
-   "adjuntos": [
-    "curso clase a4.pdf"
-   ]
-  }
+ "nuevas_en_esta_ejecucion": [
+  "CA:1561172-3-COT26",
+  "CA:1182705-251-COT26",
+  "CA:5067-3201-COT26"
  ],
+ "por_revisar": [],
  "items": [
-  {
-   "id": "CA:696954-92-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "696954-92-COT26",
-   "nombre": "Adquisición dron profesional, FECHA DE ENTREGA 18-12-2026",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-04T14:50:00-03:00",
-   "fecha_cierre": "2026-12-09T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-04 14:55",
-   "organismo": "MINISTERIO PUBLICO",
-   "unidad": "FISCALIA LOS LAGOS",
-   "region": "Región de los Lagos ",
-   "monto": 7000000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=696954-92-COT26",
-   "descripcion": "Dron profesional, cám. principal 20MP,video 4K, zoom óptico real 150mm, resolución nativa 640x512 medición radiométrica y exportación, autonomía 40 minutos, viento resistencia declarada10 m/s, navegación GNSS, retorno automático, detección de obstáculos, control remoto y pantalla incluidos, al menso 4 baterías totales, malata hélices de repuestos, capacitación , IP5",
-   "direccion_entrega": "Avda Presidente Ibáñez 600 Puerto Montt",
-   "plazo_entrega_dias": 10,
-   "productos": [
-    "Grabadoras de sonido o vídeo de vigilancia — Dron profesional, cám. principal 20MP,video 4K, zoom óptico real 150mm, resolución nativa 640x512 medición radiométrica y exportación, autonomía 40 minutos, viento resistencia declarada10 m/s, navegación GNSS, retorno automático, detección de obstáculos, control remoto y pantalla incluidos, al menso 4 baterías totales, malata hélices de repuestos, capacitación , IP5. ENVIAR DECLARACION JURADA"
-   ],
-   "adjuntos": [
-    "DECLARACIÓN JURADA PROVEEDORES.docx"
-   ],
-   "terminos": [
-    "Dron"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-09T00:05:18+00:00",
-   "detalle_actualizado": "2026-12-09T00:05:18+00:00",
-   "primera_deteccion": "2026-12-04T18:05:12+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
-  {
-   "id": "CA:696954-93-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "696954-93-COT26",
-   "nombre": "ADQUISICIÓN DRON PROFESIONAL, FECHA DE ENTREGA PLAZO MAXIMO 18-12-2026",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-04T15:05:00-03:00",
-   "fecha_cierre": "2026-12-09T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-04 15:10",
-   "organismo": "MINISTERIO PUBLICO",
-   "unidad": "FISCALIA LOS LAGOS",
-   "region": "Región de los Lagos ",
-   "monto": 7000000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=696954-93-COT26",
-   "descripcion": "Dron profesional, cám. principal 20MP,video 4K, zoom óptico real 150mm, resolución nativa 640x512 medición radiométrica y exportación, autonomía 40 minutos, viento resistencia declarada10 m/s, navegación GNSS, retorno automático, detección de obstáculos, control remoto y pantalla incluidos, al menso 4 baterías totales, malata hélices de repuestos, capacitación , IP5",
-   "direccion_entrega": "AVDA PRESIDENTE IBAÑEZ 600 PUERTO MONTT",
-   "plazo_entrega_dias": 5,
-   "productos": [
-    "Grabadoras de sonido o vídeo de vigilancia — Dron profesional, cám. principal 20MP,video 4K, zoom óptico real 150mm, resolución nativa 640x512 medición radiométrica y exportación, autonomía 40 minutos, viento resistencia declarada10 m/s, navegación GNSS, retorno automático, detección de obstáculos, control remoto y pantalla incluidos, al menso 4 baterías totales, malata hélices de repuestos, capacitación , IP5. ENVIAR DECLARACION DE PROVEEDORES FIRMADA"
-   ],
-   "adjuntos": [
-    "DECLARACIÓN JURADA PROVEEDORES.docx"
-   ],
-   "terminos": [
-    "Dron"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-09T00:05:18+00:00",
-   "detalle_actualizado": "2026-12-09T00:05:18+00:00",
-   "primera_deteccion": "2026-12-04T19:05:11+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
-  {
-   "id": "CA:1391-781-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "1391-781-COT26",
-   "nombre": "DIRREG. // ADQUISICION DE EQUIPAMIENTO PARA TECNOVIGILANCIA",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-07T15:46:00-03:00",
-   "fecha_cierre": "2026-12-09T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-07 15:50",
-   "organismo": "Dirección Regional de Gendarmeria - Talca",
-   "unidad": "Región del Maule",
-   "region": "Región del Maule ",
-   "monto": 560000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=1391-781-COT26",
-   "descripcion": "El Área Operativa de la Dirección Regional del Maule de Gendarmería de Chile requiere adquirir elementos para el Área de Tecnovigilancia, tales como Discos Duros, Hélices Drone DJI y Baterías para Drone DJI, conforme a lo indicado en los requerimientos administrativos. Los proveedores deberán adjuntar a su cotización: el plazo de entrega, junto con la ficha técnica y/o características de los productos. Toda oferta que no cumpla con estos requisitos será declarada inadmisible.",
-   "direccion_entrega": "Calle 4 Norte Nº 1246",
-   "plazo_entrega_dias": 5,
-   "productos": [
-    "Avión de hélices privado o de negocios — Kit de helices de repuestos para Drone DJI Mavic 2 Enterprise Advanced",
-    "Discos duros — Disco Duro Externo de 1tb., Toshiba Canvio Basics",
-    "Kits de batería — Bateria para Drone DJI Mavic 2 Enterprise Advanced"
-   ],
-   "adjuntos": [
-    "ANEXO N° 01 (IMPACTO AMBIENTAL).docx",
-    "1391-781-COT26 ADQUISICION DE EQUIPAMIENTO TECNOVIGILANCIA.pdf"
-   ],
-   "terminos": [
-    "Dron",
-    "Marcas (DJI, Autel…)"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-09T14:05:14+00:00",
-   "detalle_actualizado": "2026-12-09T14:05:14+00:00",
-   "primera_deteccion": "2026-12-07T19:05:12+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "detalle"
-  },
-  {
-   "id": "CA:3588-640-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "3588-640-COT26",
-   "nombre": "01 Dron Mavic 3 Classic DJI,  para Municipalidad de Yungay",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-07T16:30:00-03:00",
-   "fecha_cierre": "2026-12-09T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-07 16:35",
-   "organismo": "I MUNICIPALIDAD DE YUNGAY",
-   "unidad": "Direccion Administración y Finanzas",
-   "region": "Región del Ñuble",
-   "monto": 2000000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=3588-640-COT26",
-   "descripcion": "Adquisición de 01 Dron Mavic Classic DJI, para la Municipalidad de Yungay, para levantamiento de Componenetes ambientales, turísticos y fiscalizaciones, según lo indicado en documentos anexos.\nAdjuntar cotización formal y detallada.-",
-   "direccion_entrega": "Esmeralda N° 380, Yungay",
-   "plazo_entrega_dias": 1,
-   "productos": [
-    "Aeronave de reconocimiento o vigilancia — Adquisición de 01 Dron Mavic Classic DJI, para la Municipalidad de Yungay, para levantamiento de Componenetes ambientales, turísticos y fiscalizaciones, según lo indicado en documentos anexos.\nAdjuntar cotización formal y detallada.-"
-   ],
-   "adjuntos": [
-    "Solicitud Interna N° 946.pdf"
-   ],
-   "terminos": [
-    "Dron",
-    "Marcas (DJI, Autel…)"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-09T14:05:14+00:00",
-   "detalle_actualizado": "2026-12-09T14:05:14+00:00",
-   "primera_deteccion": "2026-12-07T20:05:21+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
   {
    "id": "CA:1561172-2-COT26",
    "fuente": "compra_agil",
@@ -330,7 +154,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T14:05:14+00:00",
+   "ultima_actualizacion": "2026-12-09T15:05:15+00:00",
    "detalle_actualizado": "2026-12-09T13:05:13+00:00",
    "primera_deteccion": "2026-11-16T20:05:10+00:00",
    "area": "servicios",
@@ -423,8 +247,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T14:05:14+00:00",
-   "detalle_actualizado": "2026-12-09T14:05:14+00:00",
+   "ultima_actualizacion": "2026-12-09T15:05:15+00:00",
+   "detalle_actualizado": "2026-12-09T15:05:15+00:00",
    "primera_deteccion": "2026-12-07T14:05:11+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -464,8 +288,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T14:05:14+00:00",
-   "detalle_actualizado": "2026-12-09T14:05:14+00:00",
+   "ultima_actualizacion": "2026-12-09T15:05:15+00:00",
+   "detalle_actualizado": "2026-12-09T15:05:15+00:00",
    "primera_deteccion": "2026-12-07T13:05:16+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -504,9 +328,96 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T14:05:14+00:00",
-   "detalle_actualizado": "2026-12-09T14:05:14+00:00",
+   "ultima_actualizacion": "2026-12-09T15:05:15+00:00",
+   "detalle_actualizado": "2026-12-09T15:05:15+00:00",
    "primera_deteccion": "2026-12-07T18:05:15+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:1182705-251-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "1182705-251-COT26",
+   "nombre": "SERVICIO DE ARRIENDO DE 6 LANCHAS  PARA JORNADA DE LIMPIEZA BORDE RIO - SOLICITUD N°0266",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-09T11:47:00-03:00",
+   "fecha_cierre": "2026-12-10T12:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-09 11:50",
+   "organismo": "CENTRO DE FORMACIÓN TÉCNICA DE LA REGIÓN DE AYSÉN DEL GENERAL CARLOS I",
+   "unidad": "FINANZAS",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 3500000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=1182705-251-COT26",
+   "descripcion": "Se requiere el servicio de arriendo de 6 lanchas, y un servicio de video con dron, para la jornada en terreno de limpieza y traslado de residuos del domingo 13 de diciembre de 2026, en el sector La Barra, Puerto Chacabuco, con traslado marítimo en el tramo El Viña – La Barra. La actividad corresponde a la carrera TNS en Procesos Acuícolas, en el marco del proyecto CRY 26851 \"Implementación de Actividades Pedagógicas Vinculadas al Medio\" se solicita adjuntar cotización con detalle de lo ofertado.",
+   "direccion_entrega": "Aysen",
+   "plazo_entrega_dias": 1,
+   "productos": [
+    "Lanchas — Se requiere el servicio de arriendo de 6 lanchas, y un servicio de video con dron, para la jornada en terreno de limpieza y traslado de residuos del domingo 13 de diciembre de 2026, en el sector La Barra, Puerto Chacabuco, con traslado marítimo en el tramo El Viña – La Barra. La actividad corresponde a la carrera TNS en Procesos Acuícolas, en el marco del proyecto CRY 26851 \"Implementación de Actividades Pedagógicas Vinculadas al Medio\""
+   ],
+   "adjuntos": [
+    "ASPECTOS TECNICOS A CONSIDERAR.png"
+   ],
+   "terminos": [
+    "Dron",
+    "Servicios aéreos"
+   ],
+   "categorias": [
+    "derivado",
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-09T15:05:15+00:00",
+   "detalle_actualizado": "2026-12-09T15:05:15+00:00",
+   "primera_deteccion": "2026-12-09T15:05:15+00:00",
+   "area": "servicios",
+   "relevancia": "alta",
+   "coincide_en": "detalle"
+  },
+  {
+   "id": "CA:5067-3201-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "5067-3201-COT26",
+   "nombre": "Sol.95390 CC111 / Aquisición de Equipo Drone y Tableta Gráfica",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-09T11:29:00-03:00",
+   "fecha_cierre": "2026-12-10T12:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-09 11:30",
+   "organismo": "UNIVERSIDAD DE SANTIAGO DE CHILE",
+   "unidad": "Universidad de Santiago de Chile",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 4000000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=5067-3201-COT26",
+   "descripcion": "El proveedor deberá adjuntar cotización formal y ficha técnica del producto, indicando datos de contacto, de lo contrario su oferta quedará inadmisible (requisito excluyente).\nEn las cotizaciones deben ofertar la totalidad de lo solicitado junto con sus especificaciones y ajustarse al presupuesto disponible y el plazo máximo de entrega. \nAquel que resulte seleccionado deberá cumplir con la entrega de los productos en los plazos indicados.",
+   "direccion_entrega": "El belloto 3580, patio de los naranjos Departamento de Admisión.",
+   "plazo_entrega_dias": 5,
+   "productos": [
+    "Tabletas gráficas — tableta gráfica con pantalla interactiva de 23,8 pulgadas.\n\n-- características técnicas adjuntas.",
+    "Radios — equipo aéreo no tripulado (drone) de uso profesional.\n\n-- características técnicas adjuntas."
+   ],
+   "adjuntos": [
+    "Características Técnicas 1.png",
+    "A N E X O DATOS BANCARIOS.docx",
+    "Características Técnicas 3.png",
+    "BASES DE POSTULACIÓN PARA COMPRA ÁGIL.pdf",
+    "Características Técnicas 2.png"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-09T15:05:15+00:00",
+   "detalle_actualizado": "2026-12-09T15:05:15+00:00",
+   "primera_deteccion": "2026-12-09T15:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo"
@@ -542,7 +453,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T14:05:14+00:00",
+   "ultima_actualizacion": "2026-12-09T15:05:15+00:00",
    "detalle_actualizado": "2026-12-09T13:05:13+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
@@ -579,7 +490,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T14:05:14+00:00",
+   "ultima_actualizacion": "2026-12-09T15:05:15+00:00",
    "detalle_actualizado": "2026-12-09T13:05:13+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
@@ -615,7 +526,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T14:05:14+00:00",
+   "ultima_actualizacion": "2026-12-09T15:05:15+00:00",
    "detalle_actualizado": "2026-12-09T13:05:13+00:00",
    "primera_deteccion": "2026-12-01T20:05:21+00:00",
    "area": "tienda",
@@ -657,10 +568,96 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T14:05:14+00:00",
-   "detalle_actualizado": "2026-12-09T14:05:14+00:00",
+   "ultima_actualizacion": "2026-12-09T15:05:15+00:00",
+   "detalle_actualizado": "2026-12-09T15:05:15+00:00",
    "primera_deteccion": "2026-12-07T18:05:15+00:00",
    "area": "servicios",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:1305544-112-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "1305544-112-COT26",
+   "nombre": "CURSO MANEJO DE DRONES/ESF",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-07T14:40:00-03:00",
+   "fecha_cierre": "2026-12-11T07:16:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-09 12:00",
+   "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA SANTA CORINA",
+   "unidad": "COMPRAS Y LICITACIONES",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 300000.0,
+   "moneda": "CLP",
+   "ofertas": 1,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=1305544-112-COT26",
+   "descripcion": "SERVICIO LOCAL DE EDUCACION PUBLICA SANTA CORINA REQUIERE COMPRA DE CURSO DE CAPACITACION PARA DRONES, PARA DOS FUNCIONARIOS DE NIVEL CENTRAL.",
+   "direccion_entrega": "AV PAJARITOS 3195, LOCAL 10A",
+   "plazo_entrega_dias": 5,
+   "productos": [
+    "Sistemas de manipulación de munición de aeronaves — CAPACITACION PARA OPERACION DE DRONES SEGUN EE.TT ADJUNTA PARA DOS PERSONAS. SE DEBE OFERTAR TODO LO SOLICITADO MEDIANTE EE.TT Y COTIZACION FORMAL O LA OFERTA SERA DECLARADA INADMISIBLE"
+   ],
+   "adjuntos": [
+    "TDR_Curso_Drones_DJI_Air_3S.pdf"
+   ],
+   "terminos": [
+    "Dron",
+    "Marcas (DJI, Autel…)"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-09T15:05:15+00:00",
+   "detalle_actualizado": "2026-12-09T15:05:15+00:00",
+   "primera_deteccion": "2026-12-07T18:05:15+00:00",
+   "area": "capacitacion",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-09T15:05:15+00:00"
+  },
+  {
+   "id": "CA:1561172-3-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "1561172-3-COT26",
+   "nombre": "ADQUISICIÓN DE DRON DJI MINI 5 PRO CON CÁMARA ÓPTICA DE ALTA RESOLUCIÓN PARA EL FORTALECIMIENTO DE LAS LABORES DE MONITOREO, OBSERVACIÓN Y VIGILANCIA INSTITUCIONAL",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-09T11:47:00-03:00",
+   "fecha_cierre": "2026-12-11T15:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-09 11:50",
+   "organismo": "SERVICIO NACIONAL DE PESCA Y ACUICULTURA",
+   "unidad": "IV Sernapesca Coquimbo Cuenta Extrapresupuestaria",
+   "region": "Región de Coquimbo ",
+   "monto": 1539990.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=1561172-3-COT26",
+   "descripcion": "Adquirir un sistema de aeronave pilotada a distancia (RPA o dron) DJI Mini 5 Pro, equipado con cámara óptica de alta resolución, control remoto con pantalla integrada y accesorios complementarios, destinado a fortalecer las labores institucionales de observación, monitoreo territorial y vigilancia preventiva. El sistema permitirá obtener fotografías de hasta 50 megapíxeles y registros audiovisuales en resolución 4K,incorporación de un paracaídas, accesorios y equipamientos complementario",
+   "direccion_entrega": "Avenida Videla N°340, Oficina N°709, Piso séptimo, Edificio Arenas, Coquimbo. (Horario de oficina de Lunes a Jueves de 08:30-16:30 y viernes de 08:30 – 15:30).",
+   "plazo_entrega_dias": 3,
+   "productos": [
+    "Aviones objetivo o de reconocimiento — Dron DJI Mini 5 Pro, preferentemente en su configuración Fly More Combo con control remoto DJI RC 2 o una configuración equivalente que incluya los accesorios y equipamiento complementarios necesarios para su adecuada operación institucional, e incoroporar paracaídas de seguridad."
+   ],
+   "adjuntos": [
+    "BORRADOR Compra Agil_Dron Óptico_DJI Mini 5 pro.docx",
+    "ANEXO N°1 Compra Sustentables.docx"
+   ],
+   "terminos": [
+    "Dron",
+    "RPA / RPAS",
+    "Aeronave no tripulada",
+    "Marcas (DJI, Autel…)"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-09T15:05:15+00:00",
+   "detalle_actualizado": "2026-12-09T15:05:15+00:00",
+   "primera_deteccion": "2026-12-09T15:05:15+00:00",
+   "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo"
   },
@@ -693,7 +690,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T14:05:14+00:00",
+   "ultima_actualizacion": "2026-12-09T15:05:15+00:00",
    "detalle_actualizado": "2026-12-09T13:05:13+00:00",
    "primera_deteccion": "2026-12-01T16:05:16+00:00",
    "area": "tienda",
@@ -733,7 +730,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T14:05:14+00:00",
+   "ultima_actualizacion": "2026-12-09T15:05:15+00:00",
    "detalle_actualizado": "2026-12-09T13:05:13+00:00",
    "primera_deteccion": "2026-12-03T21:05:11+00:00",
    "area": "servicios",
@@ -768,7 +765,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T14:05:14+00:00",
+   "ultima_actualizacion": "2026-12-09T15:05:15+00:00",
    "detalle_actualizado": "2026-12-09T12:05:15+00:00",
    "primera_deteccion": "2026-12-07T21:05:12+00:00",
    "area": "capacitacion",
@@ -802,7 +799,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-09T14:05:14+00:00",
+   "ultima_actualizacion": "2026-12-09T15:05:15+00:00",
    "detalle_actualizado": "2026-12-09T13:05:13+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
@@ -20954,31 +20951,116 @@
    "cambio_estado": "2026-12-09T13:05:13+00:00"
   },
   {
-   "id": "CA:1305544-112-COT26",
+   "id": "CA:696954-92-COT26",
    "fuente": "compra_agil",
    "origen": "api",
-   "codigo": "1305544-112-COT26",
-   "nombre": "CURSO MANEJO DE DRONES/ESF",
+   "codigo": "696954-92-COT26",
+   "nombre": "Adquisición dron profesional, FECHA DE ENTREGA 18-12-2026",
    "estado": "cerrada",
    "estado_glosa": "Cerrada",
-   "fecha_publicacion": "2026-12-07T14:40:00-03:00",
-   "fecha_cierre": "2026-12-09T10:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-09 10:10",
-   "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA SANTA CORINA",
-   "unidad": "COMPRAS Y LICITACIONES",
-   "region": "Región Metropolitana de Santiago",
-   "monto": 300000.0,
+   "fecha_publicacion": "2026-12-04T14:50:00-03:00",
+   "fecha_cierre": "2026-12-09T12:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-09 12:05",
+   "organismo": "MINISTERIO PUBLICO",
+   "unidad": "FISCALIA LOS LAGOS",
+   "region": "Región de los Lagos ",
+   "monto": 7000000.0,
    "moneda": "CLP",
-   "ofertas": 1,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=1305544-112-COT26",
-   "descripcion": "SERVICIO LOCAL DE EDUCACION PUBLICA SANTA CORINA REQUIERE COMPRA DE CURSO DE CAPACITACION PARA DRONES, PARA DOS FUNCIONARIOS DE NIVEL CENTRAL.",
-   "direccion_entrega": "AV PAJARITOS 3195, LOCAL 10A",
-   "plazo_entrega_dias": 5,
+   "ofertas": 6,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=696954-92-COT26",
+   "descripcion": "Dron profesional, cám. principal 20MP,video 4K, zoom óptico real 150mm, resolución nativa 640x512 medición radiométrica y exportación, autonomía 40 minutos, viento resistencia declarada10 m/s, navegación GNSS, retorno automático, detección de obstáculos, control remoto y pantalla incluidos, al menso 4 baterías totales, malata hélices de repuestos, capacitación , IP5",
+   "direccion_entrega": "Avda Presidente Ibáñez 600 Puerto Montt",
+   "plazo_entrega_dias": 10,
    "productos": [
-    "Sistemas de manipulación de munición de aeronaves — CAPACITACION PARA OPERACION DE DRONES SEGUN EE.TT ADJUNTA PARA DOS PERSONAS. SE DEBE OFERTAR TODO LO SOLICITADO MEDIANTE EE.TT Y COTIZACION FORMAL O LA OFERTA SERA DECLARADA INADMISIBLE"
+    "Grabadoras de sonido o vídeo de vigilancia — Dron profesional, cám. principal 20MP,video 4K, zoom óptico real 150mm, resolución nativa 640x512 medición radiométrica y exportación, autonomía 40 minutos, viento resistencia declarada10 m/s, navegación GNSS, retorno automático, detección de obstáculos, control remoto y pantalla incluidos, al menso 4 baterías totales, malata hélices de repuestos, capacitación , IP5. ENVIAR DECLARACION JURADA"
    ],
    "adjuntos": [
-    "TDR_Curso_Drones_DJI_Air_3S.pdf"
+    "DECLARACIÓN JURADA PROVEEDORES.docx"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-09T15:05:15+00:00",
+   "detalle_actualizado": "2026-12-09T15:05:15+00:00",
+   "primera_deteccion": "2026-12-04T18:05:12+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-09T15:05:15+00:00"
+  },
+  {
+   "id": "CA:696954-93-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "696954-93-COT26",
+   "nombre": "ADQUISICIÓN DRON PROFESIONAL, FECHA DE ENTREGA PLAZO MAXIMO 18-12-2026",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-04T15:05:00-03:00",
+   "fecha_cierre": "2026-12-09T12:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-09 12:05",
+   "organismo": "MINISTERIO PUBLICO",
+   "unidad": "FISCALIA LOS LAGOS",
+   "region": "Región de los Lagos ",
+   "monto": 7000000.0,
+   "moneda": "CLP",
+   "ofertas": 7,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=696954-93-COT26",
+   "descripcion": "Dron profesional, cám. principal 20MP,video 4K, zoom óptico real 150mm, resolución nativa 640x512 medición radiométrica y exportación, autonomía 40 minutos, viento resistencia declarada10 m/s, navegación GNSS, retorno automático, detección de obstáculos, control remoto y pantalla incluidos, al menso 4 baterías totales, malata hélices de repuestos, capacitación , IP5",
+   "direccion_entrega": "AVDA PRESIDENTE IBAÑEZ 600 PUERTO MONTT",
+   "plazo_entrega_dias": 5,
+   "productos": [
+    "Grabadoras de sonido o vídeo de vigilancia — Dron profesional, cám. principal 20MP,video 4K, zoom óptico real 150mm, resolución nativa 640x512 medición radiométrica y exportación, autonomía 40 minutos, viento resistencia declarada10 m/s, navegación GNSS, retorno automático, detección de obstáculos, control remoto y pantalla incluidos, al menso 4 baterías totales, malata hélices de repuestos, capacitación , IP5. ENVIAR DECLARACION DE PROVEEDORES FIRMADA"
+   ],
+   "adjuntos": [
+    "DECLARACIÓN JURADA PROVEEDORES.docx"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-09T15:05:15+00:00",
+   "detalle_actualizado": "2026-12-09T15:05:15+00:00",
+   "primera_deteccion": "2026-12-04T19:05:11+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-09T15:05:15+00:00"
+  },
+  {
+   "id": "CA:1391-781-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "1391-781-COT26",
+   "nombre": "DIRREG. // ADQUISICION DE EQUIPAMIENTO PARA TECNOVIGILANCIA",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-07T15:46:00-03:00",
+   "fecha_cierre": "2026-12-09T12:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-09 12:05",
+   "organismo": "Dirección Regional de Gendarmeria - Talca",
+   "unidad": "Región del Maule",
+   "region": "Región del Maule ",
+   "monto": 560000.0,
+   "moneda": "CLP",
+   "ofertas": 3,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=1391-781-COT26",
+   "descripcion": "El Área Operativa de la Dirección Regional del Maule de Gendarmería de Chile requiere adquirir elementos para el Área de Tecnovigilancia, tales como Discos Duros, Hélices Drone DJI y Baterías para Drone DJI, conforme a lo indicado en los requerimientos administrativos. Los proveedores deberán adjuntar a su cotización: el plazo de entrega, junto con la ficha técnica y/o características de los productos. Toda oferta que no cumpla con estos requisitos será declarada inadmisible.",
+   "direccion_entrega": "Calle 4 Norte Nº 1246",
+   "plazo_entrega_dias": 5,
+   "productos": [
+    "Avión de hélices privado o de negocios — Kit de helices de repuestos para Drone DJI Mavic 2 Enterprise Advanced",
+    "Discos duros — Disco Duro Externo de 1tb., Toshiba Canvio Basics",
+    "Kits de batería — Bateria para Drone DJI Mavic 2 Enterprise Advanced"
+   ],
+   "adjuntos": [
+    "ANEXO N° 01 (IMPACTO AMBIENTAL).docx",
+    "1391-781-COT26 ADQUISICION DE EQUIPAMIENTO TECNOVIGILANCIA.pdf"
    ],
    "terminos": [
     "Dron",
@@ -20987,13 +21069,55 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T14:05:14+00:00",
-   "detalle_actualizado": "2026-12-09T14:05:14+00:00",
-   "primera_deteccion": "2026-12-07T18:05:15+00:00",
-   "area": "capacitacion",
+   "ultima_actualizacion": "2026-12-09T15:05:15+00:00",
+   "detalle_actualizado": "2026-12-09T15:05:15+00:00",
+   "primera_deteccion": "2026-12-07T19:05:12+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "detalle",
+   "cambio_estado": "2026-12-09T15:05:15+00:00"
+  },
+  {
+   "id": "CA:3588-640-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "3588-640-COT26",
+   "nombre": "01 Dron Mavic 3 Classic DJI,  para Municipalidad de Yungay",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-07T16:30:00-03:00",
+   "fecha_cierre": "2026-12-09T12:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-09 12:05",
+   "organismo": "I MUNICIPALIDAD DE YUNGAY",
+   "unidad": "Direccion Administración y Finanzas",
+   "region": "Región del Ñuble",
+   "monto": 2000000.0,
+   "moneda": "CLP",
+   "ofertas": 9,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=3588-640-COT26",
+   "descripcion": "Adquisición de 01 Dron Mavic Classic DJI, para la Municipalidad de Yungay, para levantamiento de Componenetes ambientales, turísticos y fiscalizaciones, según lo indicado en documentos anexos.\nAdjuntar cotización formal y detallada.-",
+   "direccion_entrega": "Esmeralda N° 380, Yungay",
+   "plazo_entrega_dias": 1,
+   "productos": [
+    "Aeronave de reconocimiento o vigilancia — Adquisición de 01 Dron Mavic Classic DJI, para la Municipalidad de Yungay, para levantamiento de Componenetes ambientales, turísticos y fiscalizaciones, según lo indicado en documentos anexos.\nAdjuntar cotización formal y detallada.-"
+   ],
+   "adjuntos": [
+    "Solicitud Interna N° 946.pdf"
+   ],
+   "terminos": [
+    "Dron",
+    "Marcas (DJI, Autel…)"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-09T15:05:15+00:00",
+   "detalle_actualizado": "2026-12-09T15:05:15+00:00",
+   "primera_deteccion": "2026-12-07T20:05:21+00:00",
+   "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo",
-   "cambio_estado": "2026-12-09T13:05:13+00:00"
+   "cambio_estado": "2026-12-09T15:05:15+00:00"
   }
  ]
 }
