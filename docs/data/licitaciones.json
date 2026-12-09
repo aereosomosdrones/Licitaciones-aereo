@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-09T18:05:12+00:00",
- "proxima_actualizacion": "2026-12-09T19:05:12+00:00",
+ "generado": "2026-12-09T19:05:11+00:00",
+ "proxima_actualizacion": "2026-12-09T20:05:11+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-09T18:05:12+00:00",
+   "ultima_ok": "2026-12-09T19:05:11+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 4339,
-   "detalles_consultados": 19,
+   "revisadas": 4177,
+   "detalles_consultados": 50,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-09T18:05:12+00:00",
+   "ultima_ok": "2026-12-09T19:05:11+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 12,
-   "detalles_consultados": 34,
+   "revisadas": 13,
+   "detalles_consultados": 41,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -76,7 +76,9 @@
    "categoria": "derivado"
   }
  ],
- "nuevas_en_esta_ejecucion": [],
+ "nuevas_en_esta_ejecucion": [
+  "CA:5513-50-COT26"
+ ],
  "por_revisar": [],
  "items": [
   {
@@ -132,6 +134,49 @@
    "cambio_estado": "2026-12-08T00:05:11+00:00"
   },
   {
+   "id": "CA:4189-386-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "4189-386-COT26",
+   "nombre": "ADQUISICIÓN DE DRON PROFESIONAL PARA FOTOGRAMETRÍA",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-02T12:15:00-03:00",
+   "fecha_cierre": "2026-12-10T08:40:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-09 08:30",
+   "organismo": "I MUNICIPALIDAD DE LEBU",
+   "unidad": "Administración y Finanzas",
+   "region": "Región del Biobío ",
+   "monto": 5000000.0,
+   "moneda": "CLP",
+   "ofertas": 3,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=4189-386-COT26",
+   "descripcion": "ADQUISICIÓN DE DRON PROFESIONAL PARA FOTOGRAMETRÍA",
+   "direccion_entrega": "Andres Bello 233",
+   "plazo_entrega_dias": 8,
+   "productos": [
+    "Cámaras aéreas — Adquisición DRON profesional para fotogrametría."
+   ],
+   "adjuntos": [
+    "Términos de referencia.pdf"
+   ],
+   "terminos": [
+    "Dron",
+    "Fotogrametría / ortomosaico"
+   ],
+   "categorias": [
+    "derivado",
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-09T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-09T19:05:11+00:00",
+   "primera_deteccion": "2026-12-02T16:05:14+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-09T19:05:11+00:00"
+  },
+  {
    "id": "CA:3784-491-COT26",
    "fuente": "compra_agil",
    "origen": "api",
@@ -165,8 +210,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
-   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-09T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-09T19:05:11+00:00",
    "primera_deteccion": "2026-12-07T14:05:11+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -206,8 +251,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
-   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-09T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-09T19:05:11+00:00",
    "primera_deteccion": "2026-12-07T13:05:16+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -246,8 +291,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
-   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-09T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-09T19:05:11+00:00",
    "primera_deteccion": "2026-12-07T18:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -288,8 +333,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
-   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-09T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-09T19:05:11+00:00",
    "primera_deteccion": "2026-12-09T15:05:15+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -333,8 +378,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
-   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-09T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-09T19:05:11+00:00",
    "primera_deteccion": "2026-12-09T15:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -371,7 +416,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-09T19:05:11+00:00",
    "detalle_actualizado": "2026-12-09T13:05:13+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
@@ -408,7 +453,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-09T19:05:11+00:00",
    "detalle_actualizado": "2026-12-09T13:05:13+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
@@ -444,9 +489,51 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-09T19:05:11+00:00",
    "detalle_actualizado": "2026-12-09T13:05:13+00:00",
    "primera_deteccion": "2026-12-01T20:05:21+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:5513-50-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "5513-50-COT26",
+   "nombre": "ADQUISICIÓN DE DRON Y ACCESORIOS – CONVENIO CNR–SEREMI DE AGRICULTURA DE TARAPACÁ",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-09T15:35:00-03:00",
+   "fecha_cierre": "2026-12-10T15:40:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-09 15:40",
+   "organismo": "SUBSECRETARIA DEL MINISTERIO DE AGRICULT",
+   "unidad": "SEREMI I Región",
+   "region": "Región de Tarapacá  ",
+   "monto": 1500000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=5513-50-COT26",
+   "descripcion": "La Secretaría Regional Ministerial de Agricultura de Tarapacá requiere adquirir un dron y su kit de accesorios, en el marco del convenio suscrito con la Comisión Nacional de Riego (CNR), para el registro fotográfico y audiovisual de actividades institucionales y visitas a terreno. Los oferentes deberán cumplir las especificaciones técnicas y administrativas adjuntas, presentar cotización comercial, ficha técnica y Anexo N.º 1 de Postulación obligatorio.",
+   "direccion_entrega": "Playa blanca 2328",
+   "plazo_entrega_dias": 7,
+   "productos": [
+    "Aviones objetivo o de reconocimiento — Dron DJI Mini 5 Pro Fly More Combo (DJI RC 2), o técnicamente equivalente o superior. Peso nominal hasta 250 g, admitiendo tolerancias del fabricante, sensor CMOS mínimo 1/1,3”, video 4K/60 fps HDR, detección omnidireccional, gimbal de 3 ejes, 3 baterías de mínimo 34 minutos cada una, control con pantalla FHD, centro de carga, hélices, filtros ND, cable y bolso. Garantía mínima de 6 meses y servicio técnico en Chile. Según especificaciones técnicas adjuntas."
+   ],
+   "adjuntos": [
+    "Especificaciones técnicas.pdf",
+    "Anexo_1_Postulacion.docx"
+   ],
+   "terminos": [
+    "Dron",
+    "Marcas (DJI, Autel…)"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-09T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-09T19:05:11+00:00",
+   "primera_deteccion": "2026-12-09T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo"
@@ -486,8 +573,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
-   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-09T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-09T19:05:11+00:00",
    "primera_deteccion": "2026-12-07T18:05:15+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -527,8 +614,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
-   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-09T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-09T19:05:11+00:00",
    "primera_deteccion": "2026-12-07T18:05:15+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -571,8 +658,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
-   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-09T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-09T19:05:11+00:00",
    "primera_deteccion": "2026-12-09T16:05:13+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -615,8 +702,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
-   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-09T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-09T19:05:11+00:00",
    "primera_deteccion": "2026-12-09T15:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -651,7 +738,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-09T19:05:11+00:00",
    "detalle_actualizado": "2026-12-09T13:05:13+00:00",
    "primera_deteccion": "2026-12-01T16:05:16+00:00",
    "area": "tienda",
@@ -691,7 +778,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-09T19:05:11+00:00",
    "detalle_actualizado": "2026-12-09T13:05:13+00:00",
    "primera_deteccion": "2026-12-03T21:05:11+00:00",
    "area": "servicios",
@@ -726,8 +813,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
-   "detalle_actualizado": "2026-12-09T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-09T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-09T19:05:11+00:00",
    "primera_deteccion": "2026-12-07T21:05:12+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -760,7 +847,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-09T19:05:11+00:00",
    "detalle_actualizado": "2026-12-09T13:05:13+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
@@ -8631,8 +8718,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T09:05:23+00:00",
-   "detalle_actualizado": "2026-12-09T09:05:23+00:00",
+   "ultima_actualizacion": "2026-12-09T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-09T19:05:11+00:00",
    "primera_deteccion": "2026-10-19T12:05:13+00:00",
    "cambio_estado": "2026-10-21T12:05:12+00:00",
    "origen": "api",
@@ -13467,8 +13554,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T09:05:23+00:00",
-   "detalle_actualizado": "2026-12-09T09:05:23+00:00",
+   "ultima_actualizacion": "2026-12-09T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-09T19:05:11+00:00",
    "primera_deteccion": "2026-11-05T06:05:10+00:00",
    "origen": "api",
    "adjuntos": [
@@ -13798,11 +13885,11 @@
    "origen": "api",
    "codigo": "831-251-COT26",
    "nombre": "Adquisición y Habilitación de Dron",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "adjudicada",
+   "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-11-10T07:56:00-03:00",
    "fecha_cierre": "2026-11-12T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-11-12 12:05",
+   "fecha_ultimo_cambio": "2026-12-09 14:20",
    "organismo": "GOBIERNO REGIONAL DE LA REGION DEL BIO BIO",
    "unidad": "Gobierno Regional de la Región del Bío Bío",
    "region": "Región del Biobío ",
@@ -13819,10 +13906,10 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T09:05:23+00:00",
-   "detalle_actualizado": "2026-12-09T09:05:23+00:00",
+   "ultima_actualizacion": "2026-12-09T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-09T19:05:11+00:00",
    "primera_deteccion": "2026-11-10T14:05:12+00:00",
-   "cambio_estado": "2026-11-12T15:05:12+00:00",
+   "cambio_estado": "2026-12-09T19:05:11+00:00",
    "adjuntos": [
     "Pliego de Condiciones dron.docx"
    ],
@@ -13831,7 +13918,16 @@
    "coincide_en": "titulo",
    "productos": [
     "Aviones objetivo o de reconocimiento — Adquisición y habilitación de Dron según EETT adjuntas"
-   ]
+   ],
+   "resultado": {
+    "ofertas": 9,
+    "oferta_minima": 2609670.0,
+    "ganador": {
+     "nombre": "DRON CHILE SPA",
+     "monto": 3219000.0,
+     "es_aereo": false
+    }
+   }
   },
   {
    "id": "CA:929-201-COT26",
@@ -13908,7 +14004,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T09:05:23+00:00",
+   "ultima_actualizacion": "2026-12-09T19:05:11+00:00",
    "primera_deteccion": "2026-11-11T15:05:11+00:00",
    "cambio_estado": "2026-11-12T15:05:12+00:00",
    "descripcion": "Contratación de curso de capacitación para operadores de drones y habilitación de vuelo nocturno según especificaciones técnicas adjuntas en documentos anexos.",
@@ -13920,7 +14016,7 @@
     "ANEXO 1 Declaración  Jurada de Proveedores .pdf",
     "Anexo B-2.pdf"
    ],
-   "detalle_actualizado": "2026-12-09T09:05:23+00:00",
+   "detalle_actualizado": "2026-12-09T19:05:11+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
    "coincide_en": "titulo",
@@ -17424,8 +17520,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T09:05:23+00:00",
-   "detalle_actualizado": "2026-12-09T09:05:23+00:00",
+   "ultima_actualizacion": "2026-12-09T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-09T19:05:11+00:00",
    "primera_deteccion": "2026-11-24T18:05:12+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -17738,8 +17834,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T09:05:23+00:00",
-   "detalle_actualizado": "2026-12-09T09:05:23+00:00",
+   "ultima_actualizacion": "2026-12-09T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-09T19:05:11+00:00",
    "primera_deteccion": "2026-11-25T16:05:17+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -18210,8 +18306,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T09:05:23+00:00",
-   "detalle_actualizado": "2026-12-09T09:05:23+00:00",
+   "ultima_actualizacion": "2026-12-09T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-09T19:05:11+00:00",
    "primera_deteccion": "2026-11-25T21:05:20+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -18340,8 +18436,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T09:05:23+00:00",
-   "detalle_actualizado": "2026-12-09T09:05:23+00:00",
+   "ultima_actualizacion": "2026-12-09T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-09T19:05:11+00:00",
    "primera_deteccion": "2026-11-27T16:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -18354,11 +18450,11 @@
    "origen": "api",
    "codigo": "645-49-COT26",
    "nombre": "ADQUISICION DE EQUIPO DE DRON",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "adjudicada",
+   "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-11-25T17:55:00-03:00",
    "fecha_cierre": "2026-11-30T10:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-11-30 10:05",
+   "fecha_ultimo_cambio": "2026-12-09 13:55",
    "organismo": "Ministerio de Vivienda y Urbanismo",
    "unidad": "SEREMI MINVU III REGION",
    "region": "Región de Atacama ",
@@ -18381,13 +18477,22 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T09:05:23+00:00",
-   "detalle_actualizado": "2026-12-09T09:05:23+00:00",
+   "ultima_actualizacion": "2026-12-09T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-09T19:05:11+00:00",
    "primera_deteccion": "2026-11-25T21:05:20+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo",
-   "cambio_estado": "2026-11-30T13:05:11+00:00"
+   "cambio_estado": "2026-12-09T19:05:11+00:00",
+   "resultado": {
+    "ofertas": 7,
+    "oferta_minima": 1962310.0,
+    "ganador": {
+     "nombre": "DISTRIBUIDORA DE PRODUCTOS ELECTRÓNICOS Y MAQUINARIA SPA",
+     "monto": 1996820.0,
+     "es_aereo": false
+    }
+   }
   },
   {
    "id": "CA:1003-72-COT26",
@@ -18706,8 +18811,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T09:05:23+00:00",
-   "detalle_actualizado": "2026-12-09T09:05:23+00:00",
+   "ultima_actualizacion": "2026-12-09T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-09T19:05:11+00:00",
    "primera_deteccion": "2026-11-26T16:05:10+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -18719,11 +18824,11 @@
    "origen": "api",
    "codigo": "2799-105-COT26",
    "nombre": "Adquisición de Baterias para uso de Drone",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "adjudicada",
+   "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-11-27T12:55:00-03:00",
    "fecha_cierre": "2026-12-01T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-01 12:05",
+   "fecha_ultimo_cambio": "2026-12-09 09:00",
    "organismo": "MUNICIPALIDAD DE LOS ANDES",
    "unidad": "Administracion Municipal",
    "region": "Región de Valparaíso ",
@@ -18747,13 +18852,22 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T09:05:23+00:00",
-   "detalle_actualizado": "2026-12-09T09:05:23+00:00",
+   "ultima_actualizacion": "2026-12-09T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-09T19:05:11+00:00",
    "primera_deteccion": "2026-11-27T16:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo",
-   "cambio_estado": "2026-12-01T15:05:12+00:00"
+   "cambio_estado": "2026-12-09T19:05:11+00:00",
+   "resultado": {
+    "ofertas": 7,
+    "oferta_minima": 1399440.0,
+    "ganador": {
+     "nombre": "DISTRIBUIDORA DE PRODUCTOS ELECTRÓNICOS Y MAQUINARIA SPA",
+     "monto": 1399440.0,
+     "es_aereo": false
+    }
+   }
   },
   {
    "id": "CA:2799-108-COT26",
@@ -18761,11 +18875,11 @@
    "origen": "api",
    "codigo": "2799-108-COT26",
    "nombre": "Adquisición de Implementos para uso adecuado de Drone (Matrice 350 y Autel Evo Max) Seguridad Pública Los Andes",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "adjudicada",
+   "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-11-27T13:33:00-03:00",
    "fecha_cierre": "2026-12-01T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-01 12:05",
+   "fecha_ultimo_cambio": "2026-12-09 09:00",
    "organismo": "MUNICIPALIDAD DE LOS ANDES",
    "unidad": "Administracion Municipal",
    "region": "Región de Valparaíso ",
@@ -18790,13 +18904,22 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T09:05:23+00:00",
-   "detalle_actualizado": "2026-12-09T09:05:23+00:00",
+   "ultima_actualizacion": "2026-12-09T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-09T19:05:11+00:00",
    "primera_deteccion": "2026-11-27T17:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo",
-   "cambio_estado": "2026-12-01T15:05:12+00:00"
+   "cambio_estado": "2026-12-09T19:05:11+00:00",
+   "resultado": {
+    "ofertas": 1,
+    "oferta_minima": 601700.0,
+    "ganador": {
+     "nombre": "MACRO SPA",
+     "monto": 601700.0,
+     "es_aereo": false
+    }
+   }
   },
   {
    "id": "CA:5484-143-COT26",
@@ -18831,8 +18954,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T09:05:23+00:00",
-   "detalle_actualizado": "2026-12-09T09:05:23+00:00",
+   "ultima_actualizacion": "2026-12-09T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-09T19:05:11+00:00",
    "primera_deteccion": "2026-11-27T17:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -18845,11 +18968,11 @@
    "origen": "api",
    "codigo": "1976-167-COT26",
    "nombre": "CAPACITACION TECNICA Y PRACTICA",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "adjudicada",
+   "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-01T10:43:00-03:00",
    "fecha_cierre": "2026-12-02T10:50:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-02 10:55",
+   "fecha_ultimo_cambio": "2026-12-09 12:15",
    "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DEL BIOBÍO",
    "unidad": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DEL BIOBÍO",
    "region": "Región del Biobío ",
@@ -18873,13 +18996,27 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T09:05:23+00:00",
-   "detalle_actualizado": "2026-12-09T09:05:23+00:00",
+   "ultima_actualizacion": "2026-12-09T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-09T19:05:11+00:00",
    "primera_deteccion": "2026-12-01T14:05:13+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
    "coincide_en": "detalle",
-   "cambio_estado": "2026-12-02T14:05:13+00:00"
+   "cambio_estado": "2026-12-09T19:05:11+00:00",
+   "resultado": {
+    "ofertas": 2,
+    "oferta_minima": 789000.0,
+    "ganador": {
+     "nombre": "AEREO SPA",
+     "monto": 789000.0,
+     "es_aereo": true
+    },
+    "aereo": {
+     "monto": 789000.0,
+     "lugar": 1,
+     "gano": true
+    }
+   }
   },
   {
    "id": "CA:2348-85-COT26",
@@ -18961,8 +19098,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T09:05:23+00:00",
-   "detalle_actualizado": "2026-12-09T09:05:23+00:00",
+   "ultima_actualizacion": "2026-12-09T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-09T19:05:11+00:00",
    "primera_deteccion": "2026-11-30T18:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19004,8 +19141,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T09:05:23+00:00",
-   "detalle_actualizado": "2026-12-09T09:05:23+00:00",
+   "ultima_actualizacion": "2026-12-09T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-09T19:05:11+00:00",
    "primera_deteccion": "2026-12-01T15:05:12+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -19254,11 +19391,11 @@
    "origen": "api",
    "codigo": "1404452-78-COT26",
    "nombre": "Adquisición de dron, incluye capacitación, accesorios y garantía",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "adjudicada",
+   "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-01T13:14:00-03:00",
    "fecha_cierre": "2026-12-03T10:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-03 10:05",
+   "fecha_ultimo_cambio": "2026-12-09 11:35",
    "organismo": "ASOCIACION DE MUNICIPALIDADES PARQUE CORDILLERA",
    "unidad": "Compras Parque Cordillera",
    "region": "Región Metropolitana de Santiago",
@@ -19281,13 +19418,22 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T09:05:23+00:00",
-   "detalle_actualizado": "2026-12-09T09:05:23+00:00",
+   "ultima_actualizacion": "2026-12-09T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-09T19:05:11+00:00",
    "primera_deteccion": "2026-12-01T17:05:19+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo",
-   "cambio_estado": "2026-12-03T13:05:16+00:00"
+   "cambio_estado": "2026-12-09T19:05:11+00:00",
+   "resultado": {
+    "ofertas": 2,
+    "oferta_minima": 5593000.0,
+    "ganador": {
+     "nombre": "MULTISTORE SPA",
+     "monto": 6059956.0,
+     "es_aereo": false
+    }
+   }
   },
   {
    "id": "CA:1469-4580-COT26",
@@ -19322,8 +19468,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T09:05:23+00:00",
-   "detalle_actualizado": "2026-12-09T09:05:23+00:00",
+   "ultima_actualizacion": "2026-12-09T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-09T19:05:11+00:00",
    "primera_deteccion": "2026-12-02T13:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19364,8 +19510,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T09:05:23+00:00",
-   "detalle_actualizado": "2026-12-09T09:05:23+00:00",
+   "ultima_actualizacion": "2026-12-09T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-09T19:05:11+00:00",
    "primera_deteccion": "2026-12-01T14:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19415,49 +19561,6 @@
    "cambio_estado": "2026-12-07T22:05:11+00:00"
   },
   {
-   "id": "CA:4189-386-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "4189-386-COT26",
-   "nombre": "ADQUISICIÓN DE DRON PROFESIONAL PARA FOTOGRAMETRÍA",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
-   "fecha_publicacion": "2026-12-02T12:15:00-03:00",
-   "fecha_cierre": "2026-12-03T12:30:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-03 12:35",
-   "organismo": "I MUNICIPALIDAD DE LEBU",
-   "unidad": "Administración y Finanzas",
-   "region": "Región del Biobío ",
-   "monto": 5000000.0,
-   "moneda": "CLP",
-   "ofertas": 3,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=4189-386-COT26",
-   "descripcion": "ADQUISICIÓN DE DRON PROFESIONAL PARA FOTOGRAMETRÍA",
-   "direccion_entrega": "Andres Bello 233",
-   "plazo_entrega_dias": 8,
-   "productos": [
-    "Cámaras aéreas — Adquisición DRON profesional para fotogrametría."
-   ],
-   "adjuntos": [
-    "Términos de referencia.pdf"
-   ],
-   "terminos": [
-    "Dron",
-    "Fotogrametría / ortomosaico"
-   ],
-   "categorias": [
-    "derivado",
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-09T09:05:23+00:00",
-   "detalle_actualizado": "2026-12-09T09:05:23+00:00",
-   "primera_deteccion": "2026-12-02T16:05:14+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo",
-   "cambio_estado": "2026-12-03T16:05:13+00:00"
-  },
-  {
    "id": "CA:3877-645-COT26",
    "fuente": "compra_agil",
    "origen": "api",
@@ -19491,8 +19594,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T09:05:23+00:00",
-   "detalle_actualizado": "2026-12-09T09:05:23+00:00",
+   "ultima_actualizacion": "2026-12-09T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-09T19:05:11+00:00",
    "primera_deteccion": "2026-12-01T16:05:16+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -21053,8 +21156,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
-   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-09T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-09T19:05:11+00:00",
    "primera_deteccion": "2026-12-07T19:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21095,8 +21198,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-09T18:05:12+00:00",
-   "detalle_actualizado": "2026-12-09T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-09T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-09T19:05:11+00:00",
    "primera_deteccion": "2026-12-07T20:05:21+00:00",
    "area": "tienda",
    "relevancia": "alta",
