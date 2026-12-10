@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-10T17:05:16+00:00",
- "proxima_actualizacion": "2026-12-10T18:05:16+00:00",
+ "generado": "2026-12-10T18:05:14+00:00",
+ "proxima_actualizacion": "2026-12-10T19:05:14+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-10T17:05:16+00:00",
+   "ultima_ok": "2026-12-10T18:05:14+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 4212,
-   "detalles_consultados": 21,
+   "revisadas": 4086,
+   "detalles_consultados": 16,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-10T17:05:16+00:00",
+   "ultima_ok": "2026-12-10T18:05:14+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 14,
-   "detalles_consultados": 41,
+   "revisadas": 12,
+   "detalles_consultados": 16,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -76,7 +76,9 @@
    "categoria": "derivado"
   }
  ],
- "nuevas_en_esta_ejecucion": [],
+ "nuevas_en_esta_ejecucion": [
+  "CA:3269-124-COT26"
+ ],
  "por_revisar": [
   {
    "id": "CA:3515-598-COT26",
@@ -112,117 +114,6 @@
  ],
  "items": [
   {
-   "id": "LIC:2272-13-LE26",
-   "fuente": "licitacion",
-   "codigo": "2272-13-LE26",
-   "nombre": "ADQUISICION DE DOS SISTEMAS RPAS MULTIRROTOR",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_cierre": "2026-12-10T15:00:00-03:00",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2272-13-LE26",
-   "descripcion": "Aadquisicion de dos (2) sistemas Aeronave Pilotada a distancia, por sus siglas en inglés Remotely Piloted Aircraft System, multirrotor, en adelante sistema RPAS multirrotor portátiles con accesorios. E102RT9",
-   "organismo": "DIRECCION GENERAL DE AERONAUTICA CIVIL",
-   "unidad": "UNIDAD DE COMPRA SUBDIRECCION DE INSPECCION DE AYUDA A LA AERONAVEGACION",
-   "region": "Región Metropolitana de Santiago",
-   "comuna": "Providencia",
-   "fecha_publicacion": "2026-11-30T16:38:19-03:00",
-   "fecha_adjudicacion": "2027-01-11T15:01:00-03:00",
-   "monto": 18097000.0,
-   "moneda": "CLP",
-   "tipo": "LE",
-   "productos": [
-    "Aviones objetivo o de reconocimiento — DOS (2) SISTEMAS DE AERONAVE PILOTADA A DISTANCIA,RPAS DJI Matrice 4E o equivalente, cada uno con KIT COMPLETO (incluye estación base RTK)."
-   ],
-   "terminos": [
-    "RPA / RPAS",
-    "Aeronave no tripulada",
-    "Multirrotor",
-    "Marcas (DJI, Autel…)"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-10T17:05:16+00:00",
-   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
-   "primera_deteccion": "2026-11-30T20:05:20+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
-  {
-   "id": "LIC:3384-26-LE26",
-   "fuente": "licitacion",
-   "codigo": "3384-26-LE26",
-   "nombre": "Adquisición de un dron fotogramétrico.",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_cierre": "2026-12-10T15:00:00-03:00",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3384-26-LE26",
-   "descripcion": "Adquisición de un dron fotogramétrico con posicionamiento RTK y cámara RGB para el IGM, de acuerdo a bases de licitación adjuntas.",
-   "organismo": "DIVISION LOGISTICA DEL EJERCITO",
-   "unidad": "Instituto Geográfico Militar",
-   "region": "Región Metropolitana de Santiago",
-   "comuna": "Santiago Centro",
-   "fecha_publicacion": "2026-11-30T16:56:00-03:00",
-   "fecha_adjudicacion": "2026-12-16T18:30:00-03:00",
-   "monto": 11000000.0,
-   "moneda": "CLP",
-   "tipo": "LE",
-   "productos": [
-    "Cámaras aéreas — Adquisición de un dron fotogramétrico con posicionamiento RTK y cámara RGB para el IGM, de acuerdo a bases de licitación adjuntas."
-   ],
-   "terminos": [
-    "Dron",
-    "Fotogrametría / ortomosaico"
-   ],
-   "categorias": [
-    "derivado",
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-10T17:05:16+00:00",
-   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
-   "primera_deteccion": "2026-11-30T20:05:20+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
-  {
-   "id": "LIC:728-20-LE26",
-   "fuente": "licitacion",
-   "codigo": "728-20-LE26",
-   "nombre": "Equipo Dron",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_cierre": "2026-12-10T15:00:00-03:00",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=728-20-LE26",
-   "descripcion": "El Instituto Nacional de Hidráulica requiere la adquisición de un equipo dron Matrice 400 o equivalente",
-   "organismo": "INSTITUTO NACIONAL DE HIDRAULICA",
-   "unidad": "Instituto Nacional de Hidráulicas - INH",
-   "region": "Región Metropolitana de Santiago",
-   "comuna": "Peñaflor",
-   "fecha_publicacion": "2026-12-01T16:32:48-03:00",
-   "fecha_adjudicacion": "2026-12-15T17:00:00-03:00",
-   "monto": 30285056.0,
-   "moneda": "CLP",
-   "tipo": "LE",
-   "productos": [
-    "Aviones objetivo o de reconocimiento — Equipo Dron Matrice 400 o equivalente"
-   ],
-   "terminos": [
-    "Dron",
-    "Marcas (DJI, Autel…)"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-10T17:05:16+00:00",
-   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
-   "primera_deteccion": "2026-12-01T20:05:21+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
-  {
    "id": "CA:5513-50-COT26",
    "fuente": "compra_agil",
    "origen": "api",
@@ -257,8 +148,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T17:05:16+00:00",
-   "detalle_actualizado": "2026-12-10T17:05:16+00:00",
+   "ultima_actualizacion": "2026-12-10T18:05:14+00:00",
+   "detalle_actualizado": "2026-12-10T18:05:14+00:00",
    "primera_deteccion": "2026-12-09T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -298,8 +189,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T17:05:16+00:00",
-   "detalle_actualizado": "2026-12-10T17:05:16+00:00",
+   "ultima_actualizacion": "2026-12-10T18:05:14+00:00",
+   "detalle_actualizado": "2026-12-10T18:05:14+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -425,10 +316,48 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T17:05:16+00:00",
-   "detalle_actualizado": "2026-12-10T17:05:16+00:00",
+   "ultima_actualizacion": "2026-12-10T18:05:14+00:00",
+   "detalle_actualizado": "2026-12-10T18:05:14+00:00",
    "primera_deteccion": "2026-12-09T16:05:13+00:00",
    "area": "gestion",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:3269-124-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "3269-124-COT26",
+   "nombre": "BATERÍAS Y CARGADOR INTELIGENTE PARA DJI MATRICE 400 S.A. 113",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-10T14:35:00-03:00",
+   "fecha_cierre": "2026-12-11T14:50:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-10 14:40",
+   "organismo": "SERVICIO AEROFOTOGRAMETRICO DEL GENERAL JUAN SOLER MANFREDINI",
+   "unidad": "Servicio Aerofotogramétrico",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 7000000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=3269-124-COT26",
+   "descripcion": "Se requiere la adquisición de 02 batería inteligente de vuelo TB100 y 01 estación de carga BS100 para DJI Matrice 400.\nEL INCUMPLIMIENTO EN QUE INCURRA EL PROVEEDOR A LO SOLICITADO EN LA ORDEN DE COMPRA SERÁ INFORMADO A LA DIRECCIÓN DE COMPRAS PÚBLICAS CON EL PROPÓSITO DE DEJAR CONSTANCIA EN LA FICHA DEL PROVEEDOR, COMO ASIMISMO AFECTE SU PARTICIPACIÓN EN FUTUROS PROCESOS DE ADQUISICIONES.\nLa Garantía debe cubrir defectos de fabricación, fallas prematuras y problemas de carga y funcionamiento.",
+   "direccion_entrega": "Avenida Diego Barros Ortiz 2300, Pudahuel (al interior de la base militar de la FACH, IIa Brigada Aérea), Pudahuel, Región Metropolitana de Santiago",
+   "plazo_entrega_dias": 5,
+   "productos": [
+    "Baterías recargables — Batería inteligente de vuelo TB100 para DJI Matrice 400 o equivalentes, capacidad igual o superior a 20.254 mAh, voltaje estándar 48,23V, Voltaje máximo de carga 54,6 v., Tecnología Li -ion 13S, Energía 977 Wh, Temperatura de carga 5ºC a 45ºC, Temperatura de descarga -20ºC a 75ºC, Potencia máxima de carga 2C, Vida útil especificada hasta 400 ciclos de carga.",
+    "Cargadores de baterías — Estación de carga inteligente BS100 o equivalente, compatibilidad batería TB100, compatible técnicamente con el Matrice 400, dimensiones 605x400x250mm. Peso neto aprox. 11.8 kg, Alimentación  de entrada 100-240 v ac, 50-60 Hz, 10A, Debe contar con tres puertos de carga TB100, con 2 puertos para batería WB37, permitir la carga simultanea de las baterías TB100 y bateríasWB37. Potencia de salida para batería TB100: APROX. 1.185W A 100-110 V, 1474 w a 110-180 v y 2.184 a 180-240, puerto USB-C y tran"
+   ],
+   "terminos": [
+    "Marcas (DJI, Autel…)"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-10T18:05:14+00:00",
+   "detalle_actualizado": "2026-12-10T18:05:14+00:00",
+   "primera_deteccion": "2026-12-10T18:05:14+00:00",
+   "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo"
   },
@@ -469,8 +398,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T17:05:16+00:00",
-   "detalle_actualizado": "2026-12-10T17:05:16+00:00",
+   "ultima_actualizacion": "2026-12-10T18:05:14+00:00",
+   "detalle_actualizado": "2026-12-10T18:05:14+00:00",
    "primera_deteccion": "2026-12-09T15:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -512,8 +441,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T17:05:16+00:00",
-   "detalle_actualizado": "2026-12-10T17:05:16+00:00",
+   "ultima_actualizacion": "2026-12-10T18:05:14+00:00",
+   "detalle_actualizado": "2026-12-10T18:05:14+00:00",
    "primera_deteccion": "2026-12-10T16:05:12+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -552,8 +481,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T17:05:16+00:00",
-   "detalle_actualizado": "2026-12-10T17:05:16+00:00",
+   "ultima_actualizacion": "2026-12-10T18:05:14+00:00",
+   "detalle_actualizado": "2026-12-10T18:05:14+00:00",
    "primera_deteccion": "2026-12-10T14:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -588,7 +517,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T17:05:16+00:00",
+   "ultima_actualizacion": "2026-12-10T18:05:14+00:00",
    "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-12-01T16:05:16+00:00",
    "area": "tienda",
@@ -632,8 +561,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T17:05:16+00:00",
-   "detalle_actualizado": "2026-12-10T17:05:16+00:00",
+   "ultima_actualizacion": "2026-12-10T18:05:14+00:00",
+   "detalle_actualizado": "2026-12-10T18:05:14+00:00",
    "primera_deteccion": "2026-12-10T16:05:12+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -672,7 +601,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T17:05:16+00:00",
+   "ultima_actualizacion": "2026-12-10T18:05:14+00:00",
    "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-12-03T21:05:11+00:00",
    "area": "servicios",
@@ -707,7 +636,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T17:05:16+00:00",
+   "ultima_actualizacion": "2026-12-10T18:05:14+00:00",
    "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-12-07T21:05:12+00:00",
    "area": "capacitacion",
@@ -741,7 +670,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-10T17:05:16+00:00",
+   "ultima_actualizacion": "2026-12-10T18:05:14+00:00",
    "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
@@ -784,7 +713,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T17:05:16+00:00",
+   "ultima_actualizacion": "2026-12-10T18:05:14+00:00",
    "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
@@ -17782,8 +17711,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T09:05:12+00:00",
-   "detalle_actualizado": "2026-12-10T09:05:12+00:00",
+   "ultima_actualizacion": "2026-12-10T18:05:14+00:00",
+   "detalle_actualizado": "2026-12-10T18:05:14+00:00",
    "primera_deteccion": "2026-11-25T16:05:17+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19956,11 +19885,11 @@
    "origen": "api",
    "codigo": "2380-2623-COT26",
    "nombre": "O.S. N° 155778/2026 – SERVICIO DE CAPACITACIÓN EN PILOTAJE DE DRONES CERTIFICADO POR LA DGAC Y SISTEMAS RTK PARA LA DIRECCIÓN DE MEDIO AMBIENTE (FBN)",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "adjudicada",
+   "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-11-30T17:17:00-03:00",
    "fecha_cierre": "2026-12-04T10:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-04 10:05",
+   "fecha_ultimo_cambio": "2026-12-10 09:00",
    "organismo": "I MUNICIPALIDAD DE COPIAPO",
    "unidad": "DEPARTAMENTO DE ABASTECIMIENTO",
    "region": "Región de Atacama ",
@@ -19981,13 +19910,27 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T10:05:12+00:00",
-   "detalle_actualizado": "2026-12-10T10:05:12+00:00",
+   "ultima_actualizacion": "2026-12-10T18:05:14+00:00",
+   "detalle_actualizado": "2026-12-10T18:05:14+00:00",
    "primera_deteccion": "2026-11-30T21:05:13+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
    "coincide_en": "titulo",
-   "cambio_estado": "2026-12-04T13:05:12+00:00"
+   "cambio_estado": "2026-12-10T18:05:14+00:00",
+   "resultado": {
+    "ofertas": 4,
+    "oferta_minima": 2800000.0,
+    "ganador": {
+     "nombre": "DRON CHILE SPA",
+     "monto": 2800000.0,
+     "es_aereo": false
+    },
+    "aereo": {
+     "monto": 3099000.0,
+     "lugar": 2,
+     "gano": false
+    }
+   }
   },
   {
    "id": "CA:732-232-COT26",
@@ -21163,8 +21106,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T17:05:16+00:00",
-   "detalle_actualizado": "2026-12-10T17:05:16+00:00",
+   "ultima_actualizacion": "2026-12-10T18:05:14+00:00",
+   "detalle_actualizado": "2026-12-10T18:05:14+00:00",
    "primera_deteccion": "2026-12-07T19:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21205,8 +21148,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T17:05:16+00:00",
-   "detalle_actualizado": "2026-12-10T17:05:16+00:00",
+   "ultima_actualizacion": "2026-12-10T18:05:14+00:00",
+   "detalle_actualizado": "2026-12-10T18:05:14+00:00",
    "primera_deteccion": "2026-12-07T20:05:21+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21563,8 +21506,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T17:05:16+00:00",
-   "detalle_actualizado": "2026-12-10T17:05:16+00:00",
+   "ultima_actualizacion": "2026-12-10T18:05:14+00:00",
+   "detalle_actualizado": "2026-12-10T18:05:14+00:00",
    "primera_deteccion": "2026-12-09T15:05:15+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -21609,13 +21552,124 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T17:05:16+00:00",
-   "detalle_actualizado": "2026-12-10T17:05:16+00:00",
+   "ultima_actualizacion": "2026-12-10T18:05:14+00:00",
+   "detalle_actualizado": "2026-12-10T18:05:14+00:00",
    "primera_deteccion": "2026-12-09T15:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo",
    "cambio_estado": "2026-12-10T15:05:13+00:00"
+  },
+  {
+   "id": "LIC:2272-13-LE26",
+   "fuente": "licitacion",
+   "codigo": "2272-13-LE26",
+   "nombre": "ADQUISICION DE DOS SISTEMAS RPAS MULTIRROTOR",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada (plazo vencido)",
+   "fecha_cierre": "2026-12-10T15:00:00-03:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2272-13-LE26",
+   "descripcion": "Aadquisicion de dos (2) sistemas Aeronave Pilotada a distancia, por sus siglas en inglés Remotely Piloted Aircraft System, multirrotor, en adelante sistema RPAS multirrotor portátiles con accesorios. E102RT9",
+   "organismo": "DIRECCION GENERAL DE AERONAUTICA CIVIL",
+   "unidad": "UNIDAD DE COMPRA SUBDIRECCION DE INSPECCION DE AYUDA A LA AERONAVEGACION",
+   "region": "Región Metropolitana de Santiago",
+   "comuna": "Providencia",
+   "fecha_publicacion": "2026-11-30T16:38:19-03:00",
+   "fecha_adjudicacion": "2027-01-11T15:01:00-03:00",
+   "monto": 18097000.0,
+   "moneda": "CLP",
+   "tipo": "LE",
+   "productos": [
+    "Aviones objetivo o de reconocimiento — DOS (2) SISTEMAS DE AERONAVE PILOTADA A DISTANCIA,RPAS DJI Matrice 4E o equivalente, cada uno con KIT COMPLETO (incluye estación base RTK)."
+   ],
+   "terminos": [
+    "RPA / RPAS",
+    "Aeronave no tripulada",
+    "Multirrotor",
+    "Marcas (DJI, Autel…)"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-10T17:05:16+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
+   "primera_deteccion": "2026-11-30T20:05:20+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
+   "id": "LIC:3384-26-LE26",
+   "fuente": "licitacion",
+   "codigo": "3384-26-LE26",
+   "nombre": "Adquisición de un dron fotogramétrico.",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada (plazo vencido)",
+   "fecha_cierre": "2026-12-10T15:00:00-03:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3384-26-LE26",
+   "descripcion": "Adquisición de un dron fotogramétrico con posicionamiento RTK y cámara RGB para el IGM, de acuerdo a bases de licitación adjuntas.",
+   "organismo": "DIVISION LOGISTICA DEL EJERCITO",
+   "unidad": "Instituto Geográfico Militar",
+   "region": "Región Metropolitana de Santiago",
+   "comuna": "Santiago Centro",
+   "fecha_publicacion": "2026-11-30T16:56:00-03:00",
+   "fecha_adjudicacion": "2026-12-16T18:30:00-03:00",
+   "monto": 11000000.0,
+   "moneda": "CLP",
+   "tipo": "LE",
+   "productos": [
+    "Cámaras aéreas — Adquisición de un dron fotogramétrico con posicionamiento RTK y cámara RGB para el IGM, de acuerdo a bases de licitación adjuntas."
+   ],
+   "terminos": [
+    "Dron",
+    "Fotogrametría / ortomosaico"
+   ],
+   "categorias": [
+    "derivado",
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-10T17:05:16+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
+   "primera_deteccion": "2026-11-30T20:05:20+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
+   "id": "LIC:728-20-LE26",
+   "fuente": "licitacion",
+   "codigo": "728-20-LE26",
+   "nombre": "Equipo Dron",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada (plazo vencido)",
+   "fecha_cierre": "2026-12-10T15:00:00-03:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=728-20-LE26",
+   "descripcion": "El Instituto Nacional de Hidráulica requiere la adquisición de un equipo dron Matrice 400 o equivalente",
+   "organismo": "INSTITUTO NACIONAL DE HIDRAULICA",
+   "unidad": "Instituto Nacional de Hidráulicas - INH",
+   "region": "Región Metropolitana de Santiago",
+   "comuna": "Peñaflor",
+   "fecha_publicacion": "2026-12-01T16:32:48-03:00",
+   "fecha_adjudicacion": "2026-12-15T17:00:00-03:00",
+   "monto": 30285056.0,
+   "moneda": "CLP",
+   "tipo": "LE",
+   "productos": [
+    "Aviones objetivo o de reconocimiento — Equipo Dron Matrice 400 o equivalente"
+   ],
+   "terminos": [
+    "Dron",
+    "Marcas (DJI, Autel…)"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-10T17:05:16+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
+   "primera_deteccion": "2026-12-01T20:05:21+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
   }
  ]
 }
