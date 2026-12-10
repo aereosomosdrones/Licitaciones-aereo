@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-10T11:05:14+00:00",
- "proxima_actualizacion": "2026-12-10T12:05:14+00:00",
+ "generado": "2026-12-10T12:05:12+00:00",
+ "proxima_actualizacion": "2026-12-10T13:05:12+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-10T11:05:14+00:00",
+   "ultima_ok": "2026-12-10T12:05:12+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 4217,
-   "detalles_consultados": 1,
+   "revisadas": 4187,
+   "detalles_consultados": 12,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-10T11:05:14+00:00",
+   "ultima_ok": "2026-12-10T12:05:12+00:00",
    "errores_detalle": 0,
    "advertencias": [],
    "revisadas": 14,
-   "detalles_consultados": 18,
+   "detalles_consultados": 15,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -112,90 +112,6 @@
  ],
  "items": [
   {
-   "id": "CA:4189-386-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "4189-386-COT26",
-   "nombre": "ADQUISICIÓN DE DRON PROFESIONAL PARA FOTOGRAMETRÍA",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-02T12:15:00-03:00",
-   "fecha_cierre": "2026-12-10T08:40:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-09 08:30",
-   "organismo": "I MUNICIPALIDAD DE LEBU",
-   "unidad": "Administración y Finanzas",
-   "region": "Región del Biobío ",
-   "monto": 5000000.0,
-   "moneda": "CLP",
-   "ofertas": 3,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=4189-386-COT26",
-   "descripcion": "ADQUISICIÓN DE DRON PROFESIONAL PARA FOTOGRAMETRÍA",
-   "direccion_entrega": "Andres Bello 233",
-   "plazo_entrega_dias": 8,
-   "productos": [
-    "Cámaras aéreas — Adquisición DRON profesional para fotogrametría."
-   ],
-   "adjuntos": [
-    "Términos de referencia.pdf"
-   ],
-   "terminos": [
-    "Dron",
-    "Fotogrametría / ortomosaico"
-   ],
-   "categorias": [
-    "derivado",
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-10T01:05:12+00:00",
-   "detalle_actualizado": "2026-12-10T01:05:12+00:00",
-   "primera_deteccion": "2026-12-02T16:05:14+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo",
-   "cambio_estado": "2026-12-09T19:05:11+00:00"
-  },
-  {
-   "id": "CA:3784-491-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "3784-491-COT26",
-   "nombre": "SERVICIO DE ACREDITACION  DGAC - DRON DIRECCION SEGURIDAD PUBLICA",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-07T10:08:00-03:00",
-   "fecha_cierre": "2026-12-10T09:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-07 10:10",
-   "organismo": "I MUNICIPALIDAD DE COELEMU",
-   "unidad": "Adquisiciones",
-   "region": "Región del Ñuble",
-   "monto": 1600000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=3784-491-COT26",
-   "descripcion": "SE REQUIERE  SERVICIO DE ACREDITACION  PARA DRON DE SEGURIDAD PUBLICA, SEGUN DETALLE ADJUNTO. SE CONSIDERARAN LAS PROPUESTAS , SER CONOCEDORES DEL TERRITORIO A OPERAR.- COORDINACION CON SEGURIDAD PUBLICA  PARA CONSULTAS TECNICAS. 422500141 .-",
-   "direccion_entrega": "PEDRO LEON GALLO 609",
-   "plazo_entrega_dias": 2,
-   "productos": [
-    "Procedimientos o servicios administrativos — ACREDITACION DGAC CERTIFICADO ESPECIAL DE OPERACIONES. SEGUN ANEXO ADJUNTO ."
-   ],
-   "adjuntos": [
-    "ACREDITACION  DRON.pdf"
-   ],
-   "terminos": [
-    "Dron",
-    "Credencial / piloto"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-10T11:05:14+00:00",
-   "detalle_actualizado": "2026-12-10T11:05:14+00:00",
-   "primera_deteccion": "2026-12-07T14:05:11+00:00",
-   "area": "capacitacion",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
-  {
    "id": "CA:1574-110-COT26",
    "fuente": "compra_agil",
    "origen": "api",
@@ -229,8 +145,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T11:05:14+00:00",
-   "detalle_actualizado": "2026-12-10T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-10T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-10T12:05:12+00:00",
    "primera_deteccion": "2026-12-07T13:05:16+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -269,8 +185,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T11:05:14+00:00",
-   "detalle_actualizado": "2026-12-10T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-10T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-10T12:05:12+00:00",
    "primera_deteccion": "2026-12-07T18:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -311,8 +227,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T11:05:14+00:00",
-   "detalle_actualizado": "2026-12-10T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-10T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-10T12:05:12+00:00",
    "primera_deteccion": "2026-12-09T15:05:15+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -356,7 +272,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-10T12:05:12+00:00",
    "detalle_actualizado": "2026-12-10T00:05:13+00:00",
    "primera_deteccion": "2026-12-09T15:05:15+00:00",
    "area": "tienda",
@@ -394,7 +310,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-10T12:05:12+00:00",
    "detalle_actualizado": "2026-12-10T08:05:13+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
@@ -431,7 +347,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-10T12:05:12+00:00",
    "detalle_actualizado": "2026-12-10T08:05:13+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
@@ -467,7 +383,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-10T12:05:12+00:00",
    "detalle_actualizado": "2026-12-10T08:05:13+00:00",
    "primera_deteccion": "2026-12-01T20:05:21+00:00",
    "area": "tienda",
@@ -509,8 +425,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T11:05:14+00:00",
-   "detalle_actualizado": "2026-12-10T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-10T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-10T12:05:12+00:00",
    "primera_deteccion": "2026-12-09T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -550,8 +466,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T11:05:14+00:00",
-   "detalle_actualizado": "2026-12-10T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-10T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-10T12:05:12+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -592,8 +508,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T11:05:14+00:00",
-   "detalle_actualizado": "2026-12-10T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-10T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-10T12:05:12+00:00",
    "primera_deteccion": "2026-12-07T18:05:15+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -633,8 +549,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T11:05:14+00:00",
-   "detalle_actualizado": "2026-12-10T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-10T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-10T12:05:12+00:00",
    "primera_deteccion": "2026-12-07T18:05:15+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -677,8 +593,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T11:05:14+00:00",
-   "detalle_actualizado": "2026-12-10T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-10T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-10T12:05:12+00:00",
    "primera_deteccion": "2026-12-09T16:05:13+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -721,8 +637,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T11:05:14+00:00",
-   "detalle_actualizado": "2026-12-10T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-10T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-10T12:05:12+00:00",
    "primera_deteccion": "2026-12-09T15:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -757,7 +673,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-10T12:05:12+00:00",
    "detalle_actualizado": "2026-12-10T08:05:13+00:00",
    "primera_deteccion": "2026-12-01T16:05:16+00:00",
    "area": "tienda",
@@ -797,7 +713,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-10T12:05:12+00:00",
    "detalle_actualizado": "2026-12-10T08:05:13+00:00",
    "primera_deteccion": "2026-12-03T21:05:11+00:00",
    "area": "servicios",
@@ -832,7 +748,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-10T12:05:12+00:00",
    "detalle_actualizado": "2026-12-10T08:05:13+00:00",
    "primera_deteccion": "2026-12-07T21:05:12+00:00",
    "area": "capacitacion",
@@ -866,7 +782,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-10T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-10T12:05:12+00:00",
    "detalle_actualizado": "2026-12-10T08:05:13+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
@@ -909,7 +825,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-10T12:05:12+00:00",
    "detalle_actualizado": "2026-12-10T08:05:13+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
@@ -21260,8 +21176,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T11:05:14+00:00",
-   "detalle_actualizado": "2026-12-10T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-10T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-10T12:05:12+00:00",
    "primera_deteccion": "2026-12-07T19:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21302,8 +21218,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T11:05:14+00:00",
-   "detalle_actualizado": "2026-12-10T11:05:14+00:00",
+   "ultima_actualizacion": "2026-12-10T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-10T12:05:12+00:00",
    "primera_deteccion": "2026-12-07T20:05:21+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21444,6 +21360,95 @@
     "ofertas": 3,
     "oferta_minima": 4690652.0
    }
+  },
+  {
+   "id": "CA:4189-386-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "4189-386-COT26",
+   "nombre": "ADQUISICIÓN DE DRON PROFESIONAL PARA FOTOGRAMETRÍA",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-02T12:15:00-03:00",
+   "fecha_cierre": "2026-12-10T08:40:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-10 08:45",
+   "organismo": "I MUNICIPALIDAD DE LEBU",
+   "unidad": "Administración y Finanzas",
+   "region": "Región del Biobío ",
+   "monto": 5000000.0,
+   "moneda": "CLP",
+   "ofertas": 7,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=4189-386-COT26",
+   "descripcion": "ADQUISICIÓN DE DRON PROFESIONAL PARA FOTOGRAMETRÍA",
+   "direccion_entrega": "Andres Bello 233",
+   "plazo_entrega_dias": 8,
+   "productos": [
+    "Cámaras aéreas — Adquisición DRON profesional para fotogrametría."
+   ],
+   "adjuntos": [
+    "Términos de referencia.pdf"
+   ],
+   "terminos": [
+    "Dron",
+    "Fotogrametría / ortomosaico"
+   ],
+   "categorias": [
+    "derivado",
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-10T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-10T12:05:12+00:00",
+   "primera_deteccion": "2026-12-02T16:05:14+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-10T12:05:12+00:00",
+   "resultado": {
+    "ofertas": 4,
+    "oferta_minima": 4926600.0
+   }
+  },
+  {
+   "id": "CA:3784-491-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "3784-491-COT26",
+   "nombre": "SERVICIO DE ACREDITACION  DGAC - DRON DIRECCION SEGURIDAD PUBLICA",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-07T10:08:00-03:00",
+   "fecha_cierre": "2026-12-10T09:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-10 09:05",
+   "organismo": "I MUNICIPALIDAD DE COELEMU",
+   "unidad": "Adquisiciones",
+   "region": "Región del Ñuble",
+   "monto": 1600000.0,
+   "moneda": "CLP",
+   "ofertas": 3,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=3784-491-COT26",
+   "descripcion": "SE REQUIERE  SERVICIO DE ACREDITACION  PARA DRON DE SEGURIDAD PUBLICA, SEGUN DETALLE ADJUNTO. SE CONSIDERARAN LAS PROPUESTAS , SER CONOCEDORES DEL TERRITORIO A OPERAR.- COORDINACION CON SEGURIDAD PUBLICA  PARA CONSULTAS TECNICAS. 422500141 .-",
+   "direccion_entrega": "PEDRO LEON GALLO 609",
+   "plazo_entrega_dias": 2,
+   "productos": [
+    "Procedimientos o servicios administrativos — ACREDITACION DGAC CERTIFICADO ESPECIAL DE OPERACIONES. SEGUN ANEXO ADJUNTO ."
+   ],
+   "adjuntos": [
+    "ACREDITACION  DRON.pdf"
+   ],
+   "terminos": [
+    "Dron",
+    "Credencial / piloto"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-10T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-10T12:05:12+00:00",
+   "primera_deteccion": "2026-12-07T14:05:11+00:00",
+   "area": "capacitacion",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-10T12:05:12+00:00"
   }
  ]
 }
