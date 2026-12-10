@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-10T14:05:11+00:00",
- "proxima_actualizacion": "2026-12-10T15:05:11+00:00",
+ "generado": "2026-12-10T15:05:13+00:00",
+ "proxima_actualizacion": "2026-12-10T16:05:13+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-10T14:05:11+00:00",
+   "ultima_ok": "2026-12-10T15:05:13+00:00",
    "errores_detalle": 0,
    "advertencias": [],
    "revisadas": 4179,
-   "detalles_consultados": 30,
+   "detalles_consultados": 55,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-10T14:05:11+00:00",
+   "ultima_ok": "2026-12-10T15:05:13+00:00",
    "errores_detalle": 0,
    "advertencias": [],
    "revisadas": 12,
-   "detalles_consultados": 18,
+   "detalles_consultados": 24,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -76,9 +76,7 @@
    "categoria": "derivado"
   }
  ],
- "nuevas_en_esta_ejecucion": [
-  "CA:1483330-32-COT26"
- ],
+ "nuevas_en_esta_ejecucion": [],
  "por_revisar": [
   {
    "id": "CA:3515-598-COT26",
@@ -114,174 +112,6 @@
  ],
  "items": [
   {
-   "id": "CA:1574-110-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "1574-110-COT26",
-   "nombre": "Contratación de servicios de capacitación “Operación, Manejo y Seguridad en el uso de Drones\"- SC 62.014",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-07T09:09:00-03:00",
-   "fecha_cierre": "2026-12-10T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-07 09:10",
-   "organismo": "JUNTA NACIONAL DE JARDINES         INFANTILES",
-   "unidad": "Junji - IV Región",
-   "region": "Región de Coquimbo ",
-   "monto": 750000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=1574-110-COT26",
-   "descripcion": "Contratación de servicios de capacitación “Operación, Manejo y Seguridad en el uso de Drones\" para 3 participantes, ver documento adjunto con indicaciones y requisitos de postulación.",
-   "direccion_entrega": "Gregorio Cordovez 535",
-   "plazo_entrega_dias": 5,
-   "productos": [
-    "Capacitación a empleados — Contratación de servicios de capacitación “Operación, Manejo y Seguridad en el uso de Drones\", para 3 participantes."
-   ],
-   "adjuntos": [
-    "ET Capacitacion manejo dron.pdf",
-    "ANEXO - Programa de Integridad.docx"
-   ],
-   "terminos": [
-    "Dron"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-10T12:05:12+00:00",
-   "detalle_actualizado": "2026-12-10T12:05:12+00:00",
-   "primera_deteccion": "2026-12-07T13:05:16+00:00",
-   "area": "capacitacion",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
-  {
-   "id": "CA:660-35-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "660-35-COT26",
-   "nombre": "DRON, PARACAÍDAS DE DRON Y MEMORIA",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-07T14:52:00-03:00",
-   "fecha_cierre": "2026-12-10T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-07 14:55",
-   "organismo": "Ministerio de Vivienda y Urbanismo",
-   "unidad": "SEREMI IX REGION",
-   "region": "Región de la Araucanía ",
-   "monto": 5000000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=660-35-COT26",
-   "descripcion": "La Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región de La Araucanía,  requiere adquirir un dron y sus respectivos periféricos, incluyendo un paracaídas de seguridad y una tarjeta de memoria microSD, con la finalidad de realizar levantamientos fotogramétricos de localidades, barrios y terrenos vinculados al desarrollo de programas ministeriales en materia urbana y habitacional",
-   "direccion_entrega": "MANUEL BULNES 853",
-   "plazo_entrega_dias": 7,
-   "productos": [
-    "Aviones objetivo o de reconocimiento — DRON, PARACAÍDAS DE DRON Y MEMORIA"
-   ],
-   "adjuntos": [
-    "SOLICITUD COMPRA ÁGIL DRON (002).pdf"
-   ],
-   "terminos": [
-    "Dron"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-10T14:05:11+00:00",
-   "detalle_actualizado": "2026-12-10T14:05:11+00:00",
-   "primera_deteccion": "2026-12-07T18:05:15+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
-  {
-   "id": "CA:1182705-251-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "1182705-251-COT26",
-   "nombre": "SERVICIO DE ARRIENDO DE 6 LANCHAS  PARA JORNADA DE LIMPIEZA BORDE RIO - SOLICITUD N°0266",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-09T11:47:00-03:00",
-   "fecha_cierre": "2026-12-10T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-09 11:50",
-   "organismo": "CENTRO DE FORMACIÓN TÉCNICA DE LA REGIÓN DE AYSÉN DEL GENERAL CARLOS I",
-   "unidad": "FINANZAS",
-   "region": "Región Aysén del General Carlos Ibáñez del Campo",
-   "monto": 3500000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=1182705-251-COT26",
-   "descripcion": "Se requiere el servicio de arriendo de 6 lanchas, y un servicio de video con dron, para la jornada en terreno de limpieza y traslado de residuos del domingo 13 de diciembre de 2026, en el sector La Barra, Puerto Chacabuco, con traslado marítimo en el tramo El Viña – La Barra. La actividad corresponde a la carrera TNS en Procesos Acuícolas, en el marco del proyecto CRY 26851 \"Implementación de Actividades Pedagógicas Vinculadas al Medio\" se solicita adjuntar cotización con detalle de lo ofertado.",
-   "direccion_entrega": "Aysen",
-   "plazo_entrega_dias": 1,
-   "productos": [
-    "Lanchas — Se requiere el servicio de arriendo de 6 lanchas, y un servicio de video con dron, para la jornada en terreno de limpieza y traslado de residuos del domingo 13 de diciembre de 2026, en el sector La Barra, Puerto Chacabuco, con traslado marítimo en el tramo El Viña – La Barra. La actividad corresponde a la carrera TNS en Procesos Acuícolas, en el marco del proyecto CRY 26851 \"Implementación de Actividades Pedagógicas Vinculadas al Medio\""
-   ],
-   "adjuntos": [
-    "ASPECTOS TECNICOS A CONSIDERAR.png"
-   ],
-   "terminos": [
-    "Dron",
-    "Servicios aéreos"
-   ],
-   "categorias": [
-    "derivado",
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-10T14:05:11+00:00",
-   "detalle_actualizado": "2026-12-10T14:05:11+00:00",
-   "primera_deteccion": "2026-12-09T15:05:15+00:00",
-   "area": "servicios",
-   "relevancia": "alta",
-   "coincide_en": "detalle"
-  },
-  {
-   "id": "CA:5067-3201-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "5067-3201-COT26",
-   "nombre": "Sol.95390 CC111 / Aquisición de Equipo Drone y Tableta Gráfica",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-09T11:29:00-03:00",
-   "fecha_cierre": "2026-12-10T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-09T11:30:00.967Z",
-   "organismo": "UNIVERSIDAD DE SANTIAGO DE CHILE",
-   "unidad": "Universidad de Santiago de Chile",
-   "region": "Región Metropolitana de Santiago",
-   "monto": 4000000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=5067-3201-COT26",
-   "descripcion": "El proveedor deberá adjuntar cotización formal y ficha técnica del producto, indicando datos de contacto, de lo contrario su oferta quedará inadmisible (requisito excluyente).\nEn las cotizaciones deben ofertar la totalidad de lo solicitado junto con sus especificaciones y ajustarse al presupuesto disponible y el plazo máximo de entrega. \nAquel que resulte seleccionado deberá cumplir con la entrega de los productos en los plazos indicados.",
-   "direccion_entrega": "El belloto 3580, patio de los naranjos Departamento de Admisión.",
-   "plazo_entrega_dias": 5,
-   "productos": [
-    "Tabletas gráficas — tableta gráfica con pantalla interactiva de 23,8 pulgadas.\n\n-- características técnicas adjuntas.",
-    "Radios — equipo aéreo no tripulado (drone) de uso profesional.\n\n-- características técnicas adjuntas."
-   ],
-   "adjuntos": [
-    "Características Técnicas 1.png",
-    "A N E X O DATOS BANCARIOS.docx",
-    "Características Técnicas 3.png",
-    "BASES DE POSTULACIÓN PARA COMPRA ÁGIL.pdf",
-    "Características Técnicas 2.png"
-   ],
-   "terminos": [
-    "Dron"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-10T14:05:11+00:00",
-   "detalle_actualizado": "2026-12-10T00:05:13+00:00",
-   "primera_deteccion": "2026-12-09T15:05:15+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
-  {
    "id": "LIC:2272-13-LE26",
    "fuente": "licitacion",
    "codigo": "2272-13-LE26",
@@ -312,8 +142,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T14:05:11+00:00",
-   "detalle_actualizado": "2026-12-10T08:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -349,8 +179,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T14:05:11+00:00",
-   "detalle_actualizado": "2026-12-10T08:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -385,8 +215,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T14:05:11+00:00",
-   "detalle_actualizado": "2026-12-10T08:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-12-01T20:05:21+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -427,8 +257,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T14:05:11+00:00",
-   "detalle_actualizado": "2026-12-10T14:05:11+00:00",
+   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-12-09T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -468,8 +298,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T14:05:11+00:00",
-   "detalle_actualizado": "2026-12-10T14:05:11+00:00",
+   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -510,8 +340,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T14:05:11+00:00",
-   "detalle_actualizado": "2026-12-10T14:05:11+00:00",
+   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-12-07T18:05:15+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -551,8 +381,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T14:05:11+00:00",
-   "detalle_actualizado": "2026-12-10T14:05:11+00:00",
+   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-12-07T18:05:15+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -595,8 +425,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T14:05:11+00:00",
-   "detalle_actualizado": "2026-12-10T14:05:11+00:00",
+   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-12-09T16:05:13+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -639,8 +469,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T14:05:11+00:00",
-   "detalle_actualizado": "2026-12-10T14:05:11+00:00",
+   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-12-09T15:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -679,8 +509,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T14:05:11+00:00",
-   "detalle_actualizado": "2026-12-10T14:05:11+00:00",
+   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-12-10T14:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -715,8 +545,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T14:05:11+00:00",
-   "detalle_actualizado": "2026-12-10T08:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-12-01T16:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -755,8 +585,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T14:05:11+00:00",
-   "detalle_actualizado": "2026-12-10T08:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-12-03T21:05:11+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -790,8 +620,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T14:05:11+00:00",
-   "detalle_actualizado": "2026-12-10T08:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-12-07T21:05:12+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -824,8 +654,8 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-10T14:05:11+00:00",
-   "detalle_actualizado": "2026-12-10T08:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -867,8 +697,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T14:05:11+00:00",
-   "detalle_actualizado": "2026-12-10T08:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
    "relevancia": "baja",
@@ -6503,8 +6333,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T08:05:13+00:00",
-   "detalle_actualizado": "2026-12-10T08:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-10-06T23:05:12+00:00",
    "area": "tienda",
    "relevancia": "baja",
@@ -11211,8 +11041,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T08:05:13+00:00",
-   "detalle_actualizado": "2026-12-10T08:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-10-20T20:05:09+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -11576,8 +11406,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T08:05:13+00:00",
-   "detalle_actualizado": "2026-12-10T08:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-10-05T18:28:09+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -11893,8 +11723,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T08:05:13+00:00",
-   "detalle_actualizado": "2026-12-10T08:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-10-15T14:05:14+00:00",
    "cambio_estado": "2026-11-04T18:05:16+00:00",
    "area": "tienda",
@@ -12316,8 +12146,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T08:05:13+00:00",
-   "detalle_actualizado": "2026-12-10T08:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-10-26T21:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -12750,8 +12580,8 @@
    "fuente": "licitacion",
    "codigo": "1233613-82-LE26",
    "nombre": "EQUIPAMIENTO TECNOLÓGICO PROYECTO TP",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "otro",
+   "estado_glosa": "Desconocido",
    "fecha_cierre": "2026-11-06T15:00:00-03:00",
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1233613-82-LE26",
    "descripcion": "ADQUISICIÓN DE EQUIPAMIENTO TECNOLÓGICO \r\nPARA ESTABLECIMIENTOS TÉCNICOS PROFESIONALES SEGÚN REX N° 1384",
@@ -12774,12 +12604,13 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T08:05:13+00:00",
-   "detalle_actualizado": "2026-12-10T08:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-10-27T14:05:10+00:00",
    "area": "tienda",
    "relevancia": "alta",
-   "coincide_en": "detalle"
+   "coincide_en": "detalle",
+   "cambio_estado": "2026-12-10T15:05:13+00:00"
   },
   {
    "id": "LIC:3693-177-LE26",
@@ -14916,8 +14747,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T08:05:13+00:00",
-   "detalle_actualizado": "2026-12-10T08:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-11-04T19:05:12+00:00",
    "area": "tienda",
    "relevancia": "baja",
@@ -15517,8 +15348,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T08:05:13+00:00",
-   "detalle_actualizado": "2026-12-10T08:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-11-03T21:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -16153,8 +15984,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T08:05:13+00:00",
-   "detalle_actualizado": "2026-12-10T08:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-11-05T15:05:11+00:00",
    "area": "otros",
    "relevancia": "baja",
@@ -16196,8 +16027,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T08:05:13+00:00",
-   "detalle_actualizado": "2026-12-10T08:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-11-02T21:05:10+00:00",
    "area": "tienda",
    "relevancia": "baja",
@@ -17002,8 +16833,8 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-10T08:05:13+00:00",
-   "detalle_actualizado": "2026-12-10T08:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-11-13T14:05:11+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -17576,8 +17407,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T08:05:13+00:00",
-   "detalle_actualizado": "2026-12-10T08:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-11-12T17:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19705,8 +19536,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T08:05:13+00:00",
-   "detalle_actualizado": "2026-12-10T08:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-11-19T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19739,8 +19570,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T08:05:13+00:00",
-   "detalle_actualizado": "2026-12-10T08:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-11-23T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19817,8 +19648,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T08:05:13+00:00",
-   "detalle_actualizado": "2026-12-10T08:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-11-13T16:05:12+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -20924,8 +20755,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T08:05:13+00:00",
-   "detalle_actualizado": "2026-12-10T08:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -20960,8 +20791,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T08:05:13+00:00",
-   "detalle_actualizado": "2026-12-10T08:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-11-26T18:05:12+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -20994,8 +20825,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T08:05:13+00:00",
-   "detalle_actualizado": "2026-12-10T08:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-11-27T14:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21218,8 +21049,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T14:05:11+00:00",
-   "detalle_actualizado": "2026-12-10T14:05:11+00:00",
+   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-12-07T19:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21260,8 +21091,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T14:05:11+00:00",
-   "detalle_actualizado": "2026-12-10T14:05:11+00:00",
+   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-12-07T20:05:21+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21340,8 +21171,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T08:05:13+00:00",
-   "detalle_actualizado": "2026-12-10T08:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-11-16T20:05:10+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -21491,6 +21322,177 @@
    "relevancia": "alta",
    "coincide_en": "titulo",
    "cambio_estado": "2026-12-10T12:05:12+00:00"
+  },
+  {
+   "id": "CA:1574-110-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "1574-110-COT26",
+   "nombre": "Contratación de servicios de capacitación “Operación, Manejo y Seguridad en el uso de Drones\"- SC 62.014",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada (plazo vencido)",
+   "fecha_publicacion": "2026-12-07T09:09:00-03:00",
+   "fecha_cierre": "2026-12-10T12:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-07 09:10",
+   "organismo": "JUNTA NACIONAL DE JARDINES         INFANTILES",
+   "unidad": "Junji - IV Región",
+   "region": "Región de Coquimbo ",
+   "monto": 750000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=1574-110-COT26",
+   "descripcion": "Contratación de servicios de capacitación “Operación, Manejo y Seguridad en el uso de Drones\" para 3 participantes, ver documento adjunto con indicaciones y requisitos de postulación.",
+   "direccion_entrega": "Gregorio Cordovez 535",
+   "plazo_entrega_dias": 5,
+   "productos": [
+    "Capacitación a empleados — Contratación de servicios de capacitación “Operación, Manejo y Seguridad en el uso de Drones\", para 3 participantes."
+   ],
+   "adjuntos": [
+    "ET Capacitacion manejo dron.pdf",
+    "ANEXO - Programa de Integridad.docx"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-10T12:05:12+00:00",
+   "detalle_actualizado": "2026-12-10T12:05:12+00:00",
+   "primera_deteccion": "2026-12-07T13:05:16+00:00",
+   "area": "capacitacion",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:660-35-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "660-35-COT26",
+   "nombre": "DRON, PARACAÍDAS DE DRON Y MEMORIA",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-07T14:52:00-03:00",
+   "fecha_cierre": "2026-12-10T12:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-10 12:05",
+   "organismo": "Ministerio de Vivienda y Urbanismo",
+   "unidad": "SEREMI IX REGION",
+   "region": "Región de la Araucanía ",
+   "monto": 5000000.0,
+   "moneda": "CLP",
+   "ofertas": 7,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=660-35-COT26",
+   "descripcion": "La Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región de La Araucanía,  requiere adquirir un dron y sus respectivos periféricos, incluyendo un paracaídas de seguridad y una tarjeta de memoria microSD, con la finalidad de realizar levantamientos fotogramétricos de localidades, barrios y terrenos vinculados al desarrollo de programas ministeriales en materia urbana y habitacional",
+   "direccion_entrega": "MANUEL BULNES 853",
+   "plazo_entrega_dias": 7,
+   "productos": [
+    "Aviones objetivo o de reconocimiento — DRON, PARACAÍDAS DE DRON Y MEMORIA"
+   ],
+   "adjuntos": [
+    "SOLICITUD COMPRA ÁGIL DRON (002).pdf"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
+   "primera_deteccion": "2026-12-07T18:05:15+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-10T15:05:13+00:00"
+  },
+  {
+   "id": "CA:1182705-251-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "1182705-251-COT26",
+   "nombre": "SERVICIO DE ARRIENDO DE 6 LANCHAS  PARA JORNADA DE LIMPIEZA BORDE RIO - SOLICITUD N°0266",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-09T11:47:00-03:00",
+   "fecha_cierre": "2026-12-10T12:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-10 12:05",
+   "organismo": "CENTRO DE FORMACIÓN TÉCNICA DE LA REGIÓN DE AYSÉN DEL GENERAL CARLOS I",
+   "unidad": "FINANZAS",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 3500000.0,
+   "moneda": "CLP",
+   "ofertas": 1,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=1182705-251-COT26",
+   "descripcion": "Se requiere el servicio de arriendo de 6 lanchas, y un servicio de video con dron, para la jornada en terreno de limpieza y traslado de residuos del domingo 13 de diciembre de 2026, en el sector La Barra, Puerto Chacabuco, con traslado marítimo en el tramo El Viña – La Barra. La actividad corresponde a la carrera TNS en Procesos Acuícolas, en el marco del proyecto CRY 26851 \"Implementación de Actividades Pedagógicas Vinculadas al Medio\" se solicita adjuntar cotización con detalle de lo ofertado.",
+   "direccion_entrega": "Aysen",
+   "plazo_entrega_dias": 1,
+   "productos": [
+    "Lanchas — Se requiere el servicio de arriendo de 6 lanchas, y un servicio de video con dron, para la jornada en terreno de limpieza y traslado de residuos del domingo 13 de diciembre de 2026, en el sector La Barra, Puerto Chacabuco, con traslado marítimo en el tramo El Viña – La Barra. La actividad corresponde a la carrera TNS en Procesos Acuícolas, en el marco del proyecto CRY 26851 \"Implementación de Actividades Pedagógicas Vinculadas al Medio\""
+   ],
+   "adjuntos": [
+    "ASPECTOS TECNICOS A CONSIDERAR.png"
+   ],
+   "terminos": [
+    "Dron",
+    "Servicios aéreos"
+   ],
+   "categorias": [
+    "derivado",
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
+   "primera_deteccion": "2026-12-09T15:05:15+00:00",
+   "area": "servicios",
+   "relevancia": "alta",
+   "coincide_en": "detalle",
+   "cambio_estado": "2026-12-10T15:05:13+00:00"
+  },
+  {
+   "id": "CA:5067-3201-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "5067-3201-COT26",
+   "nombre": "Sol.95390 CC111 / Aquisición de Equipo Drone y Tableta Gráfica",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-09T11:29:00-03:00",
+   "fecha_cierre": "2026-12-10T12:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-10 12:05",
+   "organismo": "UNIVERSIDAD DE SANTIAGO DE CHILE",
+   "unidad": "Universidad de Santiago de Chile",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 4000000.0,
+   "moneda": "CLP",
+   "ofertas": 17,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=5067-3201-COT26",
+   "descripcion": "El proveedor deberá adjuntar cotización formal y ficha técnica del producto, indicando datos de contacto, de lo contrario su oferta quedará inadmisible (requisito excluyente).\nEn las cotizaciones deben ofertar la totalidad de lo solicitado junto con sus especificaciones y ajustarse al presupuesto disponible y el plazo máximo de entrega. \nAquel que resulte seleccionado deberá cumplir con la entrega de los productos en los plazos indicados.",
+   "direccion_entrega": "El belloto 3580, patio de los naranjos Departamento de Admisión.",
+   "plazo_entrega_dias": 5,
+   "productos": [
+    "Tabletas gráficas — tableta gráfica con pantalla interactiva de 23,8 pulgadas.\n\n-- características técnicas adjuntas.",
+    "Radios — equipo aéreo no tripulado (drone) de uso profesional.\n\n-- características técnicas adjuntas."
+   ],
+   "adjuntos": [
+    "Características Técnicas 1.png",
+    "A N E X O DATOS BANCARIOS.docx",
+    "Características Técnicas 3.png",
+    "BASES DE POSTULACIÓN PARA COMPRA ÁGIL.pdf",
+    "Características Técnicas 2.png"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
+   "primera_deteccion": "2026-12-09T15:05:15+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-10T15:05:13+00:00"
   }
  ]
 }
