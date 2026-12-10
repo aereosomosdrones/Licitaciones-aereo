@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-10T18:05:14+00:00",
- "proxima_actualizacion": "2026-12-10T19:05:14+00:00",
+ "generado": "2026-12-10T19:05:11+00:00",
+ "proxima_actualizacion": "2026-12-10T20:05:11+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-10T18:05:14+00:00",
+   "ultima_ok": "2026-12-10T19:05:11+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 4086,
-   "detalles_consultados": 16,
+   "revisadas": 4032,
+   "detalles_consultados": 53,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-10T18:05:14+00:00",
+   "ultima_ok": "2026-12-10T19:05:11+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 12,
-   "detalles_consultados": 16,
+   "revisadas": 11,
+   "detalles_consultados": 18,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -76,9 +76,7 @@
    "categoria": "derivado"
   }
  ],
- "nuevas_en_esta_ejecucion": [
-  "CA:3269-124-COT26"
- ],
+ "nuevas_en_esta_ejecucion": [],
  "por_revisar": [
   {
    "id": "CA:3515-598-COT26",
@@ -114,48 +112,6 @@
  ],
  "items": [
   {
-   "id": "CA:5513-50-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "5513-50-COT26",
-   "nombre": "ADQUISICIÓN DE DRON Y ACCESORIOS – CONVENIO CNR–SEREMI DE AGRICULTURA DE TARAPACÁ",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-09T15:35:00-03:00",
-   "fecha_cierre": "2026-12-10T15:40:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-09 15:40",
-   "organismo": "SUBSECRETARIA DEL MINISTERIO DE AGRICULT",
-   "unidad": "SEREMI I Región",
-   "region": "Región de Tarapacá  ",
-   "monto": 1500000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=5513-50-COT26",
-   "descripcion": "La Secretaría Regional Ministerial de Agricultura de Tarapacá requiere adquirir un dron y su kit de accesorios, en el marco del convenio suscrito con la Comisión Nacional de Riego (CNR), para el registro fotográfico y audiovisual de actividades institucionales y visitas a terreno. Los oferentes deberán cumplir las especificaciones técnicas y administrativas adjuntas, presentar cotización comercial, ficha técnica y Anexo N.º 1 de Postulación obligatorio.",
-   "direccion_entrega": "Playa blanca 2328",
-   "plazo_entrega_dias": 7,
-   "productos": [
-    "Aviones objetivo o de reconocimiento — Dron DJI Mini 5 Pro Fly More Combo (DJI RC 2), o técnicamente equivalente o superior. Peso nominal hasta 250 g, admitiendo tolerancias del fabricante, sensor CMOS mínimo 1/1,3”, video 4K/60 fps HDR, detección omnidireccional, gimbal de 3 ejes, 3 baterías de mínimo 34 minutos cada una, control con pantalla FHD, centro de carga, hélices, filtros ND, cable y bolso. Garantía mínima de 6 meses y servicio técnico en Chile. Según especificaciones técnicas adjuntas."
-   ],
-   "adjuntos": [
-    "Especificaciones técnicas.pdf",
-    "Anexo_1_Postulacion.docx"
-   ],
-   "terminos": [
-    "Dron",
-    "Marcas (DJI, Autel…)"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-10T18:05:14+00:00",
-   "detalle_actualizado": "2026-12-10T18:05:14+00:00",
-   "primera_deteccion": "2026-12-09T19:05:11+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
-  {
    "id": "CA:1233613-568-COT26",
    "fuente": "compra_agil",
    "origen": "api",
@@ -189,8 +145,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T18:05:14+00:00",
-   "detalle_actualizado": "2026-12-10T18:05:14+00:00",
+   "ultima_actualizacion": "2026-12-10T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-10T19:05:11+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -316,8 +272,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T18:05:14+00:00",
-   "detalle_actualizado": "2026-12-10T18:05:14+00:00",
+   "ultima_actualizacion": "2026-12-10T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-10T19:05:11+00:00",
    "primera_deteccion": "2026-12-09T16:05:13+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -354,8 +310,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T18:05:14+00:00",
-   "detalle_actualizado": "2026-12-10T18:05:14+00:00",
+   "ultima_actualizacion": "2026-12-10T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-10T19:05:11+00:00",
    "primera_deteccion": "2026-12-10T18:05:14+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -398,8 +354,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T18:05:14+00:00",
-   "detalle_actualizado": "2026-12-10T18:05:14+00:00",
+   "ultima_actualizacion": "2026-12-10T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-10T19:05:11+00:00",
    "primera_deteccion": "2026-12-09T15:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -441,8 +397,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T18:05:14+00:00",
-   "detalle_actualizado": "2026-12-10T18:05:14+00:00",
+   "ultima_actualizacion": "2026-12-10T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-10T19:05:11+00:00",
    "primera_deteccion": "2026-12-10T16:05:12+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -481,8 +437,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T18:05:14+00:00",
-   "detalle_actualizado": "2026-12-10T18:05:14+00:00",
+   "ultima_actualizacion": "2026-12-10T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-10T19:05:11+00:00",
    "primera_deteccion": "2026-12-10T14:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -517,7 +473,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T18:05:14+00:00",
+   "ultima_actualizacion": "2026-12-10T19:05:11+00:00",
    "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-12-01T16:05:16+00:00",
    "area": "tienda",
@@ -561,8 +517,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T18:05:14+00:00",
-   "detalle_actualizado": "2026-12-10T18:05:14+00:00",
+   "ultima_actualizacion": "2026-12-10T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-10T19:05:11+00:00",
    "primera_deteccion": "2026-12-10T16:05:12+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -601,7 +557,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T18:05:14+00:00",
+   "ultima_actualizacion": "2026-12-10T19:05:11+00:00",
    "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-12-03T21:05:11+00:00",
    "area": "servicios",
@@ -636,7 +592,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T18:05:14+00:00",
+   "ultima_actualizacion": "2026-12-10T19:05:11+00:00",
    "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-12-07T21:05:12+00:00",
    "area": "capacitacion",
@@ -670,7 +626,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-10T18:05:14+00:00",
+   "ultima_actualizacion": "2026-12-10T19:05:11+00:00",
    "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
@@ -713,7 +669,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T18:05:14+00:00",
+   "ultima_actualizacion": "2026-12-10T19:05:11+00:00",
    "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
@@ -21148,8 +21104,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T18:05:14+00:00",
-   "detalle_actualizado": "2026-12-10T18:05:14+00:00",
+   "ultima_actualizacion": "2026-12-10T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-10T19:05:11+00:00",
    "primera_deteccion": "2026-12-07T20:05:21+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21477,11 +21433,11 @@
    "origen": "api",
    "codigo": "1182705-251-COT26",
    "nombre": "SERVICIO DE ARRIENDO DE 6 LANCHAS  PARA JORNADA DE LIMPIEZA BORDE RIO - SOLICITUD N°0266",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "adjudicada",
+   "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-09T11:47:00-03:00",
    "fecha_cierre": "2026-12-10T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-10 12:05",
+   "fecha_ultimo_cambio": "2026-12-10 16:10",
    "organismo": "CENTRO DE FORMACIÓN TÉCNICA DE LA REGIÓN DE AYSÉN DEL GENERAL CARLOS I",
    "unidad": "FINANZAS",
    "region": "Región Aysén del General Carlos Ibáñez del Campo",
@@ -21506,13 +21462,22 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T18:05:14+00:00",
-   "detalle_actualizado": "2026-12-10T18:05:14+00:00",
+   "ultima_actualizacion": "2026-12-10T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-10T19:05:11+00:00",
    "primera_deteccion": "2026-12-09T15:05:15+00:00",
    "area": "servicios",
    "relevancia": "alta",
    "coincide_en": "detalle",
-   "cambio_estado": "2026-12-10T15:05:13+00:00"
+   "cambio_estado": "2026-12-10T19:05:11+00:00",
+   "resultado": {
+    "ofertas": 1,
+    "oferta_minima": 3500000.0,
+    "ganador": {
+     "nombre": "TRANSPORTE MARITIMO DE PASAJEROS MARIA HUENCHUPAN",
+     "monto": 3500000.0,
+     "es_aereo": false
+    }
+   }
   },
   {
    "id": "CA:5067-3201-COT26",
@@ -21552,8 +21517,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T18:05:14+00:00",
-   "detalle_actualizado": "2026-12-10T18:05:14+00:00",
+   "ultima_actualizacion": "2026-12-10T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-10T19:05:11+00:00",
    "primera_deteccion": "2026-12-09T15:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21670,6 +21635,49 @@
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:5513-50-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "5513-50-COT26",
+   "nombre": "ADQUISICIÓN DE DRON Y ACCESORIOS – CONVENIO CNR–SEREMI DE AGRICULTURA DE TARAPACÁ",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-09T15:35:00-03:00",
+   "fecha_cierre": "2026-12-10T15:40:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-10 15:45",
+   "organismo": "SUBSECRETARIA DEL MINISTERIO DE AGRICULT",
+   "unidad": "SEREMI I Región",
+   "region": "Región de Tarapacá  ",
+   "monto": 1500000.0,
+   "moneda": "CLP",
+   "ofertas": 7,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=5513-50-COT26",
+   "descripcion": "La Secretaría Regional Ministerial de Agricultura de Tarapacá requiere adquirir un dron y su kit de accesorios, en el marco del convenio suscrito con la Comisión Nacional de Riego (CNR), para el registro fotográfico y audiovisual de actividades institucionales y visitas a terreno. Los oferentes deberán cumplir las especificaciones técnicas y administrativas adjuntas, presentar cotización comercial, ficha técnica y Anexo N.º 1 de Postulación obligatorio.",
+   "direccion_entrega": "Playa blanca 2328",
+   "plazo_entrega_dias": 7,
+   "productos": [
+    "Aviones objetivo o de reconocimiento — Dron DJI Mini 5 Pro Fly More Combo (DJI RC 2), o técnicamente equivalente o superior. Peso nominal hasta 250 g, admitiendo tolerancias del fabricante, sensor CMOS mínimo 1/1,3”, video 4K/60 fps HDR, detección omnidireccional, gimbal de 3 ejes, 3 baterías de mínimo 34 minutos cada una, control con pantalla FHD, centro de carga, hélices, filtros ND, cable y bolso. Garantía mínima de 6 meses y servicio técnico en Chile. Según especificaciones técnicas adjuntas."
+   ],
+   "adjuntos": [
+    "Especificaciones técnicas.pdf",
+    "Anexo_1_Postulacion.docx"
+   ],
+   "terminos": [
+    "Dron",
+    "Marcas (DJI, Autel…)"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-10T19:05:11+00:00",
+   "detalle_actualizado": "2026-12-10T19:05:11+00:00",
+   "primera_deteccion": "2026-12-09T19:05:11+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-10T19:05:11+00:00"
   }
  ]
 }
