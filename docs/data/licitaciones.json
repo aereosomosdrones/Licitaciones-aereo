@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-10T15:05:13+00:00",
- "proxima_actualizacion": "2026-12-10T16:05:13+00:00",
+ "generado": "2026-12-10T16:05:12+00:00",
+ "proxima_actualizacion": "2026-12-10T17:05:12+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-10T15:05:13+00:00",
+   "ultima_ok": "2026-12-10T16:05:12+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 4179,
-   "detalles_consultados": 55,
+   "revisadas": 4205,
+   "detalles_consultados": 40,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-10T15:05:13+00:00",
+   "ultima_ok": "2026-12-10T16:05:12+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 12,
-   "detalles_consultados": 24,
+   "revisadas": 14,
+   "detalles_consultados": 20,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -76,7 +76,10 @@
    "categoria": "derivado"
   }
  ],
- "nuevas_en_esta_ejecucion": [],
+ "nuevas_en_esta_ejecucion": [
+  "CA:1431841-1682-COT26",
+  "CA:2561-285-COT26"
+ ],
  "por_revisar": [
   {
    "id": "CA:3515-598-COT26",
@@ -142,7 +145,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T16:05:12+00:00",
    "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
@@ -179,7 +182,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T16:05:12+00:00",
    "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
@@ -215,7 +218,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T16:05:12+00:00",
    "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-12-01T20:05:21+00:00",
    "area": "tienda",
@@ -257,8 +260,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
-   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T16:05:12+00:00",
+   "detalle_actualizado": "2026-12-10T16:05:12+00:00",
    "primera_deteccion": "2026-12-09T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -298,8 +301,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
-   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T16:05:12+00:00",
+   "detalle_actualizado": "2026-12-10T16:05:12+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -340,8 +343,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
-   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T16:05:12+00:00",
+   "detalle_actualizado": "2026-12-10T16:05:12+00:00",
    "primera_deteccion": "2026-12-07T18:05:15+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -381,8 +384,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
-   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T16:05:12+00:00",
+   "detalle_actualizado": "2026-12-10T16:05:12+00:00",
    "primera_deteccion": "2026-12-07T18:05:15+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -425,8 +428,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
-   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T16:05:12+00:00",
+   "detalle_actualizado": "2026-12-10T16:05:12+00:00",
    "primera_deteccion": "2026-12-09T16:05:13+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -469,10 +472,53 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
-   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T16:05:12+00:00",
+   "detalle_actualizado": "2026-12-10T16:05:12+00:00",
    "primera_deteccion": "2026-12-09T15:05:15+00:00",
    "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:2561-285-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "2561-285-COT26",
+   "nombre": "CURSO OPERADOR DE DRONES PARA VIGILANCIA Y SEGURIDAD",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-10T12:12:00-03:00",
+   "fecha_cierre": "2026-12-11T15:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-10 12:15",
+   "organismo": "Escuela de Gendarmeria",
+   "unidad": "Escuela de Gendarmería",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 1500000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=2561-285-COT26",
+   "descripcion": "SE REQUIERE LA ADQUISICIÓN DE CURSO OPERADOR DE DRONES PARA VIGILANCIA Y SEGURIDAD,PARA LA ESCUELA DE GENDARMERIA DE CHILE DE ACUERDO A LO DISPUESTO EN REQUERIMIENTO ADMINISTRATIVO Y ESPECIFICACIONES TÉCNICAS ADJUNTO EN ARCHIVO (FOTOGRAFIAS). (E1O2RT9).",
+   "direccion_entrega": "GENDARME ALEX VILLAGRAN PAÑINAO   1153 (EX ARTEMIO GUTIERREZ)",
+   "plazo_entrega_dias": 5,
+   "productos": [
+    "Capacitación a empleados — SE REQUIERE LA ADQUSICIÓN DE CURSO OPERADOR DE DRONES PARA VIGILANCIA Y SEGURIDAD\nPARA 15 PARTICIPANTES, DE ACUERDO A LO DISPUESTO EN REQUERIMIENTO ADMINISTRATIVO Y ESPECIFICACIONES TÉCNICAS EN  ADJUNTO."
+   ],
+   "adjuntos": [
+    "BASES TÉCNICAS.pdf",
+    "Formulario 3.docx",
+    "requerimientos AG cursos.pdf"
+   ],
+   "terminos": [
+    "Dron",
+    "Credencial / piloto"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-10T16:05:12+00:00",
+   "detalle_actualizado": "2026-12-10T16:05:12+00:00",
+   "primera_deteccion": "2026-12-10T16:05:12+00:00",
+   "area": "capacitacion",
    "relevancia": "alta",
    "coincide_en": "titulo"
   },
@@ -509,8 +555,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
-   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T16:05:12+00:00",
+   "detalle_actualizado": "2026-12-10T16:05:12+00:00",
    "primera_deteccion": "2026-12-10T14:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -545,10 +591,54 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T16:05:12+00:00",
    "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-12-01T16:05:16+00:00",
    "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:1431841-1682-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "1431841-1682-COT26",
+   "nombre": "SM 46958   MANTENCION PREVENTIVA Y CALIBRACION DE DRON",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-10T12:59:00-03:00",
+   "fecha_cierre": "2026-12-14T16:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-10 13:00",
+   "organismo": "MUNICIPALIDAD DE RECOLETA",
+   "unidad": "DIRECCION  DE COMPRAS PUBLICAS",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 100000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=1431841-1682-COT26",
+   "descripcion": "Se adjudicará al pack completo, obligación adjuntar cotización propia valorizada por item,\nLa empresa debe contar con giro comercial acorde a la naturaleza del requerimiento, no obstante lo anterior la municipalidad,en resguardo de sus intereses,\npodrá adjudicar la compra a un oferente que, no contando con el giro comercial ofrezca lo requerido a un menor valor respecto de quienes eventualmente cumplan con lo solicitado, ver anexo con lo requerido.",
+   "direccion_entrega": "AV  RECOLETA  2774    DISEHU ",
+   "plazo_entrega_dias": 3,
+   "productos": [
+    "Servicios de fotografía aérea — Se adjudicará al pack completo, obligación adjuntar cotización propia valorizada por item,\nLa empresa debe contar con giro comercial acorde a la naturaleza del requerimiento, no obstante lo anterior la municipalidad,en resguardo de sus intereses,\npodrá adjudicar la compra a un oferente que, no contando con el giro comercial ofrezca lo requerido a un menor valor respecto de quienes eventualmente cumplan con lo solicitado, ver anexo con lo requerido.\n\n"
+   ],
+   "adjuntos": [
+    "FORMULARIO ANTECEDENTES PAGO TRANSFERENCIA ELECTRONICA.pdf",
+    "EFECTOS DERIVADOS INCUMPLIMIENTO DEL PROVEEDOR.pdf",
+    "SM  46958  Calibracion  y mantencion de DRON.pdf"
+   ],
+   "terminos": [
+    "Dron",
+    "Servicios aéreos"
+   ],
+   "categorias": [
+    "derivado",
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-10T16:05:12+00:00",
+   "detalle_actualizado": "2026-12-10T16:05:12+00:00",
+   "primera_deteccion": "2026-12-10T16:05:12+00:00",
+   "area": "gestion",
    "relevancia": "alta",
    "coincide_en": "titulo"
   },
@@ -585,7 +675,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T16:05:12+00:00",
    "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-12-03T21:05:11+00:00",
    "area": "servicios",
@@ -620,7 +710,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T16:05:12+00:00",
    "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-12-07T21:05:12+00:00",
    "area": "capacitacion",
@@ -654,7 +744,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T16:05:12+00:00",
    "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
@@ -697,7 +787,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T16:05:12+00:00",
    "detalle_actualizado": "2026-12-10T15:05:13+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
@@ -21049,8 +21139,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
-   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T16:05:12+00:00",
+   "detalle_actualizado": "2026-12-10T16:05:12+00:00",
    "primera_deteccion": "2026-12-07T19:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21091,8 +21181,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
-   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T16:05:12+00:00",
+   "detalle_actualizado": "2026-12-10T16:05:12+00:00",
    "primera_deteccion": "2026-12-07T20:05:21+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21397,8 +21487,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
-   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T16:05:12+00:00",
+   "detalle_actualizado": "2026-12-10T16:05:12+00:00",
    "primera_deteccion": "2026-12-07T18:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21440,8 +21530,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
-   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T16:05:12+00:00",
+   "detalle_actualizado": "2026-12-10T16:05:12+00:00",
    "primera_deteccion": "2026-12-09T15:05:15+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -21486,8 +21576,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-10T15:05:13+00:00",
-   "detalle_actualizado": "2026-12-10T15:05:13+00:00",
+   "ultima_actualizacion": "2026-12-10T16:05:12+00:00",
+   "detalle_actualizado": "2026-12-10T16:05:12+00:00",
    "primera_deteccion": "2026-12-09T15:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
