@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-11T17:05:12+00:00",
- "proxima_actualizacion": "2026-12-11T18:05:12+00:00",
+ "generado": "2026-12-11T18:05:15+00:00",
+ "proxima_actualizacion": "2026-12-11T19:05:15+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-11T17:05:12+00:00",
+   "ultima_ok": "2026-12-11T18:05:15+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 4142,
-   "detalles_consultados": 38,
+   "revisadas": 4071,
+   "detalles_consultados": 57,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-11T17:05:12+00:00",
+   "ultima_ok": "2026-12-11T18:05:15+00:00",
    "errores_detalle": 0,
    "advertencias": [],
    "revisadas": 17,
-   "detalles_consultados": 20,
+   "detalles_consultados": 38,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -76,9 +76,7 @@
    "categoria": "derivado"
   }
  ],
- "nuevas_en_esta_ejecucion": [
-  "CA:2401-1018-COT26"
- ],
+ "nuevas_en_esta_ejecucion": [],
  "por_revisar": [
   {
    "id": "CA:5416-1096-COT26",
@@ -99,131 +97,6 @@
   }
  ],
  "items": [
-  {
-   "id": "CA:3269-124-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "3269-124-COT26",
-   "nombre": "BATERÍAS Y CARGADOR INTELIGENTE PARA DJI MATRICE 400 S.A. 113",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-10T14:35:00-03:00",
-   "fecha_cierre": "2026-12-11T14:50:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-10T14:40:00.697Z",
-   "organismo": "SERVICIO AEROFOTOGRAMETRICO DEL GENERAL JUAN SOLER MANFREDINI",
-   "unidad": "Servicio Aerofotogramétrico",
-   "region": "Región Metropolitana de Santiago",
-   "monto": 7000000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=3269-124-COT26",
-   "descripcion": "Se requiere la adquisición de 02 batería inteligente de vuelo TB100 y 01 estación de carga BS100 para DJI Matrice 400.\nEL INCUMPLIMIENTO EN QUE INCURRA EL PROVEEDOR A LO SOLICITADO EN LA ORDEN DE COMPRA SERÁ INFORMADO A LA DIRECCIÓN DE COMPRAS PÚBLICAS CON EL PROPÓSITO DE DEJAR CONSTANCIA EN LA FICHA DEL PROVEEDOR, COMO ASIMISMO AFECTE SU PARTICIPACIÓN EN FUTUROS PROCESOS DE ADQUISICIONES.\nLa Garantía debe cubrir defectos de fabricación, fallas prematuras y problemas de carga y funcionamiento.",
-   "direccion_entrega": "Avenida Diego Barros Ortiz 2300, Pudahuel (al interior de la base militar de la FACH, IIa Brigada Aérea), Pudahuel, Región Metropolitana de Santiago",
-   "plazo_entrega_dias": 5,
-   "productos": [
-    "Baterías recargables — Batería inteligente de vuelo TB100 para DJI Matrice 400 o equivalentes, capacidad igual o superior a 20.254 mAh, voltaje estándar 48,23V, Voltaje máximo de carga 54,6 v., Tecnología Li -ion 13S, Energía 977 Wh, Temperatura de carga 5ºC a 45ºC, Temperatura de descarga -20ºC a 75ºC, Potencia máxima de carga 2C, Vida útil especificada hasta 400 ciclos de carga.",
-    "Cargadores de baterías — Estación de carga inteligente BS100 o equivalente, compatibilidad batería TB100, compatible técnicamente con el Matrice 400, dimensiones 605x400x250mm. Peso neto aprox. 11.8 kg, Alimentación  de entrada 100-240 v ac, 50-60 Hz, 10A, Debe contar con tres puertos de carga TB100, con 2 puertos para batería WB37, permitir la carga simultanea de las baterías TB100 y bateríasWB37. Potencia de salida para batería TB100: APROX. 1.185W A 100-110 V, 1474 w a 110-180 v y 2.184 a 180-240, puerto USB-C y tran"
-   ],
-   "terminos": [
-    "Marcas (DJI, Autel…)"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-11T17:05:12+00:00",
-   "detalle_actualizado": "2026-12-11T00:05:24+00:00",
-   "primera_deteccion": "2026-12-10T18:05:14+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
-  {
-   "id": "CA:1561172-3-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "1561172-3-COT26",
-   "nombre": "ADQUISICIÓN DE DRON DJI MINI 5 PRO CON CÁMARA ÓPTICA DE ALTA RESOLUCIÓN PARA EL FORTALECIMIENTO DE LAS LABORES DE MONITOREO, OBSERVACIÓN Y VIGILANCIA INSTITUCIONAL",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-09T11:47:00-03:00",
-   "fecha_cierre": "2026-12-11T15:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-09 11:50",
-   "organismo": "SERVICIO NACIONAL DE PESCA Y ACUICULTURA",
-   "unidad": "IV Sernapesca Coquimbo Cuenta Extrapresupuestaria",
-   "region": "Región de Coquimbo ",
-   "monto": 1539990.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=1561172-3-COT26",
-   "descripcion": "Adquirir un sistema de aeronave pilotada a distancia (RPA o dron) DJI Mini 5 Pro, equipado con cámara óptica de alta resolución, control remoto con pantalla integrada y accesorios complementarios, destinado a fortalecer las labores institucionales de observación, monitoreo territorial y vigilancia preventiva. El sistema permitirá obtener fotografías de hasta 50 megapíxeles y registros audiovisuales en resolución 4K,incorporación de un paracaídas, accesorios y equipamientos complementario",
-   "direccion_entrega": "Avenida Videla N°340, Oficina N°709, Piso séptimo, Edificio Arenas, Coquimbo. (Horario de oficina de Lunes a Jueves de 08:30-16:30 y viernes de 08:30 – 15:30).",
-   "plazo_entrega_dias": 3,
-   "productos": [
-    "Aviones objetivo o de reconocimiento — Dron DJI Mini 5 Pro, preferentemente en su configuración Fly More Combo con control remoto DJI RC 2 o una configuración equivalente que incluya los accesorios y equipamiento complementarios necesarios para su adecuada operación institucional, e incoroporar paracaídas de seguridad."
-   ],
-   "adjuntos": [
-    "BORRADOR Compra Agil_Dron Óptico_DJI Mini 5 pro.docx",
-    "ANEXO N°1 Compra Sustentables.docx"
-   ],
-   "terminos": [
-    "Dron",
-    "RPA / RPAS",
-    "Aeronave no tripulada",
-    "Marcas (DJI, Autel…)"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-11T17:05:12+00:00",
-   "detalle_actualizado": "2026-12-11T17:05:12+00:00",
-   "primera_deteccion": "2026-12-09T15:05:15+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
-  {
-   "id": "CA:2561-285-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "2561-285-COT26",
-   "nombre": "CURSO OPERADOR DE DRONES PARA VIGILANCIA Y SEGURIDAD",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-10T12:12:00-03:00",
-   "fecha_cierre": "2026-12-11T15:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-10 12:15",
-   "organismo": "Escuela de Gendarmeria",
-   "unidad": "Escuela de Gendarmería",
-   "region": "Región Metropolitana de Santiago",
-   "monto": 1500000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=2561-285-COT26",
-   "descripcion": "SE REQUIERE LA ADQUISICIÓN DE CURSO OPERADOR DE DRONES PARA VIGILANCIA Y SEGURIDAD,PARA LA ESCUELA DE GENDARMERIA DE CHILE DE ACUERDO A LO DISPUESTO EN REQUERIMIENTO ADMINISTRATIVO Y ESPECIFICACIONES TÉCNICAS ADJUNTO EN ARCHIVO (FOTOGRAFIAS). (E1O2RT9).",
-   "direccion_entrega": "GENDARME ALEX VILLAGRAN PAÑINAO   1153 (EX ARTEMIO GUTIERREZ)",
-   "plazo_entrega_dias": 5,
-   "productos": [
-    "Capacitación a empleados — SE REQUIERE LA ADQUSICIÓN DE CURSO OPERADOR DE DRONES PARA VIGILANCIA Y SEGURIDAD\nPARA 15 PARTICIPANTES, DE ACUERDO A LO DISPUESTO EN REQUERIMIENTO ADMINISTRATIVO Y ESPECIFICACIONES TÉCNICAS EN  ADJUNTO."
-   ],
-   "adjuntos": [
-    "BASES TÉCNICAS.pdf",
-    "Formulario 3.docx",
-    "requerimientos AG cursos.pdf"
-   ],
-   "terminos": [
-    "Dron",
-    "Credencial / piloto"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-11T17:05:12+00:00",
-   "detalle_actualizado": "2026-12-11T17:05:12+00:00",
-   "primera_deteccion": "2026-12-10T16:05:12+00:00",
-   "area": "capacitacion",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
   {
    "id": "CA:1469-4580-COT26",
    "fuente": "compra_agil",
@@ -339,8 +212,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T17:05:12+00:00",
-   "detalle_actualizado": "2026-12-11T17:05:12+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-12-10T14:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -382,8 +255,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T17:05:12+00:00",
-   "detalle_actualizado": "2026-12-11T17:05:12+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-12-11T14:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -422,8 +295,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T17:05:12+00:00",
-   "detalle_actualizado": "2026-12-11T17:05:12+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -463,8 +336,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T17:05:12+00:00",
-   "detalle_actualizado": "2026-12-11T17:05:12+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -499,8 +372,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T17:05:12+00:00",
-   "detalle_actualizado": "2026-12-11T11:05:13+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-12-01T16:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -541,8 +414,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T17:05:12+00:00",
-   "detalle_actualizado": "2026-12-11T17:05:12+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-12-11T17:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -585,8 +458,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T17:05:12+00:00",
-   "detalle_actualizado": "2026-12-11T17:05:12+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-12-10T16:05:12+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -627,8 +500,8 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-11T17:05:12+00:00",
-   "detalle_actualizado": "2026-12-11T17:05:12+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -667,8 +540,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T17:05:12+00:00",
-   "detalle_actualizado": "2026-12-11T17:05:12+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-12-11T14:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -707,8 +580,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T17:05:12+00:00",
-   "detalle_actualizado": "2026-12-11T11:05:13+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-12-03T21:05:11+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -748,8 +621,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T17:05:12+00:00",
-   "detalle_actualizado": "2026-12-11T17:05:12+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -783,8 +656,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T17:05:12+00:00",
-   "detalle_actualizado": "2026-12-11T11:05:13+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-12-07T21:05:12+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -817,8 +690,8 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-11T17:05:12+00:00",
-   "detalle_actualizado": "2026-12-11T11:05:13+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -860,8 +733,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T17:05:12+00:00",
-   "detalle_actualizado": "2026-12-11T11:05:13+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
    "relevancia": "baja",
@@ -893,7 +766,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T17:05:12+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
    "detalle_actualizado": "2026-12-11T16:05:12+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
@@ -6529,8 +6402,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T11:05:13+00:00",
-   "detalle_actualizado": "2026-12-11T11:05:13+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-10-06T23:05:12+00:00",
    "area": "tienda",
    "relevancia": "baja",
@@ -11237,8 +11110,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T11:05:13+00:00",
-   "detalle_actualizado": "2026-12-11T11:05:13+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-10-20T20:05:09+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -11602,8 +11475,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T11:05:13+00:00",
-   "detalle_actualizado": "2026-12-11T11:05:13+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-10-05T18:28:09+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -11919,8 +11792,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T11:05:13+00:00",
-   "detalle_actualizado": "2026-12-11T11:05:13+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-10-15T14:05:14+00:00",
    "cambio_estado": "2026-11-04T18:05:16+00:00",
    "area": "tienda",
@@ -12342,8 +12215,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T11:05:13+00:00",
-   "detalle_actualizado": "2026-12-11T11:05:13+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-10-26T21:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -12776,8 +12649,8 @@
    "fuente": "licitacion",
    "codigo": "1233613-82-LE26",
    "nombre": "EQUIPAMIENTO TECNOLÓGICO PROYECTO TP",
-   "estado": "otro",
-   "estado_glosa": "Desconocido",
+   "estado": "desierta",
+   "estado_glosa": "Desierta",
    "fecha_cierre": "2026-11-06T15:00:00-03:00",
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1233613-82-LE26",
    "descripcion": "ADQUISICIÓN DE EQUIPAMIENTO TECNOLÓGICO \r\nPARA ESTABLECIMIENTOS TÉCNICOS PROFESIONALES SEGÚN REX N° 1384",
@@ -12786,7 +12659,7 @@
    "region": "Región de Magallanes y de la Antártica",
    "comuna": "Porvenir",
    "fecha_publicacion": "2026-10-27T10:48:11-03:00",
-   "fecha_adjudicacion": "2026-11-13T19:00:00-03:00",
+   "fecha_adjudicacion": "2026-12-11T09:47:36-03:00",
    "moneda": "CLP",
    "tipo": "LE",
    "productos": [
@@ -12800,13 +12673,13 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T11:05:13+00:00",
-   "detalle_actualizado": "2026-12-11T11:05:13+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-10-27T14:05:10+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "detalle",
-   "cambio_estado": "2026-12-10T15:05:13+00:00"
+   "cambio_estado": "2026-12-11T18:05:15+00:00"
   },
   {
    "id": "LIC:3693-177-LE26",
@@ -14948,8 +14821,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T11:05:13+00:00",
-   "detalle_actualizado": "2026-12-11T11:05:13+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-11-04T19:05:12+00:00",
    "area": "tienda",
    "relevancia": "baja",
@@ -15549,8 +15422,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T11:05:13+00:00",
-   "detalle_actualizado": "2026-12-11T11:05:13+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-11-03T21:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -16185,8 +16058,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T11:05:13+00:00",
-   "detalle_actualizado": "2026-12-11T11:05:13+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-11-05T15:05:11+00:00",
    "area": "otros",
    "relevancia": "baja",
@@ -16228,8 +16101,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T11:05:13+00:00",
-   "detalle_actualizado": "2026-12-11T11:05:13+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-11-02T21:05:10+00:00",
    "area": "tienda",
    "relevancia": "baja",
@@ -17034,8 +16907,8 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-11T11:05:13+00:00",
-   "detalle_actualizado": "2026-12-11T11:05:13+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-11-13T14:05:11+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -17608,8 +17481,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T11:05:13+00:00",
-   "detalle_actualizado": "2026-12-11T11:05:13+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-11-12T17:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -17896,8 +17769,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T10:05:12+00:00",
-   "detalle_actualizado": "2026-12-11T10:05:12+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-11-25T16:05:17+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -18368,8 +18241,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T10:05:12+00:00",
-   "detalle_actualizado": "2026-12-11T10:05:12+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-11-25T21:05:20+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -18498,8 +18371,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T10:05:12+00:00",
-   "detalle_actualizado": "2026-12-11T10:05:12+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-11-27T16:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19178,11 +19051,11 @@
    "origen": "api",
    "codigo": "3764-703-COT26",
    "nombre": "SERVICIO CAPACITACION DRONES - DIRECCION DE OBRAS",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "adjudicada",
+   "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-01T11:44:00-03:00",
    "fecha_cierre": "2026-12-02T16:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-02 16:05",
+   "fecha_ultimo_cambio": "2026-12-11 09:15",
    "organismo": "I MUNICIPALIDAD DE NANCAGUA",
    "unidad": "I MUNICIPALIDAD DE NANCAGUA",
    "region": "Región del Libertador General Bernardo O´Higgins",
@@ -19207,13 +19080,27 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T10:05:12+00:00",
-   "detalle_actualizado": "2026-12-11T10:05:12+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-12-01T15:05:12+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
    "coincide_en": "titulo",
-   "cambio_estado": "2026-12-02T19:05:13+00:00"
+   "cambio_estado": "2026-12-11T18:05:15+00:00",
+   "resultado": {
+    "ofertas": 7,
+    "oferta_minima": 747000.0,
+    "ganador": {
+     "nombre": "AEREO SPA",
+     "monto": 747000.0,
+     "es_aereo": true
+    },
+    "aereo": {
+     "monto": 747000.0,
+     "lugar": 1,
+     "gano": true
+    }
+   }
   },
   {
    "id": "CA:2321-314-COT26",
@@ -19714,8 +19601,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T11:05:13+00:00",
-   "detalle_actualizado": "2026-12-11T11:05:13+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-11-19T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19748,8 +19635,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T11:05:13+00:00",
-   "detalle_actualizado": "2026-12-11T11:05:13+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-11-23T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19789,8 +19676,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T10:05:12+00:00",
-   "detalle_actualizado": "2026-12-11T10:05:12+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-12-01T17:05:19+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19826,8 +19713,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T11:05:13+00:00",
-   "detalle_actualizado": "2026-12-11T11:05:13+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-11-13T16:05:12+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -20074,8 +19961,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T10:05:12+00:00",
-   "detalle_actualizado": "2026-12-11T10:05:12+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-12-02T16:05:14+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -20509,8 +20396,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T10:05:12+00:00",
-   "detalle_actualizado": "2026-12-11T10:05:12+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-12-04T12:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -20605,7 +20492,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T10:05:12+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-12-03T15:05:12+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -20619,7 +20506,7 @@
    "adjuntos": [
     "ESPECIFICACIONES TECNICAS.pdf"
    ],
-   "detalle_actualizado": "2026-12-11T10:05:12+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "cambio_estado": "2026-12-07T12:05:13+00:00"
   },
   {
@@ -20656,8 +20543,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T10:05:12+00:00",
-   "detalle_actualizado": "2026-12-11T10:05:12+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-12-03T19:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -20737,8 +20624,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T10:05:12+00:00",
-   "detalle_actualizado": "2026-12-11T10:05:12+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-12-04T20:05:09+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -20830,8 +20717,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T10:05:12+00:00",
-   "detalle_actualizado": "2026-12-11T10:05:12+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-12-04T12:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -20920,8 +20807,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T11:05:13+00:00",
-   "detalle_actualizado": "2026-12-11T11:05:13+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -20956,8 +20843,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T11:05:13+00:00",
-   "detalle_actualizado": "2026-12-11T11:05:13+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-11-26T18:05:12+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -20990,8 +20877,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T11:05:13+00:00",
-   "detalle_actualizado": "2026-12-11T11:05:13+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-11-27T14:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21128,8 +21015,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T10:05:12+00:00",
-   "detalle_actualizado": "2026-12-11T10:05:12+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-12-04T18:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21169,8 +21056,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T10:05:12+00:00",
-   "detalle_actualizado": "2026-12-11T10:05:12+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-12-04T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21265,8 +21152,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T10:05:12+00:00",
-   "detalle_actualizado": "2026-12-11T10:05:12+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-12-07T20:05:21+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21331,8 +21218,8 @@
    "fuente": "licitacion",
    "codigo": "2952-23-LP26",
    "nombre": "SERVICIO DE DESARROLLO DE CONTROLADOR DE VUELO",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "adjudicada",
+   "estado_glosa": "Adjudicada",
    "fecha_cierre": "2026-12-09T15:01:00-03:00",
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2952-23-LP26",
    "descripcion": "LA NECESIDAD DE CONTRATAR EL “SERVICIO DE DESARROLLO, IMPLEMENTACIÓN E INTEGRACIÓN PROGRESIVA DE CONTROLADOR DE VUELO GENÉRICO, CON SUMINISTRO DE PLATAFORMAS RPAS Y SISTEMA DE DETECCIÓN ASOCIADO”, SEGÚN ESPECIFICACIONES TECNICAS DESCRITAS EN ANEXO A ADJUNTO.",
@@ -21341,7 +21228,7 @@
    "region": "Región del Biobío",
    "comuna": "Talcahuano",
    "fecha_publicacion": "2026-11-16T16:35:00-03:00",
-   "fecha_adjudicacion": "2026-12-11T17:00:00-03:00",
+   "fecha_adjudicacion": "2026-12-11T09:55:26-03:00",
    "monto": 235000.0,
    "moneda": "USD",
    "tipo": "LP",
@@ -21354,12 +21241,13 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T11:05:13+00:00",
-   "detalle_actualizado": "2026-12-11T11:05:13+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-11-16T20:05:10+00:00",
    "area": "servicios",
    "relevancia": "alta",
-   "coincide_en": "detalle"
+   "coincide_en": "detalle",
+   "cambio_estado": "2026-12-11T18:05:15+00:00"
   },
   {
    "id": "CA:2852-338-COT26",
@@ -21405,8 +21293,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T10:05:12+00:00",
-   "detalle_actualizado": "2026-12-11T10:05:12+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-12-02T12:05:15+00:00",
    "area": "tienda",
    "relevancia": "baja",
@@ -21452,8 +21340,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T10:05:12+00:00",
-   "detalle_actualizado": "2026-12-11T10:05:12+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-12-02T16:05:14+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21521,11 +21409,11 @@
    "origen": "api",
    "codigo": "1574-110-COT26",
    "nombre": "Contratación de servicios de capacitación “Operación, Manejo y Seguridad en el uso de Drones\"- SC 62.014",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "adjudicada",
+   "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-07T09:09:00-03:00",
    "fecha_cierre": "2026-12-10T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-10 12:05",
+   "fecha_ultimo_cambio": "2026-12-11 09:00",
    "organismo": "JUNTA NACIONAL DE JARDINES         INFANTILES",
    "unidad": "Junji - IV Región",
    "region": "Región de Coquimbo ",
@@ -21549,12 +21437,22 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T10:05:12+00:00",
-   "detalle_actualizado": "2026-12-11T10:05:12+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-12-07T13:05:16+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
-   "coincide_en": "titulo"
+   "coincide_en": "titulo",
+   "resultado": {
+    "ofertas": 2,
+    "oferta_minima": 600000.0,
+    "ganador": {
+     "nombre": "DRON CHILE SPA",
+     "monto": 639000.0,
+     "es_aereo": false
+    }
+   },
+   "cambio_estado": "2026-12-11T18:05:15+00:00"
   },
   {
    "id": "CA:660-35-COT26",
@@ -21562,11 +21460,11 @@
    "origen": "api",
    "codigo": "660-35-COT26",
    "nombre": "DRON, PARACAÍDAS DE DRON Y MEMORIA",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "desierta",
+   "estado_glosa": "Desierta",
    "fecha_publicacion": "2026-12-07T14:52:00-03:00",
    "fecha_cierre": "2026-12-10T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-10 12:05",
+   "fecha_ultimo_cambio": "2026-12-11 11:20",
    "organismo": "Ministerio de Vivienda y Urbanismo",
    "unidad": "SEREMI IX REGION",
    "region": "Región de la Araucanía ",
@@ -21589,13 +21487,17 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T10:05:12+00:00",
-   "detalle_actualizado": "2026-12-11T10:05:12+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-12-07T18:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo",
-   "cambio_estado": "2026-12-10T15:05:13+00:00"
+   "cambio_estado": "2026-12-11T18:05:15+00:00",
+   "resultado": {
+    "ofertas": 7,
+    "oferta_minima": 4795698.0
+   }
   },
   {
    "id": "CA:1182705-251-COT26",
@@ -21632,8 +21534,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T17:05:12+00:00",
-   "detalle_actualizado": "2026-12-11T17:05:12+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-12-09T15:05:15+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -21687,8 +21589,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T17:05:12+00:00",
-   "detalle_actualizado": "2026-12-11T17:05:12+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-12-09T15:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21726,8 +21628,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T11:05:13+00:00",
-   "detalle_actualizado": "2026-12-11T11:05:13+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21763,8 +21665,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T11:05:13+00:00",
-   "detalle_actualizado": "2026-12-11T11:05:13+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21799,8 +21701,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T11:05:13+00:00",
-   "detalle_actualizado": "2026-12-11T11:05:13+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-12-01T20:05:21+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21841,8 +21743,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T17:05:12+00:00",
-   "detalle_actualizado": "2026-12-11T17:05:12+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-12-09T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21883,8 +21785,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T17:05:12+00:00",
-   "detalle_actualizado": "2026-12-11T17:05:12+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21926,8 +21828,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T10:05:12+00:00",
-   "detalle_actualizado": "2026-12-11T10:05:12+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-12-07T18:05:15+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -22019,13 +21921,141 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T17:05:12+00:00",
-   "detalle_actualizado": "2026-12-11T17:05:12+00:00",
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-12-09T16:05:13+00:00",
    "area": "gestion",
    "relevancia": "alta",
    "coincide_en": "titulo",
    "cambio_estado": "2026-12-11T15:05:14+00:00"
+  },
+  {
+   "id": "CA:3269-124-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "3269-124-COT26",
+   "nombre": "BATERÍAS Y CARGADOR INTELIGENTE PARA DJI MATRICE 400 S.A. 113",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-10T14:35:00-03:00",
+   "fecha_cierre": "2026-12-11T14:50:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-11 14:55",
+   "organismo": "SERVICIO AEROFOTOGRAMETRICO DEL GENERAL JUAN SOLER MANFREDINI",
+   "unidad": "Servicio Aerofotogramétrico",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 7000000.0,
+   "moneda": "CLP",
+   "ofertas": 8,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=3269-124-COT26",
+   "descripcion": "Se requiere la adquisición de 02 batería inteligente de vuelo TB100 y 01 estación de carga BS100 para DJI Matrice 400.\nEL INCUMPLIMIENTO EN QUE INCURRA EL PROVEEDOR A LO SOLICITADO EN LA ORDEN DE COMPRA SERÁ INFORMADO A LA DIRECCIÓN DE COMPRAS PÚBLICAS CON EL PROPÓSITO DE DEJAR CONSTANCIA EN LA FICHA DEL PROVEEDOR, COMO ASIMISMO AFECTE SU PARTICIPACIÓN EN FUTUROS PROCESOS DE ADQUISICIONES.\nLa Garantía debe cubrir defectos de fabricación, fallas prematuras y problemas de carga y funcionamiento.",
+   "direccion_entrega": "Avenida Diego Barros Ortiz 2300, Pudahuel (al interior de la base militar de la FACH, IIa Brigada Aérea), Pudahuel, Región Metropolitana de Santiago",
+   "plazo_entrega_dias": 5,
+   "productos": [
+    "Baterías recargables — Batería inteligente de vuelo TB100 para DJI Matrice 400 o equivalentes, capacidad igual o superior a 20.254 mAh, voltaje estándar 48,23V, Voltaje máximo de carga 54,6 v., Tecnología Li -ion 13S, Energía 977 Wh, Temperatura de carga 5ºC a 45ºC, Temperatura de descarga -20ºC a 75ºC, Potencia máxima de carga 2C, Vida útil especificada hasta 400 ciclos de carga.",
+    "Cargadores de baterías — Estación de carga inteligente BS100 o equivalente, compatibilidad batería TB100, compatible técnicamente con el Matrice 400, dimensiones 605x400x250mm. Peso neto aprox. 11.8 kg, Alimentación  de entrada 100-240 v ac, 50-60 Hz, 10A, Debe contar con tres puertos de carga TB100, con 2 puertos para batería WB37, permitir la carga simultanea de las baterías TB100 y bateríasWB37. Potencia de salida para batería TB100: APROX. 1.185W A 100-110 V, 1474 w a 110-180 v y 2.184 a 180-240, puerto USB-C y tran"
+   ],
+   "terminos": [
+    "Marcas (DJI, Autel…)"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
+   "primera_deteccion": "2026-12-10T18:05:14+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-11T18:05:15+00:00"
+  },
+  {
+   "id": "CA:1561172-3-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "1561172-3-COT26",
+   "nombre": "ADQUISICIÓN DE DRON DJI MINI 5 PRO CON CÁMARA ÓPTICA DE ALTA RESOLUCIÓN PARA EL FORTALECIMIENTO DE LAS LABORES DE MONITOREO, OBSERVACIÓN Y VIGILANCIA INSTITUCIONAL",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-09T11:47:00-03:00",
+   "fecha_cierre": "2026-12-11T15:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-11 15:05",
+   "organismo": "SERVICIO NACIONAL DE PESCA Y ACUICULTURA",
+   "unidad": "IV Sernapesca Coquimbo Cuenta Extrapresupuestaria",
+   "region": "Región de Coquimbo ",
+   "monto": 1539990.0,
+   "moneda": "CLP",
+   "ofertas": 6,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=1561172-3-COT26",
+   "descripcion": "Adquirir un sistema de aeronave pilotada a distancia (RPA o dron) DJI Mini 5 Pro, equipado con cámara óptica de alta resolución, control remoto con pantalla integrada y accesorios complementarios, destinado a fortalecer las labores institucionales de observación, monitoreo territorial y vigilancia preventiva. El sistema permitirá obtener fotografías de hasta 50 megapíxeles y registros audiovisuales en resolución 4K,incorporación de un paracaídas, accesorios y equipamientos complementario",
+   "direccion_entrega": "Avenida Videla N°340, Oficina N°709, Piso séptimo, Edificio Arenas, Coquimbo. (Horario de oficina de Lunes a Jueves de 08:30-16:30 y viernes de 08:30 – 15:30).",
+   "plazo_entrega_dias": 3,
+   "productos": [
+    "Aviones objetivo o de reconocimiento — Dron DJI Mini 5 Pro, preferentemente en su configuración Fly More Combo con control remoto DJI RC 2 o una configuración equivalente que incluya los accesorios y equipamiento complementarios necesarios para su adecuada operación institucional, e incoroporar paracaídas de seguridad."
+   ],
+   "adjuntos": [
+    "BORRADOR Compra Agil_Dron Óptico_DJI Mini 5 pro.docx",
+    "ANEXO N°1 Compra Sustentables.docx"
+   ],
+   "terminos": [
+    "Dron",
+    "RPA / RPAS",
+    "Aeronave no tripulada",
+    "Marcas (DJI, Autel…)"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
+   "primera_deteccion": "2026-12-09T15:05:15+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-11T18:05:15+00:00"
+  },
+  {
+   "id": "CA:2561-285-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "2561-285-COT26",
+   "nombre": "CURSO OPERADOR DE DRONES PARA VIGILANCIA Y SEGURIDAD",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-10T12:12:00-03:00",
+   "fecha_cierre": "2026-12-11T15:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-11 15:05",
+   "organismo": "Escuela de Gendarmeria",
+   "unidad": "Escuela de Gendarmería",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 1500000.0,
+   "moneda": "CLP",
+   "ofertas": 3,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=2561-285-COT26",
+   "descripcion": "SE REQUIERE LA ADQUISICIÓN DE CURSO OPERADOR DE DRONES PARA VIGILANCIA Y SEGURIDAD,PARA LA ESCUELA DE GENDARMERIA DE CHILE DE ACUERDO A LO DISPUESTO EN REQUERIMIENTO ADMINISTRATIVO Y ESPECIFICACIONES TÉCNICAS ADJUNTO EN ARCHIVO (FOTOGRAFIAS). (E1O2RT9).",
+   "direccion_entrega": "GENDARME ALEX VILLAGRAN PAÑINAO   1153 (EX ARTEMIO GUTIERREZ)",
+   "plazo_entrega_dias": 5,
+   "productos": [
+    "Capacitación a empleados — SE REQUIERE LA ADQUSICIÓN DE CURSO OPERADOR DE DRONES PARA VIGILANCIA Y SEGURIDAD\nPARA 15 PARTICIPANTES, DE ACUERDO A LO DISPUESTO EN REQUERIMIENTO ADMINISTRATIVO Y ESPECIFICACIONES TÉCNICAS EN  ADJUNTO."
+   ],
+   "adjuntos": [
+    "BASES TÉCNICAS.pdf",
+    "Formulario 3.docx",
+    "requerimientos AG cursos.pdf"
+   ],
+   "terminos": [
+    "Dron",
+    "Credencial / piloto"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
+   "primera_deteccion": "2026-12-10T16:05:12+00:00",
+   "area": "capacitacion",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-11T18:05:15+00:00"
   }
  ]
 }
