@@ -1,25 +1,25 @@
 {
- "generado": "2026-12-11T13:05:21+00:00",
- "proxima_actualizacion": "2026-12-11T14:05:21+00:00",
+ "generado": "2026-12-11T14:05:12+00:00",
+ "proxima_actualizacion": "2026-12-11T15:05:12+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-11T13:05:21+00:00",
+   "ultima_ok": "2026-12-11T14:05:12+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 4058,
-   "detalles_consultados": 21,
+   "revisadas": 4084,
+   "detalles_consultados": 42,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-11T13:05:21+00:00",
+   "ultima_ok": "2026-12-11T14:05:12+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 10,
+   "revisadas": 12,
    "detalles_consultados": 13,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
@@ -76,7 +76,10 @@
    "categoria": "derivado"
   }
  ],
- "nuevas_en_esta_ejecucion": [],
+ "nuevas_en_esta_ejecucion": [
+  "CA:685-28-COT26",
+  "CA:5520-964-COT26"
+ ],
  "por_revisar": [
   {
    "id": "CA:5416-1096-COT26",
@@ -133,8 +136,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T13:05:21+00:00",
-   "detalle_actualizado": "2026-12-11T13:05:21+00:00",
+   "ultima_actualizacion": "2026-12-11T14:05:12+00:00",
+   "detalle_actualizado": "2026-12-11T14:05:12+00:00",
    "primera_deteccion": "2026-12-09T16:05:13+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -171,7 +174,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T13:05:21+00:00",
+   "ultima_actualizacion": "2026-12-11T14:05:12+00:00",
    "detalle_actualizado": "2026-12-11T00:05:24+00:00",
    "primera_deteccion": "2026-12-10T18:05:14+00:00",
    "area": "tienda",
@@ -215,8 +218,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T13:05:21+00:00",
-   "detalle_actualizado": "2026-12-11T13:05:21+00:00",
+   "ultima_actualizacion": "2026-12-11T14:05:12+00:00",
+   "detalle_actualizado": "2026-12-11T14:05:12+00:00",
    "primera_deteccion": "2026-12-09T15:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -258,8 +261,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T13:05:21+00:00",
-   "detalle_actualizado": "2026-12-11T13:05:21+00:00",
+   "ultima_actualizacion": "2026-12-11T14:05:12+00:00",
+   "detalle_actualizado": "2026-12-11T14:05:12+00:00",
    "primera_deteccion": "2026-12-10T16:05:12+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -380,9 +383,52 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T13:05:21+00:00",
-   "detalle_actualizado": "2026-12-11T13:05:21+00:00",
+   "ultima_actualizacion": "2026-12-11T14:05:12+00:00",
+   "detalle_actualizado": "2026-12-11T14:05:12+00:00",
    "primera_deteccion": "2026-12-10T14:05:11+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:5520-964-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "5520-964-COT26",
+   "nombre": "Adquisición de software para planificación de vuelos y levantamiento LiDAR",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-11T10:53:00-03:00",
+   "fecha_cierre": "2026-12-14T08:30:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-11 10:55",
+   "organismo": "UNIVERSIDAD DE CHILE",
+   "unidad": "FCFM IDIEM",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 1900.0,
+   "moneda": "EUR",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=5520-964-COT26",
+   "descripcion": "IDIEM - Universidad de Chile, requiere software especializado para la planificación de campañas de levantamiento LiDAR, en el marco del proyecto Diagnóstico de la Tubería de Los Bronces, con la finalidad de optimizar los parámetros de vuelo, maximizar la densidad de puntos y mejorar la eficiencia en la cobertura de los levantamientos aéreos. Se debe adjuntar cotización y contacto para coordinación de la entrega de los servicios. Pago con OC a 30 días.",
+   "direccion_entrega": "Plaza Ercilla 88",
+   "plazo_entrega_dias": 1,
+   "productos": [
+    "Software de control de vuelo — Software UgCS EXPERT o de similares características técnicas, para la planificación de vuelos de drones destinados a levantamientos LiDAR. Debe permitir el diseño de rutas de vuelo, configuración de alturas y velocidades, seguimiento del terreno y optimización de los parámetros de vuelo, densidad de puntos y cobertura del levantamiento. Debe incluir licencia y activación del software."
+   ],
+   "adjuntos": [
+    "CDC COMPRA ÁGIL.pdf"
+   ],
+   "terminos": [
+    "Dron",
+    "LiDAR",
+    "Servicios aéreos"
+   ],
+   "categorias": [
+    "derivado",
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-11T14:05:12+00:00",
+   "detalle_actualizado": "2026-12-11T14:05:12+00:00",
+   "primera_deteccion": "2026-12-11T14:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo"
@@ -416,7 +462,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T13:05:21+00:00",
+   "ultima_actualizacion": "2026-12-11T14:05:12+00:00",
    "detalle_actualizado": "2026-12-11T11:05:13+00:00",
    "primera_deteccion": "2026-12-01T16:05:16+00:00",
    "area": "tienda",
@@ -460,10 +506,50 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T13:05:21+00:00",
-   "detalle_actualizado": "2026-12-11T13:05:21+00:00",
+   "ultima_actualizacion": "2026-12-11T14:05:12+00:00",
+   "detalle_actualizado": "2026-12-11T14:05:12+00:00",
    "primera_deteccion": "2026-12-10T16:05:12+00:00",
    "area": "gestion",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:685-28-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "685-28-COT26",
+   "nombre": "Compra de Dron y accesorios",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-11T10:32:00-03:00",
+   "fecha_cierre": "2026-12-15T12:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-11 10:35",
+   "organismo": "SEREMI Bienes Nacionales Región Metropolitana",
+   "unidad": "SEREMI Metropolitana",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 835000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=685-28-COT26",
+   "descripcion": "Compra de Dron y accesorios",
+   "direccion_entrega": "MONEDA 970 PISO 11",
+   "plazo_entrega_dias": 3,
+   "productos": [
+    "Cargadores de baterías — Compra de Dron y accesorios; Dron, Helice y Cargador. Se adjunta archivo con fotos referenciales. Producto puede ser original o similar"
+   ],
+   "adjuntos": [
+    "Equipo Dron y Accesorios.docx"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-11T14:05:12+00:00",
+   "detalle_actualizado": "2026-12-11T14:05:12+00:00",
+   "primera_deteccion": "2026-12-11T14:05:12+00:00",
+   "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo"
   },
@@ -500,7 +586,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T13:05:21+00:00",
+   "ultima_actualizacion": "2026-12-11T14:05:12+00:00",
    "detalle_actualizado": "2026-12-11T11:05:13+00:00",
    "primera_deteccion": "2026-12-03T21:05:11+00:00",
    "area": "servicios",
@@ -535,7 +621,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T13:05:21+00:00",
+   "ultima_actualizacion": "2026-12-11T14:05:12+00:00",
    "detalle_actualizado": "2026-12-11T11:05:13+00:00",
    "primera_deteccion": "2026-12-07T21:05:12+00:00",
    "area": "capacitacion",
@@ -569,7 +655,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-11T13:05:21+00:00",
+   "ultima_actualizacion": "2026-12-11T14:05:12+00:00",
    "detalle_actualizado": "2026-12-11T11:05:13+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
@@ -612,7 +698,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T13:05:21+00:00",
+   "ultima_actualizacion": "2026-12-11T14:05:12+00:00",
    "detalle_actualizado": "2026-12-11T11:05:13+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
@@ -21351,8 +21437,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T13:05:21+00:00",
-   "detalle_actualizado": "2026-12-11T13:05:21+00:00",
+   "ultima_actualizacion": "2026-12-11T14:05:12+00:00",
+   "detalle_actualizado": "2026-12-11T14:05:12+00:00",
    "primera_deteccion": "2026-12-09T15:05:15+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -21406,8 +21492,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T13:05:21+00:00",
-   "detalle_actualizado": "2026-12-11T13:05:21+00:00",
+   "ultima_actualizacion": "2026-12-11T14:05:12+00:00",
+   "detalle_actualizado": "2026-12-11T14:05:12+00:00",
    "primera_deteccion": "2026-12-09T15:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21560,8 +21646,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T13:05:21+00:00",
-   "detalle_actualizado": "2026-12-11T13:05:21+00:00",
+   "ultima_actualizacion": "2026-12-11T14:05:12+00:00",
+   "detalle_actualizado": "2026-12-11T14:05:12+00:00",
    "primera_deteccion": "2026-12-09T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21602,8 +21688,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T13:05:21+00:00",
-   "detalle_actualizado": "2026-12-11T13:05:21+00:00",
+   "ultima_actualizacion": "2026-12-11T14:05:12+00:00",
+   "detalle_actualizado": "2026-12-11T14:05:12+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
