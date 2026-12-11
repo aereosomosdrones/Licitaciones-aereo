@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-11T18:05:15+00:00",
- "proxima_actualizacion": "2026-12-11T19:05:15+00:00",
+ "generado": "2026-12-11T19:05:21+00:00",
+ "proxima_actualizacion": "2026-12-11T20:05:21+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-11T18:05:15+00:00",
+   "ultima_ok": "2026-12-11T19:05:21+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 4071,
-   "detalles_consultados": 57,
+   "revisadas": 4039,
+   "detalles_consultados": 56,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-11T18:05:15+00:00",
+   "ultima_ok": "2026-12-11T19:05:21+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 17,
-   "detalles_consultados": 38,
+   "revisadas": 19,
+   "detalles_consultados": 30,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -76,7 +76,10 @@
    "categoria": "derivado"
   }
  ],
- "nuevas_en_esta_ejecucion": [],
+ "nuevas_en_esta_ejecucion": [
+  "CA:1208066-599-COT26",
+  "CA:48-155-COT26"
+ ],
  "por_revisar": [
   {
    "id": "CA:5416-1096-COT26",
@@ -94,50 +97,23 @@
     "Formulario Antecedentes Compra Ágil Taller Gestores V1.pdf",
     "Formulario Especificaciones Técnicas EETT Compra Ágil taller gest.pdf"
    ]
+  },
+  {
+   "id": "CA:5066-318-COT26",
+   "codigo": "5066-318-COT26",
+   "nombre": "Curso de conducción A-3 A-5 SA N°55 DOM",
+   "organismo": "I MUNICIPALIDAD DE PITRUFQUEN",
+   "region": "Región de la Araucanía ",
+   "fecha_publicacion": "2026-12-11T15:58:00-03:00",
+   "fecha_cierre": "2026-12-14T09:00:00-03:00",
+   "monto": 1000000.0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=5066-318-COT26",
+   "adjuntos": [
+    "ttr curso conducción.pdf"
+   ]
   }
  ],
  "items": [
-  {
-   "id": "CA:1469-4580-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "1469-4580-COT26",
-   "nombre": "2-46182 Adquisición Dron, ciudad de Talca.",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-02T10:01:00-03:00",
-   "fecha_cierre": "2026-12-11T15:33:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-10 15:30",
-   "organismo": "UNIVERSIDAD DE TALCA",
-   "unidad": "Universidad de Talca",
-   "region": "Región del Maule ",
-   "monto": 1200000.0,
-   "moneda": "CLP",
-   "ofertas": 13,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=1469-4580-COT26",
-   "descripcion": "Se requiere Adquisición Dron, ciudad de Talca.",
-   "direccion_entrega": "Escuela de Arquitectura, Universidad De Talca, Campus Talca, Av. Lircay s/n – Talca.",
-   "plazo_entrega_dias": 5,
-   "productos": [
-    "Cámaras aéreas — Se requiere Adquisición Dron, ciudad de Talca."
-   ],
-   "adjuntos": [
-    "7. Solicitud de Compra Ágil_Dron.docx"
-   ],
-   "terminos": [
-    "Dron"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-11T01:05:19+00:00",
-   "detalle_actualizado": "2026-12-11T01:05:19+00:00",
-   "primera_deteccion": "2026-12-02T13:05:13+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo",
-   "cambio_estado": "2026-12-11T01:05:19+00:00"
-  },
   {
    "id": "CA:1079486-252-COT26",
    "fuente": "compra_agil",
@@ -212,8 +188,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
-   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
+   "ultima_actualizacion": "2026-12-11T19:05:21+00:00",
+   "detalle_actualizado": "2026-12-11T19:05:21+00:00",
    "primera_deteccion": "2026-12-10T14:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -255,10 +231,53 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
-   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
+   "ultima_actualizacion": "2026-12-11T19:05:21+00:00",
+   "detalle_actualizado": "2026-12-11T19:05:21+00:00",
    "primera_deteccion": "2026-12-11T14:05:12+00:00",
    "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:1208066-599-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "1208066-599-COT26",
+   "nombre": "LEVANTAMIENTO TOPOGRÁFICO GEORREFERENCIADO MEDIANTE DRON (UAV) SECTOR NORTE",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-11T15:30:00-03:00",
+   "fecha_cierre": "2026-12-14T09:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-11 15:30",
+   "organismo": "UNIVERSIDAD DE TALCA",
+   "unidad": "ADMINISTRACIÓN DE CAMPUS",
+   "region": "Región del Maule ",
+   "monto": 7000000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=1208066-599-COT26",
+   "descripcion": "La Universidad de Talca requiere el servicio levantamiento topográfico de distintas áreas de campus Lircay.\nLa Universidad dispondrá de un profesional Inspector Técnico en Obra (ITO), el cual, hará entrega inicial de terreno, realizará supervisión aleatoria o permanente, verificará la calidad y correcta ejecución de los trabajos y dará la conformidad final de los productos o servicios recibidos generando un acta de recepción, la cual será suscrita digitalmente.",
+   "direccion_entrega": "Avenida Lircay S/N°, Talca. ",
+   "plazo_entrega_dias": 10,
+   "productos": [
+    "Topografía — El contratista deberá considerar en su Oferta Económica todas las acciones y aquellos detalles menores que signifiquen una correcta ejecución y servicios solicitados indicados en especificaciones técnicas.\n\nCualquier discrepancia u omisión respecto de alguna partida, indicación o solicitud no especificada claramente o no considerada en las presentes Especificaciones Técnicas o planos referenciales del proyecto, necesarias para el correcto funcionamiento de la obra, regularización, normalización "
+   ],
+   "adjuntos": [
+    "Anexo2-RequisitosTecnicos_2026.xlsx",
+    "Anexo1-Cotizacióndelproveedor_2026.xlsx",
+    "EETT-CA-Topografia_2026.docx"
+   ],
+   "terminos": [
+    "Dron",
+    "UAV / UAS"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-11T19:05:21+00:00",
+   "detalle_actualizado": "2026-12-11T19:05:21+00:00",
+   "primera_deteccion": "2026-12-11T19:05:21+00:00",
+   "area": "servicios",
    "relevancia": "alta",
    "coincide_en": "titulo"
   },
@@ -295,8 +314,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
-   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
+   "ultima_actualizacion": "2026-12-11T19:05:21+00:00",
+   "detalle_actualizado": "2026-12-11T19:05:21+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -336,8 +355,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
-   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
+   "ultima_actualizacion": "2026-12-11T19:05:21+00:00",
+   "detalle_actualizado": "2026-12-11T19:05:21+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -372,7 +391,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "ultima_actualizacion": "2026-12-11T19:05:21+00:00",
    "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-12-01T16:05:16+00:00",
    "area": "tienda",
@@ -414,8 +433,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
-   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
+   "ultima_actualizacion": "2026-12-11T19:05:21+00:00",
+   "detalle_actualizado": "2026-12-11T19:05:21+00:00",
    "primera_deteccion": "2026-12-11T17:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -458,8 +477,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
-   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
+   "ultima_actualizacion": "2026-12-11T19:05:21+00:00",
+   "detalle_actualizado": "2026-12-11T19:05:21+00:00",
    "primera_deteccion": "2026-12-10T16:05:12+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -500,8 +519,8 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
-   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
+   "ultima_actualizacion": "2026-12-11T19:05:21+00:00",
+   "detalle_actualizado": "2026-12-11T19:05:21+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -540,12 +559,61 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
-   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
+   "ultima_actualizacion": "2026-12-11T19:05:21+00:00",
+   "detalle_actualizado": "2026-12-11T19:05:21+00:00",
    "primera_deteccion": "2026-12-11T14:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:48-155-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "48-155-COT26",
+   "nombre": "Adquisición de equipos de audio, vídeo y tecnología.",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-11T15:45:00-03:00",
+   "fecha_cierre": "2026-12-15T18:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-11 15:50",
+   "organismo": "SERVICIO DE VIVIENDA Y URBANIZACION AREA METROPOLITANA",
+   "unidad": "SERVIU Metropolitano",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 7000000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=48-155-COT26",
+   "descripcion": "1.\t1 celular con las siguientes características.\n2.\t1 Set micrófonos inalámbricos para smartphone y cámara.\n3.\t1 Drone \n4.\t1 Cámara web PTZ OBSBOT Tiny 2\n5.\t1 Trípode de aluminio Ulanzi Ombra\n6.\t1 Rollo de cable UTP Cat 6 para exterior\n7.\t1 Conversor Blackmagic SDI a HDMI 3G\n8.\t1 Mezclador ATEM Mini Pro ISO\n9.\t1 Kit de distribución de antenas UHF\n10.\t1 Sistema de columna Topp Pro EVENT 2K\n\n- ver adjunto.",
+   "direccion_entrega": "Arturo Prat 42 (bodega)",
+   "plazo_entrega_dias": 3,
+   "productos": [
+    "Rollos de cable — 1 Rollo de cable UTP Cat 6 para exterior\nCable Big Cable para exterior, calibre 23 AWG, con conductor CCA (aluminio revestido de cobre). Se solicitan 100 m. La publicación corresponde a un rollo de 305 m. \n-ver adjunto.",
+    "Mezcladores — 1 Mezclador ATEM Mini Pro ISO\nCuatro entradas HDMI. Grabación simultánea de hasta cinco archivos H.264: cuatro señales limpias y el programa final. Panel frontal para cambios de cámara, transiciones, efectos digitales y gráficos. Salida de cámara web Full HD 1080p. Guarda un proyecto de DaVinci Resolve para cambiar tomas, remezclar audio y corregir color. Los archivos incorporan código de tiempo sincronizado y número de cámara.\n-ver adjunto.",
+    "Conversores de señales — 1 Conversor Blackmagic SDI a HDMI 3G\nConvierte la señal SDI de una cámara en HDMI para un monitor, televisor o proyector. Una entrada con detección automática SD/HD/3G-SDI, compatible con niveles A y B. Una salida HDMI tipo A y una salida SDI derivada para encadenar otro equipo. Resolución hasta 1080p60, color YUV 4:2:2 y alimentación por USB.\n-ver adjunto.",
+    "Columnas electrónicas — 1 Sistema de columna Topp Pro EVENT 2K\nSubwoofer activo de 15? y dos módulos pasivos con seis parlantes de 3,5? cada uno. Amplificación clase D de 1.000 W continuos (500 W para el subwoofer y 500 W para la columna), 2.000 W de programa y 4.000 W de pico. SPL máximo de 128 dB a 1 m, cobertura horizontal de 120°, respuesta de 40 Hz a 20 kHz (-10 dB) y cruce a 220 Hz.\nCuatro entradas combinadas XLR/jack de 6,35 mm, una entrada estéreo RCA, una entrada estéreo de 3,5 mm y una salida XLR. ver adjunto",
+    "Teléfonos celulares — 1 CELULAR CON LAS SIGUIENTES CARACTERÍSTICAS\n• Procesador y memoria: Chips tope de línea (como familias Snapdragon 8 Elite/Gen, MediaTek Dimensity de gama alta o chips de Apple), acompañados normalmente de 12 GB a 16 GB de RAM para un mejor desempeño y almacenamiento desde 256 GB para contener largos minutos de audio y video.\n-ver adjunto",
+    "Cámaras digitales — 1 Cámara web PTZ OBSBOT Tiny 2\nCámara web PTZ con enfoque automático, HDR y seguimiento por IA. Resolución 4K hasta 30 fps o Full HD hasta 60 fps.\n-ver adjunto",
+    "Cámaras aéreas — 1 Drone \nCaracterísticas: \n- Resolución de la cámara: 4K\n- Accesorios (estuche, baterías, aspas, etc)\n- Tiempo de grabación continua aceptable\n- memoria para grabación\n- estabilidad en vuelo\n-ver adjunto.",
+    "Trípodes — 1 Trípode de aluminio Ulanzi Ombra\nAltura regulable de 49,5 a 158 cm. Patas de cuatro secciones con cierres rápidos y ángulo ajustable. Cabezal de bola de 360° con bloqueo y orientación horizontal o vertical. Placa de liberación rápida con tornillo de ¼?. Tubos y columna central de perfil triangular para facilitar el agarre y reducir el volumen. Confirmar la capacidad de carga en kg con el proveedor para validar la compatibilidad con la cámara PTZ.\n-ver adjunto",
+    "Micrófonos — 1 Set micrófonos inalámbricos para smartphone y cámara:\nCaracterísticas: \n-audio Hi-Fi de 48kHz/24bit. \n-Filtro de ruido ambiente / cancelación de ruido ENC para sonido limpio.\n-Largo alcance de audio y larga duración en horas de carga/batería.\n-ver adjunto\n",
+    "Antenas — 1 Kit de distribución de antenas UHF\nDistribuidor de cinco vías con dos antenas activas tipo paleta de alta ganancia. Hasta cinco receptores comparten el par de antenas. La amplificación compensa las pérdidas de distribución. Dos puertos BNC de 50 O permiten conectar en cascada un quinto receptor o un segundo distribuidor. Entrada de 100–260 V CA y cuatro salidas de 12 V CC para alimentar hasta cuatro receptores. Confirmar banda y alcance: la descripción indica 450–970 y 400–970 MHz. ver adjunto"
+   ],
+   "adjuntos": [
+    "Formulario Compra Ágil productos de audio y tecnología Dic. 2025 .pdf"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-11T19:05:21+00:00",
+   "detalle_actualizado": "2026-12-11T19:05:21+00:00",
+   "primera_deteccion": "2026-12-11T19:05:21+00:00",
+   "area": "tienda",
+   "relevancia": "baja",
+   "coincide_en": "mencion"
   },
   {
    "id": "LIC:3020-20-LE26",
@@ -580,7 +648,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "ultima_actualizacion": "2026-12-11T19:05:21+00:00",
    "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-12-03T21:05:11+00:00",
    "area": "servicios",
@@ -621,8 +689,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
-   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
+   "ultima_actualizacion": "2026-12-11T19:05:21+00:00",
+   "detalle_actualizado": "2026-12-11T19:05:21+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -656,7 +724,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "ultima_actualizacion": "2026-12-11T19:05:21+00:00",
    "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-12-07T21:05:12+00:00",
    "area": "capacitacion",
@@ -690,7 +758,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "ultima_actualizacion": "2026-12-11T19:05:21+00:00",
    "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
@@ -733,7 +801,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "ultima_actualizacion": "2026-12-11T19:05:21+00:00",
    "detalle_actualizado": "2026-12-11T18:05:15+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
@@ -766,7 +834,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
+   "ultima_actualizacion": "2026-12-11T19:05:21+00:00",
    "detalle_actualizado": "2026-12-11T16:05:12+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
@@ -21534,8 +21602,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
-   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
+   "ultima_actualizacion": "2026-12-11T19:05:21+00:00",
+   "detalle_actualizado": "2026-12-11T19:05:21+00:00",
    "primera_deteccion": "2026-12-09T15:05:15+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -21589,8 +21657,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
-   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
+   "ultima_actualizacion": "2026-12-11T19:05:21+00:00",
+   "detalle_actualizado": "2026-12-11T19:05:21+00:00",
    "primera_deteccion": "2026-12-09T15:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21743,8 +21811,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
-   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
+   "ultima_actualizacion": "2026-12-11T19:05:21+00:00",
+   "detalle_actualizado": "2026-12-11T19:05:21+00:00",
    "primera_deteccion": "2026-12-09T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21785,8 +21853,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
-   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
+   "ultima_actualizacion": "2026-12-11T19:05:21+00:00",
+   "detalle_actualizado": "2026-12-11T19:05:21+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21873,8 +21941,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T11:05:13+00:00",
-   "detalle_actualizado": "2026-12-11T11:05:13+00:00",
+   "ultima_actualizacion": "2026-12-11T19:05:21+00:00",
+   "detalle_actualizado": "2026-12-11T19:05:21+00:00",
    "primera_deteccion": "2026-12-07T18:05:15+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -21921,8 +21989,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
-   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
+   "ultima_actualizacion": "2026-12-11T19:05:21+00:00",
+   "detalle_actualizado": "2026-12-11T19:05:21+00:00",
    "primera_deteccion": "2026-12-09T16:05:13+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -21960,8 +22028,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
-   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
+   "ultima_actualizacion": "2026-12-11T19:05:21+00:00",
+   "detalle_actualizado": "2026-12-11T19:05:21+00:00",
    "primera_deteccion": "2026-12-10T18:05:14+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22005,8 +22073,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
-   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
+   "ultima_actualizacion": "2026-12-11T19:05:21+00:00",
+   "detalle_actualizado": "2026-12-11T19:05:21+00:00",
    "primera_deteccion": "2026-12-09T15:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22049,13 +22117,58 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-11T18:05:15+00:00",
-   "detalle_actualizado": "2026-12-11T18:05:15+00:00",
+   "ultima_actualizacion": "2026-12-11T19:05:21+00:00",
+   "detalle_actualizado": "2026-12-11T19:05:21+00:00",
    "primera_deteccion": "2026-12-10T16:05:12+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
    "coincide_en": "titulo",
    "cambio_estado": "2026-12-11T18:05:15+00:00"
+  },
+  {
+   "id": "CA:1469-4580-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "1469-4580-COT26",
+   "nombre": "2-46182 Adquisición Dron, ciudad de Talca.",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-02T10:01:00-03:00",
+   "fecha_cierre": "2026-12-11T15:33:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-11 15:35",
+   "organismo": "UNIVERSIDAD DE TALCA",
+   "unidad": "Universidad de Talca",
+   "region": "Región del Maule ",
+   "monto": 1200000.0,
+   "moneda": "CLP",
+   "ofertas": 20,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=1469-4580-COT26",
+   "descripcion": "Se requiere Adquisición Dron, ciudad de Talca.",
+   "direccion_entrega": "Escuela de Arquitectura, Universidad De Talca, Campus Talca, Av. Lircay s/n – Talca.",
+   "plazo_entrega_dias": 5,
+   "productos": [
+    "Cámaras aéreas — Se requiere Adquisición Dron, ciudad de Talca."
+   ],
+   "adjuntos": [
+    "7. Solicitud de Compra Ágil_Dron.docx"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-11T19:05:21+00:00",
+   "detalle_actualizado": "2026-12-11T19:05:21+00:00",
+   "primera_deteccion": "2026-12-02T13:05:13+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-11T19:05:21+00:00",
+   "resultado": {
+    "ofertas": 7,
+    "oferta_minima": 1249990.0
+   }
   }
  ]
 }
