@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-14T18:05:12+00:00",
- "proxima_actualizacion": "2026-12-14T19:05:12+00:00",
+ "generado": "2026-12-14T19:05:13+00:00",
+ "proxima_actualizacion": "2026-12-14T20:05:13+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-14T18:05:12+00:00",
+   "ultima_ok": "2026-12-14T19:05:13+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 4012,
-   "detalles_consultados": 25,
+   "revisadas": 3802,
+   "detalles_consultados": 35,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-14T18:05:12+00:00",
+   "ultima_ok": "2026-12-14T19:05:13+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 5,
-   "detalles_consultados": 5,
+   "revisadas": 4,
+   "detalles_consultados": 22,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -76,53 +76,11 @@
    "categoria": "derivado"
   }
  ],
- "nuevas_en_esta_ejecucion": [],
+ "nuevas_en_esta_ejecucion": [
+  "CA:638-118-COT26"
+ ],
  "por_revisar": [],
  "items": [
-  {
-   "id": "CA:1431841-1682-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "1431841-1682-COT26",
-   "nombre": "SM 46958   MANTENCION PREVENTIVA Y CALIBRACION DE DRON",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-10T12:59:00-03:00",
-   "fecha_cierre": "2026-12-14T16:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-10 13:00",
-   "organismo": "MUNICIPALIDAD DE RECOLETA",
-   "unidad": "DIRECCION  DE COMPRAS PUBLICAS",
-   "region": "Región Metropolitana de Santiago",
-   "monto": 100000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=1431841-1682-COT26",
-   "descripcion": "Se adjudicará al pack completo, obligación adjuntar cotización propia valorizada por item,\nLa empresa debe contar con giro comercial acorde a la naturaleza del requerimiento, no obstante lo anterior la municipalidad,en resguardo de sus intereses,\npodrá adjudicar la compra a un oferente que, no contando con el giro comercial ofrezca lo requerido a un menor valor respecto de quienes eventualmente cumplan con lo solicitado, ver anexo con lo requerido.",
-   "direccion_entrega": "AV  RECOLETA  2774    DISEHU ",
-   "plazo_entrega_dias": 3,
-   "productos": [
-    "Servicios de fotografía aérea — Se adjudicará al pack completo, obligación adjuntar cotización propia valorizada por item,\nLa empresa debe contar con giro comercial acorde a la naturaleza del requerimiento, no obstante lo anterior la municipalidad,en resguardo de sus intereses,\npodrá adjudicar la compra a un oferente que, no contando con el giro comercial ofrezca lo requerido a un menor valor respecto de quienes eventualmente cumplan con lo solicitado, ver anexo con lo requerido.\n\n"
-   ],
-   "adjuntos": [
-    "FORMULARIO ANTECEDENTES PAGO TRANSFERENCIA ELECTRONICA.pdf",
-    "EFECTOS DERIVADOS INCUMPLIMIENTO DEL PROVEEDOR.pdf",
-    "SM  46958  Calibracion  y mantencion de DRON.pdf"
-   ],
-   "terminos": [
-    "Dron",
-    "Servicios aéreos"
-   ],
-   "categorias": [
-    "derivado",
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-14T03:05:10+00:00",
-   "detalle_actualizado": "2026-12-14T03:05:10+00:00",
-   "primera_deteccion": "2026-12-10T16:05:12+00:00",
-   "area": "gestion",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
   {
    "id": "CA:2704-2522-COT26",
    "fuente": "compra_agil",
@@ -287,10 +245,96 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T18:05:12+00:00",
-   "detalle_actualizado": "2026-12-14T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-14T19:05:13+00:00",
+   "detalle_actualizado": "2026-12-14T19:05:13+00:00",
    "primera_deteccion": "2026-12-14T15:05:22+00:00",
    "area": "otros",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:1431841-1682-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "1431841-1682-COT26",
+   "nombre": "SM 46958   MANTENCION PREVENTIVA Y CALIBRACION DE DRON",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-10T12:59:00-03:00",
+   "fecha_cierre": "2026-12-16T10:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-14 15:50",
+   "organismo": "MUNICIPALIDAD DE RECOLETA",
+   "unidad": "DIRECCION  DE COMPRAS PUBLICAS",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 100000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=1431841-1682-COT26",
+   "descripcion": "Se adjudicará al pack completo, obligación adjuntar cotización propia valorizada por item,\nLa empresa debe contar con giro comercial acorde a la naturaleza del requerimiento, no obstante lo anterior la municipalidad,en resguardo de sus intereses,\npodrá adjudicar la compra a un oferente que, no contando con el giro comercial ofrezca lo requerido a un menor valor respecto de quienes eventualmente cumplan con lo solicitado, ver anexo con lo requerido.",
+   "direccion_entrega": "AV  RECOLETA  2774    DISEHU ",
+   "plazo_entrega_dias": 3,
+   "productos": [
+    "Servicios de fotografía aérea — Se adjudicará al pack completo, obligación adjuntar cotización propia valorizada por item,\nLa empresa debe contar con giro comercial acorde a la naturaleza del requerimiento, no obstante lo anterior la municipalidad,en resguardo de sus intereses,\npodrá adjudicar la compra a un oferente que, no contando con el giro comercial ofrezca lo requerido a un menor valor respecto de quienes eventualmente cumplan con lo solicitado, ver anexo con lo requerido.\n\n"
+   ],
+   "adjuntos": [
+    "FORMULARIO ANTECEDENTES PAGO TRANSFERENCIA ELECTRONICA.pdf",
+    "EFECTOS DERIVADOS INCUMPLIMIENTO DEL PROVEEDOR.pdf",
+    "SM  46958  Calibracion  y mantencion de DRON.pdf"
+   ],
+   "terminos": [
+    "Dron",
+    "Servicios aéreos"
+   ],
+   "categorias": [
+    "derivado",
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-14T19:05:13+00:00",
+   "detalle_actualizado": "2026-12-14T19:05:13+00:00",
+   "primera_deteccion": "2026-12-10T16:05:12+00:00",
+   "area": "gestion",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:638-118-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "638-118-COT26",
+   "nombre": "ADQUISICIÓN DE DRON PARA ANÁLISIS TERRITORIAL, INSPECCIÓN Y SEGUIMIENTO DE PROYECTOS (SERVIU MAGALLANES).",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-14T15:33:00-03:00",
+   "fecha_cierre": "2026-12-16T10:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-14 15:35",
+   "organismo": "SERVIU REGION DE MAGALLANES Y DE LA ANTARTICA CHILENA",
+   "unidad": "SERVIU XII Región",
+   "region": "Región de Magallanes y de la Antártica",
+   "monto": 3800000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=638-118-COT26",
+   "descripcion": "ADQUISICION DE DRON PARA ANALISIS TERRITORIAL, ESPECIFICACIONES TECNICAS ADJUNTO WORD, LOS CRITERIOS DE EVALUACION SON: CUMPLIMIENTO TECNICO: REQUISITO OBLIGATORIO, PRECIO: 50 PTS, GARANTIA: 20 PTS, PLAZO DE ENTREGA: 20 PTS, SELLO HUELLA CHILE: 10 PTS, SE ADJUNTA DECLARACION JURADA (EXCLUYENTE).",
+   "direccion_entrega": "CROACIA #722",
+   "plazo_entrega_dias": 5,
+   "productos": [
+    "Aeronave de reconocimiento o vigilancia — ADQUISICION DE DRON PARA ANALISIS TERRITORIAL, ESPECIFICACIONES TECNICAS ADJUNTO WORD"
+   ],
+   "adjuntos": [
+    "ANEXO 2 DECLARACIÓN PERSONA NATURAL.docx",
+    "ANEXO 1 DECLARACIÓN PERSONA JURÍDICA.docx",
+    "EspecificacionesTecnicasDron 14-12-2026.docx"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-14T19:05:13+00:00",
+   "detalle_actualizado": "2026-12-14T19:05:13+00:00",
+   "primera_deteccion": "2026-12-14T19:05:13+00:00",
+   "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo"
   },
@@ -327,7 +371,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-14T19:05:13+00:00",
    "detalle_actualizado": "2026-12-14T17:05:12+00:00",
    "primera_deteccion": "2026-12-03T21:05:11+00:00",
    "area": "servicios",
@@ -446,7 +490,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-14T19:05:13+00:00",
    "detalle_actualizado": "2026-12-14T17:05:12+00:00",
    "primera_deteccion": "2026-12-07T21:05:12+00:00",
    "area": "capacitacion",
@@ -480,7 +524,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-14T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-14T19:05:13+00:00",
    "detalle_actualizado": "2026-12-14T17:05:12+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
@@ -523,7 +567,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-14T19:05:13+00:00",
    "detalle_actualizado": "2026-12-14T17:05:12+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
@@ -558,7 +602,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-14T19:05:13+00:00",
    "detalle_actualizado": "2026-12-14T14:05:24+00:00",
    "primera_deteccion": "2026-12-11T20:05:18+00:00",
    "area": "tienda",
@@ -591,7 +635,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-14T19:05:13+00:00",
    "detalle_actualizado": "2026-12-14T17:05:12+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
@@ -628,8 +672,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T18:05:12+00:00",
-   "detalle_actualizado": "2026-12-14T12:05:23+00:00",
+   "ultima_actualizacion": "2026-12-14T19:05:13+00:00",
+   "detalle_actualizado": "2026-12-14T19:05:13+00:00",
    "primera_deteccion": "2026-12-14T12:05:23+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -671,7 +715,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-14T19:05:13+00:00",
    "detalle_actualizado": "2026-12-14T14:05:24+00:00",
    "primera_deteccion": "2026-12-14T14:05:24+00:00",
    "area": "tienda",
@@ -20538,8 +20582,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T11:05:11+00:00",
-   "detalle_actualizado": "2026-12-14T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-14T19:05:13+00:00",
+   "detalle_actualizado": "2026-12-14T19:05:13+00:00",
    "primera_deteccion": "2026-12-04T20:05:09+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -20940,8 +20984,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T11:05:11+00:00",
-   "detalle_actualizado": "2026-12-14T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-14T19:05:13+00:00",
+   "detalle_actualizado": "2026-12-14T19:05:13+00:00",
    "primera_deteccion": "2026-12-04T18:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -20981,8 +21025,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T11:05:11+00:00",
-   "detalle_actualizado": "2026-12-14T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-14T19:05:13+00:00",
+   "detalle_actualizado": "2026-12-14T19:05:13+00:00",
    "primera_deteccion": "2026-12-04T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21023,8 +21067,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T11:05:11+00:00",
-   "detalle_actualizado": "2026-12-14T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-14T19:05:13+00:00",
+   "detalle_actualizado": "2026-12-14T19:05:13+00:00",
    "primera_deteccion": "2026-12-07T20:05:21+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21164,8 +21208,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T11:05:11+00:00",
-   "detalle_actualizado": "2026-12-14T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-14T19:05:13+00:00",
+   "detalle_actualizado": "2026-12-14T19:05:13+00:00",
    "primera_deteccion": "2026-12-02T12:05:15+00:00",
    "area": "tienda",
    "relevancia": "baja",
@@ -21211,8 +21255,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T11:05:11+00:00",
-   "detalle_actualizado": "2026-12-14T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-14T19:05:13+00:00",
+   "detalle_actualizado": "2026-12-14T19:05:13+00:00",
    "primera_deteccion": "2026-12-02T16:05:14+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21460,8 +21504,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T11:05:11+00:00",
-   "detalle_actualizado": "2026-12-14T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-14T19:05:13+00:00",
+   "detalle_actualizado": "2026-12-14T19:05:13+00:00",
    "primera_deteccion": "2026-12-09T15:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21614,8 +21658,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T11:05:11+00:00",
-   "detalle_actualizado": "2026-12-14T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-14T19:05:13+00:00",
+   "detalle_actualizado": "2026-12-14T19:05:13+00:00",
    "primera_deteccion": "2026-12-09T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21656,8 +21700,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T11:05:11+00:00",
-   "detalle_actualizado": "2026-12-14T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-14T19:05:13+00:00",
+   "detalle_actualizado": "2026-12-14T19:05:13+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21750,8 +21794,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T11:05:11+00:00",
-   "detalle_actualizado": "2026-12-14T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-14T19:05:13+00:00",
+   "detalle_actualizado": "2026-12-14T19:05:13+00:00",
    "primera_deteccion": "2026-12-07T18:05:15+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -21816,11 +21860,11 @@
    "origen": "api",
    "codigo": "3269-124-COT26",
    "nombre": "BATERÍAS Y CARGADOR INTELIGENTE PARA DJI MATRICE 400 S.A. 113",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "adjudicada",
+   "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-10T14:35:00-03:00",
    "fecha_cierre": "2026-12-11T14:50:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-11 14:55",
+   "fecha_ultimo_cambio": "2026-12-14 10:25",
    "organismo": "SERVICIO AEROFOTOGRAMETRICO DEL GENERAL JUAN SOLER MANFREDINI",
    "unidad": "Servicio Aerofotogramétrico",
    "region": "Región Metropolitana de Santiago",
@@ -21841,13 +21885,22 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T11:05:11+00:00",
-   "detalle_actualizado": "2026-12-14T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-14T19:05:13+00:00",
+   "detalle_actualizado": "2026-12-14T19:05:13+00:00",
    "primera_deteccion": "2026-12-10T18:05:14+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo",
-   "cambio_estado": "2026-12-11T18:05:15+00:00"
+   "cambio_estado": "2026-12-14T19:05:13+00:00",
+   "resultado": {
+    "ofertas": 8,
+    "oferta_minima": 2140812.0,
+    "ganador": {
+     "nombre": "FLYDRONE SPA",
+     "monto": 5558320.0,
+     "es_aereo": false
+    }
+   }
   },
   {
    "id": "CA:1561172-3-COT26",
@@ -21886,8 +21939,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T11:05:11+00:00",
-   "detalle_actualizado": "2026-12-14T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-14T19:05:13+00:00",
+   "detalle_actualizado": "2026-12-14T19:05:13+00:00",
    "primera_deteccion": "2026-12-09T15:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21930,8 +21983,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T11:05:11+00:00",
-   "detalle_actualizado": "2026-12-14T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-14T19:05:13+00:00",
+   "detalle_actualizado": "2026-12-14T19:05:13+00:00",
    "primera_deteccion": "2026-12-10T16:05:12+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -21971,8 +22024,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T11:05:11+00:00",
-   "detalle_actualizado": "2026-12-14T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-14T19:05:13+00:00",
+   "detalle_actualizado": "2026-12-14T19:05:13+00:00",
    "primera_deteccion": "2026-12-02T13:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22016,8 +22069,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T11:05:11+00:00",
-   "detalle_actualizado": "2026-12-14T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-14T19:05:13+00:00",
+   "detalle_actualizado": "2026-12-14T19:05:13+00:00",
    "primera_deteccion": "2026-12-02T16:05:14+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22061,8 +22114,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T11:05:11+00:00",
-   "detalle_actualizado": "2026-12-14T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-14T19:05:13+00:00",
+   "detalle_actualizado": "2026-12-14T19:05:13+00:00",
    "primera_deteccion": "2026-12-10T14:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22102,8 +22155,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T18:05:12+00:00",
-   "detalle_actualizado": "2026-12-14T18:05:12+00:00",
+   "ultima_actualizacion": "2026-12-14T19:05:13+00:00",
+   "detalle_actualizado": "2026-12-14T19:05:13+00:00",
    "primera_deteccion": "2026-12-11T21:05:10+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22116,11 +22169,11 @@
    "origen": "api",
    "codigo": "1391-781-COT26",
    "nombre": "DIRREG. // ADQUISICION DE EQUIPAMIENTO PARA TECNOVIGILANCIA",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "desierta",
+   "estado_glosa": "Desierta",
    "fecha_publicacion": "2026-12-07T15:46:00-03:00",
    "fecha_cierre": "2026-12-13T11:44:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-13 11:50",
+   "fecha_ultimo_cambio": "2026-12-14 16:10",
    "organismo": "Dirección Regional de Gendarmeria - Talca",
    "unidad": "Región del Maule",
    "region": "Región del Maule ",
@@ -22147,13 +22200,13 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T11:05:11+00:00",
-   "detalle_actualizado": "2026-12-14T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-14T19:05:13+00:00",
+   "detalle_actualizado": "2026-12-14T19:05:13+00:00",
    "primera_deteccion": "2026-12-07T19:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "detalle",
-   "cambio_estado": "2026-12-13T15:05:11+00:00",
+   "cambio_estado": "2026-12-14T19:05:13+00:00",
    "resultado": {
     "ofertas": 2,
     "oferta_minima": 114106.0
