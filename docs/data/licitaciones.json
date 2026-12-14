@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-14T17:05:12+00:00",
- "proxima_actualizacion": "2026-12-14T18:05:12+00:00",
+ "generado": "2026-12-14T18:05:12+00:00",
+ "proxima_actualizacion": "2026-12-14T19:05:12+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-14T17:05:12+00:00",
+   "ultima_ok": "2026-12-14T18:05:12+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 4334,
-   "detalles_consultados": 57,
+   "revisadas": 4012,
+   "detalles_consultados": 25,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-14T17:05:12+00:00",
+   "ultima_ok": "2026-12-14T18:05:12+00:00",
    "errores_detalle": 0,
    "advertencias": [],
    "revisadas": 5,
-   "detalles_consultados": 4,
+   "detalles_consultados": 5,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -79,84 +79,6 @@
  "nuevas_en_esta_ejecucion": [],
  "por_revisar": [],
  "items": [
-  {
-   "id": "LIC:1392-39-LE26",
-   "fuente": "licitacion",
-   "codigo": "1392-39-LE26",
-   "nombre": "Adquisición de drones",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_cierre": "2026-12-14T15:00:00-03:00",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1392-39-LE26",
-   "descripcion": "Adquisición de drones destinados al desarrollo e integración de instrumental para mediciones meteorológicas en altura, así como al levantamiento fotogramétrico y al registro de daños ocasionados por eventos extremos.",
-   "organismo": "DIRECCION GENERAL DE AERONAUTICA CIVIL",
-   "unidad": "UNIDAD DE COMPRA DMC",
-   "region": "Región Metropolitana de Santiago",
-   "comuna": "Quinta Normal",
-   "fecha_publicacion": "2026-12-01T12:58:34-03:00",
-   "fecha_adjudicacion": "2026-12-31T16:39:00-03:00",
-   "monto": 61680000.0,
-   "moneda": "CLP",
-   "tipo": "LE",
-   "productos": [
-    "Aviones objetivo o de reconocimiento — Dron Industrial, de acuerdo a Especificaciones Técnicas adjuntas.",
-    "Aviones objetivo o de reconocimiento — Dron Portátil, de acuerdo a Especificaciones Técnicas adjuntas."
-   ],
-   "terminos": [
-    "Dron"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-14T17:05:12+00:00",
-   "detalle_actualizado": "2026-12-14T17:05:12+00:00",
-   "primera_deteccion": "2026-12-01T16:05:16+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
-  {
-   "id": "CA:2401-1018-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "2401-1018-COT26",
-   "nombre": "EQUIPAMIENTO PARA DRON - SEGURIDAD",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-11T13:23:00-03:00",
-   "fecha_cierre": "2026-12-14T15:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-11 13:25",
-   "organismo": "I MUNICIPALIDAD DE RANCAGUA",
-   "unidad": "SECCION ADQUISICIONES",
-   "region": "Región del Libertador General Bernardo O´Higgins",
-   "monto": 2500000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=2401-1018-COT26",
-   "descripcion": "La adquisición de baterías para aeronave y control remoto, centro de carga y hélices de repuesto es indispensable para asegurar la continuidad operativa y respuesta inmediata de la flota de drones, según Minuta Técnica adjunta. // PRESENTAR COTIZACIÓN FORMAL DETALLADA, INDICAR PLAZO DE ENTREGA Y COMPLETAR FICHA ADJUNTA. // E.1588",
-   "direccion_entrega": "Astorga N°159",
-   "plazo_entrega_dias": 5,
-   "productos": [
-    "Aeronave de reconocimiento o vigilancia — Adquisición de equipamiento para dron, de acuerdo con lo señalado en Minuta Técnica adjunta. "
-   ],
-   "adjuntos": [
-    "MINUTA TÉCNICA EQUIPAMIENTO DRON 2026.pdf",
-    "FICHA DEL PROVEEDOR.doc",
-    "Procedimientos de Multas-Sanciones en compra ágil.pdf"
-   ],
-   "terminos": [
-    "Dron"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-14T16:05:12+00:00",
-   "detalle_actualizado": "2026-12-14T16:05:12+00:00",
-   "primera_deteccion": "2026-12-11T17:05:12+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
   {
    "id": "CA:1431841-1682-COT26",
    "fuente": "compra_agil",
@@ -325,7 +247,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T17:05:12+00:00",
+   "ultima_actualizacion": "2026-12-14T18:05:12+00:00",
    "detalle_actualizado": "2026-12-13T17:05:10+00:00",
    "primera_deteccion": "2026-12-11T19:05:21+00:00",
    "area": "tienda",
@@ -365,8 +287,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T17:05:12+00:00",
-   "detalle_actualizado": "2026-12-14T17:05:12+00:00",
+   "ultima_actualizacion": "2026-12-14T18:05:12+00:00",
+   "detalle_actualizado": "2026-12-14T18:05:12+00:00",
    "primera_deteccion": "2026-12-14T15:05:22+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -405,7 +327,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T17:05:12+00:00",
+   "ultima_actualizacion": "2026-12-14T18:05:12+00:00",
    "detalle_actualizado": "2026-12-14T17:05:12+00:00",
    "primera_deteccion": "2026-12-03T21:05:11+00:00",
    "area": "servicios",
@@ -524,7 +446,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T17:05:12+00:00",
+   "ultima_actualizacion": "2026-12-14T18:05:12+00:00",
    "detalle_actualizado": "2026-12-14T17:05:12+00:00",
    "primera_deteccion": "2026-12-07T21:05:12+00:00",
    "area": "capacitacion",
@@ -558,7 +480,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-14T17:05:12+00:00",
+   "ultima_actualizacion": "2026-12-14T18:05:12+00:00",
    "detalle_actualizado": "2026-12-14T17:05:12+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
@@ -601,7 +523,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T17:05:12+00:00",
+   "ultima_actualizacion": "2026-12-14T18:05:12+00:00",
    "detalle_actualizado": "2026-12-14T17:05:12+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
@@ -636,7 +558,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T17:05:12+00:00",
+   "ultima_actualizacion": "2026-12-14T18:05:12+00:00",
    "detalle_actualizado": "2026-12-14T14:05:24+00:00",
    "primera_deteccion": "2026-12-11T20:05:18+00:00",
    "area": "tienda",
@@ -669,7 +591,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T17:05:12+00:00",
+   "ultima_actualizacion": "2026-12-14T18:05:12+00:00",
    "detalle_actualizado": "2026-12-14T17:05:12+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
@@ -706,7 +628,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T17:05:12+00:00",
+   "ultima_actualizacion": "2026-12-14T18:05:12+00:00",
    "detalle_actualizado": "2026-12-14T12:05:23+00:00",
    "primera_deteccion": "2026-12-14T12:05:23+00:00",
    "area": "tienda",
@@ -749,7 +671,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T17:05:12+00:00",
+   "ultima_actualizacion": "2026-12-14T18:05:12+00:00",
    "detalle_actualizado": "2026-12-14T14:05:24+00:00",
    "primera_deteccion": "2026-12-14T14:05:24+00:00",
    "area": "tienda",
@@ -22180,8 +22102,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T17:05:12+00:00",
-   "detalle_actualizado": "2026-12-14T17:05:12+00:00",
+   "ultima_actualizacion": "2026-12-14T18:05:12+00:00",
+   "detalle_actualizado": "2026-12-14T18:05:12+00:00",
    "primera_deteccion": "2026-12-11T21:05:10+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22273,8 +22195,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T17:05:12+00:00",
-   "detalle_actualizado": "2026-12-14T17:05:12+00:00",
+   "ultima_actualizacion": "2026-12-14T18:05:12+00:00",
+   "detalle_actualizado": "2026-12-14T18:05:12+00:00",
    "primera_deteccion": "2026-12-11T19:05:21+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -22359,6 +22281,84 @@
    "ultima_actualizacion": "2026-12-14T15:05:22+00:00",
    "detalle_actualizado": "2026-12-14T15:05:22+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
+   "id": "LIC:1392-39-LE26",
+   "fuente": "licitacion",
+   "codigo": "1392-39-LE26",
+   "nombre": "Adquisición de drones",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada (plazo vencido)",
+   "fecha_cierre": "2026-12-14T15:00:00-03:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1392-39-LE26",
+   "descripcion": "Adquisición de drones destinados al desarrollo e integración de instrumental para mediciones meteorológicas en altura, así como al levantamiento fotogramétrico y al registro de daños ocasionados por eventos extremos.",
+   "organismo": "DIRECCION GENERAL DE AERONAUTICA CIVIL",
+   "unidad": "UNIDAD DE COMPRA DMC",
+   "region": "Región Metropolitana de Santiago",
+   "comuna": "Quinta Normal",
+   "fecha_publicacion": "2026-12-01T12:58:34-03:00",
+   "fecha_adjudicacion": "2026-12-31T16:39:00-03:00",
+   "monto": 61680000.0,
+   "moneda": "CLP",
+   "tipo": "LE",
+   "productos": [
+    "Aviones objetivo o de reconocimiento — Dron Industrial, de acuerdo a Especificaciones Técnicas adjuntas.",
+    "Aviones objetivo o de reconocimiento — Dron Portátil, de acuerdo a Especificaciones Técnicas adjuntas."
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-14T17:05:12+00:00",
+   "detalle_actualizado": "2026-12-14T17:05:12+00:00",
+   "primera_deteccion": "2026-12-01T16:05:16+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:2401-1018-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "2401-1018-COT26",
+   "nombre": "EQUIPAMIENTO PARA DRON - SEGURIDAD",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada (plazo vencido)",
+   "fecha_publicacion": "2026-12-11T13:23:00-03:00",
+   "fecha_cierre": "2026-12-14T15:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-11 13:25",
+   "organismo": "I MUNICIPALIDAD DE RANCAGUA",
+   "unidad": "SECCION ADQUISICIONES",
+   "region": "Región del Libertador General Bernardo O´Higgins",
+   "monto": 2500000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=2401-1018-COT26",
+   "descripcion": "La adquisición de baterías para aeronave y control remoto, centro de carga y hélices de repuesto es indispensable para asegurar la continuidad operativa y respuesta inmediata de la flota de drones, según Minuta Técnica adjunta. // PRESENTAR COTIZACIÓN FORMAL DETALLADA, INDICAR PLAZO DE ENTREGA Y COMPLETAR FICHA ADJUNTA. // E.1588",
+   "direccion_entrega": "Astorga N°159",
+   "plazo_entrega_dias": 5,
+   "productos": [
+    "Aeronave de reconocimiento o vigilancia — Adquisición de equipamiento para dron, de acuerdo con lo señalado en Minuta Técnica adjunta. "
+   ],
+   "adjuntos": [
+    "MINUTA TÉCNICA EQUIPAMIENTO DRON 2026.pdf",
+    "FICHA DEL PROVEEDOR.doc",
+    "Procedimientos de Multas-Sanciones en compra ágil.pdf"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-14T16:05:12+00:00",
+   "detalle_actualizado": "2026-12-14T16:05:12+00:00",
+   "primera_deteccion": "2026-12-11T17:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo"
