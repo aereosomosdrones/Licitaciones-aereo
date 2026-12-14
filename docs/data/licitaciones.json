@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-14T14:05:24+00:00",
- "proxima_actualizacion": "2026-12-14T15:05:24+00:00",
+ "generado": "2026-12-14T15:05:22+00:00",
+ "proxima_actualizacion": "2026-12-14T16:05:22+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-14T14:05:24+00:00",
+   "ultima_ok": "2026-12-14T15:05:22+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 4229,
-   "detalles_consultados": 46,
+   "revisadas": 4270,
+   "detalles_consultados": 41,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-14T14:05:24+00:00",
+   "ultima_ok": "2026-12-14T15:05:22+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 9,
-   "detalles_consultados": 12,
+   "revisadas": 10,
+   "detalles_consultados": 13,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -77,50 +77,10 @@
   }
  ],
  "nuevas_en_esta_ejecucion": [
-  "LIC:2778-45-LE26"
+  "CA:48-157-COT26"
  ],
  "por_revisar": [],
  "items": [
-  {
-   "id": "CA:660-40-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "660-40-COT26",
-   "nombre": "DRON, PARACAÍDAS DE DRON Y MEMORIA",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-11T12:28:00-03:00",
-   "fecha_cierre": "2026-12-14T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-11 12:30",
-   "organismo": "Ministerio de Vivienda y Urbanismo",
-   "unidad": "SEREMI IX REGION",
-   "region": "Región de la Araucanía ",
-   "monto": 6500000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=660-40-COT26",
-   "descripcion": "La Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región de La Araucanía, requiere adquirir un dron y sus respectivos periféricos, incluyendo un paracaídas de seguridad y una tarjeta de memoria microSD, así como un paracaídas de seguridad adicional compatible con el dron que actualmente posee la SEREMI, con la finalidad de realizar levantamientos fotogramétricos de localidades, barrios y terrenos vinculados al desarrollo de programas ministeriales en materia",
-   "direccion_entrega": "MANUEL BULNES 853, TEMUCO",
-   "plazo_entrega_dias": 5,
-   "productos": [
-    "Aviones objetivo o de reconocimiento — Un DRON (con dos baterías) , Un PARACAÍDAS para dron ofertado, Paracaídas de seguridad para dron existente en la SEREMI, Una MEMORIA"
-   ],
-   "adjuntos": [
-    "SOLICITUD COMPRA ÁGIL DRON PARACAIDA MEMORIA.pdf"
-   ],
-   "terminos": [
-    "Dron"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-14T14:05:24+00:00",
-   "detalle_actualizado": "2026-12-14T14:05:24+00:00",
-   "primera_deteccion": "2026-12-11T16:05:12+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
   {
    "id": "CA:2460-1185-COT26",
    "fuente": "compra_agil",
@@ -155,8 +115,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T14:05:24+00:00",
-   "detalle_actualizado": "2026-12-14T14:05:24+00:00",
+   "ultima_actualizacion": "2026-12-14T15:05:22+00:00",
+   "detalle_actualizado": "2026-12-14T15:05:22+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -191,7 +151,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T14:05:24+00:00",
+   "ultima_actualizacion": "2026-12-14T15:05:22+00:00",
    "detalle_actualizado": "2026-12-14T10:05:22+00:00",
    "primera_deteccion": "2026-12-01T16:05:16+00:00",
    "area": "tienda",
@@ -233,8 +193,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T14:05:24+00:00",
-   "detalle_actualizado": "2026-12-14T14:05:24+00:00",
+   "ultima_actualizacion": "2026-12-14T15:05:22+00:00",
+   "detalle_actualizado": "2026-12-14T15:05:22+00:00",
    "primera_deteccion": "2026-12-11T17:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -319,8 +279,8 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-14T14:05:24+00:00",
-   "detalle_actualizado": "2026-12-14T14:05:24+00:00",
+   "ultima_actualizacion": "2026-12-14T15:05:22+00:00",
+   "detalle_actualizado": "2026-12-14T15:05:22+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -408,12 +368,52 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T14:05:24+00:00",
+   "ultima_actualizacion": "2026-12-14T15:05:22+00:00",
    "detalle_actualizado": "2026-12-13T17:05:10+00:00",
    "primera_deteccion": "2026-12-11T19:05:21+00:00",
    "area": "tienda",
    "relevancia": "baja",
    "coincide_en": "mencion"
+  },
+  {
+   "id": "CA:48-157-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "48-157-COT26",
+   "nombre": "Seguros DRONE",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-14T11:52:00-03:00",
+   "fecha_cierre": "2026-12-16T08:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-14 11:55",
+   "organismo": "SERVICIO DE VIVIENDA Y URBANIZACION AREA METROPOLITANA",
+   "unidad": "SERVIU Metropolitano",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 42.0,
+   "moneda": "CLF",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=48-157-COT26",
+   "descripcion": "SERVIU METROPOLITANO requiere seis (6) Seguros de Riesgo de Responsabilidad Civil. Se adjunta archivo con el detalle.",
+   "direccion_entrega": "Serrano 45",
+   "plazo_entrega_dias": 1,
+   "productos": [
+    "Seguro por responsabilidad civil — Seguros de Riesgo de Responsabilidad Civil para 6 Drones. Se adjunta archivo con el detalle."
+   ],
+   "adjuntos": [
+    "Compra Agil - SEGUROS DRONE.pdf"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-14T15:05:22+00:00",
+   "detalle_actualizado": "2026-12-14T15:05:22+00:00",
+   "primera_deteccion": "2026-12-14T15:05:22+00:00",
+   "area": "otros",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
   },
   {
    "id": "LIC:3020-20-LE26",
@@ -448,7 +448,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T14:05:24+00:00",
+   "ultima_actualizacion": "2026-12-14T15:05:22+00:00",
    "detalle_actualizado": "2026-12-14T10:05:22+00:00",
    "primera_deteccion": "2026-12-03T21:05:11+00:00",
    "area": "servicios",
@@ -532,8 +532,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T14:05:24+00:00",
-   "detalle_actualizado": "2026-12-14T14:05:24+00:00",
+   "ultima_actualizacion": "2026-12-14T15:05:22+00:00",
+   "detalle_actualizado": "2026-12-14T15:05:22+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -567,7 +567,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T14:05:24+00:00",
+   "ultima_actualizacion": "2026-12-14T15:05:22+00:00",
    "detalle_actualizado": "2026-12-14T10:05:22+00:00",
    "primera_deteccion": "2026-12-07T21:05:12+00:00",
    "area": "capacitacion",
@@ -601,7 +601,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-14T14:05:24+00:00",
+   "ultima_actualizacion": "2026-12-14T15:05:22+00:00",
    "detalle_actualizado": "2026-12-14T10:05:22+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
@@ -644,7 +644,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T14:05:24+00:00",
+   "ultima_actualizacion": "2026-12-14T15:05:22+00:00",
    "detalle_actualizado": "2026-12-14T10:05:22+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
@@ -679,7 +679,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T14:05:24+00:00",
+   "ultima_actualizacion": "2026-12-14T15:05:22+00:00",
    "detalle_actualizado": "2026-12-14T14:05:24+00:00",
    "primera_deteccion": "2026-12-11T20:05:18+00:00",
    "area": "tienda",
@@ -712,7 +712,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T14:05:24+00:00",
+   "ultima_actualizacion": "2026-12-14T15:05:22+00:00",
    "detalle_actualizado": "2026-12-14T10:05:22+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
@@ -749,7 +749,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T14:05:24+00:00",
+   "ultima_actualizacion": "2026-12-14T15:05:22+00:00",
    "detalle_actualizado": "2026-12-14T12:05:23+00:00",
    "primera_deteccion": "2026-12-14T12:05:23+00:00",
    "area": "tienda",
@@ -792,7 +792,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T14:05:24+00:00",
+   "ultima_actualizacion": "2026-12-14T15:05:22+00:00",
    "detalle_actualizado": "2026-12-14T14:05:24+00:00",
    "primera_deteccion": "2026-12-14T14:05:24+00:00",
    "area": "tienda",
@@ -22223,8 +22223,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T14:05:24+00:00",
-   "detalle_actualizado": "2026-12-14T14:05:24+00:00",
+   "ultima_actualizacion": "2026-12-14T15:05:22+00:00",
+   "detalle_actualizado": "2026-12-14T15:05:22+00:00",
    "primera_deteccion": "2026-12-11T21:05:10+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22316,13 +22316,54 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T14:05:24+00:00",
-   "detalle_actualizado": "2026-12-14T14:05:24+00:00",
+   "ultima_actualizacion": "2026-12-14T15:05:22+00:00",
+   "detalle_actualizado": "2026-12-14T15:05:22+00:00",
    "primera_deteccion": "2026-12-11T19:05:21+00:00",
    "area": "servicios",
    "relevancia": "alta",
    "coincide_en": "titulo",
    "cambio_estado": "2026-12-14T12:05:23+00:00"
+  },
+  {
+   "id": "CA:660-40-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "660-40-COT26",
+   "nombre": "DRON, PARACAÍDAS DE DRON Y MEMORIA",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-11T12:28:00-03:00",
+   "fecha_cierre": "2026-12-14T12:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-14 12:05",
+   "organismo": "Ministerio de Vivienda y Urbanismo",
+   "unidad": "SEREMI IX REGION",
+   "region": "Región de la Araucanía ",
+   "monto": 6500000.0,
+   "moneda": "CLP",
+   "ofertas": 5,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=660-40-COT26",
+   "descripcion": "La Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región de La Araucanía, requiere adquirir un dron y sus respectivos periféricos, incluyendo un paracaídas de seguridad y una tarjeta de memoria microSD, así como un paracaídas de seguridad adicional compatible con el dron que actualmente posee la SEREMI, con la finalidad de realizar levantamientos fotogramétricos de localidades, barrios y terrenos vinculados al desarrollo de programas ministeriales en materia",
+   "direccion_entrega": "MANUEL BULNES 853, TEMUCO",
+   "plazo_entrega_dias": 5,
+   "productos": [
+    "Aviones objetivo o de reconocimiento — Un DRON (con dos baterías) , Un PARACAÍDAS para dron ofertado, Paracaídas de seguridad para dron existente en la SEREMI, Una MEMORIA"
+   ],
+   "adjuntos": [
+    "SOLICITUD COMPRA ÁGIL DRON PARACAIDA MEMORIA.pdf"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-14T15:05:22+00:00",
+   "detalle_actualizado": "2026-12-14T15:05:22+00:00",
+   "primera_deteccion": "2026-12-11T16:05:12+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-14T15:05:22+00:00"
   }
  ]
 }
