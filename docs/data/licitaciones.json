@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-14T11:05:11+00:00",
- "proxima_actualizacion": "2026-12-14T12:05:11+00:00",
+ "generado": "2026-12-14T12:05:23+00:00",
+ "proxima_actualizacion": "2026-12-14T13:05:23+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-14T11:05:11+00:00",
+   "ultima_ok": "2026-12-14T12:05:23+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 4141,
-   "detalles_consultados": 2,
+   "revisadas": 4147,
+   "detalles_consultados": 6,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-14T11:05:11+00:00",
+   "ultima_ok": "2026-12-14T12:05:23+00:00",
    "errores_detalle": 0,
    "advertencias": [],
    "revisadas": 10,
-   "detalles_consultados": 34,
+   "detalles_consultados": 16,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -76,110 +76,11 @@
    "categoria": "derivado"
   }
  ],
- "nuevas_en_esta_ejecucion": [],
- "por_revisar": [
-  {
-   "id": "CA:5066-318-COT26",
-   "codigo": "5066-318-COT26",
-   "nombre": "Curso de conducción A-3 A-5 SA N°55 DOM",
-   "organismo": "I MUNICIPALIDAD DE PITRUFQUEN",
-   "region": "Región de la Araucanía ",
-   "fecha_publicacion": "2026-12-11T15:58:00-03:00",
-   "fecha_cierre": "2026-12-14T09:00:00-03:00",
-   "monto": 1000000.0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=5066-318-COT26",
-   "adjuntos": [
-    "ttr curso conducción.pdf"
-   ]
-  }
+ "nuevas_en_esta_ejecucion": [
+  "LIC:4473-28-LE26"
  ],
+ "por_revisar": [],
  "items": [
-  {
-   "id": "CA:5520-964-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "5520-964-COT26",
-   "nombre": "Adquisición de software para planificación de vuelos y levantamiento LiDAR",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-11T10:53:00-03:00",
-   "fecha_cierre": "2026-12-14T08:30:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-11 10:55",
-   "organismo": "UNIVERSIDAD DE CHILE",
-   "unidad": "FCFM IDIEM",
-   "region": "Región Metropolitana de Santiago",
-   "monto": 1900.0,
-   "moneda": "EUR",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=5520-964-COT26",
-   "descripcion": "IDIEM - Universidad de Chile, requiere software especializado para la planificación de campañas de levantamiento LiDAR, en el marco del proyecto Diagnóstico de la Tubería de Los Bronces, con la finalidad de optimizar los parámetros de vuelo, maximizar la densidad de puntos y mejorar la eficiencia en la cobertura de los levantamientos aéreos. Se debe adjuntar cotización y contacto para coordinación de la entrega de los servicios. Pago con OC a 30 días.",
-   "direccion_entrega": "Plaza Ercilla 88",
-   "plazo_entrega_dias": 1,
-   "productos": [
-    "Software de control de vuelo — Software UgCS EXPERT o de similares características técnicas, para la planificación de vuelos de drones destinados a levantamientos LiDAR. Debe permitir el diseño de rutas de vuelo, configuración de alturas y velocidades, seguimiento del terreno y optimización de los parámetros de vuelo, densidad de puntos y cobertura del levantamiento. Debe incluir licencia y activación del software."
-   ],
-   "adjuntos": [
-    "CDC COMPRA ÁGIL.pdf"
-   ],
-   "terminos": [
-    "Dron",
-    "LiDAR",
-    "Servicios aéreos"
-   ],
-   "categorias": [
-    "derivado",
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-14T11:05:11+00:00",
-   "detalle_actualizado": "2026-12-14T11:05:11+00:00",
-   "primera_deteccion": "2026-12-11T14:05:12+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
-  {
-   "id": "CA:1208066-599-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "1208066-599-COT26",
-   "nombre": "LEVANTAMIENTO TOPOGRÁFICO GEORREFERENCIADO MEDIANTE DRON (UAV) SECTOR NORTE",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-11T15:30:00-03:00",
-   "fecha_cierre": "2026-12-14T09:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-11 15:30",
-   "organismo": "UNIVERSIDAD DE TALCA",
-   "unidad": "ADMINISTRACIÓN DE CAMPUS",
-   "region": "Región del Maule ",
-   "monto": 7000000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=1208066-599-COT26",
-   "descripcion": "La Universidad de Talca requiere el servicio levantamiento topográfico de distintas áreas de campus Lircay.\nLa Universidad dispondrá de un profesional Inspector Técnico en Obra (ITO), el cual, hará entrega inicial de terreno, realizará supervisión aleatoria o permanente, verificará la calidad y correcta ejecución de los trabajos y dará la conformidad final de los productos o servicios recibidos generando un acta de recepción, la cual será suscrita digitalmente.",
-   "direccion_entrega": "Avenida Lircay S/N°, Talca. ",
-   "plazo_entrega_dias": 10,
-   "productos": [
-    "Topografía — El contratista deberá considerar en su Oferta Económica todas las acciones y aquellos detalles menores que signifiquen una correcta ejecución y servicios solicitados indicados en especificaciones técnicas.\n\nCualquier discrepancia u omisión respecto de alguna partida, indicación o solicitud no especificada claramente o no considerada en las presentes Especificaciones Técnicas o planos referenciales del proyecto, necesarias para el correcto funcionamiento de la obra, regularización, normalización "
-   ],
-   "adjuntos": [
-    "Anexo2-RequisitosTecnicos_2026.xlsx",
-    "Anexo1-Cotizacióndelproveedor_2026.xlsx",
-    "EETT-CA-Topografia_2026.docx"
-   ],
-   "terminos": [
-    "Dron",
-    "UAV / UAS"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-14T11:05:11+00:00",
-   "detalle_actualizado": "2026-12-14T11:05:11+00:00",
-   "primera_deteccion": "2026-12-11T19:05:21+00:00",
-   "area": "servicios",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
   {
    "id": "CA:660-40-COT26",
    "fuente": "compra_agil",
@@ -213,8 +114,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T11:05:11+00:00",
-   "detalle_actualizado": "2026-12-14T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-14T12:05:23+00:00",
+   "detalle_actualizado": "2026-12-14T12:05:23+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -254,8 +155,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T11:05:11+00:00",
-   "detalle_actualizado": "2026-12-14T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-14T12:05:23+00:00",
+   "detalle_actualizado": "2026-12-14T12:05:23+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -290,7 +191,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-14T12:05:23+00:00",
    "detalle_actualizado": "2026-12-14T10:05:22+00:00",
    "primera_deteccion": "2026-12-01T16:05:16+00:00",
    "area": "tienda",
@@ -332,8 +233,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T11:05:11+00:00",
-   "detalle_actualizado": "2026-12-14T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-14T12:05:23+00:00",
+   "detalle_actualizado": "2026-12-14T12:05:23+00:00",
    "primera_deteccion": "2026-12-11T17:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -418,8 +319,8 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-14T11:05:11+00:00",
-   "detalle_actualizado": "2026-12-14T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-14T12:05:23+00:00",
+   "detalle_actualizado": "2026-12-14T12:05:23+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -458,8 +359,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T11:05:11+00:00",
-   "detalle_actualizado": "2026-12-14T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-14T12:05:23+00:00",
+   "detalle_actualizado": "2026-12-14T12:05:23+00:00",
    "primera_deteccion": "2026-12-11T14:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -507,7 +408,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-14T12:05:23+00:00",
    "detalle_actualizado": "2026-12-13T17:05:10+00:00",
    "primera_deteccion": "2026-12-11T19:05:21+00:00",
    "area": "tienda",
@@ -547,10 +448,53 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-14T12:05:23+00:00",
    "detalle_actualizado": "2026-12-14T10:05:22+00:00",
    "primera_deteccion": "2026-12-03T21:05:11+00:00",
    "area": "servicios",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:5520-964-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "5520-964-COT26",
+   "nombre": "Adquisición de software para planificación de vuelos y levantamiento LiDAR",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-11T10:53:00-03:00",
+   "fecha_cierre": "2026-12-17T06:16:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-14 08:45",
+   "organismo": "UNIVERSIDAD DE CHILE",
+   "unidad": "FCFM IDIEM",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 1900.0,
+   "moneda": "EUR",
+   "ofertas": 1,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=5520-964-COT26",
+   "descripcion": "IDIEM - Universidad de Chile, requiere software especializado para la planificación de campañas de levantamiento LiDAR, en el marco del proyecto Diagnóstico de la Tubería de Los Bronces, con la finalidad de optimizar los parámetros de vuelo, maximizar la densidad de puntos y mejorar la eficiencia en la cobertura de los levantamientos aéreos. Se debe adjuntar cotización y contacto para coordinación de la entrega de los servicios. Pago con OC a 30 días.",
+   "direccion_entrega": "Plaza Ercilla 88",
+   "plazo_entrega_dias": 1,
+   "productos": [
+    "Software de control de vuelo — Software UgCS EXPERT o de similares características técnicas, para la planificación de vuelos de drones destinados a levantamientos LiDAR. Debe permitir el diseño de rutas de vuelo, configuración de alturas y velocidades, seguimiento del terreno y optimización de los parámetros de vuelo, densidad de puntos y cobertura del levantamiento. Debe incluir licencia y activación del software."
+   ],
+   "adjuntos": [
+    "CDC COMPRA ÁGIL.pdf"
+   ],
+   "terminos": [
+    "Dron",
+    "LiDAR",
+    "Servicios aéreos"
+   ],
+   "categorias": [
+    "derivado",
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-14T12:05:23+00:00",
+   "detalle_actualizado": "2026-12-14T12:05:23+00:00",
+   "primera_deteccion": "2026-12-11T14:05:12+00:00",
+   "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo"
   },
@@ -588,8 +532,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T11:05:11+00:00",
-   "detalle_actualizado": "2026-12-14T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-14T12:05:23+00:00",
+   "detalle_actualizado": "2026-12-14T12:05:23+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -623,7 +567,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-14T12:05:23+00:00",
    "detalle_actualizado": "2026-12-14T10:05:22+00:00",
    "primera_deteccion": "2026-12-07T21:05:12+00:00",
    "area": "capacitacion",
@@ -657,7 +601,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-14T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-14T12:05:23+00:00",
    "detalle_actualizado": "2026-12-14T10:05:22+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
@@ -700,7 +644,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-14T12:05:23+00:00",
    "detalle_actualizado": "2026-12-14T10:05:22+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
@@ -735,7 +679,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-14T12:05:23+00:00",
    "detalle_actualizado": "2026-12-14T08:05:13+00:00",
    "primera_deteccion": "2026-12-11T20:05:18+00:00",
    "area": "tienda",
@@ -768,9 +712,46 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-14T12:05:23+00:00",
    "detalle_actualizado": "2026-12-14T10:05:22+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
+   "id": "LIC:4473-28-LE26",
+   "fuente": "licitacion",
+   "codigo": "4473-28-LE26",
+   "nombre": "SISTEMA DE AERONAVE NO TRIPULADA Y EQUIPAMIENTO",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_cierre": "2026-12-22T11:00:00-03:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4473-28-LE26",
+   "descripcion": "SISTEMA DE AERONAVE NO TRIPULADA Y EQUIPAMIENTO, CONFORME A LO INDICADO EN BASES ADMINISTRATIVAS Y TÉCNICAS",
+   "organismo": "I.MUNICIPALIDAD DE ROMERAL",
+   "unidad": "Municipalidad",
+   "region": "Región del Maule",
+   "comuna": "Romeral",
+   "fecha_publicacion": "2026-12-14T08:55:52-03:00",
+   "fecha_adjudicacion": "2026-12-31T18:38:00-03:00",
+   "monto": 20000000.0,
+   "moneda": "CLP",
+   "tipo": "LE",
+   "productos": [
+    "Aviones objetivo o de reconocimiento — ADQUISICIÓN DE SISTEMA DE AERONAVE NO TRIPULADA (DRON) TÁCTICO",
+    "Monitores de pantalla táctil — MONITOR INTELIGENTE TÁCTIL"
+   ],
+   "terminos": [
+    "Dron",
+    "Aeronave no tripulada"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-14T12:05:23+00:00",
+   "detalle_actualizado": "2026-12-14T12:05:23+00:00",
+   "primera_deteccion": "2026-12-14T12:05:23+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo"
@@ -7917,8 +7898,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T04:05:12+00:00",
-   "detalle_actualizado": "2026-12-14T04:05:12+00:00",
+   "ultima_actualizacion": "2026-12-14T12:05:23+00:00",
+   "detalle_actualizado": "2026-12-14T12:05:23+00:00",
    "primera_deteccion": "2026-10-15T20:05:12+00:00",
    "cambio_estado": "2026-10-17T20:05:10+00:00",
    "origen": "api",
@@ -15479,8 +15460,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T03:05:10+00:00",
-   "detalle_actualizado": "2026-12-14T03:05:10+00:00",
+   "ultima_actualizacion": "2026-12-14T12:05:23+00:00",
+   "detalle_actualizado": "2026-12-14T12:05:23+00:00",
    "primera_deteccion": "2026-11-16T16:05:13+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -17457,8 +17438,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T03:05:10+00:00",
-   "detalle_actualizado": "2026-12-14T03:05:10+00:00",
+   "ultima_actualizacion": "2026-12-14T12:05:23+00:00",
+   "detalle_actualizado": "2026-12-14T12:05:23+00:00",
    "primera_deteccion": "2026-11-24T18:05:12+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -17780,8 +17761,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T03:05:10+00:00",
-   "detalle_actualizado": "2026-12-14T03:05:10+00:00",
+   "ultima_actualizacion": "2026-12-14T12:05:23+00:00",
+   "detalle_actualizado": "2026-12-14T12:05:23+00:00",
    "primera_deteccion": "2026-11-25T16:05:17+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -18252,8 +18233,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T03:05:10+00:00",
-   "detalle_actualizado": "2026-12-14T03:05:10+00:00",
+   "ultima_actualizacion": "2026-12-14T12:05:23+00:00",
+   "detalle_actualizado": "2026-12-14T12:05:23+00:00",
    "primera_deteccion": "2026-11-25T21:05:20+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22199,8 +22180,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-14T11:05:11+00:00",
-   "detalle_actualizado": "2026-12-14T11:05:11+00:00",
+   "ultima_actualizacion": "2026-12-14T12:05:23+00:00",
+   "detalle_actualizado": "2026-12-14T12:05:23+00:00",
    "primera_deteccion": "2026-12-11T21:05:10+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22255,6 +22236,50 @@
     "ofertas": 2,
     "oferta_minima": 114106.0
    }
+  },
+  {
+   "id": "CA:1208066-599-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "1208066-599-COT26",
+   "nombre": "LEVANTAMIENTO TOPOGRÁFICO GEORREFERENCIADO MEDIANTE DRON (UAV) SECTOR NORTE",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-11T15:30:00-03:00",
+   "fecha_cierre": "2026-12-14T09:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-14 09:05",
+   "organismo": "UNIVERSIDAD DE TALCA",
+   "unidad": "ADMINISTRACIÓN DE CAMPUS",
+   "region": "Región del Maule ",
+   "monto": 7000000.0,
+   "moneda": "CLP",
+   "ofertas": 9,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=1208066-599-COT26",
+   "descripcion": "La Universidad de Talca requiere el servicio levantamiento topográfico de distintas áreas de campus Lircay.\nLa Universidad dispondrá de un profesional Inspector Técnico en Obra (ITO), el cual, hará entrega inicial de terreno, realizará supervisión aleatoria o permanente, verificará la calidad y correcta ejecución de los trabajos y dará la conformidad final de los productos o servicios recibidos generando un acta de recepción, la cual será suscrita digitalmente.",
+   "direccion_entrega": "Avenida Lircay S/N°, Talca. ",
+   "plazo_entrega_dias": 10,
+   "productos": [
+    "Topografía — El contratista deberá considerar en su Oferta Económica todas las acciones y aquellos detalles menores que signifiquen una correcta ejecución y servicios solicitados indicados en especificaciones técnicas.\n\nCualquier discrepancia u omisión respecto de alguna partida, indicación o solicitud no especificada claramente o no considerada en las presentes Especificaciones Técnicas o planos referenciales del proyecto, necesarias para el correcto funcionamiento de la obra, regularización, normalización "
+   ],
+   "adjuntos": [
+    "Anexo2-RequisitosTecnicos_2026.xlsx",
+    "Anexo1-Cotizacióndelproveedor_2026.xlsx",
+    "EETT-CA-Topografia_2026.docx"
+   ],
+   "terminos": [
+    "Dron",
+    "UAV / UAS"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-14T12:05:23+00:00",
+   "detalle_actualizado": "2026-12-14T12:05:23+00:00",
+   "primera_deteccion": "2026-12-11T19:05:21+00:00",
+   "area": "servicios",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-14T12:05:23+00:00"
   }
  ]
 }
