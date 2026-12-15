@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-15T12:05:15+00:00",
- "proxima_actualizacion": "2026-12-15T13:05:15+00:00",
+ "generado": "2026-12-15T13:05:15+00:00",
+ "proxima_actualizacion": "2026-12-15T14:05:15+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-15T12:05:15+00:00",
+   "ultima_ok": "2026-12-15T13:05:15+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 3774,
-   "detalles_consultados": 43,
+   "revisadas": 3785,
+   "detalles_consultados": 32,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-15T12:05:15+00:00",
+   "ultima_ok": "2026-12-15T13:05:15+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 4,
-   "detalles_consultados": 3,
+   "revisadas": 5,
+   "detalles_consultados": 8,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -76,8 +76,25 @@
    "categoria": "derivado"
   }
  ],
- "nuevas_en_esta_ejecucion": [],
- "por_revisar": [],
+ "nuevas_en_esta_ejecucion": [
+  "CA:4032-38-COT26"
+ ],
+ "por_revisar": [
+  {
+   "id": "CA:3515-604-COT26",
+   "codigo": "3515-604-COT26",
+   "nombre": "CAPACITACION Y AUTOCUIDADO DEL PROGRAMA RED LOCAL DE APOYOS Y CUIDADOS",
+   "organismo": "I MUNICIPALIDAD DE LA CALERA",
+   "region": "Región de Valparaíso ",
+   "fecha_publicacion": "2026-12-15T09:20:00-03:00",
+   "fecha_cierre": "2026-12-16T09:30:00-03:00",
+   "monto": 2000000.0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=3515-604-COT26",
+   "adjuntos": [
+    "CAPACITACION RED LOCAL.docx"
+   ]
+  }
+ ],
  "items": [
   {
    "id": "CA:685-28-COT26",
@@ -201,7 +218,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T13:05:15+00:00",
    "detalle_actualizado": "2026-12-15T02:05:13+00:00",
    "primera_deteccion": "2026-12-14T15:05:22+00:00",
    "area": "otros",
@@ -287,8 +304,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T12:05:15+00:00",
-   "detalle_actualizado": "2026-12-15T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T13:05:15+00:00",
+   "detalle_actualizado": "2026-12-15T13:05:15+00:00",
    "primera_deteccion": "2026-12-14T19:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -331,7 +348,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T13:05:15+00:00",
    "detalle_actualizado": "2026-12-15T02:05:13+00:00",
    "primera_deteccion": "2026-12-14T20:05:11+00:00",
    "area": "tienda",
@@ -371,7 +388,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T13:05:15+00:00",
    "detalle_actualizado": "2026-12-15T12:05:15+00:00",
    "primera_deteccion": "2026-12-03T21:05:11+00:00",
    "area": "servicios",
@@ -418,6 +435,50 @@
    "detalle_actualizado": "2026-12-14T13:05:14+00:00",
    "primera_deteccion": "2026-12-11T14:05:12+00:00",
    "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:4032-38-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "4032-38-COT26",
+   "nombre": "FOTOGRAMETRÍA AÉREA HUILLINCÓ",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-15T09:37:00-03:00",
+   "fecha_cierre": "2026-12-17T12:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-15 09:40",
+   "organismo": "I MUNICIPALIDAD DE CANETE",
+   "unidad": "Secplan",
+   "region": "Región del Biobío ",
+   "monto": 5000000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=4032-38-COT26",
+   "descripcion": "Contratación del servicio de levantamiento aerofotogramétrico mediante aeronaves pilotadas a distancia (RPAS), con apoyo terrestre GNSS o avión tripulado, según extensión, para el sector rural de Huillinco",
+   "direccion_entrega": "Arturo Prat 220",
+   "plazo_entrega_dias": 22,
+   "productos": [
+    "Fotogrametría — CONSULTORÍA SERVICIO DE FOTOGRAMETRIA AEREA HUILLINCO, COMUNA DE CAÑETE (de acuerdo a Términos de Referencia adjuntos)"
+   ],
+   "adjuntos": [
+    "Ubicación.pdf",
+    "TDR--CONSULTORÍA--SERVICIO-DE-FOTOGRAMETRIA--AEREA-HUILLINCO-vb-i.pdf"
+   ],
+   "terminos": [
+    "RPA / RPAS",
+    "Aeronave no tripulada",
+    "Fotogrametría / ortomosaico"
+   ],
+   "categorias": [
+    "derivado",
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-15T13:05:15+00:00",
+   "detalle_actualizado": "2026-12-15T13:05:15+00:00",
+   "primera_deteccion": "2026-12-15T13:05:15+00:00",
+   "area": "servicios",
    "relevancia": "alta",
    "coincide_en": "titulo"
   },
@@ -490,7 +551,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T13:05:15+00:00",
    "detalle_actualizado": "2026-12-15T12:05:15+00:00",
    "primera_deteccion": "2026-12-07T21:05:12+00:00",
    "area": "capacitacion",
@@ -565,7 +626,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-15T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T13:05:15+00:00",
    "detalle_actualizado": "2026-12-15T12:05:15+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
@@ -608,7 +669,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T13:05:15+00:00",
    "detalle_actualizado": "2026-12-15T12:05:15+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
@@ -643,7 +704,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T13:05:15+00:00",
    "detalle_actualizado": "2026-12-15T09:05:21+00:00",
    "primera_deteccion": "2026-12-11T20:05:18+00:00",
    "area": "tienda",
@@ -676,7 +737,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T13:05:15+00:00",
    "detalle_actualizado": "2026-12-15T12:05:15+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
@@ -713,7 +774,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T13:05:15+00:00",
    "detalle_actualizado": "2026-12-15T08:05:12+00:00",
    "primera_deteccion": "2026-12-14T12:05:23+00:00",
    "area": "tienda",
@@ -756,7 +817,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T13:05:15+00:00",
    "detalle_actualizado": "2026-12-15T09:05:21+00:00",
    "primera_deteccion": "2026-12-14T14:05:24+00:00",
    "area": "tienda",
@@ -8627,8 +8688,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T04:05:21+00:00",
-   "detalle_actualizado": "2026-12-15T04:05:21+00:00",
+   "ultima_actualizacion": "2026-12-15T13:05:15+00:00",
+   "detalle_actualizado": "2026-12-15T13:05:15+00:00",
    "primera_deteccion": "2026-10-19T12:05:13+00:00",
    "cambio_estado": "2026-10-21T12:05:12+00:00",
    "origen": "api",
@@ -18916,8 +18977,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T04:05:21+00:00",
-   "detalle_actualizado": "2026-12-15T04:05:21+00:00",
+   "ultima_actualizacion": "2026-12-15T13:05:15+00:00",
+   "detalle_actualizado": "2026-12-15T13:05:15+00:00",
    "primera_deteccion": "2026-11-27T17:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
