@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-15T10:05:11+00:00",
- "proxima_actualizacion": "2026-12-15T11:05:11+00:00",
+ "generado": "2026-12-15T11:05:21+00:00",
+ "proxima_actualizacion": "2026-12-15T12:05:21+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-15T10:05:11+00:00",
+   "ultima_ok": "2026-12-15T11:05:21+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 3767,
-   "detalles_consultados": 0,
+   "revisadas": 3769,
+   "detalles_consultados": 2,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-15T10:05:11+00:00",
+   "ultima_ok": "2026-12-15T11:05:21+00:00",
    "errores_detalle": 0,
    "advertencias": [],
    "revisadas": 4,
-   "detalles_consultados": 1,
+   "detalles_consultados": 28,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -201,7 +201,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T10:05:11+00:00",
+   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
    "detalle_actualizado": "2026-12-15T02:05:13+00:00",
    "primera_deteccion": "2026-12-14T15:05:22+00:00",
    "area": "otros",
@@ -287,8 +287,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T10:05:11+00:00",
-   "detalle_actualizado": "2026-12-15T10:05:11+00:00",
+   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
+   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
    "primera_deteccion": "2026-12-14T19:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -331,7 +331,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T10:05:11+00:00",
+   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
    "detalle_actualizado": "2026-12-15T02:05:13+00:00",
    "primera_deteccion": "2026-12-14T20:05:11+00:00",
    "area": "tienda",
@@ -371,7 +371,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T10:05:11+00:00",
+   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
    "detalle_actualizado": "2026-12-15T06:05:12+00:00",
    "primera_deteccion": "2026-12-03T21:05:11+00:00",
    "area": "servicios",
@@ -490,12 +490,53 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T10:05:11+00:00",
+   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
    "detalle_actualizado": "2026-12-15T06:05:12+00:00",
    "primera_deteccion": "2026-12-07T21:05:12+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
    "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:660-40-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "660-40-COT26",
+   "nombre": "DRON, PARACAÍDAS DE DRON Y MEMORIA",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-11T12:28:00-03:00",
+   "fecha_cierre": "2026-12-18T07:16:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-15 07:50",
+   "organismo": "Ministerio de Vivienda y Urbanismo",
+   "unidad": "SEREMI IX REGION",
+   "region": "Región de la Araucanía ",
+   "monto": 6500000.0,
+   "moneda": "CLP",
+   "ofertas": 5,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=660-40-COT26",
+   "descripcion": "La Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región de La Araucanía, requiere adquirir un dron y sus respectivos periféricos, incluyendo un paracaídas de seguridad y una tarjeta de memoria microSD, así como un paracaídas de seguridad adicional compatible con el dron que actualmente posee la SEREMI, con la finalidad de realizar levantamientos fotogramétricos de localidades, barrios y terrenos vinculados al desarrollo de programas ministeriales en materia",
+   "direccion_entrega": "MANUEL BULNES 853, TEMUCO",
+   "plazo_entrega_dias": 5,
+   "productos": [
+    "Aviones objetivo o de reconocimiento — Un DRON (con dos baterías) , Un PARACAÍDAS para dron ofertado, Paracaídas de seguridad para dron existente en la SEREMI, Una MEMORIA"
+   ],
+   "adjuntos": [
+    "SOLICITUD COMPRA ÁGIL DRON PARACAIDA MEMORIA.pdf"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
+   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
+   "primera_deteccion": "2026-12-11T16:05:12+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-15T11:05:21+00:00"
   },
   {
    "id": "LIC:2667-126-LE26",
@@ -524,7 +565,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-15T10:05:11+00:00",
+   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
    "detalle_actualizado": "2026-12-15T06:05:12+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
@@ -567,7 +608,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T10:05:11+00:00",
+   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
    "detalle_actualizado": "2026-12-15T06:05:12+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
@@ -602,7 +643,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T10:05:11+00:00",
+   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
    "detalle_actualizado": "2026-12-15T09:05:21+00:00",
    "primera_deteccion": "2026-12-11T20:05:18+00:00",
    "area": "tienda",
@@ -635,7 +676,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T10:05:11+00:00",
+   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
    "detalle_actualizado": "2026-12-15T06:05:12+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
@@ -672,7 +713,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T10:05:11+00:00",
+   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
    "detalle_actualizado": "2026-12-15T08:05:12+00:00",
    "primera_deteccion": "2026-12-14T12:05:23+00:00",
    "area": "tienda",
@@ -715,7 +756,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T10:05:11+00:00",
+   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
    "detalle_actualizado": "2026-12-15T09:05:21+00:00",
    "primera_deteccion": "2026-12-14T14:05:24+00:00",
    "area": "tienda",
@@ -17404,8 +17445,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T03:05:14+00:00",
-   "detalle_actualizado": "2026-12-15T03:05:14+00:00",
+   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
+   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
    "primera_deteccion": "2026-11-24T18:05:12+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -18208,8 +18249,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T03:05:14+00:00",
-   "detalle_actualizado": "2026-12-15T03:05:14+00:00",
+   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
+   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
    "primera_deteccion": "2026-11-25T21:05:20+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19662,8 +19703,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T03:05:14+00:00",
-   "detalle_actualizado": "2026-12-15T03:05:14+00:00",
+   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
+   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
    "primera_deteccion": "2026-12-01T17:05:19+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19947,8 +19988,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T03:05:14+00:00",
-   "detalle_actualizado": "2026-12-15T03:05:14+00:00",
+   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
+   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
    "primera_deteccion": "2026-12-02T16:05:14+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -20382,8 +20423,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T03:05:14+00:00",
-   "detalle_actualizado": "2026-12-15T03:05:14+00:00",
+   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
+   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
    "primera_deteccion": "2026-12-04T12:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -20478,7 +20519,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T03:05:14+00:00",
+   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
    "primera_deteccion": "2026-12-03T15:05:12+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -20492,7 +20533,7 @@
    "adjuntos": [
     "ESPECIFICACIONES TECNICAS.pdf"
    ],
-   "detalle_actualizado": "2026-12-15T03:05:14+00:00",
+   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
    "cambio_estado": "2026-12-07T12:05:13+00:00"
   },
   {
@@ -20529,8 +20570,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T03:05:14+00:00",
-   "detalle_actualizado": "2026-12-15T03:05:14+00:00",
+   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
+   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
    "primera_deteccion": "2026-12-03T19:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -20610,8 +20651,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T03:05:14+00:00",
-   "detalle_actualizado": "2026-12-15T03:05:14+00:00",
+   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
+   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
    "primera_deteccion": "2026-12-04T20:05:09+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21012,8 +21053,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T03:05:14+00:00",
-   "detalle_actualizado": "2026-12-15T03:05:14+00:00",
+   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
+   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
    "primera_deteccion": "2026-12-04T18:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21053,8 +21094,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T03:05:14+00:00",
-   "detalle_actualizado": "2026-12-15T03:05:14+00:00",
+   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
+   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
    "primera_deteccion": "2026-12-04T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21095,8 +21136,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T03:05:14+00:00",
-   "detalle_actualizado": "2026-12-15T03:05:14+00:00",
+   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
+   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
    "primera_deteccion": "2026-12-07T20:05:21+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21236,8 +21277,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T03:05:14+00:00",
-   "detalle_actualizado": "2026-12-15T03:05:14+00:00",
+   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
+   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
    "primera_deteccion": "2026-12-02T12:05:15+00:00",
    "area": "tienda",
    "relevancia": "baja",
@@ -21283,8 +21324,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T03:05:14+00:00",
-   "detalle_actualizado": "2026-12-15T03:05:14+00:00",
+   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
+   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
    "primera_deteccion": "2026-12-02T16:05:14+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21532,8 +21573,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T03:05:14+00:00",
-   "detalle_actualizado": "2026-12-15T03:05:14+00:00",
+   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
+   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
    "primera_deteccion": "2026-12-09T15:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21686,8 +21727,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T03:05:14+00:00",
-   "detalle_actualizado": "2026-12-15T03:05:14+00:00",
+   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
+   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
    "primera_deteccion": "2026-12-09T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21728,8 +21769,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T03:05:14+00:00",
-   "detalle_actualizado": "2026-12-15T03:05:14+00:00",
+   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
+   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21822,8 +21863,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T03:05:14+00:00",
-   "detalle_actualizado": "2026-12-15T03:05:14+00:00",
+   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
+   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
    "primera_deteccion": "2026-12-07T18:05:15+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -22020,8 +22061,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T03:05:14+00:00",
-   "detalle_actualizado": "2026-12-15T03:05:14+00:00",
+   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
+   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
    "primera_deteccion": "2026-12-10T16:05:12+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -22061,8 +22102,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T03:05:14+00:00",
-   "detalle_actualizado": "2026-12-15T03:05:14+00:00",
+   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
+   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
    "primera_deteccion": "2026-12-02T13:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22106,8 +22147,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T03:05:14+00:00",
-   "detalle_actualizado": "2026-12-15T03:05:14+00:00",
+   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
+   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
    "primera_deteccion": "2026-12-02T16:05:14+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22151,8 +22192,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T03:05:14+00:00",
-   "detalle_actualizado": "2026-12-15T03:05:14+00:00",
+   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
+   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
    "primera_deteccion": "2026-12-10T14:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22192,8 +22233,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T03:05:14+00:00",
-   "detalle_actualizado": "2026-12-15T03:05:14+00:00",
+   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
+   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
    "primera_deteccion": "2026-12-11T21:05:10+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22285,54 +22326,13 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T03:05:14+00:00",
-   "detalle_actualizado": "2026-12-15T03:05:14+00:00",
+   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
+   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
    "primera_deteccion": "2026-12-11T19:05:21+00:00",
    "area": "servicios",
    "relevancia": "alta",
    "coincide_en": "titulo",
    "cambio_estado": "2026-12-14T12:05:23+00:00"
-  },
-  {
-   "id": "CA:660-40-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "660-40-COT26",
-   "nombre": "DRON, PARACAÍDAS DE DRON Y MEMORIA",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
-   "fecha_publicacion": "2026-12-11T12:28:00-03:00",
-   "fecha_cierre": "2026-12-14T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-14 12:05",
-   "organismo": "Ministerio de Vivienda y Urbanismo",
-   "unidad": "SEREMI IX REGION",
-   "region": "Región de la Araucanía ",
-   "monto": 6500000.0,
-   "moneda": "CLP",
-   "ofertas": 5,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=660-40-COT26",
-   "descripcion": "La Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región de La Araucanía, requiere adquirir un dron y sus respectivos periféricos, incluyendo un paracaídas de seguridad y una tarjeta de memoria microSD, así como un paracaídas de seguridad adicional compatible con el dron que actualmente posee la SEREMI, con la finalidad de realizar levantamientos fotogramétricos de localidades, barrios y terrenos vinculados al desarrollo de programas ministeriales en materia",
-   "direccion_entrega": "MANUEL BULNES 853, TEMUCO",
-   "plazo_entrega_dias": 5,
-   "productos": [
-    "Aviones objetivo o de reconocimiento — Un DRON (con dos baterías) , Un PARACAÍDAS para dron ofertado, Paracaídas de seguridad para dron existente en la SEREMI, Una MEMORIA"
-   ],
-   "adjuntos": [
-    "SOLICITUD COMPRA ÁGIL DRON PARACAIDA MEMORIA.pdf"
-   ],
-   "terminos": [
-    "Dron"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-15T03:05:14+00:00",
-   "detalle_actualizado": "2026-12-15T03:05:14+00:00",
-   "primera_deteccion": "2026-12-11T16:05:12+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo",
-   "cambio_estado": "2026-12-14T15:05:22+00:00"
   },
   {
    "id": "CA:2460-1185-COT26",
@@ -22368,8 +22368,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T03:05:14+00:00",
-   "detalle_actualizado": "2026-12-15T03:05:14+00:00",
+   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
+   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22446,8 +22446,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T03:05:14+00:00",
-   "detalle_actualizado": "2026-12-15T03:05:14+00:00",
+   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
+   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
    "primera_deteccion": "2026-12-11T17:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
