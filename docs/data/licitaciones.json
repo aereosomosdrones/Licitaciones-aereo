@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-15T14:05:10+00:00",
- "proxima_actualizacion": "2026-12-15T15:05:10+00:00",
+ "generado": "2026-12-15T15:05:12+00:00",
+ "proxima_actualizacion": "2026-12-15T16:05:12+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-15T14:05:10+00:00",
+   "ultima_ok": "2026-12-15T15:05:12+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 3794,
-   "detalles_consultados": 21,
+   "revisadas": 3804,
+   "detalles_consultados": 38,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-15T14:05:10+00:00",
+   "ultima_ok": "2026-12-15T15:05:12+00:00",
    "errores_detalle": 0,
    "advertencias": [],
    "revisadas": 6,
-   "detalles_consultados": 6,
+   "detalles_consultados": 13,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -76,9 +76,7 @@
    "categoria": "derivado"
   }
  ],
- "nuevas_en_esta_ejecucion": [
-  "CA:1062807-105-COT26"
- ],
+ "nuevas_en_esta_ejecucion": [],
  "por_revisar": [
   {
    "id": "CA:3515-604-COT26",
@@ -93,49 +91,26 @@
    "adjuntos": [
     "CAPACITACION RED LOCAL.docx"
    ]
+  },
+  {
+   "id": "CA:804962-81-COT26",
+   "codigo": "804962-81-COT26",
+   "nombre": "CAPACITACION PARA FUNCIONARIOS DEL DPTO. DE SALUD OLIVAR",
+   "organismo": "I MUNICIPALIDAD DE OLIVAR",
+   "region": "Región del Libertador General Bernardo O´Higgins",
+   "fecha_publicacion": "2026-12-15T11:53:00-03:00",
+   "fecha_cierre": "2026-12-16T12:20:00-03:00",
+   "monto": 1250000.0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=804962-81-COT26",
+   "adjuntos": [
+    "001 np 1967.pdf",
+    "002 cdp 1967.pdf",
+    "004 Formularios Compra Agil CAPACITACIÓN PARA FUNCIONARIOS DEL DE.docx",
+    "003 Compra Agil CAPACITACIÓN PARA FUNCIONARIOS DEL DEPTO. DE SALU.pdf"
+   ]
   }
  ],
  "items": [
-  {
-   "id": "CA:685-28-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "685-28-COT26",
-   "nombre": "Compra de Dron y accesorios",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-11T10:32:00-03:00",
-   "fecha_cierre": "2026-12-15T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-11 10:35",
-   "organismo": "SEREMI Bienes Nacionales Región Metropolitana",
-   "unidad": "SEREMI Metropolitana",
-   "region": "Región Metropolitana de Santiago",
-   "monto": 835000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=685-28-COT26",
-   "descripcion": "Compra de Dron y accesorios",
-   "direccion_entrega": "MONEDA 970 PISO 11",
-   "plazo_entrega_dias": 3,
-   "productos": [
-    "Cargadores de baterías — Compra de Dron y accesorios; Dron, Helice y Cargador. Se adjunta archivo con fotos referenciales. Producto puede ser original o similar"
-   ],
-   "adjuntos": [
-    "Equipo Dron y Accesorios.docx"
-   ],
-   "terminos": [
-    "Dron"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-15T03:05:14+00:00",
-   "detalle_actualizado": "2026-12-15T03:05:14+00:00",
-   "primera_deteccion": "2026-12-11T14:05:12+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
   {
    "id": "CA:48-155-COT26",
    "fuente": "compra_agil",
@@ -218,7 +193,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T14:05:10+00:00",
+   "ultima_actualizacion": "2026-12-15T15:05:12+00:00",
    "detalle_actualizado": "2026-12-15T02:05:13+00:00",
    "primera_deteccion": "2026-12-14T15:05:22+00:00",
    "area": "otros",
@@ -304,8 +279,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T14:05:10+00:00",
-   "detalle_actualizado": "2026-12-15T14:05:10+00:00",
+   "ultima_actualizacion": "2026-12-15T15:05:12+00:00",
+   "detalle_actualizado": "2026-12-15T15:05:12+00:00",
    "primera_deteccion": "2026-12-14T19:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -348,7 +323,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T14:05:10+00:00",
+   "ultima_actualizacion": "2026-12-15T15:05:12+00:00",
    "detalle_actualizado": "2026-12-15T02:05:13+00:00",
    "primera_deteccion": "2026-12-14T20:05:11+00:00",
    "area": "tienda",
@@ -388,7 +363,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T14:05:10+00:00",
+   "ultima_actualizacion": "2026-12-15T15:05:12+00:00",
    "detalle_actualizado": "2026-12-15T12:05:15+00:00",
    "primera_deteccion": "2026-12-03T21:05:11+00:00",
    "area": "servicios",
@@ -431,8 +406,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T14:05:10+00:00",
-   "detalle_actualizado": "2026-12-15T14:05:10+00:00",
+   "ultima_actualizacion": "2026-12-15T15:05:12+00:00",
+   "detalle_actualizado": "2026-12-15T15:05:12+00:00",
    "primera_deteccion": "2026-12-15T14:05:10+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -518,8 +493,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T14:05:10+00:00",
-   "detalle_actualizado": "2026-12-15T14:05:10+00:00",
+   "ultima_actualizacion": "2026-12-15T15:05:12+00:00",
+   "detalle_actualizado": "2026-12-15T15:05:12+00:00",
    "primera_deteccion": "2026-12-15T13:05:15+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -594,7 +569,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T14:05:10+00:00",
+   "ultima_actualizacion": "2026-12-15T15:05:12+00:00",
    "detalle_actualizado": "2026-12-15T12:05:15+00:00",
    "primera_deteccion": "2026-12-07T21:05:12+00:00",
    "area": "capacitacion",
@@ -669,7 +644,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-15T14:05:10+00:00",
+   "ultima_actualizacion": "2026-12-15T15:05:12+00:00",
    "detalle_actualizado": "2026-12-15T12:05:15+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
@@ -712,7 +687,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T14:05:10+00:00",
+   "ultima_actualizacion": "2026-12-15T15:05:12+00:00",
    "detalle_actualizado": "2026-12-15T12:05:15+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
@@ -747,7 +722,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T14:05:10+00:00",
+   "ultima_actualizacion": "2026-12-15T15:05:12+00:00",
    "detalle_actualizado": "2026-12-15T09:05:21+00:00",
    "primera_deteccion": "2026-12-11T20:05:18+00:00",
    "area": "tienda",
@@ -780,7 +755,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T14:05:10+00:00",
+   "ultima_actualizacion": "2026-12-15T15:05:12+00:00",
    "detalle_actualizado": "2026-12-15T12:05:15+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
@@ -817,8 +792,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T14:05:10+00:00",
-   "detalle_actualizado": "2026-12-15T08:05:12+00:00",
+   "ultima_actualizacion": "2026-12-15T15:05:12+00:00",
+   "detalle_actualizado": "2026-12-15T15:05:12+00:00",
    "primera_deteccion": "2026-12-14T12:05:23+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -860,7 +835,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T14:05:10+00:00",
+   "ultima_actualizacion": "2026-12-15T15:05:12+00:00",
    "detalle_actualizado": "2026-12-15T09:05:21+00:00",
    "primera_deteccion": "2026-12-14T14:05:24+00:00",
    "area": "tienda",
@@ -8009,8 +7984,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T06:05:12+00:00",
-   "detalle_actualizado": "2026-12-15T06:05:12+00:00",
+   "ultima_actualizacion": "2026-12-15T15:05:12+00:00",
+   "detalle_actualizado": "2026-12-15T15:05:12+00:00",
    "primera_deteccion": "2026-10-15T20:05:12+00:00",
    "cambio_estado": "2026-10-17T20:05:10+00:00",
    "origen": "api",
@@ -15571,8 +15546,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T06:05:12+00:00",
-   "detalle_actualizado": "2026-12-15T06:05:12+00:00",
+   "ultima_actualizacion": "2026-12-15T15:05:12+00:00",
+   "detalle_actualizado": "2026-12-15T15:05:12+00:00",
    "primera_deteccion": "2026-11-16T16:05:13+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -22598,6 +22573,47 @@
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "detalle"
+  },
+  {
+   "id": "CA:685-28-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "685-28-COT26",
+   "nombre": "Compra de Dron y accesorios",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-11T10:32:00-03:00",
+   "fecha_cierre": "2026-12-15T12:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-15 12:05",
+   "organismo": "SEREMI Bienes Nacionales Región Metropolitana",
+   "unidad": "SEREMI Metropolitana",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 835000.0,
+   "moneda": "CLP",
+   "ofertas": 6,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=685-28-COT26",
+   "descripcion": "Compra de Dron y accesorios",
+   "direccion_entrega": "MONEDA 970 PISO 11",
+   "plazo_entrega_dias": 3,
+   "productos": [
+    "Cargadores de baterías — Compra de Dron y accesorios; Dron, Helice y Cargador. Se adjunta archivo con fotos referenciales. Producto puede ser original o similar"
+   ],
+   "adjuntos": [
+    "Equipo Dron y Accesorios.docx"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-15T15:05:12+00:00",
+   "detalle_actualizado": "2026-12-15T15:05:12+00:00",
+   "primera_deteccion": "2026-12-11T14:05:12+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-15T15:05:12+00:00"
   }
  ]
 }
