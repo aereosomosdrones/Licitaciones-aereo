@@ -1,28 +1,30 @@
 {
- "generado": "2026-12-15T18:05:14+00:00",
- "proxima_actualizacion": "2026-12-15T19:05:14+00:00",
+ "generado": "2026-12-15T19:05:12+00:00",
+ "proxima_actualizacion": "2026-12-15T20:05:12+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-15T18:05:14+00:00",
+   "ultima_ok": "2026-12-15T19:05:12+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 3790,
-   "detalles_consultados": 29,
+   "revisadas": 3767,
+   "detalles_consultados": 59,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-15T18:05:14+00:00",
+   "ultima_ok": "2026-12-15T19:05:12+00:00",
    "errores_detalle": 0,
-   "advertencias": [],
-   "revisadas": 8,
-   "detalles_consultados": 11,
+   "advertencias": [
+    "La API limitó las consultas (HTTP 429). Se continuará en la próxima ejecución."
+   ],
+   "revisadas": 9,
+   "detalles_consultados": 4,
    "segunda_pasada": 0,
-   "pendientes_segunda_pasada": 0,
+   "pendientes_segunda_pasada": 3,
    "modo": "recientes"
   }
  },
@@ -193,7 +195,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T18:05:14+00:00",
+   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
    "detalle_actualizado": "2026-12-15T02:05:13+00:00",
    "primera_deteccion": "2026-12-14T15:05:22+00:00",
    "area": "otros",
@@ -254,7 +256,7 @@
    "estado_glosa": "Publicada",
    "fecha_publicacion": "2026-12-14T15:33:00-03:00",
    "fecha_cierre": "2026-12-16T10:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-14 15:35",
+   "fecha_ultimo_cambio": "2026-12-14T15:35:01.733Z",
    "organismo": "SERVIU REGION DE MAGALLANES Y DE LA ANTARTICA CHILENA",
    "unidad": "SERVIU XII Región",
    "region": "Región de Magallanes y de la Antártica",
@@ -279,7 +281,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T18:05:14+00:00",
+   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
    "detalle_actualizado": "2026-12-15T18:05:14+00:00",
    "primera_deteccion": "2026-12-14T19:05:13+00:00",
    "area": "tienda",
@@ -323,7 +325,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T18:05:14+00:00",
+   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
    "detalle_actualizado": "2026-12-15T02:05:13+00:00",
    "primera_deteccion": "2026-12-14T20:05:11+00:00",
    "area": "tienda",
@@ -363,8 +365,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T18:05:14+00:00",
-   "detalle_actualizado": "2026-12-15T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
+   "detalle_actualizado": "2026-12-15T19:05:12+00:00",
    "primera_deteccion": "2026-12-03T21:05:11+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -406,8 +408,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T18:05:14+00:00",
-   "detalle_actualizado": "2026-12-15T18:05:14+00:00",
+   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
+   "detalle_actualizado": "2026-12-15T19:05:12+00:00",
    "primera_deteccion": "2026-12-15T14:05:10+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -466,7 +468,7 @@
    "estado_glosa": "Publicada",
    "fecha_publicacion": "2026-12-15T09:37:00-03:00",
    "fecha_cierre": "2026-12-17T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-15 09:40",
+   "fecha_ultimo_cambio": "2026-12-15T09:40:01.247Z",
    "organismo": "I MUNICIPALIDAD DE CANETE",
    "unidad": "Secplan",
    "region": "Región del Biobío ",
@@ -493,7 +495,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T18:05:14+00:00",
+   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
    "detalle_actualizado": "2026-12-15T18:05:14+00:00",
    "primera_deteccion": "2026-12-15T13:05:15+00:00",
    "area": "servicios",
@@ -575,8 +577,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T18:05:14+00:00",
-   "detalle_actualizado": "2026-12-15T18:05:14+00:00",
+   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
+   "detalle_actualizado": "2026-12-15T19:05:12+00:00",
    "primera_deteccion": "2026-12-15T16:05:14+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -618,8 +620,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T18:05:14+00:00",
-   "detalle_actualizado": "2026-12-15T18:05:14+00:00",
+   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
+   "detalle_actualizado": "2026-12-15T19:05:12+00:00",
    "primera_deteccion": "2026-12-15T16:05:14+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -653,8 +655,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T18:05:14+00:00",
-   "detalle_actualizado": "2026-12-15T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
+   "detalle_actualizado": "2026-12-15T19:05:12+00:00",
    "primera_deteccion": "2026-12-07T21:05:12+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -728,8 +730,8 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-15T18:05:14+00:00",
-   "detalle_actualizado": "2026-12-15T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
+   "detalle_actualizado": "2026-12-15T19:05:12+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -771,8 +773,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T18:05:14+00:00",
-   "detalle_actualizado": "2026-12-15T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
+   "detalle_actualizado": "2026-12-15T19:05:12+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
    "relevancia": "baja",
@@ -806,7 +808,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T18:05:14+00:00",
+   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
    "detalle_actualizado": "2026-12-15T16:05:14+00:00",
    "primera_deteccion": "2026-12-11T20:05:18+00:00",
    "area": "tienda",
@@ -839,8 +841,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T18:05:14+00:00",
-   "detalle_actualizado": "2026-12-15T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
+   "detalle_actualizado": "2026-12-15T19:05:12+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -876,7 +878,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T18:05:14+00:00",
+   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
    "detalle_actualizado": "2026-12-15T15:05:12+00:00",
    "primera_deteccion": "2026-12-14T12:05:23+00:00",
    "area": "tienda",
@@ -919,7 +921,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T18:05:14+00:00",
+   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
    "detalle_actualizado": "2026-12-15T16:05:14+00:00",
    "primera_deteccion": "2026-12-14T14:05:24+00:00",
    "area": "tienda",
@@ -6555,8 +6557,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T12:05:15+00:00",
-   "detalle_actualizado": "2026-12-15T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
+   "detalle_actualizado": "2026-12-15T19:05:12+00:00",
    "primera_deteccion": "2026-10-06T23:05:12+00:00",
    "area": "tienda",
    "relevancia": "baja",
@@ -11263,8 +11265,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T12:05:15+00:00",
-   "detalle_actualizado": "2026-12-15T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
+   "detalle_actualizado": "2026-12-15T19:05:12+00:00",
    "primera_deteccion": "2026-10-20T20:05:09+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -11628,8 +11630,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T12:05:15+00:00",
-   "detalle_actualizado": "2026-12-15T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
+   "detalle_actualizado": "2026-12-15T19:05:12+00:00",
    "primera_deteccion": "2026-10-05T18:28:09+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -11945,8 +11947,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T12:05:15+00:00",
-   "detalle_actualizado": "2026-12-15T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
+   "detalle_actualizado": "2026-12-15T19:05:12+00:00",
    "primera_deteccion": "2026-10-15T14:05:14+00:00",
    "cambio_estado": "2026-11-04T18:05:16+00:00",
    "area": "tienda",
@@ -12368,8 +12370,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T12:05:15+00:00",
-   "detalle_actualizado": "2026-12-15T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
+   "detalle_actualizado": "2026-12-15T19:05:12+00:00",
    "primera_deteccion": "2026-10-26T21:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -14951,8 +14953,8 @@
    "fuente": "licitacion",
    "codigo": "3265-58-LE26",
    "nombre": "Adquisición de Equipamiento Computacional",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "desierta",
+   "estado_glosa": "Desierta",
    "fecha_cierre": "2026-11-17T09:30:00-03:00",
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3265-58-LE26",
    "descripcion": "La Ilustre Municipalidad de Río Hurtado invita a los proveedores de Mercado Público a participar en la Presente Licitación Pública denominada “Adquisición de Equipamiento Computacional”, los cuales serán utilizados para mejorar la gestión interna y así entregar un mejor servicio a la Comunidad.",
@@ -14961,7 +14963,7 @@
    "region": "Región de Coquimbo",
    "comuna": "Río Hurtado",
    "fecha_publicacion": "2026-11-04T15:08:00-03:00",
-   "fecha_adjudicacion": "2026-12-23T15:30:00-03:00",
+   "fecha_adjudicacion": "2026-12-15T09:51:17-03:00",
    "moneda": "CLP",
    "tipo": "LE",
    "productos": [
@@ -14983,12 +14985,13 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T12:05:15+00:00",
-   "detalle_actualizado": "2026-12-15T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
+   "detalle_actualizado": "2026-12-15T19:05:12+00:00",
    "primera_deteccion": "2026-11-04T19:05:12+00:00",
    "area": "tienda",
    "relevancia": "baja",
-   "coincide_en": "mencion"
+   "coincide_en": "mencion",
+   "cambio_estado": "2026-12-15T19:05:12+00:00"
   },
   {
    "id": "CA:3553-100-COT26",
@@ -15584,8 +15587,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T12:05:15+00:00",
-   "detalle_actualizado": "2026-12-15T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
+   "detalle_actualizado": "2026-12-15T19:05:12+00:00",
    "primera_deteccion": "2026-11-03T21:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -16220,8 +16223,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T12:05:15+00:00",
-   "detalle_actualizado": "2026-12-15T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
+   "detalle_actualizado": "2026-12-15T19:05:12+00:00",
    "primera_deteccion": "2026-11-05T15:05:11+00:00",
    "area": "otros",
    "relevancia": "baja",
@@ -16263,8 +16266,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T12:05:15+00:00",
-   "detalle_actualizado": "2026-12-15T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
+   "detalle_actualizado": "2026-12-15T19:05:12+00:00",
    "primera_deteccion": "2026-11-02T21:05:10+00:00",
    "area": "tienda",
    "relevancia": "baja",
@@ -17069,8 +17072,8 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-15T12:05:15+00:00",
-   "detalle_actualizado": "2026-12-15T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
+   "detalle_actualizado": "2026-12-15T19:05:12+00:00",
    "primera_deteccion": "2026-11-13T14:05:11+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -17643,8 +17646,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T12:05:15+00:00",
-   "detalle_actualizado": "2026-12-15T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
+   "detalle_actualizado": "2026-12-15T19:05:12+00:00",
    "primera_deteccion": "2026-11-12T17:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19791,8 +19794,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T12:05:15+00:00",
-   "detalle_actualizado": "2026-12-15T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
+   "detalle_actualizado": "2026-12-15T19:05:12+00:00",
    "primera_deteccion": "2026-11-19T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19825,8 +19828,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T12:05:15+00:00",
-   "detalle_actualizado": "2026-12-15T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
+   "detalle_actualizado": "2026-12-15T19:05:12+00:00",
    "primera_deteccion": "2026-11-23T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19903,8 +19906,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T12:05:15+00:00",
-   "detalle_actualizado": "2026-12-15T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
+   "detalle_actualizado": "2026-12-15T19:05:12+00:00",
    "primera_deteccion": "2026-11-13T16:05:12+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -21044,8 +21047,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T12:05:15+00:00",
-   "detalle_actualizado": "2026-12-15T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
+   "detalle_actualizado": "2026-12-15T19:05:12+00:00",
    "primera_deteccion": "2026-11-26T18:05:12+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -21078,8 +21081,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T12:05:15+00:00",
-   "detalle_actualizado": "2026-12-15T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
+   "detalle_actualizado": "2026-12-15T19:05:12+00:00",
    "primera_deteccion": "2026-11-27T14:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21775,8 +21778,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T12:05:15+00:00",
-   "detalle_actualizado": "2026-12-15T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
+   "detalle_actualizado": "2026-12-15T19:05:12+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21812,8 +21815,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T12:05:15+00:00",
-   "detalle_actualizado": "2026-12-15T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
+   "detalle_actualizado": "2026-12-15T19:05:12+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21848,8 +21851,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T12:05:15+00:00",
-   "detalle_actualizado": "2026-12-15T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
+   "detalle_actualizado": "2026-12-15T19:05:12+00:00",
    "primera_deteccion": "2026-12-01T20:05:21+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22567,8 +22570,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T12:05:15+00:00",
-   "detalle_actualizado": "2026-12-15T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
+   "detalle_actualizado": "2026-12-15T19:05:12+00:00",
    "primera_deteccion": "2026-12-01T16:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
