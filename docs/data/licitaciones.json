@@ -1,30 +1,28 @@
 {
- "generado": "2026-12-15T19:05:12+00:00",
- "proxima_actualizacion": "2026-12-15T20:05:12+00:00",
+ "generado": "2026-12-15T20:05:14+00:00",
+ "proxima_actualizacion": "2026-12-15T21:05:14+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-15T19:05:12+00:00",
+   "ultima_ok": "2026-12-15T20:05:14+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 3767,
-   "detalles_consultados": 59,
+   "revisadas": 3792,
+   "detalles_consultados": 52,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-15T19:05:12+00:00",
+   "ultima_ok": "2026-12-15T20:05:14+00:00",
    "errores_detalle": 0,
-   "advertencias": [
-    "La API limitó las consultas (HTTP 429). Se continuará en la próxima ejecución."
-   ],
+   "advertencias": [],
    "revisadas": 9,
-   "detalles_consultados": 4,
+   "detalles_consultados": 31,
    "segunda_pasada": 0,
-   "pendientes_segunda_pasada": 3,
+   "pendientes_segunda_pasada": 0,
    "modo": "recientes"
   }
  },
@@ -78,7 +76,9 @@
    "categoria": "derivado"
   }
  ],
- "nuevas_en_esta_ejecucion": [],
+ "nuevas_en_esta_ejecucion": [
+  "CA:5038-79-COT26"
+ ],
  "por_revisar": [
   {
    "id": "CA:3515-604-COT26",
@@ -109,6 +109,21 @@
     "002 cdp 1967.pdf",
     "004 Formularios Compra Agil CAPACITACIÓN PARA FUNCIONARIOS DEL DE.docx",
     "003 Compra Agil CAPACITACIÓN PARA FUNCIONARIOS DEL DEPTO. DE SALU.pdf"
+   ]
+  },
+  {
+   "id": "CA:514848-757-COT26",
+   "codigo": "514848-757-COT26",
+   "nombre": "CAPACITACION PERSONAL ESC. N° 1",
+   "organismo": "I MUNICIPALIDAD DE LAUTARO",
+   "region": "Región de la Araucanía ",
+   "fecha_publicacion": "2026-12-15T17:04:00-03:00",
+   "fecha_cierre": "2026-12-16T17:20:00-03:00",
+   "monto": 2800000.0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=514848-757-COT26",
+   "adjuntos": [
+    "CAPACITACION ESC. LOS CACHORROS.pdf",
+    "ANEXOS.docx"
    ]
   }
  ],
@@ -195,7 +210,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
+   "ultima_actualizacion": "2026-12-15T20:05:14+00:00",
    "detalle_actualizado": "2026-12-15T02:05:13+00:00",
    "primera_deteccion": "2026-12-14T15:05:22+00:00",
    "area": "otros",
@@ -281,7 +296,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
+   "ultima_actualizacion": "2026-12-15T20:05:14+00:00",
    "detalle_actualizado": "2026-12-15T18:05:14+00:00",
    "primera_deteccion": "2026-12-14T19:05:13+00:00",
    "area": "tienda",
@@ -325,7 +340,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
+   "ultima_actualizacion": "2026-12-15T20:05:14+00:00",
    "detalle_actualizado": "2026-12-15T02:05:13+00:00",
    "primera_deteccion": "2026-12-14T20:05:11+00:00",
    "area": "tienda",
@@ -365,7 +380,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
+   "ultima_actualizacion": "2026-12-15T20:05:14+00:00",
    "detalle_actualizado": "2026-12-15T19:05:12+00:00",
    "primera_deteccion": "2026-12-03T21:05:11+00:00",
    "area": "servicios",
@@ -408,8 +423,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
-   "detalle_actualizado": "2026-12-15T19:05:12+00:00",
+   "ultima_actualizacion": "2026-12-15T20:05:14+00:00",
+   "detalle_actualizado": "2026-12-15T20:05:14+00:00",
    "primera_deteccion": "2026-12-15T14:05:10+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -495,7 +510,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
+   "ultima_actualizacion": "2026-12-15T20:05:14+00:00",
    "detalle_actualizado": "2026-12-15T18:05:14+00:00",
    "primera_deteccion": "2026-12-15T13:05:15+00:00",
    "area": "servicios",
@@ -577,8 +592,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
-   "detalle_actualizado": "2026-12-15T19:05:12+00:00",
+   "ultima_actualizacion": "2026-12-15T20:05:14+00:00",
+   "detalle_actualizado": "2026-12-15T20:05:14+00:00",
    "primera_deteccion": "2026-12-15T16:05:14+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -620,12 +635,54 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
-   "detalle_actualizado": "2026-12-15T19:05:12+00:00",
+   "ultima_actualizacion": "2026-12-15T20:05:14+00:00",
+   "detalle_actualizado": "2026-12-15T20:05:14+00:00",
    "primera_deteccion": "2026-12-15T16:05:14+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:5038-79-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "5038-79-COT26",
+   "nombre": "Servicio de calibración de equipo medidor de velocidad",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-15T15:52:00-03:00",
+   "fecha_cierre": "2026-12-17T16:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-15 15:55",
+   "organismo": "I MUNICIPALIDAD RIO IBANEZ",
+   "unidad": "Administración Municipal",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 580000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=5038-79-COT26",
+   "descripcion": "Servicio de calibración de equipo medidor de velocidad, modelo DRAGONEYE SPEED LIDAR, número de serie 14918, perteneciente a la Ilustre Municipalidad de Río Ibáñez.\nEl servicio tiene por finalidad garantizar la precisión y confiabilidad de las mediciones efectuadas durante los controles de velocidad en la comuna, conforme a los estándares técnicos y normativas aplicables, contribuyendo al fortalecimiento de la seguridad vial. El servicio deberá incluir la emisión del correspondiente certificado.",
+   "direccion_entrega": "CARLOS SOZA 161",
+   "plazo_entrega_dias": 15,
+   "productos": [
+    "Artículo de calibración — Servicio de calibración de equipo medidor de velocidad, modelo DRAGONEYE SPEED LIDAR, número de serie 14918, perteneciente a la Ilustre Municipalidad de Río Ibáñez.\nEl servicio tiene por finalidad garantizar la precisión y confiabilidad de las mediciones efectuadas durante los controles de velocidad en la comuna, conforme a los estándares técnicos y normativas aplicables, contribuyendo al fortalecimiento de la seguridad vial. El servicio deberá incluir la emisión del correspondiente certificado\n"
+   ],
+   "adjuntos": [
+    "Imagen 3.jpg",
+    "Imagen 1.jpg",
+    "Imagen 2.jpg"
+   ],
+   "terminos": [
+    "LiDAR"
+   ],
+   "categorias": [
+    "derivado"
+   ],
+   "ultima_actualizacion": "2026-12-15T20:05:14+00:00",
+   "detalle_actualizado": "2026-12-15T20:05:14+00:00",
+   "primera_deteccion": "2026-12-15T20:05:14+00:00",
+   "area": "gestion",
+   "relevancia": "alta",
+   "coincide_en": "detalle"
   },
   {
    "id": "LIC:2585-172-LE26",
@@ -655,7 +712,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
+   "ultima_actualizacion": "2026-12-15T20:05:14+00:00",
    "detalle_actualizado": "2026-12-15T19:05:12+00:00",
    "primera_deteccion": "2026-12-07T21:05:12+00:00",
    "area": "capacitacion",
@@ -730,7 +787,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
+   "ultima_actualizacion": "2026-12-15T20:05:14+00:00",
    "detalle_actualizado": "2026-12-15T19:05:12+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
@@ -773,7 +830,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
+   "ultima_actualizacion": "2026-12-15T20:05:14+00:00",
    "detalle_actualizado": "2026-12-15T19:05:12+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
@@ -808,7 +865,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
+   "ultima_actualizacion": "2026-12-15T20:05:14+00:00",
    "detalle_actualizado": "2026-12-15T16:05:14+00:00",
    "primera_deteccion": "2026-12-11T20:05:18+00:00",
    "area": "tienda",
@@ -841,7 +898,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
+   "ultima_actualizacion": "2026-12-15T20:05:14+00:00",
    "detalle_actualizado": "2026-12-15T19:05:12+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
@@ -878,7 +935,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
+   "ultima_actualizacion": "2026-12-15T20:05:14+00:00",
    "detalle_actualizado": "2026-12-15T15:05:12+00:00",
    "primera_deteccion": "2026-12-14T12:05:23+00:00",
    "area": "tienda",
@@ -921,7 +978,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T19:05:12+00:00",
+   "ultima_actualizacion": "2026-12-15T20:05:14+00:00",
    "detalle_actualizado": "2026-12-15T16:05:14+00:00",
    "primera_deteccion": "2026-12-14T14:05:24+00:00",
    "area": "tienda",
@@ -20736,8 +20793,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
-   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
+   "ultima_actualizacion": "2026-12-15T20:05:14+00:00",
+   "detalle_actualizado": "2026-12-15T20:05:14+00:00",
    "primera_deteccion": "2026-12-03T19:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -20817,8 +20874,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
-   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
+   "ultima_actualizacion": "2026-12-15T20:05:14+00:00",
+   "detalle_actualizado": "2026-12-15T20:05:14+00:00",
    "primera_deteccion": "2026-12-04T20:05:09+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21219,8 +21276,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
-   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
+   "ultima_actualizacion": "2026-12-15T20:05:14+00:00",
+   "detalle_actualizado": "2026-12-15T20:05:14+00:00",
    "primera_deteccion": "2026-12-04T18:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21260,8 +21317,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
-   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
+   "ultima_actualizacion": "2026-12-15T20:05:14+00:00",
+   "detalle_actualizado": "2026-12-15T20:05:14+00:00",
    "primera_deteccion": "2026-12-04T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21302,8 +21359,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
-   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
+   "ultima_actualizacion": "2026-12-15T20:05:14+00:00",
+   "detalle_actualizado": "2026-12-15T20:05:14+00:00",
    "primera_deteccion": "2026-12-07T20:05:21+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21443,8 +21500,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
-   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
+   "ultima_actualizacion": "2026-12-15T20:05:14+00:00",
+   "detalle_actualizado": "2026-12-15T20:05:14+00:00",
    "primera_deteccion": "2026-12-02T12:05:15+00:00",
    "area": "tienda",
    "relevancia": "baja",
@@ -21490,8 +21547,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
-   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
+   "ultima_actualizacion": "2026-12-15T20:05:14+00:00",
+   "detalle_actualizado": "2026-12-15T20:05:14+00:00",
    "primera_deteccion": "2026-12-02T16:05:14+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21739,8 +21796,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
-   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
+   "ultima_actualizacion": "2026-12-15T20:05:14+00:00",
+   "detalle_actualizado": "2026-12-15T20:05:14+00:00",
    "primera_deteccion": "2026-12-09T15:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21864,11 +21921,11 @@
    "origen": "api",
    "codigo": "5513-50-COT26",
    "nombre": "ADQUISICIÓN DE DRON Y ACCESORIOS – CONVENIO CNR–SEREMI DE AGRICULTURA DE TARAPACÁ",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "adjudicada",
+   "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-09T15:35:00-03:00",
    "fecha_cierre": "2026-12-10T15:40:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-10 15:45",
+   "fecha_ultimo_cambio": "2026-12-15 12:55",
    "organismo": "SUBSECRETARIA DEL MINISTERIO DE AGRICULT",
    "unidad": "SEREMI I Región",
    "region": "Región de Tarapacá  ",
@@ -21893,13 +21950,22 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
-   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
+   "ultima_actualizacion": "2026-12-15T20:05:14+00:00",
+   "detalle_actualizado": "2026-12-15T20:05:14+00:00",
    "primera_deteccion": "2026-12-09T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo",
-   "cambio_estado": "2026-12-10T19:05:11+00:00"
+   "cambio_estado": "2026-12-15T20:05:14+00:00",
+   "resultado": {
+    "ofertas": 7,
+    "oferta_minima": 1459000.0,
+    "ganador": {
+     "nombre": "DRONECLUB SPA",
+     "monto": 1459000.0,
+     "es_aereo": false
+    }
+   }
   },
   {
    "id": "CA:1233613-568-COT26",
@@ -21935,8 +22001,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
-   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
+   "ultima_actualizacion": "2026-12-15T20:05:14+00:00",
+   "detalle_actualizado": "2026-12-15T20:05:14+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22029,8 +22095,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
-   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
+   "ultima_actualizacion": "2026-12-15T20:05:14+00:00",
+   "detalle_actualizado": "2026-12-15T20:05:14+00:00",
    "primera_deteccion": "2026-12-07T18:05:15+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -22227,8 +22293,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
-   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
+   "ultima_actualizacion": "2026-12-15T20:05:14+00:00",
+   "detalle_actualizado": "2026-12-15T20:05:14+00:00",
    "primera_deteccion": "2026-12-10T16:05:12+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -22268,8 +22334,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
-   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
+   "ultima_actualizacion": "2026-12-15T20:05:14+00:00",
+   "detalle_actualizado": "2026-12-15T20:05:14+00:00",
    "primera_deteccion": "2026-12-02T13:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22313,8 +22379,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
-   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
+   "ultima_actualizacion": "2026-12-15T20:05:14+00:00",
+   "detalle_actualizado": "2026-12-15T20:05:14+00:00",
    "primera_deteccion": "2026-12-02T16:05:14+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22331,11 +22397,11 @@
    "origen": "api",
    "codigo": "1483330-32-COT26",
    "nombre": "Adquisición de dron profesional con cámara",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "adjudicada",
+   "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-10T10:06:00-03:00",
    "fecha_cierre": "2026-12-12T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-12 12:05",
+   "fecha_ultimo_cambio": "2026-12-15 15:35",
    "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA CHACABUCO",
    "unidad": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA CHACABUCO",
    "region": "Región Metropolitana de Santiago",
@@ -22358,13 +22424,22 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
-   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
+   "ultima_actualizacion": "2026-12-15T20:05:14+00:00",
+   "detalle_actualizado": "2026-12-15T20:05:14+00:00",
    "primera_deteccion": "2026-12-10T14:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo",
-   "cambio_estado": "2026-12-12T15:05:18+00:00"
+   "cambio_estado": "2026-12-15T20:05:14+00:00",
+   "resultado": {
+    "ofertas": 3,
+    "oferta_minima": 2470001.0,
+    "ganador": {
+     "nombre": "FLYDRONE SPA",
+     "monto": 7000000.0,
+     "es_aereo": false
+    }
+   }
   },
   {
    "id": "CA:1483311-57-COT26",
@@ -22372,11 +22447,11 @@
    "origen": "api",
    "codigo": "1483311-57-COT26",
    "nombre": "Adquisición de Dron",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "adjudicada",
+   "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-11T17:19:00-03:00",
    "fecha_cierre": "2026-12-12T18:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-12 18:05",
+   "fecha_ultimo_cambio": "2026-12-15 16:05",
    "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA LOS VIÑEDOS",
    "unidad": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA LOS VIÑEDOS",
    "region": "Región Metropolitana de Santiago",
@@ -22399,13 +22474,22 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
-   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
+   "ultima_actualizacion": "2026-12-15T20:05:14+00:00",
+   "detalle_actualizado": "2026-12-15T20:05:14+00:00",
    "primera_deteccion": "2026-12-11T21:05:10+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo",
-   "cambio_estado": "2026-12-12T21:05:11+00:00"
+   "cambio_estado": "2026-12-15T20:05:14+00:00",
+   "resultado": {
+    "ofertas": 7,
+    "oferta_minima": 2470001.0,
+    "ganador": {
+     "nombre": "DISTRIBUIDORA DE PRODUCTOS ELECTRÓNICOS Y MAQUINARIA SPA",
+     "monto": 2939300.0,
+     "es_aereo": false
+    }
+   }
   },
   {
    "id": "CA:1391-781-COT26",
@@ -22462,11 +22546,11 @@
    "origen": "api",
    "codigo": "1208066-599-COT26",
    "nombre": "LEVANTAMIENTO TOPOGRÁFICO GEORREFERENCIADO MEDIANTE DRON (UAV) SECTOR NORTE",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "adjudicada",
+   "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-11T15:30:00-03:00",
    "fecha_cierre": "2026-12-14T09:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-14 09:05",
+   "fecha_ultimo_cambio": "2026-12-15 11:45",
    "organismo": "UNIVERSIDAD DE TALCA",
    "unidad": "ADMINISTRACIÓN DE CAMPUS",
    "region": "Región del Maule ",
@@ -22492,13 +22576,27 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
-   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
+   "ultima_actualizacion": "2026-12-15T20:05:14+00:00",
+   "detalle_actualizado": "2026-12-15T20:05:14+00:00",
    "primera_deteccion": "2026-12-11T19:05:21+00:00",
    "area": "servicios",
    "relevancia": "alta",
    "coincide_en": "titulo",
-   "cambio_estado": "2026-12-14T12:05:23+00:00"
+   "cambio_estado": "2026-12-15T20:05:14+00:00",
+   "resultado": {
+    "ofertas": 9,
+    "oferta_minima": 4732987.0,
+    "ganador": {
+     "nombre": "SERVYTOP SPA",
+     "monto": 4732987.0,
+     "es_aereo": false
+    },
+    "aereo": {
+     "monto": 4986100.0,
+     "lugar": 2,
+     "gano": false
+    }
+   }
   },
   {
    "id": "CA:2460-1185-COT26",
@@ -22534,8 +22632,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
-   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
+   "ultima_actualizacion": "2026-12-15T20:05:14+00:00",
+   "detalle_actualizado": "2026-12-15T20:05:14+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22612,8 +22710,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T11:05:21+00:00",
-   "detalle_actualizado": "2026-12-15T11:05:21+00:00",
+   "ultima_actualizacion": "2026-12-15T20:05:14+00:00",
+   "detalle_actualizado": "2026-12-15T20:05:14+00:00",
    "primera_deteccion": "2026-12-11T17:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
