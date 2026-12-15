@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-15T13:05:15+00:00",
- "proxima_actualizacion": "2026-12-15T14:05:15+00:00",
+ "generado": "2026-12-15T14:05:10+00:00",
+ "proxima_actualizacion": "2026-12-15T15:05:10+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-15T13:05:15+00:00",
+   "ultima_ok": "2026-12-15T14:05:10+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 3785,
-   "detalles_consultados": 32,
+   "revisadas": 3794,
+   "detalles_consultados": 21,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-15T13:05:15+00:00",
+   "ultima_ok": "2026-12-15T14:05:10+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 5,
-   "detalles_consultados": 8,
+   "revisadas": 6,
+   "detalles_consultados": 6,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -77,7 +77,7 @@
   }
  ],
  "nuevas_en_esta_ejecucion": [
-  "CA:4032-38-COT26"
+  "CA:1062807-105-COT26"
  ],
  "por_revisar": [
   {
@@ -218,7 +218,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T13:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T14:05:10+00:00",
    "detalle_actualizado": "2026-12-15T02:05:13+00:00",
    "primera_deteccion": "2026-12-14T15:05:22+00:00",
    "area": "otros",
@@ -304,8 +304,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T13:05:15+00:00",
-   "detalle_actualizado": "2026-12-15T13:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T14:05:10+00:00",
+   "detalle_actualizado": "2026-12-15T14:05:10+00:00",
    "primera_deteccion": "2026-12-14T19:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -348,7 +348,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T13:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T14:05:10+00:00",
    "detalle_actualizado": "2026-12-15T02:05:13+00:00",
    "primera_deteccion": "2026-12-14T20:05:11+00:00",
    "area": "tienda",
@@ -388,10 +388,53 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T13:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T14:05:10+00:00",
    "detalle_actualizado": "2026-12-15T12:05:15+00:00",
    "primera_deteccion": "2026-12-03T21:05:11+00:00",
    "area": "servicios",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:1062807-105-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "1062807-105-COT26",
+   "nombre": "ADQUISICIÓN DE DRON serviu ñuble",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-15T10:34:00-03:00",
+   "fecha_cierre": "2026-12-16T12:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-15 10:35",
+   "organismo": "SERVICIO DE VIVIENDA Y URBANIZACION REGION ÑUBLE",
+   "unidad": "SERVIU ADMINISTRACION",
+   "region": "Región del Ñuble",
+   "monto": 5500000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=1062807-105-COT26",
+   "descripcion": "•Aeronave no tripulada multirrotor, de uso profesional o empresarial.\n• Diseño plegable o compacto que facilite su transporte y operación en terreno.\n•Peso máximo de despegue inferior a 2,5 kg.\n•Sistema de posicionamiento satelital GNSS multiconstelación.\n•Sistema de estabilización de vuelo.\n•Sensores de detección de obstáculos y asistencia al vuelo.\n•Sistema de retorno automático al punto de despegue ante pérdida de señal o batería baja.\n•Autonomía máx... VER ADJUNTO Y ADJUNTAR DATOS BANCARIOS",
+   "direccion_entrega": "18 DE SEPTIEMBRE 530 CHILLÁN ",
+   "plazo_entrega_dias": 5,
+   "productos": [
+    "Dronabinol — •Aeronave no tripulada multirrotor, de uso profesional o empresarial.\n• Diseño plegable o compacto que facilite su transporte y operación en terreno.\n•Peso máximo de despegue inferior a 2,5 kg.\n•Sistema de posicionamiento satelital GNSS multiconstelación.\n•Sistema de estabilización de vuelo.\n•Sensores de detección de obstáculos y asistencia al vuelo.\n•Sistema de retorno automático al punto de despegue ante pérdida de señal o batería baja.\n•Autonomía máx... VER ADJUNTO Y ADJUNTAR DATOS BANCARIOS"
+   ],
+   "adjuntos": [
+    "SOLICITUD ADQUISICIÓN DRON_.xlsx",
+    "ADQUISICIÓN DE DRON.docx"
+   ],
+   "terminos": [
+    "Dron",
+    "Aeronave no tripulada",
+    "Multirrotor"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-15T14:05:10+00:00",
+   "detalle_actualizado": "2026-12-15T14:05:10+00:00",
+   "primera_deteccion": "2026-12-15T14:05:10+00:00",
+   "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo"
   },
@@ -475,8 +518,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T13:05:15+00:00",
-   "detalle_actualizado": "2026-12-15T13:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T14:05:10+00:00",
+   "detalle_actualizado": "2026-12-15T14:05:10+00:00",
    "primera_deteccion": "2026-12-15T13:05:15+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -551,7 +594,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T13:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T14:05:10+00:00",
    "detalle_actualizado": "2026-12-15T12:05:15+00:00",
    "primera_deteccion": "2026-12-07T21:05:12+00:00",
    "area": "capacitacion",
@@ -626,7 +669,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-15T13:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T14:05:10+00:00",
    "detalle_actualizado": "2026-12-15T12:05:15+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
@@ -669,7 +712,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T13:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T14:05:10+00:00",
    "detalle_actualizado": "2026-12-15T12:05:15+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
@@ -704,7 +747,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T13:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T14:05:10+00:00",
    "detalle_actualizado": "2026-12-15T09:05:21+00:00",
    "primera_deteccion": "2026-12-11T20:05:18+00:00",
    "area": "tienda",
@@ -737,7 +780,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T13:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T14:05:10+00:00",
    "detalle_actualizado": "2026-12-15T12:05:15+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
@@ -774,7 +817,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T13:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T14:05:10+00:00",
    "detalle_actualizado": "2026-12-15T08:05:12+00:00",
    "primera_deteccion": "2026-12-14T12:05:23+00:00",
    "area": "tienda",
@@ -817,7 +860,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T13:05:15+00:00",
+   "ultima_actualizacion": "2026-12-15T14:05:10+00:00",
    "detalle_actualizado": "2026-12-15T09:05:21+00:00",
    "primera_deteccion": "2026-12-14T14:05:24+00:00",
    "area": "tienda",
