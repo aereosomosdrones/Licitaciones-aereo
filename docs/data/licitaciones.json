@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-15T15:05:12+00:00",
- "proxima_actualizacion": "2026-12-15T16:05:12+00:00",
+ "generado": "2026-12-15T16:05:14+00:00",
+ "proxima_actualizacion": "2026-12-15T17:05:14+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-15T15:05:12+00:00",
+   "ultima_ok": "2026-12-15T16:05:14+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 3804,
-   "detalles_consultados": 38,
+   "revisadas": 3849,
+   "detalles_consultados": 52,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-15T15:05:12+00:00",
+   "ultima_ok": "2026-12-15T16:05:14+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 6,
-   "detalles_consultados": 13,
+   "revisadas": 8,
+   "detalles_consultados": 10,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -76,7 +76,10 @@
    "categoria": "derivado"
   }
  ],
- "nuevas_en_esta_ejecucion": [],
+ "nuevas_en_esta_ejecucion": [
+  "CA:696954-101-COT26",
+  "CA:696954-100-COT26"
+ ],
  "por_revisar": [
   {
    "id": "CA:3515-604-COT26",
@@ -193,7 +196,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T15:05:12+00:00",
+   "ultima_actualizacion": "2026-12-15T16:05:14+00:00",
    "detalle_actualizado": "2026-12-15T02:05:13+00:00",
    "primera_deteccion": "2026-12-14T15:05:22+00:00",
    "area": "otros",
@@ -279,8 +282,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T15:05:12+00:00",
-   "detalle_actualizado": "2026-12-15T15:05:12+00:00",
+   "ultima_actualizacion": "2026-12-15T16:05:14+00:00",
+   "detalle_actualizado": "2026-12-15T16:05:14+00:00",
    "primera_deteccion": "2026-12-14T19:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -323,7 +326,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T15:05:12+00:00",
+   "ultima_actualizacion": "2026-12-15T16:05:14+00:00",
    "detalle_actualizado": "2026-12-15T02:05:13+00:00",
    "primera_deteccion": "2026-12-14T20:05:11+00:00",
    "area": "tienda",
@@ -363,7 +366,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T15:05:12+00:00",
+   "ultima_actualizacion": "2026-12-15T16:05:14+00:00",
    "detalle_actualizado": "2026-12-15T12:05:15+00:00",
    "primera_deteccion": "2026-12-03T21:05:11+00:00",
    "area": "servicios",
@@ -406,8 +409,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T15:05:12+00:00",
-   "detalle_actualizado": "2026-12-15T15:05:12+00:00",
+   "ultima_actualizacion": "2026-12-15T16:05:14+00:00",
+   "detalle_actualizado": "2026-12-15T16:05:14+00:00",
    "primera_deteccion": "2026-12-15T14:05:10+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -493,8 +496,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T15:05:12+00:00",
-   "detalle_actualizado": "2026-12-15T15:05:12+00:00",
+   "ultima_actualizacion": "2026-12-15T16:05:14+00:00",
+   "detalle_actualizado": "2026-12-15T16:05:14+00:00",
    "primera_deteccion": "2026-12-15T13:05:15+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -542,6 +545,90 @@
    "coincide_en": "titulo"
   },
   {
+   "id": "CA:696954-101-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "696954-101-COT26",
+   "nombre": "Pack accesorios compatibles con DRON DJI MATRICE 4TD",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-15T12:28:00-03:00",
+   "fecha_cierre": "2026-12-17T16:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-15 12:30",
+   "organismo": "MINISTERIO PUBLICO",
+   "unidad": "FISCALIA LOS LAGOS",
+   "region": "Región de los Lagos ",
+   "monto": 3000000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=696954-101-COT26",
+   "descripcion": "Pack accesorios compatibles con DRON DJI MATRICE 4TD, Control remoto, al menos 2 baterías, maleta, manuales y prueba de aceptación; datos: exportación local de originales, metadatos y registros de vuelo, 6 meses soporte técnico, capacitación teórica y práctica para al menos 2 funcionarios",
+   "direccion_entrega": "Avda Presidente Ibáñez 600",
+   "plazo_entrega_dias": 5,
+   "productos": [
+    "Grabadoras de sonido o vídeo de vigilancia — Pack accesorios compatibles con DRON DJI MATRICE 4TD, Control remoto, al menos 2 baterías, maleta, manuales y prueba de aceptación; datos: exportación local de originales, metadatos y registros de vuelo, 6 meses soporte técnico, capacitación teórica y práctica para al menos 2 funcionarios"
+   ],
+   "adjuntos": [
+    "DECLARACIÓN JURADA PROVEEDORES.docx"
+   ],
+   "terminos": [
+    "Dron",
+    "Marcas (DJI, Autel…)"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-15T16:05:14+00:00",
+   "detalle_actualizado": "2026-12-15T16:05:14+00:00",
+   "primera_deteccion": "2026-12-15T16:05:14+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:696954-100-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "696954-100-COT26",
+   "nombre": "1 Dron modelo DJI Matrice 4TD",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-15T12:17:00-03:00",
+   "fecha_cierre": "2026-12-17T16:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-15 12:20",
+   "organismo": "MINISTERIO PUBLICO",
+   "unidad": "FISCALIA LOS LAGOS",
+   "region": "Región de los Lagos ",
+   "monto": 7000000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=696954-100-COT26",
+   "descripcion": "1 Dron modelo DJI Matrice 4TD multirrotor prof, cámara princ 20 MP, video 4K, distancia focal 150mm, resolución nativa 600x512, autonomía 40 min máximos declarados por fabricante, viento resistencia declarada, navegación GNSS multiconstelación, coordenadas y metadatos, retorno automático, detección de obstáculos. Normativa IP55 operación con viento y lluvia por características de la zona.",
+   "direccion_entrega": "Avda Presidente Ibáñez 600",
+   "plazo_entrega_dias": 5,
+   "productos": [
+    "Grabadoras de sonido o vídeo de vigilancia — 1 Dron modelo DJI Matrice 4TD multirrotor prof, cámara princ 20 MP, video 4K, distancia focal 150mm, resolución nativa 600x512, autonomía 40 min máximos declarados por fabricante, viento resistencia declarada, navegación GNSS multiconstelación, coordenadas y metadatos, retorno automático, detección de obstáculos. Normativa IP55 operación con viento y lluvia por características de la zona."
+   ],
+   "adjuntos": [
+    "DECLARACIÓN JURADA PROVEEDORES.docx",
+    "DECLARACIÓN JURADA PROVEEDORES.docx"
+   ],
+   "terminos": [
+    "Dron",
+    "Multirrotor",
+    "Marcas (DJI, Autel…)"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-15T16:05:14+00:00",
+   "detalle_actualizado": "2026-12-15T16:05:14+00:00",
+   "primera_deteccion": "2026-12-15T16:05:14+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
    "id": "LIC:2585-172-LE26",
    "fuente": "licitacion",
    "codigo": "2585-172-LE26",
@@ -569,7 +656,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T15:05:12+00:00",
+   "ultima_actualizacion": "2026-12-15T16:05:14+00:00",
    "detalle_actualizado": "2026-12-15T12:05:15+00:00",
    "primera_deteccion": "2026-12-07T21:05:12+00:00",
    "area": "capacitacion",
@@ -644,7 +731,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-15T15:05:12+00:00",
+   "ultima_actualizacion": "2026-12-15T16:05:14+00:00",
    "detalle_actualizado": "2026-12-15T12:05:15+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
@@ -687,7 +774,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T15:05:12+00:00",
+   "ultima_actualizacion": "2026-12-15T16:05:14+00:00",
    "detalle_actualizado": "2026-12-15T12:05:15+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
@@ -722,8 +809,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T15:05:12+00:00",
-   "detalle_actualizado": "2026-12-15T09:05:21+00:00",
+   "ultima_actualizacion": "2026-12-15T16:05:14+00:00",
+   "detalle_actualizado": "2026-12-15T16:05:14+00:00",
    "primera_deteccion": "2026-12-11T20:05:18+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -755,7 +842,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T15:05:12+00:00",
+   "ultima_actualizacion": "2026-12-15T16:05:14+00:00",
    "detalle_actualizado": "2026-12-15T12:05:15+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
@@ -792,7 +879,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T15:05:12+00:00",
+   "ultima_actualizacion": "2026-12-15T16:05:14+00:00",
    "detalle_actualizado": "2026-12-15T15:05:12+00:00",
    "primera_deteccion": "2026-12-14T12:05:23+00:00",
    "area": "tienda",
@@ -835,8 +922,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-15T15:05:12+00:00",
-   "detalle_actualizado": "2026-12-15T09:05:21+00:00",
+   "ultima_actualizacion": "2026-12-15T16:05:14+00:00",
+   "detalle_actualizado": "2026-12-15T16:05:14+00:00",
    "primera_deteccion": "2026-12-14T14:05:24+00:00",
    "area": "tienda",
    "relevancia": "baja",
@@ -22567,8 +22654,8 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-15T08:05:12+00:00",
-   "detalle_actualizado": "2026-12-15T08:05:12+00:00",
+   "ultima_actualizacion": "2026-12-15T16:05:14+00:00",
+   "detalle_actualizado": "2026-12-15T16:05:14+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
