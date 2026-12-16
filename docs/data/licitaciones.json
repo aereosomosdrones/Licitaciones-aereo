@@ -1,22 +1,22 @@
 {
- "generado": "2026-12-16T10:05:12+00:00",
- "proxima_actualizacion": "2026-12-16T11:05:12+00:00",
+ "generado": "2026-12-16T11:05:12+00:00",
+ "proxima_actualizacion": "2026-12-16T12:05:12+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-16T10:05:12+00:00",
+   "ultima_ok": "2026-12-16T11:05:12+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 3838,
-   "detalles_consultados": 0,
+   "revisadas": 3837,
+   "detalles_consultados": 3,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-16T10:05:12+00:00",
+   "ultima_ok": "2026-12-16T11:05:12+00:00",
    "errores_detalle": 0,
    "advertencias": [],
    "revisadas": 11,
@@ -127,46 +127,6 @@
  ],
  "items": [
   {
-   "id": "CA:48-157-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "48-157-COT26",
-   "nombre": "Seguros DRONE",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-14T11:52:00-03:00",
-   "fecha_cierre": "2026-12-16T08:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-14T11:55:00.843Z",
-   "organismo": "SERVICIO DE VIVIENDA Y URBANIZACION AREA METROPOLITANA",
-   "unidad": "SERVIU Metropolitano",
-   "region": "Región Metropolitana de Santiago",
-   "monto": 42.0,
-   "moneda": "CLF",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=48-157-COT26",
-   "descripcion": "SERVIU METROPOLITANO requiere seis (6) Seguros de Riesgo de Responsabilidad Civil. Se adjunta archivo con el detalle.",
-   "direccion_entrega": "Serrano 45",
-   "plazo_entrega_dias": 1,
-   "productos": [
-    "Seguro por responsabilidad civil — Seguros de Riesgo de Responsabilidad Civil para 6 Drones. Se adjunta archivo con el detalle."
-   ],
-   "adjuntos": [
-    "Compra Agil - SEGUROS DRONE.pdf"
-   ],
-   "terminos": [
-    "Dron"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-16T10:05:12+00:00",
-   "detalle_actualizado": "2026-12-15T02:05:13+00:00",
-   "primera_deteccion": "2026-12-14T15:05:22+00:00",
-   "area": "otros",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
-  {
    "id": "CA:1431841-1682-COT26",
    "fuente": "compra_agil",
    "origen": "api",
@@ -245,7 +205,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T10:05:12+00:00",
+   "ultima_actualizacion": "2026-12-16T11:05:12+00:00",
    "detalle_actualizado": "2026-12-15T18:05:14+00:00",
    "primera_deteccion": "2026-12-14T19:05:13+00:00",
    "area": "tienda",
@@ -289,7 +249,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T10:05:12+00:00",
+   "ultima_actualizacion": "2026-12-16T11:05:12+00:00",
    "detalle_actualizado": "2026-12-15T02:05:13+00:00",
    "primera_deteccion": "2026-12-14T20:05:11+00:00",
    "area": "tienda",
@@ -329,7 +289,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T10:05:12+00:00",
+   "ultima_actualizacion": "2026-12-16T11:05:12+00:00",
    "detalle_actualizado": "2026-12-16T07:57:01+00:00",
    "primera_deteccion": "2026-12-03T21:05:11+00:00",
    "area": "servicios",
@@ -372,8 +332,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T10:05:12+00:00",
-   "detalle_actualizado": "2026-12-16T10:05:12+00:00",
+   "ultima_actualizacion": "2026-12-16T11:05:12+00:00",
+   "detalle_actualizado": "2026-12-16T11:05:12+00:00",
    "primera_deteccion": "2026-12-15T14:05:10+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -457,8 +417,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T10:05:12+00:00",
-   "detalle_actualizado": "2026-12-16T10:05:12+00:00",
+   "ultima_actualizacion": "2026-12-16T11:05:12+00:00",
+   "detalle_actualizado": "2026-12-16T11:05:12+00:00",
    "primera_deteccion": "2026-12-15T21:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -542,8 +502,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T10:05:12+00:00",
-   "detalle_actualizado": "2026-12-16T10:05:12+00:00",
+   "ultima_actualizacion": "2026-12-16T11:05:12+00:00",
+   "detalle_actualizado": "2026-12-16T11:05:12+00:00",
    "primera_deteccion": "2026-12-15T23:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -586,7 +546,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T10:05:12+00:00",
+   "ultima_actualizacion": "2026-12-16T11:05:12+00:00",
    "detalle_actualizado": "2026-12-15T18:05:14+00:00",
    "primera_deteccion": "2026-12-15T13:05:15+00:00",
    "area": "servicios",
@@ -710,8 +670,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T10:05:12+00:00",
-   "detalle_actualizado": "2026-12-16T10:05:12+00:00",
+   "ultima_actualizacion": "2026-12-16T11:05:12+00:00",
+   "detalle_actualizado": "2026-12-16T11:05:12+00:00",
    "primera_deteccion": "2026-12-15T16:05:14+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -753,8 +713,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T10:05:12+00:00",
-   "detalle_actualizado": "2026-12-16T10:05:12+00:00",
+   "ultima_actualizacion": "2026-12-16T11:05:12+00:00",
+   "detalle_actualizado": "2026-12-16T11:05:12+00:00",
    "primera_deteccion": "2026-12-15T16:05:14+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -795,7 +755,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-16T10:05:12+00:00",
+   "ultima_actualizacion": "2026-12-16T11:05:12+00:00",
    "detalle_actualizado": "2026-12-16T03:05:11+00:00",
    "primera_deteccion": "2026-12-15T20:05:14+00:00",
    "area": "gestion",
@@ -830,10 +790,50 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T10:05:12+00:00",
+   "ultima_actualizacion": "2026-12-16T11:05:12+00:00",
    "detalle_actualizado": "2026-12-16T07:57:01+00:00",
    "primera_deteccion": "2026-12-07T21:05:12+00:00",
    "area": "capacitacion",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:48-157-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "48-157-COT26",
+   "nombre": "Seguros DRONE",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-14T11:52:00-03:00",
+   "fecha_cierre": "2026-12-18T04:07:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-16 08:05",
+   "organismo": "SERVICIO DE VIVIENDA Y URBANIZACION AREA METROPOLITANA",
+   "unidad": "SERVIU Metropolitano",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 42.0,
+   "moneda": "CLF",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=48-157-COT26",
+   "descripcion": "SERVIU METROPOLITANO requiere seis (6) Seguros de Riesgo de Responsabilidad Civil. Se adjunta archivo con el detalle.",
+   "direccion_entrega": "Serrano 45",
+   "plazo_entrega_dias": 1,
+   "productos": [
+    "Seguro por responsabilidad civil — Seguros de Riesgo de Responsabilidad Civil para 6 Drones. Se adjunta archivo con el detalle."
+   ],
+   "adjuntos": [
+    "Compra Agil - SEGUROS DRONE.pdf"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-16T11:05:12+00:00",
+   "detalle_actualizado": "2026-12-16T11:05:12+00:00",
+   "primera_deteccion": "2026-12-14T15:05:22+00:00",
+   "area": "otros",
    "relevancia": "alta",
    "coincide_en": "titulo"
   },
@@ -905,7 +905,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-16T10:05:12+00:00",
+   "ultima_actualizacion": "2026-12-16T11:05:12+00:00",
    "detalle_actualizado": "2026-12-16T07:57:01+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
@@ -948,7 +948,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T10:05:12+00:00",
+   "ultima_actualizacion": "2026-12-16T11:05:12+00:00",
    "detalle_actualizado": "2026-12-16T07:57:01+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
@@ -983,8 +983,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T10:05:12+00:00",
-   "detalle_actualizado": "2026-12-16T05:05:12+00:00",
+   "ultima_actualizacion": "2026-12-16T11:05:12+00:00",
+   "detalle_actualizado": "2026-12-16T11:05:12+00:00",
    "primera_deteccion": "2026-12-11T20:05:18+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -1016,7 +1016,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T10:05:12+00:00",
+   "ultima_actualizacion": "2026-12-16T11:05:12+00:00",
    "detalle_actualizado": "2026-12-16T07:57:01+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
@@ -1053,8 +1053,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T10:05:12+00:00",
-   "detalle_actualizado": "2026-12-16T04:05:13+00:00",
+   "ultima_actualizacion": "2026-12-16T11:05:12+00:00",
+   "detalle_actualizado": "2026-12-16T11:05:12+00:00",
    "primera_deteccion": "2026-12-14T12:05:23+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -1096,8 +1096,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T10:05:12+00:00",
-   "detalle_actualizado": "2026-12-16T05:05:12+00:00",
+   "ultima_actualizacion": "2026-12-16T11:05:12+00:00",
+   "detalle_actualizado": "2026-12-16T11:05:12+00:00",
    "primera_deteccion": "2026-12-14T14:05:24+00:00",
    "area": "tienda",
    "relevancia": "baja",
