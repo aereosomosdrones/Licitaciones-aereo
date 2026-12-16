@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-16T12:05:13+00:00",
- "proxima_actualizacion": "2026-12-16T13:05:13+00:00",
+ "generado": "2026-12-16T13:05:12+00:00",
+ "proxima_actualizacion": "2026-12-16T14:05:12+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-16T12:05:13+00:00",
+   "ultima_ok": "2026-12-16T13:05:12+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 3835,
-   "detalles_consultados": 14,
+   "revisadas": 3840,
+   "detalles_consultados": 25,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-16T12:05:13+00:00",
+   "ultima_ok": "2026-12-16T13:05:12+00:00",
    "errores_detalle": 0,
    "advertencias": [],
    "revisadas": 11,
-   "detalles_consultados": 24,
+   "detalles_consultados": 15,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -79,20 +79,6 @@
  "nuevas_en_esta_ejecucion": [],
  "por_revisar": [
   {
-   "id": "CA:3515-604-COT26",
-   "codigo": "3515-604-COT26",
-   "nombre": "CAPACITACION Y AUTOCUIDADO DEL PROGRAMA RED LOCAL DE APOYOS Y CUIDADOS",
-   "organismo": "I MUNICIPALIDAD DE LA CALERA",
-   "region": "Región de Valparaíso ",
-   "fecha_publicacion": "2026-12-15T09:20:00-03:00",
-   "fecha_cierre": "2026-12-16T09:30:00-03:00",
-   "monto": 2000000.0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=3515-604-COT26",
-   "adjuntos": [
-    "CAPACITACION RED LOCAL.docx"
-   ]
-  },
-  {
    "id": "CA:804962-81-COT26",
    "codigo": "804962-81-COT26",
    "nombre": "CAPACITACION PARA FUNCIONARIOS DEL DPTO. DE SALUD OLIVAR",
@@ -127,136 +113,6 @@
  ],
  "items": [
   {
-   "id": "CA:1431841-1682-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "1431841-1682-COT26",
-   "nombre": "SM 46958   MANTENCION PREVENTIVA Y CALIBRACION DE DRON",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-10T12:59:00-03:00",
-   "fecha_cierre": "2026-12-16T10:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-14 15:50",
-   "organismo": "MUNICIPALIDAD DE RECOLETA",
-   "unidad": "DIRECCION  DE COMPRAS PUBLICAS",
-   "region": "Región Metropolitana de Santiago",
-   "monto": 100000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=1431841-1682-COT26",
-   "descripcion": "Se adjudicará al pack completo, obligación adjuntar cotización propia valorizada por item,\nLa empresa debe contar con giro comercial acorde a la naturaleza del requerimiento, no obstante lo anterior la municipalidad,en resguardo de sus intereses,\npodrá adjudicar la compra a un oferente que, no contando con el giro comercial ofrezca lo requerido a un menor valor respecto de quienes eventualmente cumplan con lo solicitado, ver anexo con lo requerido.",
-   "direccion_entrega": "AV  RECOLETA  2774    DISEHU ",
-   "plazo_entrega_dias": 3,
-   "productos": [
-    "Servicios de fotografía aérea — Se adjudicará al pack completo, obligación adjuntar cotización propia valorizada por item,\nLa empresa debe contar con giro comercial acorde a la naturaleza del requerimiento, no obstante lo anterior la municipalidad,en resguardo de sus intereses,\npodrá adjudicar la compra a un oferente que, no contando con el giro comercial ofrezca lo requerido a un menor valor respecto de quienes eventualmente cumplan con lo solicitado, ver anexo con lo requerido.\n\n"
-   ],
-   "adjuntos": [
-    "FORMULARIO ANTECEDENTES PAGO TRANSFERENCIA ELECTRONICA.pdf",
-    "EFECTOS DERIVADOS INCUMPLIMIENTO DEL PROVEEDOR.pdf",
-    "SM  46958  Calibracion  y mantencion de DRON.pdf"
-   ],
-   "terminos": [
-    "Dron",
-    "Servicios aéreos"
-   ],
-   "categorias": [
-    "derivado",
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-16T04:05:13+00:00",
-   "detalle_actualizado": "2026-12-16T04:05:13+00:00",
-   "primera_deteccion": "2026-12-10T16:05:12+00:00",
-   "area": "gestion",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
-  {
-   "id": "CA:638-118-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "638-118-COT26",
-   "nombre": "ADQUISICIÓN DE DRON PARA ANÁLISIS TERRITORIAL, INSPECCIÓN Y SEGUIMIENTO DE PROYECTOS (SERVIU MAGALLANES).",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-14T15:33:00-03:00",
-   "fecha_cierre": "2026-12-16T10:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-14T15:35:01.733Z",
-   "organismo": "SERVIU REGION DE MAGALLANES Y DE LA ANTARTICA CHILENA",
-   "unidad": "SERVIU XII Región",
-   "region": "Región de Magallanes y de la Antártica",
-   "monto": 3800000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=638-118-COT26",
-   "descripcion": "ADQUISICION DE DRON PARA ANALISIS TERRITORIAL, ESPECIFICACIONES TECNICAS ADJUNTO WORD, LOS CRITERIOS DE EVALUACION SON: CUMPLIMIENTO TECNICO: REQUISITO OBLIGATORIO, PRECIO: 50 PTS, GARANTIA: 20 PTS, PLAZO DE ENTREGA: 20 PTS, SELLO HUELLA CHILE: 10 PTS, SE ADJUNTA DECLARACION JURADA (EXCLUYENTE).",
-   "direccion_entrega": "CROACIA #722",
-   "plazo_entrega_dias": 5,
-   "productos": [
-    "Aeronave de reconocimiento o vigilancia — ADQUISICION DE DRON PARA ANALISIS TERRITORIAL, ESPECIFICACIONES TECNICAS ADJUNTO WORD"
-   ],
-   "adjuntos": [
-    "ANEXO 2 DECLARACIÓN PERSONA NATURAL.docx",
-    "ANEXO 1 DECLARACIÓN PERSONA JURÍDICA.docx",
-    "EspecificacionesTecnicasDron 14-12-2026.docx"
-   ],
-   "terminos": [
-    "Dron"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-16T12:05:13+00:00",
-   "detalle_actualizado": "2026-12-15T18:05:14+00:00",
-   "primera_deteccion": "2026-12-14T19:05:13+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
-  {
-   "id": "CA:1391-810-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "1391-810-COT26",
-   "nombre": "DIRREG. // ADQUISICION DE EQUIPAMIENTO PARA TECNOVIGILANCIA",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-14T16:11:00-03:00",
-   "fecha_cierre": "2026-12-16T10:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-14T16:15:00.670Z",
-   "organismo": "Dirección Regional de Gendarmeria - Talca",
-   "unidad": "Región del Maule",
-   "region": "Región del Maule ",
-   "monto": 560000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=1391-810-COT26",
-   "descripcion": "El Área Operativa de la Dirección Regional del Maule de Gendarmería de Chile requiere adquirir elementos para el Área de Tecnovigilancia, tales como Discos Duros, Hélices Drone DJI y Baterías para Drone DJI, conforme a lo indicado en los requerimientos administrativos. Los proveedores deberán adjuntar a su cotización: el plazo de entrega, junto con la ficha técnica y/o características de los productos. Toda oferta que no cumpla con estos requisitos será declarada inadmisible.",
-   "direccion_entrega": "Calle 4 Norte Nº 1246",
-   "plazo_entrega_dias": 5,
-   "productos": [
-    "Avión de hélices privado o de negocios — Kit de hélices de repuestos para Drone DJI Mavic 2 Enterprise Advanced.",
-    "Discos duros — Disco Duro Externo de 1tb., Toshiba Canvio Basics",
-    "Kits de batería — Batería para Drone DJI Mavic 2 Enterprise Advanced."
-   ],
-   "adjuntos": [
-    "ANEXO N° 01 (IMPACTO AMBIENTAL).docx",
-    "1391-810-COT26 ADQUISICION DE EQUIPAMIENTO TECNOVIGILANCIA.pdf"
-   ],
-   "terminos": [
-    "Dron",
-    "Marcas (DJI, Autel…)"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-16T12:05:13+00:00",
-   "detalle_actualizado": "2026-12-15T02:05:13+00:00",
-   "primera_deteccion": "2026-12-14T20:05:11+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "detalle"
-  },
-  {
    "id": "LIC:3020-20-LE26",
    "fuente": "licitacion",
    "codigo": "3020-20-LE26",
@@ -289,7 +145,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T12:05:13+00:00",
+   "ultima_actualizacion": "2026-12-16T13:05:12+00:00",
    "detalle_actualizado": "2026-12-16T07:57:01+00:00",
    "primera_deteccion": "2026-12-03T21:05:11+00:00",
    "area": "servicios",
@@ -332,8 +188,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T12:05:13+00:00",
-   "detalle_actualizado": "2026-12-16T12:05:13+00:00",
+   "ultima_actualizacion": "2026-12-16T13:05:12+00:00",
+   "detalle_actualizado": "2026-12-16T13:05:12+00:00",
    "primera_deteccion": "2026-12-15T14:05:10+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -417,8 +273,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T12:05:13+00:00",
-   "detalle_actualizado": "2026-12-16T12:05:13+00:00",
+   "ultima_actualizacion": "2026-12-16T13:05:12+00:00",
+   "detalle_actualizado": "2026-12-16T13:05:12+00:00",
    "primera_deteccion": "2026-12-15T21:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -502,8 +358,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T12:05:13+00:00",
-   "detalle_actualizado": "2026-12-16T12:05:13+00:00",
+   "ultima_actualizacion": "2026-12-16T13:05:12+00:00",
+   "detalle_actualizado": "2026-12-16T13:05:12+00:00",
    "primera_deteccion": "2026-12-15T23:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -546,7 +402,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T12:05:13+00:00",
+   "ultima_actualizacion": "2026-12-16T13:05:12+00:00",
    "detalle_actualizado": "2026-12-15T18:05:14+00:00",
    "primera_deteccion": "2026-12-15T13:05:15+00:00",
    "area": "servicios",
@@ -670,8 +526,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T12:05:13+00:00",
-   "detalle_actualizado": "2026-12-16T12:05:13+00:00",
+   "ultima_actualizacion": "2026-12-16T13:05:12+00:00",
+   "detalle_actualizado": "2026-12-16T13:05:12+00:00",
    "primera_deteccion": "2026-12-15T16:05:14+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -713,8 +569,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T12:05:13+00:00",
-   "detalle_actualizado": "2026-12-16T12:05:13+00:00",
+   "ultima_actualizacion": "2026-12-16T13:05:12+00:00",
+   "detalle_actualizado": "2026-12-16T13:05:12+00:00",
    "primera_deteccion": "2026-12-15T16:05:14+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -755,7 +611,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-16T12:05:13+00:00",
+   "ultima_actualizacion": "2026-12-16T13:05:12+00:00",
    "detalle_actualizado": "2026-12-16T03:05:11+00:00",
    "primera_deteccion": "2026-12-15T20:05:14+00:00",
    "area": "gestion",
@@ -790,7 +646,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T12:05:13+00:00",
+   "ultima_actualizacion": "2026-12-16T13:05:12+00:00",
    "detalle_actualizado": "2026-12-16T07:57:01+00:00",
    "primera_deteccion": "2026-12-07T21:05:12+00:00",
    "area": "capacitacion",
@@ -830,8 +686,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T12:05:13+00:00",
-   "detalle_actualizado": "2026-12-16T12:05:13+00:00",
+   "ultima_actualizacion": "2026-12-16T13:05:12+00:00",
+   "detalle_actualizado": "2026-12-16T13:05:12+00:00",
    "primera_deteccion": "2026-12-14T15:05:22+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -905,7 +761,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-16T12:05:13+00:00",
+   "ultima_actualizacion": "2026-12-16T13:05:12+00:00",
    "detalle_actualizado": "2026-12-16T07:57:01+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
@@ -940,7 +796,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T12:05:13+00:00",
+   "ultima_actualizacion": "2026-12-16T13:05:12+00:00",
    "detalle_actualizado": "2026-12-16T11:05:12+00:00",
    "primera_deteccion": "2026-12-11T20:05:18+00:00",
    "area": "tienda",
@@ -973,10 +829,54 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T12:05:13+00:00",
+   "ultima_actualizacion": "2026-12-16T13:05:12+00:00",
    "detalle_actualizado": "2026-12-16T07:57:01+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:1431841-1682-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "1431841-1682-COT26",
+   "nombre": "SM 46958   MANTENCION PREVENTIVA Y CALIBRACION DE DRON",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-10T12:59:00-03:00",
+   "fecha_cierre": "2026-12-22T07:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-16 10:05",
+   "organismo": "MUNICIPALIDAD DE RECOLETA",
+   "unidad": "DIRECCION  DE COMPRAS PUBLICAS",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 100000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=1431841-1682-COT26",
+   "descripcion": "Se adjudicará al pack completo, obligación adjuntar cotización propia valorizada por item,\nLa empresa debe contar con giro comercial acorde a la naturaleza del requerimiento, no obstante lo anterior la municipalidad,en resguardo de sus intereses,\npodrá adjudicar la compra a un oferente que, no contando con el giro comercial ofrezca lo requerido a un menor valor respecto de quienes eventualmente cumplan con lo solicitado, ver anexo con lo requerido.",
+   "direccion_entrega": "AV  RECOLETA  2774    DISEHU ",
+   "plazo_entrega_dias": 3,
+   "productos": [
+    "Servicios de fotografía aérea — Se adjudicará al pack completo, obligación adjuntar cotización propia valorizada por item,\nLa empresa debe contar con giro comercial acorde a la naturaleza del requerimiento, no obstante lo anterior la municipalidad,en resguardo de sus intereses,\npodrá adjudicar la compra a un oferente que, no contando con el giro comercial ofrezca lo requerido a un menor valor respecto de quienes eventualmente cumplan con lo solicitado, ver anexo con lo requerido.\n\n"
+   ],
+   "adjuntos": [
+    "FORMULARIO ANTECEDENTES PAGO TRANSFERENCIA ELECTRONICA.pdf",
+    "EFECTOS DERIVADOS INCUMPLIMIENTO DEL PROVEEDOR.pdf",
+    "SM  46958  Calibracion  y mantencion de DRON.pdf"
+   ],
+   "terminos": [
+    "Dron",
+    "Servicios aéreos"
+   ],
+   "categorias": [
+    "derivado",
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-16T13:05:12+00:00",
+   "detalle_actualizado": "2026-12-16T13:05:12+00:00",
+   "primera_deteccion": "2026-12-10T16:05:12+00:00",
+   "area": "gestion",
    "relevancia": "alta",
    "coincide_en": "titulo"
   },
@@ -1010,7 +910,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T12:05:13+00:00",
+   "ultima_actualizacion": "2026-12-16T13:05:12+00:00",
    "detalle_actualizado": "2026-12-16T11:05:12+00:00",
    "primera_deteccion": "2026-12-14T12:05:23+00:00",
    "area": "tienda",
@@ -1053,7 +953,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T12:05:13+00:00",
+   "ultima_actualizacion": "2026-12-16T13:05:12+00:00",
    "detalle_actualizado": "2026-12-16T07:57:01+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
@@ -1096,7 +996,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T12:05:13+00:00",
+   "ultima_actualizacion": "2026-12-16T13:05:12+00:00",
    "detalle_actualizado": "2026-12-16T11:05:12+00:00",
    "primera_deteccion": "2026-12-14T14:05:24+00:00",
    "area": "tienda",
@@ -21832,8 +21732,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T05:05:12+00:00",
-   "detalle_actualizado": "2026-12-16T05:05:12+00:00",
+   "ultima_actualizacion": "2026-12-16T13:05:12+00:00",
+   "detalle_actualizado": "2026-12-16T13:05:12+00:00",
    "primera_deteccion": "2026-12-09T15:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22886,6 +22786,94 @@
    "relevancia": "baja",
    "coincide_en": "mencion",
    "cambio_estado": "2026-12-15T21:05:12+00:00"
+  },
+  {
+   "id": "CA:638-118-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "638-118-COT26",
+   "nombre": "ADQUISICIÓN DE DRON PARA ANÁLISIS TERRITORIAL, INSPECCIÓN Y SEGUIMIENTO DE PROYECTOS (SERVIU MAGALLANES).",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-14T15:33:00-03:00",
+   "fecha_cierre": "2026-12-16T10:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-16 10:05",
+   "organismo": "SERVIU REGION DE MAGALLANES Y DE LA ANTARTICA CHILENA",
+   "unidad": "SERVIU XII Región",
+   "region": "Región de Magallanes y de la Antártica",
+   "monto": 3800000.0,
+   "moneda": "CLP",
+   "ofertas": 12,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=638-118-COT26",
+   "descripcion": "ADQUISICION DE DRON PARA ANALISIS TERRITORIAL, ESPECIFICACIONES TECNICAS ADJUNTO WORD, LOS CRITERIOS DE EVALUACION SON: CUMPLIMIENTO TECNICO: REQUISITO OBLIGATORIO, PRECIO: 50 PTS, GARANTIA: 20 PTS, PLAZO DE ENTREGA: 20 PTS, SELLO HUELLA CHILE: 10 PTS, SE ADJUNTA DECLARACION JURADA (EXCLUYENTE).",
+   "direccion_entrega": "CROACIA #722",
+   "plazo_entrega_dias": 5,
+   "productos": [
+    "Aeronave de reconocimiento o vigilancia — ADQUISICION DE DRON PARA ANALISIS TERRITORIAL, ESPECIFICACIONES TECNICAS ADJUNTO WORD"
+   ],
+   "adjuntos": [
+    "ANEXO 2 DECLARACIÓN PERSONA NATURAL.docx",
+    "ANEXO 1 DECLARACIÓN PERSONA JURÍDICA.docx",
+    "EspecificacionesTecnicasDron 14-12-2026.docx"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-16T13:05:12+00:00",
+   "detalle_actualizado": "2026-12-16T13:05:12+00:00",
+   "primera_deteccion": "2026-12-14T19:05:13+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-16T13:05:12+00:00"
+  },
+  {
+   "id": "CA:1391-810-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "1391-810-COT26",
+   "nombre": "DIRREG. // ADQUISICION DE EQUIPAMIENTO PARA TECNOVIGILANCIA",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-14T16:11:00-03:00",
+   "fecha_cierre": "2026-12-16T10:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-16 10:05",
+   "organismo": "Dirección Regional de Gendarmeria - Talca",
+   "unidad": "Región del Maule",
+   "region": "Región del Maule ",
+   "monto": 560000.0,
+   "moneda": "CLP",
+   "ofertas": 2,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=1391-810-COT26",
+   "descripcion": "El Área Operativa de la Dirección Regional del Maule de Gendarmería de Chile requiere adquirir elementos para el Área de Tecnovigilancia, tales como Discos Duros, Hélices Drone DJI y Baterías para Drone DJI, conforme a lo indicado en los requerimientos administrativos. Los proveedores deberán adjuntar a su cotización: el plazo de entrega, junto con la ficha técnica y/o características de los productos. Toda oferta que no cumpla con estos requisitos será declarada inadmisible.",
+   "direccion_entrega": "Calle 4 Norte Nº 1246",
+   "plazo_entrega_dias": 5,
+   "productos": [
+    "Avión de hélices privado o de negocios — Kit de hélices de repuestos para Drone DJI Mavic 2 Enterprise Advanced.",
+    "Discos duros — Disco Duro Externo de 1tb., Toshiba Canvio Basics",
+    "Kits de batería — Batería para Drone DJI Mavic 2 Enterprise Advanced."
+   ],
+   "adjuntos": [
+    "ANEXO N° 01 (IMPACTO AMBIENTAL).docx",
+    "1391-810-COT26 ADQUISICION DE EQUIPAMIENTO TECNOVIGILANCIA.pdf"
+   ],
+   "terminos": [
+    "Dron",
+    "Marcas (DJI, Autel…)"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-16T13:05:12+00:00",
+   "detalle_actualizado": "2026-12-16T13:05:12+00:00",
+   "primera_deteccion": "2026-12-14T20:05:11+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "detalle",
+   "cambio_estado": "2026-12-16T13:05:12+00:00"
   }
  ]
 }
