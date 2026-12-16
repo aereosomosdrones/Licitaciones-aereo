@@ -1,30 +1,28 @@
 {
- "generado": "2026-12-16T14:05:11+00:00",
- "proxima_actualizacion": "2026-12-16T15:05:11+00:00",
+ "generado": "2026-12-16T15:05:16+00:00",
+ "proxima_actualizacion": "2026-12-16T16:05:16+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-16T14:05:11+00:00",
+   "ultima_ok": "2026-12-16T15:05:16+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 3863,
-   "detalles_consultados": 53,
+   "revisadas": 3876,
+   "detalles_consultados": 36,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-16T14:05:11+00:00",
+   "ultima_ok": "2026-12-16T15:05:16+00:00",
    "errores_detalle": 0,
-   "advertencias": [
-    "La API limitó las consultas (HTTP 429). Se continuará en la próxima ejecución."
-   ],
-   "revisadas": 11,
-   "detalles_consultados": 4,
+   "advertencias": [],
+   "revisadas": 12,
+   "detalles_consultados": 14,
    "segunda_pasada": 0,
-   "pendientes_segunda_pasada": 5,
+   "pendientes_segunda_pasada": 0,
    "modo": "recientes"
   }
  },
@@ -79,7 +77,7 @@
   }
  ],
  "nuevas_en_esta_ejecucion": [
-  "LIC:4309-324-LP26"
+  "CA:2676-991-COT26"
  ],
  "por_revisar": [
   {
@@ -116,89 +114,6 @@
   }
  ],
  "items": [
-  {
-   "id": "LIC:3020-20-LE26",
-   "fuente": "licitacion",
-   "codigo": "3020-20-LE26",
-   "nombre": "SISTEMA DE VIGILANCIA ÁEREA Y TERRESTRE INTEGRADA",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_cierre": "2026-12-16T11:45:00-03:00",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3020-20-LE26",
-   "descripcion": "Contempla la adquisición de: -Dos motocicletas todo terreno multipropósito 300cc+ Equipamiento asociado, parrilla de carga trasera (2), Maleta trasera 32L (2) +Baliza (2), Radio (2), Instalación y provisión gráfica motocicletas, Instalación accesorios moto (parrilla y baliza). Sistema GPS Motos (2). Adquisición de elementos de protección personal, Casco moto (2) Jofa moto (4) Guantes (4) Botas (4) Rodilleras (4) Coderas (4) Chaqueta moto (4) Pantalón moto (4) -Cámara portátil de cuerpo (visión nocturna, 2 baterías, soporte arnés) y Contempla: -Dron 4T (Maleta de transporte, cargador, control, y accesorios, Baterías inteligentes ( 3 unid.) Curso certificación piloto RPAS (3) — Credencial DGAC, Sistema de paracaídas de emergencia.",
-   "organismo": "I MUNICIPALIDAD DE LOTA",
-   "unidad": "Departamento SECPLAN",
-   "region": "Región del Biobío",
-   "comuna": "Lota",
-   "fecha_publicacion": "2026-12-03T18:04:01-03:00",
-   "fecha_adjudicacion": "2027-01-15T17:30:00-03:00",
-   "monto": 27586864.0,
-   "moneda": "CLP",
-   "tipo": "LE",
-   "productos": [
-    "Cámaras aéreas — -Dron 4T (Maleta de transporte, cargador, control, y accesorios, Baterías inteligentes ( 3 unid.) Curso certificación piloto RPAS (3) — Credencial DGAC, Sistema de paracaídas de emergencia",
-    "Motocicletas — Contempla la adquisición de: -Dos motocicletas todo terreno multipropósito 300cc+ Equipamiento asociado, parrilla de carga trasera (2), Maleta trasera 32L (2) +Baliza (2), Radio (2), Instalación y provisión gráfica motocicletas, Instalación accesorios mot"
-   ],
-   "terminos": [
-    "Dron",
-    "RPA / RPAS",
-    "Credencial / piloto",
-    "Servicios aéreos"
-   ],
-   "categorias": [
-    "derivado",
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-16T14:05:11+00:00",
-   "detalle_actualizado": "2026-12-16T14:05:11+00:00",
-   "primera_deteccion": "2026-12-03T21:05:11+00:00",
-   "area": "servicios",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
-  {
-   "id": "CA:1062807-105-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "1062807-105-COT26",
-   "nombre": "ADQUISICIÓN DE DRON serviu ñuble",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-15T10:34:00-03:00",
-   "fecha_cierre": "2026-12-16T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-15T10:35:01.450Z",
-   "organismo": "SERVICIO DE VIVIENDA Y URBANIZACION REGION ÑUBLE",
-   "unidad": "SERVIU ADMINISTRACION",
-   "region": "Región del Ñuble",
-   "monto": 5500000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=1062807-105-COT26",
-   "descripcion": "•Aeronave no tripulada multirrotor, de uso profesional o empresarial.\n• Diseño plegable o compacto que facilite su transporte y operación en terreno.\n•Peso máximo de despegue inferior a 2,5 kg.\n•Sistema de posicionamiento satelital GNSS multiconstelación.\n•Sistema de estabilización de vuelo.\n•Sensores de detección de obstáculos y asistencia al vuelo.\n•Sistema de retorno automático al punto de despegue ante pérdida de señal o batería baja.\n•Autonomía máx... VER ADJUNTO Y ADJUNTAR DATOS BANCARIOS",
-   "direccion_entrega": "18 DE SEPTIEMBRE 530 CHILLÁN ",
-   "plazo_entrega_dias": 5,
-   "productos": [
-    "Dronabinol — •Aeronave no tripulada multirrotor, de uso profesional o empresarial.\n• Diseño plegable o compacto que facilite su transporte y operación en terreno.\n•Peso máximo de despegue inferior a 2,5 kg.\n•Sistema de posicionamiento satelital GNSS multiconstelación.\n•Sistema de estabilización de vuelo.\n•Sensores de detección de obstáculos y asistencia al vuelo.\n•Sistema de retorno automático al punto de despegue ante pérdida de señal o batería baja.\n•Autonomía máx... VER ADJUNTO Y ADJUNTAR DATOS BANCARIOS"
-   ],
-   "adjuntos": [
-    "SOLICITUD ADQUISICIÓN DRON_.xlsx",
-    "ADQUISICIÓN DE DRON.docx"
-   ],
-   "terminos": [
-    "Dron",
-    "Aeronave no tripulada",
-    "Multirrotor"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-16T14:05:11+00:00",
-   "detalle_actualizado": "2026-12-16T13:05:12+00:00",
-   "primera_deteccion": "2026-12-15T14:05:10+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
   {
    "id": "CA:2324-1361-COT26",
    "fuente": "compra_agil",
@@ -277,8 +192,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T14:05:11+00:00",
-   "detalle_actualizado": "2026-12-16T14:05:11+00:00",
+   "ultima_actualizacion": "2026-12-16T15:05:16+00:00",
+   "detalle_actualizado": "2026-12-16T15:05:16+00:00",
    "primera_deteccion": "2026-12-15T21:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -362,9 +277,50 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T14:05:11+00:00",
-   "detalle_actualizado": "2026-12-16T14:05:11+00:00",
+   "ultima_actualizacion": "2026-12-16T15:05:16+00:00",
+   "detalle_actualizado": "2026-12-16T15:05:16+00:00",
    "primera_deteccion": "2026-12-15T23:05:11+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:2676-991-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "2676-991-COT26",
+   "nombre": "DRON DJI AIR 3S O EQUIVALENTE - COMUNICACIONES",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-16T11:45:00-03:00",
+   "fecha_cierre": "2026-12-17T11:50:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-16 11:50",
+   "organismo": "I MUNICIPALIDAD DE INDEPENDENCIA",
+   "unidad": "DEPARTAMENTO DE ADQUISICIONES",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 2000000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=2676-991-COT26",
+   "descripcion": "DRON DJI AIR 3S O EQUIVALENTE - COMUNICACIONES \n\n*Se adjunta termino de referencia con el detalle técnico de lo solicitado.\n*Será obligatorio que el oferente adjunte cotización formal con el detalle solicitado y su ficha técnica, de lo contrario quedará inadmisible.\n*Se solicita adjuntar datos de transferencia bancaria para pago de factura.",
+   "direccion_entrega": "AV. INDEPENDENCIA 753",
+   "plazo_entrega_dias": 2,
+   "productos": [
+    "Videocámaras digitales — DRON DJI AIR 3S O EQUIVALENTE - COMUNICACIONES \n\n*Se adjunta termino de referencia con el detalle técnico de lo solicitado.\n*Será obligatorio que el oferente adjunte cotización formal con el detalle solicitado y su ficha técnica, de lo contrario quedará inadmisible.\n*Se solicita adjuntar datos de transferencia bancaria para pago de factura. "
+   ],
+   "adjuntos": [
+    "Termino de referencia Memo 7 - Dron - Comunicaciones.pdf"
+   ],
+   "terminos": [
+    "Dron",
+    "Marcas (DJI, Autel…)"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-16T15:05:16+00:00",
+   "detalle_actualizado": "2026-12-16T15:05:16+00:00",
+   "primera_deteccion": "2026-12-16T15:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo"
@@ -406,7 +362,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T14:05:11+00:00",
+   "ultima_actualizacion": "2026-12-16T15:05:16+00:00",
    "detalle_actualizado": "2026-12-15T18:05:14+00:00",
    "primera_deteccion": "2026-12-15T13:05:15+00:00",
    "area": "servicios",
@@ -530,8 +486,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T14:05:11+00:00",
-   "detalle_actualizado": "2026-12-16T14:05:11+00:00",
+   "ultima_actualizacion": "2026-12-16T15:05:16+00:00",
+   "detalle_actualizado": "2026-12-16T15:05:16+00:00",
    "primera_deteccion": "2026-12-15T16:05:14+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -573,7 +529,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T14:05:11+00:00",
+   "ultima_actualizacion": "2026-12-16T15:05:16+00:00",
    "detalle_actualizado": "2026-12-16T13:05:12+00:00",
    "primera_deteccion": "2026-12-15T16:05:14+00:00",
    "area": "tienda",
@@ -615,7 +571,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-16T14:05:11+00:00",
+   "ultima_actualizacion": "2026-12-16T15:05:16+00:00",
    "detalle_actualizado": "2026-12-16T03:05:11+00:00",
    "primera_deteccion": "2026-12-15T20:05:14+00:00",
    "area": "gestion",
@@ -650,7 +606,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T14:05:11+00:00",
+   "ultima_actualizacion": "2026-12-16T15:05:16+00:00",
    "detalle_actualizado": "2026-12-16T14:05:11+00:00",
    "primera_deteccion": "2026-12-07T21:05:12+00:00",
    "area": "capacitacion",
@@ -690,12 +646,57 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T14:05:11+00:00",
+   "ultima_actualizacion": "2026-12-16T15:05:16+00:00",
    "detalle_actualizado": "2026-12-16T13:05:12+00:00",
    "primera_deteccion": "2026-12-14T15:05:22+00:00",
    "area": "otros",
    "relevancia": "alta",
    "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:1391-810-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "1391-810-COT26",
+   "nombre": "DIRREG. // ADQUISICION DE EQUIPAMIENTO PARA TECNOVIGILANCIA",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-14T16:11:00-03:00",
+   "fecha_cierre": "2026-12-18T05:12:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-16 11:25",
+   "organismo": "Dirección Regional de Gendarmeria - Talca",
+   "unidad": "Región del Maule",
+   "region": "Región del Maule ",
+   "monto": 560000.0,
+   "moneda": "CLP",
+   "ofertas": 2,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=1391-810-COT26",
+   "descripcion": "El Área Operativa de la Dirección Regional del Maule de Gendarmería de Chile requiere adquirir elementos para el Área de Tecnovigilancia, tales como Discos Duros, Hélices Drone DJI y Baterías para Drone DJI, conforme a lo indicado en los requerimientos administrativos. Los proveedores deberán adjuntar a su cotización: el plazo de entrega, junto con la ficha técnica y/o características de los productos. Toda oferta que no cumpla con estos requisitos será declarada inadmisible.",
+   "direccion_entrega": "Calle 4 Norte Nº 1246",
+   "plazo_entrega_dias": 5,
+   "productos": [
+    "Avión de hélices privado o de negocios — Kit de hélices de repuestos para Drone DJI Mavic 2 Enterprise Advanced.",
+    "Discos duros — Disco Duro Externo de 1tb., Toshiba Canvio Basics",
+    "Kits de batería — Batería para Drone DJI Mavic 2 Enterprise Advanced."
+   ],
+   "adjuntos": [
+    "ANEXO N° 01 (IMPACTO AMBIENTAL).docx",
+    "1391-810-COT26 ADQUISICION DE EQUIPAMIENTO TECNOVIGILANCIA.pdf"
+   ],
+   "terminos": [
+    "Dron",
+    "Marcas (DJI, Autel…)"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-16T15:05:16+00:00",
+   "detalle_actualizado": "2026-12-16T15:05:16+00:00",
+   "primera_deteccion": "2026-12-14T20:05:11+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "detalle",
+   "cambio_estado": "2026-12-16T15:05:16+00:00"
   },
   {
    "id": "CA:660-40-COT26",
@@ -765,7 +766,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-16T14:05:11+00:00",
+   "ultima_actualizacion": "2026-12-16T15:05:16+00:00",
    "detalle_actualizado": "2026-12-16T14:05:11+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
@@ -800,7 +801,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T14:05:11+00:00",
+   "ultima_actualizacion": "2026-12-16T15:05:16+00:00",
    "detalle_actualizado": "2026-12-16T11:05:12+00:00",
    "primera_deteccion": "2026-12-11T20:05:18+00:00",
    "area": "tienda",
@@ -833,7 +834,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T14:05:11+00:00",
+   "ultima_actualizacion": "2026-12-16T15:05:16+00:00",
    "detalle_actualizado": "2026-12-16T14:05:11+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
@@ -914,7 +915,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T14:05:11+00:00",
+   "ultima_actualizacion": "2026-12-16T15:05:16+00:00",
    "detalle_actualizado": "2026-12-16T11:05:12+00:00",
    "primera_deteccion": "2026-12-14T12:05:23+00:00",
    "area": "tienda",
@@ -957,7 +958,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T14:05:11+00:00",
+   "ultima_actualizacion": "2026-12-16T15:05:16+00:00",
    "detalle_actualizado": "2026-12-16T14:05:11+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
@@ -1000,7 +1001,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T14:05:11+00:00",
+   "ultima_actualizacion": "2026-12-16T15:05:16+00:00",
    "detalle_actualizado": "2026-12-16T11:05:12+00:00",
    "primera_deteccion": "2026-12-14T14:05:24+00:00",
    "area": "tienda",
@@ -1047,7 +1048,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T14:05:11+00:00",
+   "ultima_actualizacion": "2026-12-16T15:05:16+00:00",
    "detalle_actualizado": "2026-12-16T14:05:11+00:00",
    "primera_deteccion": "2026-12-16T14:05:11+00:00",
    "area": "tienda",
@@ -8918,8 +8919,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T07:05:12+00:00",
-   "detalle_actualizado": "2026-12-16T07:05:12+00:00",
+   "ultima_actualizacion": "2026-12-16T15:05:16+00:00",
+   "detalle_actualizado": "2026-12-16T15:05:16+00:00",
    "primera_deteccion": "2026-10-19T12:05:13+00:00",
    "cambio_estado": "2026-10-21T12:05:12+00:00",
    "origen": "api",
@@ -19203,8 +19204,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T07:05:12+00:00",
-   "detalle_actualizado": "2026-12-16T07:05:12+00:00",
+   "ultima_actualizacion": "2026-12-16T15:05:16+00:00",
+   "detalle_actualizado": "2026-12-16T15:05:16+00:00",
    "primera_deteccion": "2026-11-27T17:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22873,7 +22874,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T14:05:11+00:00",
+   "ultima_actualizacion": "2026-12-16T15:05:16+00:00",
    "detalle_actualizado": "2026-12-16T13:05:12+00:00",
    "primera_deteccion": "2026-12-14T19:05:13+00:00",
    "area": "tienda",
@@ -22882,49 +22883,88 @@
    "cambio_estado": "2026-12-16T13:05:12+00:00"
   },
   {
-   "id": "CA:1391-810-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "1391-810-COT26",
-   "nombre": "DIRREG. // ADQUISICION DE EQUIPAMIENTO PARA TECNOVIGILANCIA",
+   "id": "LIC:3020-20-LE26",
+   "fuente": "licitacion",
+   "codigo": "3020-20-LE26",
+   "nombre": "SISTEMA DE VIGILANCIA ÁEREA Y TERRESTRE INTEGRADA",
    "estado": "cerrada",
-   "estado_glosa": "Cerrada",
-   "fecha_publicacion": "2026-12-14T16:11:00-03:00",
-   "fecha_cierre": "2026-12-16T10:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-16T10:05:05.323Z",
-   "organismo": "Dirección Regional de Gendarmeria - Talca",
-   "unidad": "Región del Maule",
-   "region": "Región del Maule ",
-   "monto": 560000.0,
+   "estado_glosa": "Cerrada (plazo vencido)",
+   "fecha_cierre": "2026-12-16T11:45:00-03:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3020-20-LE26",
+   "descripcion": "Contempla la adquisición de: -Dos motocicletas todo terreno multipropósito 300cc+ Equipamiento asociado, parrilla de carga trasera (2), Maleta trasera 32L (2) +Baliza (2), Radio (2), Instalación y provisión gráfica motocicletas, Instalación accesorios moto (parrilla y baliza). Sistema GPS Motos (2). Adquisición de elementos de protección personal, Casco moto (2) Jofa moto (4) Guantes (4) Botas (4) Rodilleras (4) Coderas (4) Chaqueta moto (4) Pantalón moto (4) -Cámara portátil de cuerpo (visión nocturna, 2 baterías, soporte arnés) y Contempla: -Dron 4T (Maleta de transporte, cargador, control, y accesorios, Baterías inteligentes ( 3 unid.) Curso certificación piloto RPAS (3) — Credencial DGAC, Sistema de paracaídas de emergencia.",
+   "organismo": "I MUNICIPALIDAD DE LOTA",
+   "unidad": "Departamento SECPLAN",
+   "region": "Región del Biobío",
+   "comuna": "Lota",
+   "fecha_publicacion": "2026-12-03T18:04:01-03:00",
+   "fecha_adjudicacion": "2027-01-15T17:30:00-03:00",
+   "monto": 27586864.0,
    "moneda": "CLP",
-   "ofertas": 2,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=1391-810-COT26",
-   "descripcion": "El Área Operativa de la Dirección Regional del Maule de Gendarmería de Chile requiere adquirir elementos para el Área de Tecnovigilancia, tales como Discos Duros, Hélices Drone DJI y Baterías para Drone DJI, conforme a lo indicado en los requerimientos administrativos. Los proveedores deberán adjuntar a su cotización: el plazo de entrega, junto con la ficha técnica y/o características de los productos. Toda oferta que no cumpla con estos requisitos será declarada inadmisible.",
-   "direccion_entrega": "Calle 4 Norte Nº 1246",
-   "plazo_entrega_dias": 5,
+   "tipo": "LE",
    "productos": [
-    "Avión de hélices privado o de negocios — Kit de hélices de repuestos para Drone DJI Mavic 2 Enterprise Advanced.",
-    "Discos duros — Disco Duro Externo de 1tb., Toshiba Canvio Basics",
-    "Kits de batería — Batería para Drone DJI Mavic 2 Enterprise Advanced."
-   ],
-   "adjuntos": [
-    "ANEXO N° 01 (IMPACTO AMBIENTAL).docx",
-    "1391-810-COT26 ADQUISICION DE EQUIPAMIENTO TECNOVIGILANCIA.pdf"
+    "Cámaras aéreas — -Dron 4T (Maleta de transporte, cargador, control, y accesorios, Baterías inteligentes ( 3 unid.) Curso certificación piloto RPAS (3) — Credencial DGAC, Sistema de paracaídas de emergencia",
+    "Motocicletas — Contempla la adquisición de: -Dos motocicletas todo terreno multipropósito 300cc+ Equipamiento asociado, parrilla de carga trasera (2), Maleta trasera 32L (2) +Baliza (2), Radio (2), Instalación y provisión gráfica motocicletas, Instalación accesorios mot"
    ],
    "terminos": [
     "Dron",
-    "Marcas (DJI, Autel…)"
+    "RPA / RPAS",
+    "Credencial / piloto",
+    "Servicios aéreos"
+   ],
+   "categorias": [
+    "derivado",
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-16T14:05:11+00:00",
+   "detalle_actualizado": "2026-12-16T14:05:11+00:00",
+   "primera_deteccion": "2026-12-03T21:05:11+00:00",
+   "area": "servicios",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:1062807-105-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "1062807-105-COT26",
+   "nombre": "ADQUISICIÓN DE DRON serviu ñuble",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-15T10:34:00-03:00",
+   "fecha_cierre": "2026-12-16T12:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-16 12:05",
+   "organismo": "SERVICIO DE VIVIENDA Y URBANIZACION REGION ÑUBLE",
+   "unidad": "SERVIU ADMINISTRACION",
+   "region": "Región del Ñuble",
+   "monto": 5500000.0,
+   "moneda": "CLP",
+   "ofertas": 8,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=1062807-105-COT26",
+   "descripcion": "•Aeronave no tripulada multirrotor, de uso profesional o empresarial.\n• Diseño plegable o compacto que facilite su transporte y operación en terreno.\n•Peso máximo de despegue inferior a 2,5 kg.\n•Sistema de posicionamiento satelital GNSS multiconstelación.\n•Sistema de estabilización de vuelo.\n•Sensores de detección de obstáculos y asistencia al vuelo.\n•Sistema de retorno automático al punto de despegue ante pérdida de señal o batería baja.\n•Autonomía máx... VER ADJUNTO Y ADJUNTAR DATOS BANCARIOS",
+   "direccion_entrega": "18 DE SEPTIEMBRE 530 CHILLÁN ",
+   "plazo_entrega_dias": 5,
+   "productos": [
+    "Dronabinol — •Aeronave no tripulada multirrotor, de uso profesional o empresarial.\n• Diseño plegable o compacto que facilite su transporte y operación en terreno.\n•Peso máximo de despegue inferior a 2,5 kg.\n•Sistema de posicionamiento satelital GNSS multiconstelación.\n•Sistema de estabilización de vuelo.\n•Sensores de detección de obstáculos y asistencia al vuelo.\n•Sistema de retorno automático al punto de despegue ante pérdida de señal o batería baja.\n•Autonomía máx... VER ADJUNTO Y ADJUNTAR DATOS BANCARIOS"
+   ],
+   "adjuntos": [
+    "SOLICITUD ADQUISICIÓN DRON_.xlsx",
+    "ADQUISICIÓN DE DRON.docx"
+   ],
+   "terminos": [
+    "Dron",
+    "Aeronave no tripulada",
+    "Multirrotor"
    ],
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-16T14:05:11+00:00",
-   "detalle_actualizado": "2026-12-16T13:05:12+00:00",
-   "primera_deteccion": "2026-12-14T20:05:11+00:00",
+   "ultima_actualizacion": "2026-12-16T15:05:16+00:00",
+   "detalle_actualizado": "2026-12-16T15:05:16+00:00",
+   "primera_deteccion": "2026-12-15T14:05:10+00:00",
    "area": "tienda",
    "relevancia": "alta",
-   "coincide_en": "detalle",
-   "cambio_estado": "2026-12-16T13:05:12+00:00"
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-16T15:05:16+00:00"
   }
  ]
 }
