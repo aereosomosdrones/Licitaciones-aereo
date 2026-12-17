@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-17T19:39:02+00:00",
- "proxima_actualizacion": "2026-12-17T20:39:02+00:00",
+ "generado": "2026-12-17T20:05:13+00:00",
+ "proxima_actualizacion": "2026-12-17T21:05:13+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-17T19:39:02+00:00",
-   "errores_detalle": 23,
+   "ultima_ok": "2026-12-17T20:05:13+00:00",
+   "errores_detalle": 24,
    "advertencias": [],
-   "revisadas": 3935,
-   "detalles_consultados": 47,
-   "pendientes_por_revisar": 104
+   "revisadas": 3919,
+   "detalles_consultados": 34,
+   "pendientes_por_revisar": 112
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-17T19:39:02+00:00",
+   "ultima_ok": "2026-12-17T20:05:13+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 15,
-   "detalles_consultados": 13,
+   "revisadas": 16,
+   "detalles_consultados": 17,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -76,7 +76,9 @@
    "categoria": "derivado"
   }
  ],
- "nuevas_en_esta_ejecucion": [],
+ "nuevas_en_esta_ejecucion": [
+  "CA:1070997-62-COT26"
+ ],
  "por_revisar": [
   {
    "id": "CA:673440-18-COT26",
@@ -94,41 +96,6 @@
   }
  ],
  "items": [
-  {
-   "id": "LIC:2585-172-LE26",
-   "fuente": "licitacion",
-   "codigo": "2585-172-LE26",
-   "nombre": "ADQUISICIÓN DE LICENCIA PARA MONITOREO Y ADMINISTRACIÓN DE FLOTA DE RPAS DE ACUERDO A ORD. N°889 PARA DIRECCIÓN DE SEGURIDAD PÚBLICA CBA IMA",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_cierre": "2026-12-17T17:00:00-03:00",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2585-172-LE26",
-   "descripcion": "La Ilustre Municipalidad de Arica convoca a la licitación “ADQUISICIÓN DE LICENCIA PARA MONITOREO Y ADMINISTRACIÓN DE FLOTA DE RPAS DE ACUERDO A ORD. N°889, PARA DIRECCIÓN DE SEGURIDAD PÚBLICA, CBA, IMA” Dada la necesidad de la Municipalidad de adquirir Licencia por 36 meses que permita el monitoreo y administración de la flote de RPAS, destinadas a labores operativas, con el fin de garantizar el adecuado desarrollo de funciones y cumplimiento de tareas institucionales",
-   "organismo": "I MUNICIPALIDAD DE ARICA",
-   "unidad": "FINANZAS IMA",
-   "region": "Región de Arica y Parinacota",
-   "fecha_publicacion": "2026-12-07T17:34:54-03:00",
-   "fecha_adjudicacion": "2027-04-20T17:05:00-04:00",
-   "monto": 50000000.0,
-   "moneda": "CLP",
-   "tipo": "LE",
-   "productos": [
-    "Software de gestión de licencias — LICENCIA PARA MONITOREO Y ADMINISTRACIÓN DE FLOTA DE RPAS\r\n•\tCantidad de RPAS: monitoreo para al menos 5 RPAS DJI 30T simultáneos\r\n•\tTransmisión Online: tiempo ilimitado o sin bolsa mensual restrictiva, no inferior a operación prolongada de 5 RPAS\r\n•\tSala"
-   ],
-   "terminos": [
-    "RPA / RPAS",
-    "Marcas (DJI, Autel…)"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-17T19:39:02+00:00",
-   "detalle_actualizado": "2026-12-17T15:05:13+00:00",
-   "primera_deteccion": "2026-12-07T21:05:12+00:00",
-   "area": "capacitacion",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
   {
    "id": "CA:48-157-COT26",
    "fuente": "compra_agil",
@@ -291,8 +258,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-17T19:39:02+00:00",
-   "detalle_actualizado": "2026-12-17T19:39:02+00:00",
+   "ultima_actualizacion": "2026-12-17T20:05:13+00:00",
+   "detalle_actualizado": "2026-12-17T20:05:13+00:00",
    "primera_deteccion": "2026-12-16T21:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -331,8 +298,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-17T19:39:02+00:00",
-   "detalle_actualizado": "2026-12-17T19:39:02+00:00",
+   "ultima_actualizacion": "2026-12-17T20:05:13+00:00",
+   "detalle_actualizado": "2026-12-17T20:05:13+00:00",
    "primera_deteccion": "2026-12-16T18:49:21+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -368,7 +335,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-17T19:39:02+00:00",
+   "ultima_actualizacion": "2026-12-17T20:05:13+00:00",
    "detalle_actualizado": "2026-12-17T04:05:10+00:00",
    "primera_deteccion": "2026-12-16T18:49:21+00:00",
    "area": "capacitacion",
@@ -409,8 +376,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-17T19:39:02+00:00",
-   "detalle_actualizado": "2026-12-17T19:39:02+00:00",
+   "ultima_actualizacion": "2026-12-17T20:05:13+00:00",
+   "detalle_actualizado": "2026-12-17T20:05:13+00:00",
    "primera_deteccion": "2026-12-17T14:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -451,8 +418,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-17T19:39:02+00:00",
-   "detalle_actualizado": "2026-12-17T19:39:02+00:00",
+   "ultima_actualizacion": "2026-12-17T20:05:13+00:00",
+   "detalle_actualizado": "2026-12-17T20:05:13+00:00",
    "primera_deteccion": "2026-12-15T21:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -486,12 +453,52 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-17T19:39:02+00:00",
+   "ultima_actualizacion": "2026-12-17T20:05:13+00:00",
    "detalle_actualizado": "2026-12-17T15:05:13+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
    "relevancia": "alta",
    "coincide_en": "detalle"
+  },
+  {
+   "id": "CA:1070997-62-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "1070997-62-COT26",
+   "nombre": "ADQUISICIÓN DE DRON PROFESIONAL INSTITUCIONAL CON KIT DE ACCESORIOS",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-17T17:05:00-03:00",
+   "fecha_cierre": "2026-12-18T18:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-17 17:10",
+   "organismo": "SEREMI ÑUBLE-REGIÓN XVI",
+   "unidad": "SEREMI ÑUBLE-REGIÓN XVI",
+   "region": "Región del Ñuble",
+   "monto": 6000000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=1070997-62-COT26",
+   "descripcion": "La Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región de Ñuble requiere adquirir un dron profesional institucional junto con su kit completo de accesorios, con el propósito de renovar el equipamiento actual el cual presenta varios años de operación, deterioro en sus ciclos de carga y problemas de actualización de software y fortalecer las capacidades operativas, técnicas y comunicacionales del Servicio. se adjuntan TDR.",
+   "direccion_entrega": "Maipon N°342 interior",
+   "plazo_entrega_dias": 3,
+   "productos": [
+    "Aeronave de reconocimiento o vigilancia — La Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región de Ñuble requiere adquirir un dron profesional institucional junto con su kit completo de accesorios, con el propósito de renovar el equipamiento actual el cual presenta varios años de operación, deterioro en sus ciclos de carga y problemas de actualización de software y fortalecer las capacidades operativas, técnicas y comunicacionales del Servicio. Según TDR adjuntos."
+   ],
+   "adjuntos": [
+    "TDR_Adquisicion_Dron_Institucional_MINVU_Nuble_2026.docx"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-17T20:05:13+00:00",
+   "detalle_actualizado": "2026-12-17T20:05:13+00:00",
+   "primera_deteccion": "2026-12-17T20:05:13+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
   },
   {
    "id": "CA:2460-1185-COT26",
@@ -570,8 +577,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-17T19:39:02+00:00",
-   "detalle_actualizado": "2026-12-17T19:39:02+00:00",
+   "ultima_actualizacion": "2026-12-17T20:05:13+00:00",
+   "detalle_actualizado": "2026-12-17T20:05:13+00:00",
    "primera_deteccion": "2026-12-17T17:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -646,7 +653,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-17T19:39:02+00:00",
+   "ultima_actualizacion": "2026-12-17T20:05:13+00:00",
    "detalle_actualizado": "2026-12-17T19:39:02+00:00",
    "primera_deteccion": "2026-12-11T20:05:18+00:00",
    "area": "tienda",
@@ -679,7 +686,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-17T19:39:02+00:00",
+   "ultima_actualizacion": "2026-12-17T20:05:13+00:00",
    "detalle_actualizado": "2026-12-17T15:05:13+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
@@ -760,7 +767,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-17T19:39:02+00:00",
+   "ultima_actualizacion": "2026-12-17T20:05:13+00:00",
    "detalle_actualizado": "2026-12-17T19:39:02+00:00",
    "primera_deteccion": "2026-12-14T12:05:23+00:00",
    "area": "tienda",
@@ -803,7 +810,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-17T19:39:02+00:00",
+   "ultima_actualizacion": "2026-12-17T20:05:13+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
@@ -846,7 +853,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-17T19:39:02+00:00",
+   "ultima_actualizacion": "2026-12-17T20:05:13+00:00",
    "detalle_actualizado": "2026-12-17T19:39:02+00:00",
    "primera_deteccion": "2026-12-14T14:05:24+00:00",
    "area": "tienda",
@@ -893,7 +900,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-17T19:39:02+00:00",
+   "ultima_actualizacion": "2026-12-17T20:05:13+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-16T14:05:11+00:00",
    "area": "tienda",
@@ -22795,7 +22802,7 @@
    "estado_glosa": "Cerrada",
    "fecha_publicacion": "2026-12-15T10:34:00-03:00",
    "fecha_cierre": "2026-12-16T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-16T12:05:04.303Z",
+   "fecha_ultimo_cambio": "2026-12-16 12:05",
    "organismo": "SERVICIO DE VIVIENDA Y URBANIZACION REGION ÑUBLE",
    "unidad": "SERVIU ADMINISTRACION",
    "region": "Región del Ñuble",
@@ -22821,8 +22828,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-17T19:39:02+00:00",
-   "detalle_actualizado": "2026-12-17T12:05:12+00:00",
+   "ultima_actualizacion": "2026-12-17T20:05:13+00:00",
+   "detalle_actualizado": "2026-12-17T20:05:13+00:00",
    "primera_deteccion": "2026-12-15T14:05:10+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22959,8 +22966,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-17T19:39:02+00:00",
-   "detalle_actualizado": "2026-12-17T19:39:02+00:00",
+   "ultima_actualizacion": "2026-12-17T20:05:13+00:00",
+   "detalle_actualizado": "2026-12-17T20:05:13+00:00",
    "primera_deteccion": "2026-12-15T23:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23001,8 +23008,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-17T19:39:02+00:00",
-   "detalle_actualizado": "2026-12-17T19:39:02+00:00",
+   "ultima_actualizacion": "2026-12-17T20:05:13+00:00",
+   "detalle_actualizado": "2026-12-17T20:05:13+00:00",
    "primera_deteccion": "2026-12-16T15:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23046,8 +23053,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-17T19:39:02+00:00",
-   "detalle_actualizado": "2026-12-17T19:39:02+00:00",
+   "ultima_actualizacion": "2026-12-17T20:05:13+00:00",
+   "detalle_actualizado": "2026-12-17T20:05:13+00:00",
    "primera_deteccion": "2026-12-15T13:05:15+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -23136,8 +23143,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-17T19:39:02+00:00",
-   "detalle_actualizado": "2026-12-17T19:39:02+00:00",
+   "ultima_actualizacion": "2026-12-17T20:05:13+00:00",
+   "detalle_actualizado": "2026-12-17T20:05:13+00:00",
    "primera_deteccion": "2026-12-16T17:05:18+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23180,8 +23187,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-17T19:39:02+00:00",
-   "detalle_actualizado": "2026-12-17T19:39:02+00:00",
+   "ultima_actualizacion": "2026-12-17T20:05:13+00:00",
+   "detalle_actualizado": "2026-12-17T20:05:13+00:00",
    "primera_deteccion": "2026-12-16T18:05:38+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23222,8 +23229,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-17T19:39:02+00:00",
-   "detalle_actualizado": "2026-12-17T19:39:02+00:00",
+   "ultima_actualizacion": "2026-12-17T20:05:13+00:00",
+   "detalle_actualizado": "2026-12-17T20:05:13+00:00",
    "primera_deteccion": "2026-12-15T16:05:14+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23266,8 +23273,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-17T19:39:02+00:00",
-   "detalle_actualizado": "2026-12-17T19:39:02+00:00",
+   "ultima_actualizacion": "2026-12-17T20:05:13+00:00",
+   "detalle_actualizado": "2026-12-17T20:05:13+00:00",
    "primera_deteccion": "2026-12-15T16:05:14+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23309,13 +23316,48 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-17T19:39:02+00:00",
-   "detalle_actualizado": "2026-12-17T19:39:02+00:00",
+   "ultima_actualizacion": "2026-12-17T20:05:13+00:00",
+   "detalle_actualizado": "2026-12-17T20:05:13+00:00",
    "primera_deteccion": "2026-12-15T20:05:14+00:00",
    "area": "gestion",
    "relevancia": "alta",
    "coincide_en": "detalle",
    "cambio_estado": "2026-12-17T19:05:11+00:00"
+  },
+  {
+   "id": "LIC:2585-172-LE26",
+   "fuente": "licitacion",
+   "codigo": "2585-172-LE26",
+   "nombre": "ADQUISICIÓN DE LICENCIA PARA MONITOREO Y ADMINISTRACIÓN DE FLOTA DE RPAS DE ACUERDO A ORD. N°889 PARA DIRECCIÓN DE SEGURIDAD PÚBLICA CBA IMA",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada (plazo vencido)",
+   "fecha_cierre": "2026-12-17T17:00:00-03:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2585-172-LE26",
+   "descripcion": "La Ilustre Municipalidad de Arica convoca a la licitación “ADQUISICIÓN DE LICENCIA PARA MONITOREO Y ADMINISTRACIÓN DE FLOTA DE RPAS DE ACUERDO A ORD. N°889, PARA DIRECCIÓN DE SEGURIDAD PÚBLICA, CBA, IMA” Dada la necesidad de la Municipalidad de adquirir Licencia por 36 meses que permita el monitoreo y administración de la flote de RPAS, destinadas a labores operativas, con el fin de garantizar el adecuado desarrollo de funciones y cumplimiento de tareas institucionales",
+   "organismo": "I MUNICIPALIDAD DE ARICA",
+   "unidad": "FINANZAS IMA",
+   "region": "Región de Arica y Parinacota",
+   "fecha_publicacion": "2026-12-07T17:34:54-03:00",
+   "fecha_adjudicacion": "2027-04-20T17:05:00-04:00",
+   "monto": 50000000.0,
+   "moneda": "CLP",
+   "tipo": "LE",
+   "productos": [
+    "Software de gestión de licencias — LICENCIA PARA MONITOREO Y ADMINISTRACIÓN DE FLOTA DE RPAS\r\n•\tCantidad de RPAS: monitoreo para al menos 5 RPAS DJI 30T simultáneos\r\n•\tTransmisión Online: tiempo ilimitado o sin bolsa mensual restrictiva, no inferior a operación prolongada de 5 RPAS\r\n•\tSala"
+   ],
+   "terminos": [
+    "RPA / RPAS",
+    "Marcas (DJI, Autel…)"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-17T19:39:02+00:00",
+   "detalle_actualizado": "2026-12-17T15:05:13+00:00",
+   "primera_deteccion": "2026-12-07T21:05:12+00:00",
+   "area": "capacitacion",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
   }
  ]
 }
