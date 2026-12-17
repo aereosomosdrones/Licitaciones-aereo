@@ -1,28 +1,30 @@
 {
- "generado": "2026-12-17T12:05:12+00:00",
- "proxima_actualizacion": "2026-12-17T13:05:12+00:00",
+ "generado": "2026-12-17T13:05:13+00:00",
+ "proxima_actualizacion": "2026-12-17T14:05:13+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-17T12:05:12+00:00",
-   "errores_detalle": 14,
+   "ultima_ok": "2026-12-17T13:05:13+00:00",
+   "errores_detalle": 19,
    "advertencias": [],
-   "revisadas": 3912,
-   "detalles_consultados": 22,
+   "revisadas": 3920,
+   "detalles_consultados": 49,
    "pendientes_por_revisar": 0
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-17T12:05:12+00:00",
+   "ultima_ok": "2026-12-17T13:05:13+00:00",
    "errores_detalle": 0,
-   "advertencias": [],
+   "advertencias": [
+    "La API limitó las consultas (HTTP 429). Se continuará en la próxima ejecución."
+   ],
    "revisadas": 17,
-   "detalles_consultados": 13,
+   "detalles_consultados": 6,
    "segunda_pasada": 0,
-   "pendientes_segunda_pasada": 0,
+   "pendientes_segunda_pasada": 5,
    "modo": "recientes"
   }
  },
@@ -95,48 +97,6 @@
  ],
  "items": [
   {
-   "id": "CA:4507-19-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "4507-19-COT26",
-   "nombre": "E1O2RT9 Adquisición de DRON - CNR",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-15T19:51:00-03:00",
-   "fecha_cierre": "2026-12-17T10:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-15 19:55",
-   "organismo": "SUBSECRETARIA DEL MINISTERIO DE AGRICULT",
-   "unidad": "SEREMI III Región",
-   "region": "Región de Atacama ",
-   "monto": 1200000.0,
-   "moneda": "CLP",
-   "ofertas": 2,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=4507-19-COT26",
-   "descripcion": "La Secretaría Regional Ministerial de Agricultura de la región de Atacama, en el marco del convenio de transferencia suscrito con la Comisión Nacional de Riego, requiere para sus actividades territoriales, capacitaciones con autoridades, y agricultores de la región, la adquisición de un Dron (vehículo aéreo no tripulado), con el objetivo de entregar apoyo logístico a los Profesionales CNR de la región, para la aplicación de la Ley N° 18.450 de Fomento a la Inversión Privada en Obras de Riego.",
-   "direccion_entrega": "Chacabuco #546, Departamento 32, Ciudad de Copiapó.",
-   "plazo_entrega_dias": 5,
-   "productos": [
-    "Tecnología audiovisual — adquisición de un Dron (vehículo aéreo no tripulado), con el objetivo de entregar apoyo logístico a los Profesionales CNR de la región, de acuerdo a especificaciones técnicas adjuntas"
-   ],
-   "adjuntos": [
-    "Especificaciones técnicas  Dron BMS.pdf",
-    "ANEXO DE POSTULACIÓN .docx"
-   ],
-   "terminos": [
-    "Dron",
-    "Aeronave no tripulada"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-17T12:05:12+00:00",
-   "detalle_actualizado": "2026-12-17T12:05:12+00:00",
-   "primera_deteccion": "2026-12-15T23:05:11+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
-  {
    "id": "CA:2676-991-COT26",
    "fuente": "compra_agil",
    "origen": "api",
@@ -170,8 +130,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-17T12:05:12+00:00",
-   "detalle_actualizado": "2026-12-17T12:05:12+00:00",
+   "ultima_actualizacion": "2026-12-17T13:05:13+00:00",
+   "detalle_actualizado": "2026-12-17T13:05:13+00:00",
    "primera_deteccion": "2026-12-16T15:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -214,7 +174,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-17T12:05:12+00:00",
+   "ultima_actualizacion": "2026-12-17T13:05:13+00:00",
    "detalle_actualizado": "2026-12-15T18:05:14+00:00",
    "primera_deteccion": "2026-12-15T13:05:15+00:00",
    "area": "servicios",
@@ -340,8 +300,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-17T12:05:12+00:00",
-   "detalle_actualizado": "2026-12-17T12:05:12+00:00",
+   "ultima_actualizacion": "2026-12-17T13:05:13+00:00",
+   "detalle_actualizado": "2026-12-17T13:05:13+00:00",
    "primera_deteccion": "2026-12-16T17:05:18+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -357,7 +317,7 @@
    "estado_glosa": "Publicada",
    "fecha_publicacion": "2026-12-16T14:40:00-03:00",
    "fecha_cierre": "2026-12-17T15:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-16 14:45",
+   "fecha_ultimo_cambio": "2026-12-16T14:45:01.083Z",
    "organismo": "DIRECCION GENERAL DE AERONAUTICA CIVIL",
    "unidad": "UNIDAD DE COMPRA SERVICIOS GENERALES",
    "region": "Región Metropolitana de Santiago",
@@ -383,7 +343,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-17T12:05:12+00:00",
+   "ultima_actualizacion": "2026-12-17T13:05:13+00:00",
    "detalle_actualizado": "2026-12-17T12:05:12+00:00",
    "primera_deteccion": "2026-12-16T18:05:38+00:00",
    "area": "tienda",
@@ -400,7 +360,7 @@
    "estado_glosa": "Publicada",
    "fecha_publicacion": "2026-12-15T12:28:00-03:00",
    "fecha_cierre": "2026-12-17T16:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-15 12:30",
+   "fecha_ultimo_cambio": "2026-12-15T12:30:00.593Z",
    "organismo": "MINISTERIO PUBLICO",
    "unidad": "FISCALIA LOS LAGOS",
    "region": "Región de los Lagos ",
@@ -424,7 +384,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-17T12:05:12+00:00",
+   "ultima_actualizacion": "2026-12-17T13:05:13+00:00",
    "detalle_actualizado": "2026-12-17T12:05:12+00:00",
    "primera_deteccion": "2026-12-15T16:05:14+00:00",
    "area": "tienda",
@@ -467,7 +427,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-17T12:05:12+00:00",
+   "ultima_actualizacion": "2026-12-17T13:05:13+00:00",
    "detalle_actualizado": "2026-12-16T13:05:12+00:00",
    "primera_deteccion": "2026-12-15T16:05:14+00:00",
    "area": "tienda",
@@ -509,7 +469,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-17T12:05:12+00:00",
+   "ultima_actualizacion": "2026-12-17T13:05:13+00:00",
    "detalle_actualizado": "2026-12-16T03:05:11+00:00",
    "primera_deteccion": "2026-12-15T20:05:14+00:00",
    "area": "gestion",
@@ -544,7 +504,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-17T12:05:12+00:00",
+   "ultima_actualizacion": "2026-12-17T13:05:13+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-07T21:05:12+00:00",
    "area": "capacitacion",
@@ -584,7 +544,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-17T12:05:12+00:00",
+   "ultima_actualizacion": "2026-12-17T13:05:13+00:00",
    "detalle_actualizado": "2026-12-16T13:05:12+00:00",
    "primera_deteccion": "2026-12-14T15:05:22+00:00",
    "area": "otros",
@@ -628,7 +588,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-17T12:05:12+00:00",
+   "ultima_actualizacion": "2026-12-17T13:05:13+00:00",
    "detalle_actualizado": "2026-12-17T04:05:10+00:00",
    "primera_deteccion": "2026-12-14T20:05:11+00:00",
    "area": "tienda",
@@ -713,8 +673,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-17T12:05:12+00:00",
-   "detalle_actualizado": "2026-12-17T12:05:12+00:00",
+   "ultima_actualizacion": "2026-12-17T13:05:13+00:00",
+   "detalle_actualizado": "2026-12-17T13:05:13+00:00",
    "primera_deteccion": "2026-12-16T21:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -753,8 +713,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-17T12:05:12+00:00",
-   "detalle_actualizado": "2026-12-17T12:05:12+00:00",
+   "ultima_actualizacion": "2026-12-17T13:05:13+00:00",
+   "detalle_actualizado": "2026-12-17T13:05:13+00:00",
    "primera_deteccion": "2026-12-16T18:49:21+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -790,7 +750,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-17T12:05:12+00:00",
+   "ultima_actualizacion": "2026-12-17T13:05:13+00:00",
    "detalle_actualizado": "2026-12-17T04:05:10+00:00",
    "primera_deteccion": "2026-12-16T18:49:21+00:00",
    "area": "capacitacion",
@@ -824,7 +784,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-17T12:05:12+00:00",
+   "ultima_actualizacion": "2026-12-17T13:05:13+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
@@ -901,8 +861,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-17T12:05:12+00:00",
-   "detalle_actualizado": "2026-12-17T06:05:18+00:00",
+   "ultima_actualizacion": "2026-12-17T13:05:13+00:00",
+   "detalle_actualizado": "2026-12-17T13:05:13+00:00",
    "primera_deteccion": "2026-12-11T20:05:18+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -934,7 +894,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-17T12:05:12+00:00",
+   "ultima_actualizacion": "2026-12-17T13:05:13+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
@@ -1015,8 +975,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-17T12:05:12+00:00",
-   "detalle_actualizado": "2026-12-17T06:05:18+00:00",
+   "ultima_actualizacion": "2026-12-17T13:05:13+00:00",
+   "detalle_actualizado": "2026-12-17T13:05:13+00:00",
    "primera_deteccion": "2026-12-14T12:05:23+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -1058,7 +1018,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-17T12:05:12+00:00",
+   "ultima_actualizacion": "2026-12-17T13:05:13+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
@@ -1101,8 +1061,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-17T12:05:12+00:00",
-   "detalle_actualizado": "2026-12-17T06:05:18+00:00",
+   "ultima_actualizacion": "2026-12-17T13:05:13+00:00",
+   "detalle_actualizado": "2026-12-17T13:05:13+00:00",
    "primera_deteccion": "2026-12-14T14:05:24+00:00",
    "area": "tienda",
    "relevancia": "baja",
@@ -1148,7 +1108,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-17T12:05:12+00:00",
+   "ultima_actualizacion": "2026-12-17T13:05:13+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-16T14:05:11+00:00",
    "area": "tienda",
@@ -22958,7 +22918,7 @@
    "estado_glosa": "Cerrada",
    "fecha_publicacion": "2026-12-14T15:33:00-03:00",
    "fecha_cierre": "2026-12-16T10:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-16 10:05",
+   "fecha_ultimo_cambio": "2026-12-16T10:05:05.323Z",
    "organismo": "SERVIU REGION DE MAGALLANES Y DE LA ANTARTICA CHILENA",
    "unidad": "SERVIU XII Región",
    "region": "Región de Magallanes y de la Antártica",
@@ -22983,7 +22943,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-17T12:05:12+00:00",
+   "ultima_actualizacion": "2026-12-17T13:05:13+00:00",
    "detalle_actualizado": "2026-12-17T12:05:12+00:00",
    "primera_deteccion": "2026-12-14T19:05:13+00:00",
    "area": "tienda",
@@ -23041,7 +23001,7 @@
    "estado_glosa": "Cerrada",
    "fecha_publicacion": "2026-12-15T10:34:00-03:00",
    "fecha_cierre": "2026-12-16T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-16 12:05",
+   "fecha_ultimo_cambio": "2026-12-16T12:05:04.303Z",
    "organismo": "SERVICIO DE VIVIENDA Y URBANIZACION REGION ÑUBLE",
    "unidad": "SERVIU ADMINISTRACION",
    "region": "Región del Ñuble",
@@ -23067,7 +23027,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-17T12:05:12+00:00",
+   "ultima_actualizacion": "2026-12-17T13:05:13+00:00",
    "detalle_actualizado": "2026-12-17T12:05:12+00:00",
    "primera_deteccion": "2026-12-15T14:05:10+00:00",
    "area": "tienda",
@@ -23132,7 +23092,7 @@
    "estado_glosa": "Cerrada",
    "fecha_publicacion": "2026-12-15T17:28:00-03:00",
    "fecha_cierre": "2026-12-16T17:45:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-16 17:50",
+   "fecha_ultimo_cambio": "2026-12-16T17:50:01.223Z",
    "organismo": "I MUNICIPALIDAD DE LEBU",
    "unidad": "Administración y Finanzas",
    "region": "Región del Biobío ",
@@ -23157,7 +23117,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-17T12:05:12+00:00",
+   "ultima_actualizacion": "2026-12-17T13:05:13+00:00",
    "detalle_actualizado": "2026-12-17T12:05:12+00:00",
    "primera_deteccion": "2026-12-15T21:05:12+00:00",
    "area": "tienda",
@@ -23212,6 +23172,49 @@
     "oferta_minima": 1818.32
    },
    "cambio_estado": "2026-12-17T10:05:12+00:00"
+  },
+  {
+   "id": "CA:4507-19-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "4507-19-COT26",
+   "nombre": "E1O2RT9 Adquisición de DRON - CNR",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-15T19:51:00-03:00",
+   "fecha_cierre": "2026-12-17T10:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-17 10:05",
+   "organismo": "SUBSECRETARIA DEL MINISTERIO DE AGRICULT",
+   "unidad": "SEREMI III Región",
+   "region": "Región de Atacama ",
+   "monto": 1200000.0,
+   "moneda": "CLP",
+   "ofertas": 5,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=4507-19-COT26",
+   "descripcion": "La Secretaría Regional Ministerial de Agricultura de la región de Atacama, en el marco del convenio de transferencia suscrito con la Comisión Nacional de Riego, requiere para sus actividades territoriales, capacitaciones con autoridades, y agricultores de la región, la adquisición de un Dron (vehículo aéreo no tripulado), con el objetivo de entregar apoyo logístico a los Profesionales CNR de la región, para la aplicación de la Ley N° 18.450 de Fomento a la Inversión Privada en Obras de Riego.",
+   "direccion_entrega": "Chacabuco #546, Departamento 32, Ciudad de Copiapó.",
+   "plazo_entrega_dias": 5,
+   "productos": [
+    "Tecnología audiovisual — adquisición de un Dron (vehículo aéreo no tripulado), con el objetivo de entregar apoyo logístico a los Profesionales CNR de la región, de acuerdo a especificaciones técnicas adjuntas"
+   ],
+   "adjuntos": [
+    "Especificaciones técnicas  Dron BMS.pdf",
+    "ANEXO DE POSTULACIÓN .docx"
+   ],
+   "terminos": [
+    "Dron",
+    "Aeronave no tripulada"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-17T13:05:13+00:00",
+   "detalle_actualizado": "2026-12-17T13:05:13+00:00",
+   "primera_deteccion": "2026-12-15T23:05:11+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-17T13:05:13+00:00"
   }
  ]
 }
