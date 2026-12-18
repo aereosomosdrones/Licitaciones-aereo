@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-18T15:05:30+00:00",
- "proxima_actualizacion": "2026-12-18T16:05:30+00:00",
+ "generado": "2026-12-18T16:05:15+00:00",
+ "proxima_actualizacion": "2026-12-18T17:05:15+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-18T15:05:30+00:00",
-   "errores_detalle": 21,
+   "ultima_ok": "2026-12-18T16:05:15+00:00",
+   "errores_detalle": 23,
    "advertencias": [],
-   "revisadas": 4012,
-   "detalles_consultados": 40,
-   "pendientes_por_revisar": 208
+   "revisadas": 4047,
+   "detalles_consultados": 38,
+   "pendientes_por_revisar": 232
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-18T15:05:30+00:00",
+   "ultima_ok": "2026-12-18T16:05:15+00:00",
    "errores_detalle": 0,
    "advertencias": [],
    "revisadas": 14,
-   "detalles_consultados": 25,
+   "detalles_consultados": 17,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -76,7 +76,10 @@
    "categoria": "derivado"
   }
  ],
- "nuevas_en_esta_ejecucion": [],
+ "nuevas_en_esta_ejecucion": [
+  "CA:2736-571-COT26",
+  "CA:1142-252-COT26"
+ ],
  "por_revisar": [
   {
    "id": "CA:673440-18-COT26",
@@ -129,7 +132,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T15:05:30+00:00",
+   "ultima_actualizacion": "2026-12-18T16:05:15+00:00",
    "detalle_actualizado": "2026-12-18T12:05:18+00:00",
    "primera_deteccion": "2026-12-15T21:05:12+00:00",
    "area": "tienda",
@@ -164,7 +167,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-18T15:05:30+00:00",
+   "ultima_actualizacion": "2026-12-18T16:05:15+00:00",
    "detalle_actualizado": "2026-12-18T10:05:16+00:00",
    "primera_deteccion": "2026-11-26T19:05:12+00:00",
    "area": "servicios",
@@ -204,9 +207,53 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T15:05:30+00:00",
-   "detalle_actualizado": "2026-12-18T15:05:30+00:00",
+   "ultima_actualizacion": "2026-12-18T16:05:15+00:00",
+   "detalle_actualizado": "2026-12-18T16:05:15+00:00",
    "primera_deteccion": "2026-12-17T20:05:13+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:1142-252-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "1142-252-COT26",
+   "nombre": "ADQUISICION DE UN EQUIPO DRON CON KIT COMPLETO - COMPLEJO FRONTERIZO PEHUENCHE",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-18T12:54:00-03:00",
+   "fecha_cierre": "2026-12-19T13:15:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-18 12:55",
+   "organismo": "DELEGACIÓN PRESIDENCIAL REGIONAL DEL MAULE",
+   "unidad": "Ministerio del Interior - DPR Maule",
+   "region": "Región del Maule ",
+   "monto": 2000000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=1142-252-COT26",
+   "descripcion": "Adquisición de un Equipo Dron con Kit completo nuevo sin uso para el Complejo Fronterizo Pehuenche, ubicado en el camino internacional ruta ch-115 kilómetro 138.2, sector laguna del maule, comuna de San Clemente, Región del Maule (VER TERMINOS DE REFERENCIA Y ANEXOS ADJUNTOS)",
+   "direccion_entrega": "1 Oriente N°1150, Tercer Piso (Edificio Correos)",
+   "plazo_entrega_dias": 1,
+   "productos": [
+    "Aviones objetivo o de reconocimiento — DRON CON KIT COMPLETO, ver terminos de referencias y anexos adjuntos",
+    "Dispositivos de almacenamiento de memoria flash — TARJETA DE MEMORIA DE 128 GB ver terminos de referencias y anexos adjuntos",
+    "Bolsas de equipo fotográfico — MALETIN RIGIDA DE PROTECCION ver terminos de referencias y anexos adjuntos"
+   ],
+   "adjuntos": [
+    "Formulario-Cotización.doc",
+    "TÉRMINOS DE REFERENCIA - Adquisicion de DRON para CFP.pdf",
+    "Formulario-AntecedentesBancarios.doc"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-18T16:05:15+00:00",
+   "detalle_actualizado": "2026-12-18T16:05:15+00:00",
+   "primera_deteccion": "2026-12-18T16:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo"
@@ -288,8 +335,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T15:05:30+00:00",
-   "detalle_actualizado": "2026-12-18T15:05:30+00:00",
+   "ultima_actualizacion": "2026-12-18T16:05:15+00:00",
+   "detalle_actualizado": "2026-12-18T16:05:15+00:00",
    "primera_deteccion": "2026-12-17T17:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -364,7 +411,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T15:05:30+00:00",
+   "ultima_actualizacion": "2026-12-18T16:05:15+00:00",
    "detalle_actualizado": "2026-12-18T15:05:30+00:00",
    "primera_deteccion": "2026-12-11T20:05:18+00:00",
    "area": "tienda",
@@ -397,7 +444,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T15:05:30+00:00",
+   "ultima_actualizacion": "2026-12-18T16:05:15+00:00",
    "detalle_actualizado": "2026-12-18T10:05:16+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
@@ -478,9 +525,52 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T15:05:30+00:00",
+   "ultima_actualizacion": "2026-12-18T16:05:15+00:00",
    "detalle_actualizado": "2026-12-18T15:05:30+00:00",
    "primera_deteccion": "2026-12-14T12:05:23+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:2736-571-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "2736-571-COT26",
+   "nombre": "Paracaida Dron",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-18T12:56:00-03:00",
+   "fecha_cierre": "2026-12-22T11:11:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-18 13:00",
+   "organismo": "I MUNICIPALIDAD DE ANGOL",
+   "unidad": "MUNICIPAL",
+   "region": "Región de la Araucanía ",
+   "monto": 2200000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=2736-571-COT26",
+   "descripcion": "Paracaida para Dron de la Oficina de Seguridad Pública. Solicita Sr. Felipe Fernández Pineda Encargado Oficina de Seguridad Pública. OC CALM.",
+   "direccion_entrega": "Caupolicán 49",
+   "plazo_entrega_dias": 3,
+   "productos": [
+    "Equipo de paracaídas — Paracaídas para Dron. Según Anexo de Requerimiento Adjuntas. Se Adjudicará por Total, Oferta Dentro del Presupuesto Indicado. Producto Puesto en Piso Municipalidad de Angol. (marcas solo de referencia, deben ser igual o superior a estas)."
+   ],
+   "adjuntos": [
+    "EVALUACIÓN.doc",
+    "Document_261218_115558.pdf",
+    "Cláusula de oferta, facturación y postventa.docx",
+    "Declaración jurada de interes con Municipalidad (1).pdf"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-18T16:05:15+00:00",
+   "detalle_actualizado": "2026-12-18T16:05:15+00:00",
+   "primera_deteccion": "2026-12-18T16:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo"
@@ -521,7 +611,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T15:05:30+00:00",
+   "ultima_actualizacion": "2026-12-18T16:05:15+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
@@ -556,7 +646,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T15:05:30+00:00",
+   "ultima_actualizacion": "2026-12-18T16:05:15+00:00",
    "detalle_actualizado": "2026-12-18T10:05:16+00:00",
    "primera_deteccion": "2026-12-17T22:05:13+00:00",
    "area": "capacitacion",
@@ -599,7 +689,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T15:05:30+00:00",
+   "ultima_actualizacion": "2026-12-18T16:05:15+00:00",
    "detalle_actualizado": "2026-12-18T09:05:15+00:00",
    "primera_deteccion": "2026-12-14T14:05:24+00:00",
    "area": "tienda",
@@ -646,7 +736,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T15:05:30+00:00",
+   "ultima_actualizacion": "2026-12-18T16:05:15+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-16T14:05:11+00:00",
    "area": "tienda",
@@ -681,7 +771,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T15:05:30+00:00",
+   "ultima_actualizacion": "2026-12-18T16:05:15+00:00",
    "detalle_actualizado": "2026-12-18T10:05:16+00:00",
    "primera_deteccion": "2026-12-17T21:05:17+00:00",
    "area": "servicios",
@@ -22765,7 +22855,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T15:05:30+00:00",
+   "ultima_actualizacion": "2026-12-18T16:05:15+00:00",
    "detalle_actualizado": "2026-12-18T11:05:17+00:00",
    "primera_deteccion": "2026-12-15T23:05:11+00:00",
    "area": "tienda",
@@ -22807,7 +22897,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T15:05:30+00:00",
+   "ultima_actualizacion": "2026-12-18T16:05:15+00:00",
    "detalle_actualizado": "2026-12-18T12:05:18+00:00",
    "primera_deteccion": "2026-12-16T15:05:16+00:00",
    "area": "tienda",
@@ -22912,11 +23002,11 @@
    "origen": "api",
    "codigo": "2491-17-COT26",
    "nombre": "ADQUISICIÓN DE ACCESORIOS PARA DRON DJI MINI 4K",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "desierta",
+   "estado_glosa": "Desierta",
    "fecha_publicacion": "2026-12-16T13:27:00-03:00",
    "fecha_cierre": "2026-12-17T14:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-17T14:05:00.543Z",
+   "fecha_ultimo_cambio": "2026-12-18 12:40",
    "organismo": "SUBSECRETARIA DEL MINISTERIO DE AGRICULT",
    "unidad": "SEREMI XV Región",
    "region": "Región de Arica y Parinacota",
@@ -22942,13 +23032,17 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T15:05:30+00:00",
-   "detalle_actualizado": "2026-12-18T12:05:18+00:00",
+   "ultima_actualizacion": "2026-12-18T16:05:15+00:00",
+   "detalle_actualizado": "2026-12-18T16:05:15+00:00",
    "primera_deteccion": "2026-12-16T17:05:18+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo",
-   "cambio_estado": "2026-12-17T17:05:11+00:00"
+   "cambio_estado": "2026-12-18T16:05:15+00:00",
+   "resultado": {
+    "ofertas": 3,
+    "oferta_minima": 286346.0
+   }
   },
   {
    "id": "CA:1602-156-COT26",
@@ -22986,7 +23080,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T15:05:30+00:00",
+   "ultima_actualizacion": "2026-12-18T16:05:15+00:00",
    "detalle_actualizado": "2026-12-18T12:05:18+00:00",
    "primera_deteccion": "2026-12-16T18:05:38+00:00",
    "area": "tienda",
@@ -23115,8 +23209,8 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-18T15:05:30+00:00",
-   "detalle_actualizado": "2026-12-18T15:05:30+00:00",
+   "ultima_actualizacion": "2026-12-18T16:05:15+00:00",
+   "detalle_actualizado": "2026-12-18T16:05:15+00:00",
    "primera_deteccion": "2026-12-15T20:05:14+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -23333,8 +23427,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T15:05:30+00:00",
-   "detalle_actualizado": "2026-12-18T15:05:30+00:00",
+   "ultima_actualizacion": "2026-12-18T16:05:15+00:00",
+   "detalle_actualizado": "2026-12-18T16:05:15+00:00",
    "primera_deteccion": "2026-12-16T21:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23383,7 +23477,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T15:05:30+00:00",
+   "ultima_actualizacion": "2026-12-18T16:05:15+00:00",
    "detalle_actualizado": "2026-12-18T12:05:18+00:00",
    "primera_deteccion": "2026-12-16T18:49:21+00:00",
    "area": "tienda",
@@ -23421,8 +23515,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T15:05:30+00:00",
-   "detalle_actualizado": "2026-12-18T15:05:30+00:00",
+   "ultima_actualizacion": "2026-12-18T16:05:15+00:00",
+   "detalle_actualizado": "2026-12-18T16:05:15+00:00",
    "primera_deteccion": "2026-12-16T18:49:21+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -23463,8 +23557,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T15:05:30+00:00",
-   "detalle_actualizado": "2026-12-18T15:05:30+00:00",
+   "ultima_actualizacion": "2026-12-18T16:05:15+00:00",
+   "detalle_actualizado": "2026-12-18T16:05:15+00:00",
    "primera_deteccion": "2026-12-17T14:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
