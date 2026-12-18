@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-18T17:05:34+00:00",
- "proxima_actualizacion": "2026-12-18T18:05:34+00:00",
+ "generado": "2026-12-18T18:05:16+00:00",
+ "proxima_actualizacion": "2026-12-18T19:05:16+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-18T17:05:34+00:00",
-   "errores_detalle": 26,
+   "ultima_ok": "2026-12-18T18:05:16+00:00",
+   "errores_detalle": 21,
    "advertencias": [],
-   "revisadas": 4068,
-   "detalles_consultados": 30,
-   "pendientes_por_revisar": 248
+   "revisadas": 4037,
+   "detalles_consultados": 28,
+   "pendientes_por_revisar": 284
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-18T17:05:34+00:00",
+   "ultima_ok": "2026-12-18T18:05:16+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 15,
-   "detalles_consultados": 11,
+   "revisadas": 17,
+   "detalles_consultados": 15,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -76,7 +76,10 @@
    "categoria": "derivado"
   }
  ],
- "nuevas_en_esta_ejecucion": [],
+ "nuevas_en_esta_ejecucion": [
+  "LIC:877-3-LE26",
+  "CA:2324-1460-COT26"
+ ],
  "por_revisar": [
   {
    "id": "CA:673440-18-COT26",
@@ -94,83 +97,6 @@
   }
  ],
  "items": [
-  {
-   "id": "CA:4189-406-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "4189-406-COT26",
-   "nombre": "Adquisición de Dron Profesional para Fotogrametría",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-15T17:28:00-03:00",
-   "fecha_cierre": "2026-12-18T14:39:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-17T14:25:00.497Z",
-   "organismo": "I MUNICIPALIDAD DE LEBU",
-   "unidad": "Administración y Finanzas",
-   "region": "Región del Biobío ",
-   "monto": 5000000.0,
-   "moneda": "CLP",
-   "ofertas": 4,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=4189-406-COT26",
-   "descripcion": "La Municipalidad de Lebu requiere adquirir Dron Profesional para Fotogrametría, de acuerdo a TDR adjutnos.",
-   "direccion_entrega": "Andrés Bello 233",
-   "plazo_entrega_dias": 10,
-   "productos": [
-    "Cámaras aéreas — DRON profesional para fotogrametría, de acuerdo a Términos de Referencia adjuntos."
-   ],
-   "adjuntos": [
-    "TT.RR. DRON (1).pdf"
-   ],
-   "terminos": [
-    "Dron",
-    "Fotogrametría / ortomosaico"
-   ],
-   "categorias": [
-    "derivado",
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-18T17:05:34+00:00",
-   "detalle_actualizado": "2026-12-18T12:05:18+00:00",
-   "primera_deteccion": "2026-12-15T21:05:12+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo",
-   "cambio_estado": "2026-12-17T18:05:13+00:00"
-  },
-  {
-   "id": "LIC:2667-126-LE26",
-   "fuente": "licitacion",
-   "codigo": "2667-126-LE26",
-   "nombre": "Contratación de Servicios para Auscultación con Georradar de Av. Santa María",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_cierre": "2026-12-18T15:00:00-03:00",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2667-126-LE26",
-   "descripcion": "El presente proceso licitatorio tiene por objeto la contratación de servicios para Levantamiento Topográfico y Auscultación con Georradar de Av. Santa María.\r\n\r\nEl servicio consiste en la ejecución de un levantamiento topográfico actualizado y un levantamiento subterráneo mediante georradar (GPR) en Av. Santa María, en el tramo comprendido entre el Acceso El Mercurio y la Rotonda Lo Curro. (2,5 km aprox.). Ambos insumos constituirán la línea base técnica requerida para el desarrollo del anteproyecto de soterramiento de redes e intervención urbana superficial de dicho eje vial.\r\nEl adjudicatario deberá considerar la entrega del servicio según los términos expuestos en las bases técnicas. Además, para estos efectos, se adjunta archivo KMZ del polígono principal de estudio en los documentos de la presente licitación.",
-   "organismo": "I MUNICIPALIDAD DE VITACURA",
-   "unidad": "SECPLA",
-   "region": "Región Metropolitana de Santiago",
-   "comuna": "Vitacura",
-   "fecha_publicacion": "2026-11-26T15:29:57-03:00",
-   "fecha_adjudicacion": "2027-02-23T19:00:00-03:00",
-   "moneda": "CLP",
-   "tipo": "LE",
-   "productos": [
-    "Topografía — Valor Total Neto en pesos $ por el Servicio de Levantamiento topográfico superficial, ortofoto, auscultación mediante Georradar y localización electromagnética complementaria, entre Acceso El Mercurio y Rotonda Lo Curro (2,5 km aproximadamente). "
-   ],
-   "terminos": [
-    "Fotogrametría / ortomosaico"
-   ],
-   "categorias": [
-    "derivado"
-   ],
-   "ultima_actualizacion": "2026-12-18T17:05:34+00:00",
-   "detalle_actualizado": "2026-12-18T16:44:00+00:00",
-   "primera_deteccion": "2026-11-26T19:05:12+00:00",
-   "area": "servicios",
-   "relevancia": "alta",
-   "coincide_en": "detalle"
-  },
   {
    "id": "CA:1070997-62-COT26",
    "fuente": "compra_agil",
@@ -204,8 +130,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T17:05:34+00:00",
-   "detalle_actualizado": "2026-12-18T17:05:34+00:00",
+   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
+   "detalle_actualizado": "2026-12-18T18:05:16+00:00",
    "primera_deteccion": "2026-12-17T20:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -248,8 +174,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T17:05:34+00:00",
-   "detalle_actualizado": "2026-12-18T17:05:34+00:00",
+   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
+   "detalle_actualizado": "2026-12-18T18:05:16+00:00",
    "primera_deteccion": "2026-12-18T16:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -298,6 +224,48 @@
    "cambio_estado": "2026-12-16T21:05:11+00:00"
   },
   {
+   "id": "CA:2324-1460-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "2324-1460-COT26",
+   "nombre": "DRON, IMPLEMENTACION OFICINA RR.PP / ALCALDIA",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-18T15:00:00-03:00",
+   "fecha_cierre": "2026-12-20T08:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-18 15:05",
+   "organismo": "I MUNICIPALIDAD DE PUERTO MONTT",
+   "unidad": "Departamento de Licitaciones y gestión de Abastecimiento",
+   "region": "Región de los Lagos ",
+   "monto": 1000000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=2324-1460-COT26",
+   "descripcion": "DRON, IMPLEMENTACION OFICINA RR.PP / ALCALDIA\nRESPONSABLE: Robert Aguayo Rubio FONO:652-261705\nDESPACHO: BODEGA PARQUE INDUSTRIAL EL TENIENTE N°65, FONO 652223003",
+   "direccion_entrega": "BODEGA PARQUE INDUSTRIAL EL TENIENTE N°65, FONO 652223003",
+   "plazo_entrega_dias": 5,
+   "productos": [
+    "Aeronave de reconocimiento o vigilancia — \nDRON DJI Lito X1 Fly More Combo, o equivalente, SEGUN BASES TECNICAS ADJUNTAS, ADJUNTAR ANEXO N°1 OBLIGATORIO CON DESCRIPCION TECNICA DE LA OFERTA."
+   ],
+   "adjuntos": [
+    "ANEXO N°1    COMPRA AGIL 2324-1460-COT26.docx",
+    "BASES TECNICAS DRONE RRPP.pdf"
+   ],
+   "terminos": [
+    "Dron",
+    "Marcas (DJI, Autel…)"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
+   "detalle_actualizado": "2026-12-18T18:05:16+00:00",
+   "primera_deteccion": "2026-12-18T18:05:16+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
    "id": "CA:645-55-COT26",
    "fuente": "compra_agil",
    "origen": "api",
@@ -330,8 +298,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T17:05:34+00:00",
-   "detalle_actualizado": "2026-12-18T17:05:34+00:00",
+   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
+   "detalle_actualizado": "2026-12-18T18:05:16+00:00",
    "primera_deteccion": "2026-12-18T16:44:00+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -372,8 +340,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T17:05:34+00:00",
-   "detalle_actualizado": "2026-12-18T17:05:34+00:00",
+   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
+   "detalle_actualizado": "2026-12-18T18:05:16+00:00",
    "primera_deteccion": "2026-12-17T17:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -448,7 +416,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T17:05:34+00:00",
+   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
    "detalle_actualizado": "2026-12-18T15:05:30+00:00",
    "primera_deteccion": "2026-12-11T20:05:18+00:00",
    "area": "tienda",
@@ -481,7 +449,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T17:05:34+00:00",
+   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
    "detalle_actualizado": "2026-12-18T16:44:00+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
@@ -562,7 +530,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T17:05:34+00:00",
+   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
    "detalle_actualizado": "2026-12-18T15:05:30+00:00",
    "primera_deteccion": "2026-12-14T12:05:23+00:00",
    "area": "tienda",
@@ -605,8 +573,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T17:05:34+00:00",
-   "detalle_actualizado": "2026-12-18T17:05:34+00:00",
+   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
+   "detalle_actualizado": "2026-12-18T18:05:16+00:00",
    "primera_deteccion": "2026-12-18T16:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -648,7 +616,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T17:05:34+00:00",
+   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
@@ -683,7 +651,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T17:05:34+00:00",
+   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
    "detalle_actualizado": "2026-12-18T16:44:00+00:00",
    "primera_deteccion": "2026-12-17T22:05:13+00:00",
    "area": "capacitacion",
@@ -726,12 +694,47 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T17:05:34+00:00",
+   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
    "detalle_actualizado": "2026-12-18T09:05:15+00:00",
    "primera_deteccion": "2026-12-14T14:05:24+00:00",
    "area": "tienda",
    "relevancia": "baja",
    "coincide_en": "mencion"
+  },
+  {
+   "id": "LIC:877-3-LE26",
+   "fuente": "licitacion",
+   "codigo": "877-3-LE26",
+   "nombre": "Servicio de arriendo de horas de vuelo de RPAS",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_cierre": "2026-12-28T15:30:00-03:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=877-3-LE26",
+   "descripcion": "Contratar el servicio integral de arriendo de horas de vuelo de una o más aeronaves hasta seis simultaneas remotamente pilotada RPA o DRON con su operador en la Región Metropolitana, con la finalidad de obtener información para comunicarla y transmitirla a la central de monitoreo ubicada en dependencias de la Delegación Presidencial Regional de Santiago. Lo anterior, en el marco del Plan Calle Segura, específicamente, del proyecto de “Televigilancia Móvil” que impulsa la Subsecretaría de Prevención del Delito, con fines de seguridad y prevención delictual.",
+   "organismo": "DELEGACIÓN PRESIDENCIAL REGIONAL METROPOLITANA DE SANTIAGO",
+   "unidad": "Intendencia Region Metropolitana",
+   "region": "Región Metropolitana de Santiago",
+   "comuna": "Santiago",
+   "fecha_publicacion": "2026-12-18T14:54:52-03:00",
+   "fecha_adjudicacion": "2027-01-12T18:00:00-03:00",
+   "moneda": "CLP",
+   "tipo": "LE",
+   "productos": [
+    "Aviones objetivo o de reconocimiento — Contratar el servicio integral de arriendo de horas de vuelo de una o más aeronaves (hasta seis simultaneas) remotamente pilotada (RPA o DRON) con su operador en la Región Metropolitana, con la finalidad de obtener información para comunicarla y transmiti"
+   ],
+   "terminos": [
+    "Dron",
+    "RPA / RPAS"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
+   "detalle_actualizado": "2026-12-18T18:05:16+00:00",
+   "primera_deteccion": "2026-12-18T18:05:16+00:00",
+   "area": "servicios",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
   },
   {
    "id": "LIC:4309-324-LP26",
@@ -773,7 +776,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T17:05:34+00:00",
+   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-16T14:05:11+00:00",
    "area": "tienda",
@@ -808,7 +811,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T17:05:34+00:00",
+   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
    "detalle_actualizado": "2026-12-18T16:44:00+00:00",
    "primera_deteccion": "2026-12-17T21:05:17+00:00",
    "area": "servicios",
@@ -8679,8 +8682,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T10:05:16+00:00",
-   "detalle_actualizado": "2026-12-18T10:05:16+00:00",
+   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
+   "detalle_actualizado": "2026-12-18T18:05:16+00:00",
    "primera_deteccion": "2026-10-19T12:05:13+00:00",
    "cambio_estado": "2026-10-21T12:05:12+00:00",
    "origen": "api",
@@ -22892,7 +22895,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T17:05:34+00:00",
+   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
    "detalle_actualizado": "2026-12-18T11:05:17+00:00",
    "primera_deteccion": "2026-12-15T23:05:11+00:00",
    "area": "tienda",
@@ -22934,7 +22937,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T17:05:34+00:00",
+   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
    "detalle_actualizado": "2026-12-18T12:05:18+00:00",
    "primera_deteccion": "2026-12-16T15:05:16+00:00",
    "area": "tienda",
@@ -23069,8 +23072,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T17:05:34+00:00",
-   "detalle_actualizado": "2026-12-18T17:05:34+00:00",
+   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
+   "detalle_actualizado": "2026-12-18T18:05:16+00:00",
    "primera_deteccion": "2026-12-16T17:05:18+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23117,7 +23120,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T17:05:34+00:00",
+   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
    "detalle_actualizado": "2026-12-18T12:05:18+00:00",
    "primera_deteccion": "2026-12-16T18:05:38+00:00",
    "area": "tienda",
@@ -23246,8 +23249,8 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-18T17:05:34+00:00",
-   "detalle_actualizado": "2026-12-18T17:05:34+00:00",
+   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
+   "detalle_actualizado": "2026-12-18T18:05:16+00:00",
    "primera_deteccion": "2026-12-15T20:05:14+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -23469,8 +23472,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T17:05:34+00:00",
-   "detalle_actualizado": "2026-12-18T17:05:34+00:00",
+   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
+   "detalle_actualizado": "2026-12-18T18:05:16+00:00",
    "primera_deteccion": "2026-12-16T21:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23519,7 +23522,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T17:05:34+00:00",
+   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
    "detalle_actualizado": "2026-12-18T12:05:18+00:00",
    "primera_deteccion": "2026-12-16T18:49:21+00:00",
    "area": "tienda",
@@ -23557,8 +23560,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T17:05:34+00:00",
-   "detalle_actualizado": "2026-12-18T17:05:34+00:00",
+   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
+   "detalle_actualizado": "2026-12-18T18:05:16+00:00",
    "primera_deteccion": "2026-12-16T18:49:21+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -23599,13 +23602,94 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T17:05:34+00:00",
-   "detalle_actualizado": "2026-12-18T17:05:34+00:00",
+   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
+   "detalle_actualizado": "2026-12-18T18:05:16+00:00",
    "primera_deteccion": "2026-12-17T14:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo",
    "cambio_estado": "2026-12-18T14:05:15+00:00"
+  },
+  {
+   "id": "CA:4189-406-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "4189-406-COT26",
+   "nombre": "Adquisición de Dron Profesional para Fotogrametría",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-15T17:28:00-03:00",
+   "fecha_cierre": "2026-12-18T14:39:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-18 14:45",
+   "organismo": "I MUNICIPALIDAD DE LEBU",
+   "unidad": "Administración y Finanzas",
+   "region": "Región del Biobío ",
+   "monto": 5000000.0,
+   "moneda": "CLP",
+   "ofertas": 6,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=4189-406-COT26",
+   "descripcion": "La Municipalidad de Lebu requiere adquirir Dron Profesional para Fotogrametría, de acuerdo a TDR adjutnos.",
+   "direccion_entrega": "Andrés Bello 233",
+   "plazo_entrega_dias": 10,
+   "productos": [
+    "Cámaras aéreas — DRON profesional para fotogrametría, de acuerdo a Términos de Referencia adjuntos."
+   ],
+   "adjuntos": [
+    "TT.RR. DRON (1).pdf"
+   ],
+   "terminos": [
+    "Dron",
+    "Fotogrametría / ortomosaico"
+   ],
+   "categorias": [
+    "derivado",
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
+   "detalle_actualizado": "2026-12-18T18:05:16+00:00",
+   "primera_deteccion": "2026-12-15T21:05:12+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-18T18:05:16+00:00",
+   "resultado": {
+    "ofertas": 2,
+    "oferta_minima": 4700500.0
+   }
+  },
+  {
+   "id": "LIC:2667-126-LE26",
+   "fuente": "licitacion",
+   "codigo": "2667-126-LE26",
+   "nombre": "Contratación de Servicios para Auscultación con Georradar de Av. Santa María",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada (plazo vencido)",
+   "fecha_cierre": "2026-12-18T15:00:00-03:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2667-126-LE26",
+   "descripcion": "El presente proceso licitatorio tiene por objeto la contratación de servicios para Levantamiento Topográfico y Auscultación con Georradar de Av. Santa María.\r\n\r\nEl servicio consiste en la ejecución de un levantamiento topográfico actualizado y un levantamiento subterráneo mediante georradar (GPR) en Av. Santa María, en el tramo comprendido entre el Acceso El Mercurio y la Rotonda Lo Curro. (2,5 km aprox.). Ambos insumos constituirán la línea base técnica requerida para el desarrollo del anteproyecto de soterramiento de redes e intervención urbana superficial de dicho eje vial.\r\nEl adjudicatario deberá considerar la entrega del servicio según los términos expuestos en las bases técnicas. Además, para estos efectos, se adjunta archivo KMZ del polígono principal de estudio en los documentos de la presente licitación.",
+   "organismo": "I MUNICIPALIDAD DE VITACURA",
+   "unidad": "SECPLA",
+   "region": "Región Metropolitana de Santiago",
+   "comuna": "Vitacura",
+   "fecha_publicacion": "2026-11-26T15:29:57-03:00",
+   "fecha_adjudicacion": "2027-02-23T19:00:00-03:00",
+   "moneda": "CLP",
+   "tipo": "LE",
+   "productos": [
+    "Topografía — Valor Total Neto en pesos $ por el Servicio de Levantamiento topográfico superficial, ortofoto, auscultación mediante Georradar y localización electromagnética complementaria, entre Acceso El Mercurio y Rotonda Lo Curro (2,5 km aproximadamente). "
+   ],
+   "terminos": [
+    "Fotogrametría / ortomosaico"
+   ],
+   "categorias": [
+    "derivado"
+   ],
+   "ultima_actualizacion": "2026-12-18T17:05:34+00:00",
+   "detalle_actualizado": "2026-12-18T16:44:00+00:00",
+   "primera_deteccion": "2026-11-26T19:05:12+00:00",
+   "area": "servicios",
+   "relevancia": "alta",
+   "coincide_en": "detalle"
   }
  ]
 }
