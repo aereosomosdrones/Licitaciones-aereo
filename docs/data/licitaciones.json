@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-18T18:05:16+00:00",
- "proxima_actualizacion": "2026-12-18T19:05:16+00:00",
+ "generado": "2026-12-18T21:02:25+00:00",
+ "proxima_actualizacion": "2026-12-18T22:02:25+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-18T18:05:16+00:00",
-   "errores_detalle": 21,
+   "ultima_ok": "2026-12-18T21:02:25+00:00",
+   "errores_detalle": 24,
    "advertencias": [],
-   "revisadas": 4037,
-   "detalles_consultados": 28,
-   "pendientes_por_revisar": 284
+   "revisadas": 4093,
+   "detalles_consultados": 47,
+   "pendientes_por_revisar": 398
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-18T18:05:16+00:00",
+   "ultima_ok": "2026-12-18T21:02:25+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 17,
-   "detalles_consultados": 15,
+   "revisadas": 15,
+   "detalles_consultados": 28,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -77,8 +77,7 @@
   }
  ],
  "nuevas_en_esta_ejecucion": [
-  "LIC:877-3-LE26",
-  "CA:2324-1460-COT26"
+  "LIC:3693-200-LE26"
  ],
  "por_revisar": [
   {
@@ -97,46 +96,6 @@
   }
  ],
  "items": [
-  {
-   "id": "CA:1070997-62-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "1070997-62-COT26",
-   "nombre": "ADQUISICIÓN DE DRON PROFESIONAL INSTITUCIONAL CON KIT DE ACCESORIOS",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-17T17:05:00-03:00",
-   "fecha_cierre": "2026-12-18T18:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-17 17:10",
-   "organismo": "SEREMI ÑUBLE-REGIÓN XVI",
-   "unidad": "SEREMI ÑUBLE-REGIÓN XVI",
-   "region": "Región del Ñuble",
-   "monto": 6000000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=1070997-62-COT26",
-   "descripcion": "La Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región de Ñuble requiere adquirir un dron profesional institucional junto con su kit completo de accesorios, con el propósito de renovar el equipamiento actual el cual presenta varios años de operación, deterioro en sus ciclos de carga y problemas de actualización de software y fortalecer las capacidades operativas, técnicas y comunicacionales del Servicio. se adjuntan TDR.",
-   "direccion_entrega": "Maipon N°342 interior",
-   "plazo_entrega_dias": 3,
-   "productos": [
-    "Aeronave de reconocimiento o vigilancia — La Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región de Ñuble requiere adquirir un dron profesional institucional junto con su kit completo de accesorios, con el propósito de renovar el equipamiento actual el cual presenta varios años de operación, deterioro en sus ciclos de carga y problemas de actualización de software y fortalecer las capacidades operativas, técnicas y comunicacionales del Servicio. Según TDR adjuntos."
-   ],
-   "adjuntos": [
-    "TDR_Adquisicion_Dron_Institucional_MINVU_Nuble_2026.docx"
-   ],
-   "terminos": [
-    "Dron"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
-   "detalle_actualizado": "2026-12-18T18:05:16+00:00",
-   "primera_deteccion": "2026-12-17T20:05:13+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
   {
    "id": "CA:1142-252-COT26",
    "fuente": "compra_agil",
@@ -174,8 +133,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
-   "detalle_actualizado": "2026-12-18T18:05:16+00:00",
+   "ultima_actualizacion": "2026-12-18T21:02:25+00:00",
+   "detalle_actualizado": "2026-12-18T21:02:25+00:00",
    "primera_deteccion": "2026-12-18T16:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -258,8 +217,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
-   "detalle_actualizado": "2026-12-18T18:05:16+00:00",
+   "ultima_actualizacion": "2026-12-18T21:02:25+00:00",
+   "detalle_actualizado": "2026-12-18T21:02:25+00:00",
    "primera_deteccion": "2026-12-18T18:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -298,8 +257,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
-   "detalle_actualizado": "2026-12-18T18:05:16+00:00",
+   "ultima_actualizacion": "2026-12-18T21:02:25+00:00",
+   "detalle_actualizado": "2026-12-18T21:02:25+00:00",
    "primera_deteccion": "2026-12-18T16:44:00+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -340,8 +299,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
-   "detalle_actualizado": "2026-12-18T18:05:16+00:00",
+   "ultima_actualizacion": "2026-12-18T21:02:25+00:00",
+   "detalle_actualizado": "2026-12-18T21:02:25+00:00",
    "primera_deteccion": "2026-12-17T17:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -416,7 +375,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
+   "ultima_actualizacion": "2026-12-18T21:02:25+00:00",
    "detalle_actualizado": "2026-12-18T15:05:30+00:00",
    "primera_deteccion": "2026-12-11T20:05:18+00:00",
    "area": "tienda",
@@ -449,7 +408,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
+   "ultima_actualizacion": "2026-12-18T21:02:25+00:00",
    "detalle_actualizado": "2026-12-18T16:44:00+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
@@ -530,7 +489,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
+   "ultima_actualizacion": "2026-12-18T21:02:25+00:00",
    "detalle_actualizado": "2026-12-18T15:05:30+00:00",
    "primera_deteccion": "2026-12-14T12:05:23+00:00",
    "area": "tienda",
@@ -573,8 +532,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
-   "detalle_actualizado": "2026-12-18T18:05:16+00:00",
+   "ultima_actualizacion": "2026-12-18T21:02:25+00:00",
+   "detalle_actualizado": "2026-12-18T21:02:25+00:00",
    "primera_deteccion": "2026-12-18T16:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -616,7 +575,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
+   "ultima_actualizacion": "2026-12-18T21:02:25+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
@@ -651,7 +610,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
+   "ultima_actualizacion": "2026-12-18T21:02:25+00:00",
    "detalle_actualizado": "2026-12-18T16:44:00+00:00",
    "primera_deteccion": "2026-12-17T22:05:13+00:00",
    "area": "capacitacion",
@@ -694,12 +653,46 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
+   "ultima_actualizacion": "2026-12-18T21:02:25+00:00",
    "detalle_actualizado": "2026-12-18T09:05:15+00:00",
    "primera_deteccion": "2026-12-14T14:05:24+00:00",
    "area": "tienda",
    "relevancia": "baja",
    "coincide_en": "mencion"
+  },
+  {
+   "id": "LIC:3693-200-LE26",
+   "fuente": "licitacion",
+   "codigo": "3693-200-LE26",
+   "nombre": "ADQUISICIÓN DE EQUIPAMIENTO ACCESORIOS Y SERVICIOS PARA ACTUALIZACIÓN DE FLOTA RPAS DE LA MUNICIPALIDAD DE EL QUISCO",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_cierre": "2026-12-24T10:00:00-03:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3693-200-LE26",
+   "descripcion": "ADQUISICIÓN DE EQUIPAMIENTO, ACCESORIOS Y SERVICIOS PARA ACTUALIZACIÓN DE FLOTA RPAS DE LA MUNICIPALIDAD DE EL QUISCO",
+   "organismo": "I MUNICIPALIDAD DE EL QUISCO",
+   "unidad": "Departamento SECPLA",
+   "region": "Región de Valparaíso",
+   "comuna": "El Quisco",
+   "fecha_publicacion": "2026-12-18T15:19:36-03:00",
+   "fecha_adjudicacion": "2027-01-29T19:48:00-03:00",
+   "moneda": "CLP",
+   "tipo": "LE",
+   "productos": [
+    "Aviones objetivo o de reconocimiento — ADQUISICIÓN DE EQUIPAMIENTO, ACCESORIOS Y SERVICIOS PARA ACTUALIZACIÓN DE FLOTA RPAS DE LA MUNICIPALIDAD DE EL QUISCO"
+   ],
+   "terminos": [
+    "RPA / RPAS"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-18T21:02:25+00:00",
+   "detalle_actualizado": "2026-12-18T21:02:25+00:00",
+   "primera_deteccion": "2026-12-18T21:02:25+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
   },
   {
    "id": "LIC:877-3-LE26",
@@ -729,7 +722,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
+   "ultima_actualizacion": "2026-12-18T21:02:25+00:00",
    "detalle_actualizado": "2026-12-18T18:05:16+00:00",
    "primera_deteccion": "2026-12-18T18:05:16+00:00",
    "area": "servicios",
@@ -776,7 +769,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
+   "ultima_actualizacion": "2026-12-18T21:02:25+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-16T14:05:11+00:00",
    "area": "tienda",
@@ -811,7 +804,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
+   "ultima_actualizacion": "2026-12-18T21:02:25+00:00",
    "detalle_actualizado": "2026-12-18T16:44:00+00:00",
    "primera_deteccion": "2026-12-17T21:05:17+00:00",
    "area": "servicios",
@@ -7960,8 +7953,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T11:05:17+00:00",
-   "detalle_actualizado": "2026-12-18T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-18T21:02:25+00:00",
+   "detalle_actualizado": "2026-12-18T21:02:25+00:00",
    "primera_deteccion": "2026-10-15T20:05:12+00:00",
    "cambio_estado": "2026-10-17T20:05:10+00:00",
    "origen": "api",
@@ -22731,7 +22724,7 @@
    "estado_glosa": "Cerrada",
    "fecha_publicacion": "2026-12-15T10:34:00-03:00",
    "fecha_cierre": "2026-12-16T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-16T12:05:04.303Z",
+   "fecha_ultimo_cambio": "2026-12-16 12:05",
    "organismo": "SERVICIO DE VIVIENDA Y URBANIZACION REGION ÑUBLE",
    "unidad": "SERVIU ADMINISTRACION",
    "region": "Región del Ñuble",
@@ -22757,8 +22750,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T13:05:17+00:00",
-   "detalle_actualizado": "2026-12-18T12:05:18+00:00",
+   "ultima_actualizacion": "2026-12-18T21:02:25+00:00",
+   "detalle_actualizado": "2026-12-18T21:02:25+00:00",
    "primera_deteccion": "2026-12-15T14:05:10+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22848,8 +22841,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T11:05:17+00:00",
-   "detalle_actualizado": "2026-12-18T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-18T21:02:25+00:00",
+   "detalle_actualizado": "2026-12-18T21:02:25+00:00",
    "primera_deteccion": "2026-12-11T14:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22870,7 +22863,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-15T19:51:00-03:00",
    "fecha_cierre": "2026-12-17T10:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-18T09:20:01.063Z",
+   "fecha_ultimo_cambio": "2026-12-18 09:20",
    "organismo": "SUBSECRETARIA DEL MINISTERIO DE AGRICULT",
    "unidad": "SEREMI III Región",
    "region": "Región de Atacama ",
@@ -22895,13 +22888,22 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
-   "detalle_actualizado": "2026-12-18T11:05:17+00:00",
+   "ultima_actualizacion": "2026-12-18T21:02:25+00:00",
+   "detalle_actualizado": "2026-12-18T21:02:25+00:00",
    "primera_deteccion": "2026-12-15T23:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo",
-   "cambio_estado": "2026-12-18T13:05:17+00:00"
+   "cambio_estado": "2026-12-18T13:05:17+00:00",
+   "resultado": {
+    "ofertas": 5,
+    "oferta_minima": 1194140.0,
+    "ganador": {
+     "nombre": "INMOBILIARIA INNOVA SPA",
+     "monto": 1194140.0,
+     "es_aereo": false
+    }
+   }
   },
   {
    "id": "CA:2676-991-COT26",
@@ -22913,7 +22915,7 @@
    "estado_glosa": "Cerrada",
    "fecha_publicacion": "2026-12-16T11:45:00-03:00",
    "fecha_cierre": "2026-12-17T11:50:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-17T11:55:00.763Z",
+   "fecha_ultimo_cambio": "2026-12-17 11:55",
    "organismo": "I MUNICIPALIDAD DE INDEPENDENCIA",
    "unidad": "DEPARTAMENTO DE ADQUISICIONES",
    "region": "Región Metropolitana de Santiago",
@@ -22937,8 +22939,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
-   "detalle_actualizado": "2026-12-18T12:05:18+00:00",
+   "ultima_actualizacion": "2026-12-18T21:02:25+00:00",
+   "detalle_actualizado": "2026-12-18T21:02:25+00:00",
    "primera_deteccion": "2026-12-16T15:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22982,8 +22984,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T12:05:18+00:00",
-   "detalle_actualizado": "2026-12-18T12:05:18+00:00",
+   "ultima_actualizacion": "2026-12-18T21:02:25+00:00",
+   "detalle_actualizado": "2026-12-18T21:02:25+00:00",
    "primera_deteccion": "2026-12-15T13:05:15+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -23072,8 +23074,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
-   "detalle_actualizado": "2026-12-18T18:05:16+00:00",
+   "ultima_actualizacion": "2026-12-18T21:02:25+00:00",
+   "detalle_actualizado": "2026-12-18T21:02:25+00:00",
    "primera_deteccion": "2026-12-16T17:05:18+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23094,7 +23096,7 @@
    "estado_glosa": "Cerrada",
    "fecha_publicacion": "2026-12-16T14:40:00-03:00",
    "fecha_cierre": "2026-12-17T15:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-17T15:05:01.990Z",
+   "fecha_ultimo_cambio": "2026-12-17 15:05",
    "organismo": "DIRECCION GENERAL DE AERONAUTICA CIVIL",
    "unidad": "UNIDAD DE COMPRA SERVICIOS GENERALES",
    "region": "Región Metropolitana de Santiago",
@@ -23120,8 +23122,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
-   "detalle_actualizado": "2026-12-18T12:05:18+00:00",
+   "ultima_actualizacion": "2026-12-18T21:02:25+00:00",
+   "detalle_actualizado": "2026-12-18T21:02:25+00:00",
    "primera_deteccion": "2026-12-16T18:05:38+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23138,7 +23140,7 @@
    "estado_glosa": "Cerrada",
    "fecha_publicacion": "2026-12-15T12:28:00-03:00",
    "fecha_cierre": "2026-12-17T16:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-17T16:05:01.197Z",
+   "fecha_ultimo_cambio": "2026-12-17 16:05",
    "organismo": "MINISTERIO PUBLICO",
    "unidad": "FISCALIA LOS LAGOS",
    "region": "Región de los Lagos ",
@@ -23162,8 +23164,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T15:05:30+00:00",
-   "detalle_actualizado": "2026-12-18T12:05:18+00:00",
+   "ultima_actualizacion": "2026-12-18T21:02:25+00:00",
+   "detalle_actualizado": "2026-12-18T21:02:25+00:00",
    "primera_deteccion": "2026-12-15T16:05:14+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23180,7 +23182,7 @@
    "estado_glosa": "Cerrada",
    "fecha_publicacion": "2026-12-15T12:17:00-03:00",
    "fecha_cierre": "2026-12-17T16:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-17T16:05:01.197Z",
+   "fecha_ultimo_cambio": "2026-12-17 16:05",
    "organismo": "MINISTERIO PUBLICO",
    "unidad": "FISCALIA LOS LAGOS",
    "region": "Región de los Lagos ",
@@ -23206,8 +23208,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T15:05:30+00:00",
-   "detalle_actualizado": "2026-12-18T12:05:18+00:00",
+   "ultima_actualizacion": "2026-12-18T21:02:25+00:00",
+   "detalle_actualizado": "2026-12-18T21:02:25+00:00",
    "primera_deteccion": "2026-12-15T16:05:14+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23472,8 +23474,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
-   "detalle_actualizado": "2026-12-18T18:05:16+00:00",
+   "ultima_actualizacion": "2026-12-18T21:02:25+00:00",
+   "detalle_actualizado": "2026-12-18T21:02:25+00:00",
    "primera_deteccion": "2026-12-16T21:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23499,7 +23501,7 @@
    "estado_glosa": "Cerrada",
    "fecha_publicacion": "2026-12-16T15:23:00-03:00",
    "fecha_cierre": "2026-12-18T10:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-18T10:05:03.590Z",
+   "fecha_ultimo_cambio": "2026-12-18 10:05",
    "organismo": "SUBSECRETARIA DE SALUD PUBLICA",
    "unidad": "Seremi de Salud VIII región",
    "region": "Región del Biobío ",
@@ -23522,8 +23524,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
-   "detalle_actualizado": "2026-12-18T12:05:18+00:00",
+   "ultima_actualizacion": "2026-12-18T21:02:25+00:00",
+   "detalle_actualizado": "2026-12-18T21:02:25+00:00",
    "primera_deteccion": "2026-12-16T18:49:21+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23560,8 +23562,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
-   "detalle_actualizado": "2026-12-18T18:05:16+00:00",
+   "ultima_actualizacion": "2026-12-18T21:02:25+00:00",
+   "detalle_actualizado": "2026-12-18T21:02:25+00:00",
    "primera_deteccion": "2026-12-16T18:49:21+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -23602,8 +23604,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-18T18:05:16+00:00",
-   "detalle_actualizado": "2026-12-18T18:05:16+00:00",
+   "ultima_actualizacion": "2026-12-18T21:02:25+00:00",
+   "detalle_actualizado": "2026-12-18T21:02:25+00:00",
    "primera_deteccion": "2026-12-17T14:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23690,6 +23692,47 @@
    "area": "servicios",
    "relevancia": "alta",
    "coincide_en": "detalle"
+  },
+  {
+   "id": "CA:1070997-62-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "1070997-62-COT26",
+   "nombre": "ADQUISICIÓN DE DRON PROFESIONAL INSTITUCIONAL CON KIT DE ACCESORIOS",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-17T17:05:00-03:00",
+   "fecha_cierre": "2026-12-18T18:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-18 18:05",
+   "organismo": "SEREMI ÑUBLE-REGIÓN XVI",
+   "unidad": "SEREMI ÑUBLE-REGIÓN XVI",
+   "region": "Región del Ñuble",
+   "monto": 6000000.0,
+   "moneda": "CLP",
+   "ofertas": 14,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=1070997-62-COT26",
+   "descripcion": "La Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región de Ñuble requiere adquirir un dron profesional institucional junto con su kit completo de accesorios, con el propósito de renovar el equipamiento actual el cual presenta varios años de operación, deterioro en sus ciclos de carga y problemas de actualización de software y fortalecer las capacidades operativas, técnicas y comunicacionales del Servicio. se adjuntan TDR.",
+   "direccion_entrega": "Maipon N°342 interior",
+   "plazo_entrega_dias": 3,
+   "productos": [
+    "Aeronave de reconocimiento o vigilancia — La Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región de Ñuble requiere adquirir un dron profesional institucional junto con su kit completo de accesorios, con el propósito de renovar el equipamiento actual el cual presenta varios años de operación, deterioro en sus ciclos de carga y problemas de actualización de software y fortalecer las capacidades operativas, técnicas y comunicacionales del Servicio. Según TDR adjuntos."
+   ],
+   "adjuntos": [
+    "TDR_Adquisicion_Dron_Institucional_MINVU_Nuble_2026.docx"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-18T21:02:25+00:00",
+   "detalle_actualizado": "2026-12-18T21:02:25+00:00",
+   "primera_deteccion": "2026-12-17T20:05:13+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-18T21:02:25+00:00"
   }
  ]
 }
