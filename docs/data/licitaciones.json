@@ -1,12 +1,12 @@
 {
- "generado": "2026-12-19T15:05:18+00:00",
- "proxima_actualizacion": "2026-12-19T16:05:18+00:00",
+ "generado": "2026-12-19T16:05:14+00:00",
+ "proxima_actualizacion": "2026-12-19T17:05:14+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-19T15:05:18+00:00",
+   "ultima_ok": "2026-12-19T16:05:14+00:00",
    "errores_detalle": 28,
    "advertencias": [],
    "revisadas": 4108,
@@ -16,11 +16,11 @@
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-19T15:05:18+00:00",
+   "ultima_ok": "2026-12-19T16:05:14+00:00",
    "errores_detalle": 0,
    "advertencias": [],
    "revisadas": 13,
-   "detalles_consultados": 28,
+   "detalles_consultados": 13,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -94,50 +94,6 @@
   }
  ],
  "items": [
-  {
-   "id": "CA:1142-252-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "1142-252-COT26",
-   "nombre": "ADQUISICION DE UN EQUIPO DRON CON KIT COMPLETO - COMPLEJO FRONTERIZO PEHUENCHE",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-18T12:54:00-03:00",
-   "fecha_cierre": "2026-12-19T13:15:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-18 12:55",
-   "organismo": "DELEGACIÓN PRESIDENCIAL REGIONAL DEL MAULE",
-   "unidad": "Ministerio del Interior - DPR Maule",
-   "region": "Región del Maule ",
-   "monto": 2000000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=1142-252-COT26",
-   "descripcion": "Adquisición de un Equipo Dron con Kit completo nuevo sin uso para el Complejo Fronterizo Pehuenche, ubicado en el camino internacional ruta ch-115 kilómetro 138.2, sector laguna del maule, comuna de San Clemente, Región del Maule (VER TERMINOS DE REFERENCIA Y ANEXOS ADJUNTOS)",
-   "direccion_entrega": "1 Oriente N°1150, Tercer Piso (Edificio Correos)",
-   "plazo_entrega_dias": 1,
-   "productos": [
-    "Aviones objetivo o de reconocimiento — DRON CON KIT COMPLETO, ver terminos de referencias y anexos adjuntos",
-    "Dispositivos de almacenamiento de memoria flash — TARJETA DE MEMORIA DE 128 GB ver terminos de referencias y anexos adjuntos",
-    "Bolsas de equipo fotográfico — MALETIN RIGIDA DE PROTECCION ver terminos de referencias y anexos adjuntos"
-   ],
-   "adjuntos": [
-    "Formulario-Cotización.doc",
-    "TÉRMINOS DE REFERENCIA - Adquisicion de DRON para CFP.pdf",
-    "Formulario-AntecedentesBancarios.doc"
-   ],
-   "terminos": [
-    "Dron"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-19T15:05:18+00:00",
-   "detalle_actualizado": "2026-12-19T15:05:18+00:00",
-   "primera_deteccion": "2026-12-18T16:05:15+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
   {
    "id": "CA:2460-1185-COT26",
    "fuente": "compra_agil",
@@ -215,8 +171,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-19T15:05:18+00:00",
-   "detalle_actualizado": "2026-12-19T15:05:18+00:00",
+   "ultima_actualizacion": "2026-12-19T16:05:14+00:00",
+   "detalle_actualizado": "2026-12-19T16:05:14+00:00",
    "primera_deteccion": "2026-12-18T18:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -255,8 +211,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-19T15:05:18+00:00",
-   "detalle_actualizado": "2026-12-19T15:05:18+00:00",
+   "ultima_actualizacion": "2026-12-19T16:05:14+00:00",
+   "detalle_actualizado": "2026-12-19T16:05:14+00:00",
    "primera_deteccion": "2026-12-18T16:44:00+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -297,8 +253,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-19T15:05:18+00:00",
-   "detalle_actualizado": "2026-12-19T15:05:18+00:00",
+   "ultima_actualizacion": "2026-12-19T16:05:14+00:00",
+   "detalle_actualizado": "2026-12-19T16:05:14+00:00",
    "primera_deteccion": "2026-12-17T17:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -373,7 +329,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-19T15:05:18+00:00",
+   "ultima_actualizacion": "2026-12-19T16:05:14+00:00",
    "detalle_actualizado": "2026-12-19T10:05:20+00:00",
    "primera_deteccion": "2026-12-11T20:05:18+00:00",
    "area": "tienda",
@@ -406,7 +362,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-19T15:05:18+00:00",
+   "ultima_actualizacion": "2026-12-19T16:05:14+00:00",
    "detalle_actualizado": "2026-12-19T11:51:11+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
@@ -487,7 +443,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-19T15:05:18+00:00",
+   "ultima_actualizacion": "2026-12-19T16:05:14+00:00",
    "detalle_actualizado": "2026-12-19T10:05:20+00:00",
    "primera_deteccion": "2026-12-14T12:05:23+00:00",
    "area": "tienda",
@@ -530,8 +486,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-19T15:05:18+00:00",
-   "detalle_actualizado": "2026-12-19T15:05:18+00:00",
+   "ultima_actualizacion": "2026-12-19T16:05:14+00:00",
+   "detalle_actualizado": "2026-12-19T16:05:14+00:00",
    "primera_deteccion": "2026-12-18T16:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -573,7 +529,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-19T15:05:18+00:00",
+   "ultima_actualizacion": "2026-12-19T16:05:14+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
@@ -608,7 +564,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-19T15:05:18+00:00",
+   "ultima_actualizacion": "2026-12-19T16:05:14+00:00",
    "detalle_actualizado": "2026-12-19T11:51:11+00:00",
    "primera_deteccion": "2026-12-17T22:05:13+00:00",
    "area": "capacitacion",
@@ -651,7 +607,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-19T15:05:18+00:00",
+   "ultima_actualizacion": "2026-12-19T16:05:14+00:00",
    "detalle_actualizado": "2026-12-18T09:05:15+00:00",
    "primera_deteccion": "2026-12-14T14:05:24+00:00",
    "area": "tienda",
@@ -685,7 +641,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-19T15:05:18+00:00",
+   "ultima_actualizacion": "2026-12-19T16:05:14+00:00",
    "detalle_actualizado": "2026-12-19T10:05:20+00:00",
    "primera_deteccion": "2026-12-18T21:02:25+00:00",
    "area": "tienda",
@@ -720,7 +676,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-19T15:05:18+00:00",
+   "ultima_actualizacion": "2026-12-19T16:05:14+00:00",
    "detalle_actualizado": "2026-12-19T14:05:29+00:00",
    "primera_deteccion": "2026-12-18T18:05:16+00:00",
    "area": "servicios",
@@ -767,7 +723,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-19T15:05:18+00:00",
+   "ultima_actualizacion": "2026-12-19T16:05:14+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-16T14:05:11+00:00",
    "area": "tienda",
@@ -802,7 +758,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-19T15:05:18+00:00",
+   "ultima_actualizacion": "2026-12-19T16:05:14+00:00",
    "detalle_actualizado": "2026-12-18T16:44:00+00:00",
    "primera_deteccion": "2026-12-17T21:05:17+00:00",
    "area": "servicios",
@@ -23072,8 +23028,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-19T15:05:18+00:00",
-   "detalle_actualizado": "2026-12-19T15:05:18+00:00",
+   "ultima_actualizacion": "2026-12-19T16:05:14+00:00",
+   "detalle_actualizado": "2026-12-19T16:05:14+00:00",
    "primera_deteccion": "2026-12-16T17:05:18+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23120,8 +23076,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-19T15:05:18+00:00",
-   "detalle_actualizado": "2026-12-19T15:05:18+00:00",
+   "ultima_actualizacion": "2026-12-19T16:05:14+00:00",
+   "detalle_actualizado": "2026-12-19T16:05:14+00:00",
    "primera_deteccion": "2026-12-16T18:05:38+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23472,8 +23428,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-19T15:05:18+00:00",
-   "detalle_actualizado": "2026-12-19T15:05:18+00:00",
+   "ultima_actualizacion": "2026-12-19T16:05:14+00:00",
+   "detalle_actualizado": "2026-12-19T16:05:14+00:00",
    "primera_deteccion": "2026-12-16T21:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23522,8 +23478,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-19T15:05:18+00:00",
-   "detalle_actualizado": "2026-12-19T15:05:18+00:00",
+   "ultima_actualizacion": "2026-12-19T16:05:14+00:00",
+   "detalle_actualizado": "2026-12-19T16:05:14+00:00",
    "primera_deteccion": "2026-12-16T18:49:21+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23560,8 +23516,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-19T15:05:18+00:00",
-   "detalle_actualizado": "2026-12-19T15:05:18+00:00",
+   "ultima_actualizacion": "2026-12-19T16:05:14+00:00",
+   "detalle_actualizado": "2026-12-19T16:05:14+00:00",
    "primera_deteccion": "2026-12-16T18:49:21+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -23602,8 +23558,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-19T15:05:18+00:00",
-   "detalle_actualizado": "2026-12-19T15:05:18+00:00",
+   "ultima_actualizacion": "2026-12-19T16:05:14+00:00",
+   "detalle_actualizado": "2026-12-19T16:05:14+00:00",
    "primera_deteccion": "2026-12-17T14:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23724,13 +23680,58 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-19T15:05:18+00:00",
-   "detalle_actualizado": "2026-12-19T15:05:18+00:00",
+   "ultima_actualizacion": "2026-12-19T16:05:14+00:00",
+   "detalle_actualizado": "2026-12-19T16:05:14+00:00",
    "primera_deteccion": "2026-12-17T20:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo",
    "cambio_estado": "2026-12-18T21:02:25+00:00"
+  },
+  {
+   "id": "CA:1142-252-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "1142-252-COT26",
+   "nombre": "ADQUISICION DE UN EQUIPO DRON CON KIT COMPLETO - COMPLEJO FRONTERIZO PEHUENCHE",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-18T12:54:00-03:00",
+   "fecha_cierre": "2026-12-19T13:15:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-19 13:15",
+   "organismo": "DELEGACIÓN PRESIDENCIAL REGIONAL DEL MAULE",
+   "unidad": "Ministerio del Interior - DPR Maule",
+   "region": "Región del Maule ",
+   "monto": 2000000.0,
+   "moneda": "CLP",
+   "ofertas": 3,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=1142-252-COT26",
+   "descripcion": "Adquisición de un Equipo Dron con Kit completo nuevo sin uso para el Complejo Fronterizo Pehuenche, ubicado en el camino internacional ruta ch-115 kilómetro 138.2, sector laguna del maule, comuna de San Clemente, Región del Maule (VER TERMINOS DE REFERENCIA Y ANEXOS ADJUNTOS)",
+   "direccion_entrega": "1 Oriente N°1150, Tercer Piso (Edificio Correos)",
+   "plazo_entrega_dias": 1,
+   "productos": [
+    "Aviones objetivo o de reconocimiento — DRON CON KIT COMPLETO, ver terminos de referencias y anexos adjuntos",
+    "Dispositivos de almacenamiento de memoria flash — TARJETA DE MEMORIA DE 128 GB ver terminos de referencias y anexos adjuntos",
+    "Bolsas de equipo fotográfico — MALETIN RIGIDA DE PROTECCION ver terminos de referencias y anexos adjuntos"
+   ],
+   "adjuntos": [
+    "Formulario-Cotización.doc",
+    "TÉRMINOS DE REFERENCIA - Adquisicion de DRON para CFP.pdf",
+    "Formulario-AntecedentesBancarios.doc"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-19T16:05:14+00:00",
+   "detalle_actualizado": "2026-12-19T16:05:14+00:00",
+   "primera_deteccion": "2026-12-18T16:05:15+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-19T16:05:14+00:00"
   }
  ]
 }
