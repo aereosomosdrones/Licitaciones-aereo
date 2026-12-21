@@ -1,30 +1,28 @@
 {
- "generado": "2026-12-21T20:05:15+00:00",
- "proxima_actualizacion": "2026-12-21T21:05:15+00:00",
+ "generado": "2026-12-21T21:05:13+00:00",
+ "proxima_actualizacion": "2026-12-21T22:05:13+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-21T20:05:15+00:00",
-   "errores_detalle": 25,
+   "ultima_ok": "2026-12-21T21:05:13+00:00",
+   "errores_detalle": 24,
    "advertencias": [],
-   "revisadas": 3729,
-   "detalles_consultados": 33,
-   "pendientes_por_revisar": 637
+   "revisadas": 3726,
+   "detalles_consultados": 37,
+   "pendientes_por_revisar": 672
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-21T20:05:15+00:00",
+   "ultima_ok": "2026-12-21T21:05:13+00:00",
    "errores_detalle": 0,
-   "advertencias": [
-    "La API limitó las consultas (HTTP 429). Se continuará en la próxima ejecución."
-   ],
+   "advertencias": [],
    "revisadas": 4,
-   "detalles_consultados": 5,
+   "detalles_consultados": 11,
    "segunda_pasada": 0,
-   "pendientes_segunda_pasada": 5,
+   "pendientes_segunda_pasada": 0,
    "modo": "recientes"
   }
  },
@@ -78,45 +76,9 @@
    "categoria": "derivado"
   }
  ],
- "nuevas_en_esta_ejecucion": [
-  "CA:591-66-COT26",
-  "CA:4609-369-COT26"
- ],
+ "nuevas_en_esta_ejecucion": [],
  "por_revisar": [],
  "items": [
-  {
-   "id": "LIC:4404-78-LE26",
-   "fuente": "licitacion",
-   "codigo": "4404-78-LE26",
-   "nombre": "ADQUISICION DE DRON MULTIESPECTRAL PARA LICEO SAN CLEMENTE SC 1127ENTRE RIOS DAEM SAN CLEMENTE",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_cierre": "2026-12-21T17:31:00-03:00",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4404-78-LE26",
-   "descripcion": "ADQUISICION DE DRON MULTIESPECTRAL PARA LICEO SAN CLEMENTE SC 1127",
-   "organismo": "I MUNICIPALIDAD DE SAN CLEMENTE",
-   "unidad": "DEPARTAMENTO EDUCACION MUNICIPALIDAD DE SAN CLEMENTE",
-   "region": "Región del Maule",
-   "fecha_publicacion": "2026-12-11T12:28:45-03:00",
-   "fecha_adjudicacion": "2027-01-27T17:32:00-03:00",
-   "moneda": "CLP",
-   "tipo": "LE",
-   "productos": [
-    "Aviones objetivo o de reconocimiento — DRON MULTIESPECTRAL"
-   ],
-   "terminos": [
-    "Dron"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-21T20:05:15+00:00",
-   "detalle_actualizado": "2026-12-21T14:53:45+00:00",
-   "primera_deteccion": "2026-12-11T16:05:12+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
   {
    "id": "CA:1431841-1682-COT26",
    "fuente": "compra_agil",
@@ -191,8 +153,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T20:05:15+00:00",
-   "detalle_actualizado": "2026-12-21T14:53:45+00:00",
+   "ultima_actualizacion": "2026-12-21T21:05:13+00:00",
+   "detalle_actualizado": "2026-12-21T21:05:13+00:00",
    "primera_deteccion": "2026-12-14T12:05:23+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -274,8 +236,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T20:05:15+00:00",
-   "detalle_actualizado": "2026-12-21T20:05:15+00:00",
+   "ultima_actualizacion": "2026-12-21T21:05:13+00:00",
+   "detalle_actualizado": "2026-12-21T21:05:13+00:00",
    "primera_deteccion": "2026-12-21T16:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -315,8 +277,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T20:05:15+00:00",
-   "detalle_actualizado": "2026-12-21T20:05:15+00:00",
+   "ultima_actualizacion": "2026-12-21T21:05:13+00:00",
+   "detalle_actualizado": "2026-12-21T21:05:13+00:00",
    "primera_deteccion": "2026-12-21T20:05:15+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -360,8 +322,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T20:05:15+00:00",
-   "detalle_actualizado": "2026-12-21T20:05:15+00:00",
+   "ultima_actualizacion": "2026-12-21T21:05:13+00:00",
+   "detalle_actualizado": "2026-12-21T21:05:13+00:00",
    "primera_deteccion": "2026-12-21T14:53:45+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -403,7 +365,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T20:05:15+00:00",
+   "ultima_actualizacion": "2026-12-21T21:05:13+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
@@ -423,7 +385,7 @@
    "organismo": "CORP NACIONAL FORESTAL",
    "unidad": "Conaf - Oficina Central - Abastecimiento",
    "region": "Región Metropolitana de Santiago",
-   "fecha_publicacion": "2026-12-17T18:07:36-03:00",
+   "fecha_publicacion": "2026-12-17T18:07:00-03:00",
    "fecha_adjudicacion": "2026-12-31T12:00:00-03:00",
    "monto": 8000000.0,
    "moneda": "CLP",
@@ -438,8 +400,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T20:05:15+00:00",
-   "detalle_actualizado": "2026-12-21T14:53:45+00:00",
+   "ultima_actualizacion": "2026-12-21T21:05:13+00:00",
+   "detalle_actualizado": "2026-12-21T21:05:13+00:00",
    "primera_deteccion": "2026-12-17T22:05:13+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -460,7 +422,7 @@
    "region": "Región Metropolitana de Santiago",
    "comuna": "Santiago",
    "fecha_publicacion": "2026-12-11T16:08:49-03:00",
-   "fecha_adjudicacion": "2027-01-15T16:30:00-03:00",
+   "fecha_adjudicacion": "2027-01-19T16:30:00-03:00",
    "monto": 16500000.0,
    "moneda": "CLP",
    "tipo": "LE",
@@ -473,8 +435,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T20:05:15+00:00",
-   "detalle_actualizado": "2026-12-21T14:53:45+00:00",
+   "ultima_actualizacion": "2026-12-21T21:05:13+00:00",
+   "detalle_actualizado": "2026-12-21T21:05:13+00:00",
    "primera_deteccion": "2026-12-11T20:05:18+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -557,7 +519,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T20:05:15+00:00",
+   "ultima_actualizacion": "2026-12-21T21:05:13+00:00",
    "detalle_actualizado": "2026-12-18T09:05:15+00:00",
    "primera_deteccion": "2026-12-14T14:05:24+00:00",
    "area": "tienda",
@@ -591,8 +553,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T20:05:15+00:00",
-   "detalle_actualizado": "2026-12-21T14:53:45+00:00",
+   "ultima_actualizacion": "2026-12-21T21:05:13+00:00",
+   "detalle_actualizado": "2026-12-21T21:05:13+00:00",
    "primera_deteccion": "2026-12-18T21:02:25+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -631,8 +593,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T20:05:15+00:00",
-   "detalle_actualizado": "2026-12-21T20:05:15+00:00",
+   "ultima_actualizacion": "2026-12-21T21:05:13+00:00",
+   "detalle_actualizado": "2026-12-21T21:05:13+00:00",
    "primera_deteccion": "2026-12-21T20:05:15+00:00",
    "area": "tienda",
    "relevancia": "baja",
@@ -666,7 +628,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T20:05:15+00:00",
+   "ultima_actualizacion": "2026-12-21T21:05:13+00:00",
    "detalle_actualizado": "2026-12-21T19:05:16+00:00",
    "primera_deteccion": "2026-12-18T18:05:16+00:00",
    "area": "servicios",
@@ -713,7 +675,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T20:05:15+00:00",
+   "ultima_actualizacion": "2026-12-21T21:05:13+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-16T14:05:11+00:00",
    "area": "tienda",
@@ -748,7 +710,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T20:05:15+00:00",
+   "ultima_actualizacion": "2026-12-21T21:05:13+00:00",
    "detalle_actualizado": "2026-12-18T16:44:00+00:00",
    "primera_deteccion": "2026-12-17T21:05:17+00:00",
    "area": "servicios",
@@ -23938,6 +23900,39 @@
    "relevancia": "alta",
    "coincide_en": "titulo",
    "cambio_estado": "2026-12-21T17:05:18+00:00"
+  },
+  {
+   "id": "LIC:4404-78-LE26",
+   "fuente": "licitacion",
+   "codigo": "4404-78-LE26",
+   "nombre": "ADQUISICION DE DRON MULTIESPECTRAL PARA LICEO SAN CLEMENTE SC 1127ENTRE RIOS DAEM SAN CLEMENTE",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada (plazo vencido)",
+   "fecha_cierre": "2026-12-21T17:31:00-03:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4404-78-LE26",
+   "descripcion": "ADQUISICION DE DRON MULTIESPECTRAL PARA LICEO SAN CLEMENTE SC 1127",
+   "organismo": "I MUNICIPALIDAD DE SAN CLEMENTE",
+   "unidad": "DEPARTAMENTO EDUCACION MUNICIPALIDAD DE SAN CLEMENTE",
+   "region": "Región del Maule",
+   "fecha_publicacion": "2026-12-11T12:28:45-03:00",
+   "fecha_adjudicacion": "2027-01-27T17:32:00-03:00",
+   "moneda": "CLP",
+   "tipo": "LE",
+   "productos": [
+    "Aviones objetivo o de reconocimiento — DRON MULTIESPECTRAL"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-21T20:05:15+00:00",
+   "detalle_actualizado": "2026-12-21T14:53:45+00:00",
+   "primera_deteccion": "2026-12-11T16:05:12+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
   }
  ]
 }
