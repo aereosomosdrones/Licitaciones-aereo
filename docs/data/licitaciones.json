@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-21T16:05:16+00:00",
- "proxima_actualizacion": "2026-12-21T17:05:16+00:00",
+ "generado": "2026-12-21T17:05:18+00:00",
+ "proxima_actualizacion": "2026-12-21T18:05:18+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-21T16:05:16+00:00",
-   "errores_detalle": 21,
+   "ultima_ok": "2026-12-21T17:05:18+00:00",
+   "errores_detalle": 27,
    "advertencias": [],
-   "revisadas": 4237,
-   "detalles_consultados": 30,
-   "pendientes_por_revisar": 529
+   "revisadas": 4256,
+   "detalles_consultados": 33,
+   "pendientes_por_revisar": 537
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-21T16:05:16+00:00",
+   "ultima_ok": "2026-12-21T17:05:18+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 5,
-   "detalles_consultados": 30,
+   "revisadas": 4,
+   "detalles_consultados": 12,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -76,9 +76,7 @@
    "categoria": "derivado"
   }
  ],
- "nuevas_en_esta_ejecucion": [
-  "CA:2981-529-COT26"
- ],
+ "nuevas_en_esta_ejecucion": [],
  "por_revisar": [
   {
    "id": "CA:673440-18-COT26",
@@ -96,47 +94,6 @@
   }
  ],
  "items": [
-  {
-   "id": "CA:4629-70-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "4629-70-COT26",
-   "nombre": "Adquisición por renovación de pólizas de seguro de responsabilidad civil para la operación de 2 drones modelo Dron DJI Mini 4 Pro Fly More Combo Plus institucionales.",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-11T12:20:00-03:00",
-   "fecha_cierre": "2026-12-21T14:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-17 11:40",
-   "organismo": "DIRECCION DEL TRABAJO",
-   "unidad": "Nivel Central Santiago",
-   "region": "Región Metropolitana de Santiago",
-   "monto": 12.0,
-   "moneda": "CLF",
-   "ofertas": 1,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=4629-70-COT26",
-   "descripcion": "La Dirección del Trabajo, requiere adquirir (renovar) póliza de seguro de responsabilidad civil para 2 drones institucionales modelo Dron DJI Mini 4 Pro Fly More Combo Plus, para operar sobre áreas pobladas, debido a que resulta ser obligatorio contar con una póliza de seguro de responsabilidad civil por daños a terceros.",
-   "direccion_entrega": " Agustinas N°1253",
-   "plazo_entrega_dias": 2,
-   "productos": [
-    "Seguro por responsabilidad civil — Las 2 pólizas de seguro, deben cumplir con las características señaladas en el numeral III. del Requerimiento Tecnico adjunto."
-   ],
-   "adjuntos": [
-    "RT Seguros Drones.pdf"
-   ],
-   "terminos": [
-    "Dron",
-    "Marcas (DJI, Autel…)"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-21T07:05:18+00:00",
-   "detalle_actualizado": "2026-12-21T07:05:18+00:00",
-   "primera_deteccion": "2026-12-11T16:05:12+00:00",
-   "area": "otros",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
   {
    "id": "LIC:2343-39-LE26",
    "fuente": "licitacion",
@@ -165,7 +122,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T16:05:16+00:00",
+   "ultima_actualizacion": "2026-12-21T17:05:18+00:00",
    "detalle_actualizado": "2026-12-21T14:53:45+00:00",
    "primera_deteccion": "2026-12-11T20:05:18+00:00",
    "area": "tienda",
@@ -198,7 +155,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T16:05:16+00:00",
+   "ultima_actualizacion": "2026-12-21T17:05:18+00:00",
    "detalle_actualizado": "2026-12-21T14:53:45+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
@@ -279,7 +236,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T16:05:16+00:00",
+   "ultima_actualizacion": "2026-12-21T17:05:18+00:00",
    "detalle_actualizado": "2026-12-21T14:53:45+00:00",
    "primera_deteccion": "2026-12-14T12:05:23+00:00",
    "area": "tienda",
@@ -362,8 +319,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T16:05:16+00:00",
-   "detalle_actualizado": "2026-12-21T16:05:16+00:00",
+   "ultima_actualizacion": "2026-12-21T17:05:18+00:00",
+   "detalle_actualizado": "2026-12-21T17:05:18+00:00",
    "primera_deteccion": "2026-12-21T16:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -407,8 +364,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T16:05:16+00:00",
-   "detalle_actualizado": "2026-12-21T16:05:16+00:00",
+   "ultima_actualizacion": "2026-12-21T17:05:18+00:00",
+   "detalle_actualizado": "2026-12-21T17:05:18+00:00",
    "primera_deteccion": "2026-12-21T14:53:45+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -450,7 +407,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T16:05:16+00:00",
+   "ultima_actualizacion": "2026-12-21T17:05:18+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
@@ -485,7 +442,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T16:05:16+00:00",
+   "ultima_actualizacion": "2026-12-21T17:05:18+00:00",
    "detalle_actualizado": "2026-12-21T14:53:45+00:00",
    "primera_deteccion": "2026-12-17T22:05:13+00:00",
    "area": "capacitacion",
@@ -569,7 +526,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T16:05:16+00:00",
+   "ultima_actualizacion": "2026-12-21T17:05:18+00:00",
    "detalle_actualizado": "2026-12-18T09:05:15+00:00",
    "primera_deteccion": "2026-12-14T14:05:24+00:00",
    "area": "tienda",
@@ -603,7 +560,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T16:05:16+00:00",
+   "ultima_actualizacion": "2026-12-21T17:05:18+00:00",
    "detalle_actualizado": "2026-12-21T14:53:45+00:00",
    "primera_deteccion": "2026-12-18T21:02:25+00:00",
    "area": "tienda",
@@ -638,7 +595,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T16:05:16+00:00",
+   "ultima_actualizacion": "2026-12-21T17:05:18+00:00",
    "detalle_actualizado": "2026-12-21T13:05:15+00:00",
    "primera_deteccion": "2026-12-18T18:05:16+00:00",
    "area": "servicios",
@@ -685,7 +642,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T16:05:16+00:00",
+   "ultima_actualizacion": "2026-12-21T17:05:18+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-16T14:05:11+00:00",
    "area": "tienda",
@@ -720,7 +677,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T16:05:16+00:00",
+   "ultima_actualizacion": "2026-12-21T17:05:18+00:00",
    "detalle_actualizado": "2026-12-18T16:44:00+00:00",
    "primera_deteccion": "2026-12-17T21:05:17+00:00",
    "area": "servicios",
@@ -17419,8 +17376,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T07:05:18+00:00",
-   "detalle_actualizado": "2026-12-21T07:05:18+00:00",
+   "ultima_actualizacion": "2026-12-21T17:05:18+00:00",
+   "detalle_actualizado": "2026-12-21T17:05:18+00:00",
    "primera_deteccion": "2026-11-24T18:05:12+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -18223,8 +18180,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T07:05:18+00:00",
-   "detalle_actualizado": "2026-12-21T07:05:18+00:00",
+   "ultima_actualizacion": "2026-12-21T17:05:18+00:00",
+   "detalle_actualizado": "2026-12-21T17:05:18+00:00",
    "primera_deteccion": "2026-11-25T21:05:20+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -18858,11 +18815,11 @@
    "origen": "api",
    "codigo": "5484-143-COT26",
    "nombre": "ADQUISICIÓN DRONE PARA EL PROYECTO FONDEF",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "adjudicada",
+   "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-11-27T13:30:00-03:00",
    "fecha_cierre": "2026-12-01T15:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-01 15:10",
+   "fecha_ultimo_cambio": "2026-12-21 11:05",
    "organismo": "UNIVERSIDAD DE TARAPACA",
    "unidad": "Instituto Alta Investigacion",
    "region": "Región de Arica y Parinacota",
@@ -18885,13 +18842,22 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T07:05:18+00:00",
-   "detalle_actualizado": "2026-12-21T07:05:18+00:00",
+   "ultima_actualizacion": "2026-12-21T17:05:18+00:00",
+   "detalle_actualizado": "2026-12-21T17:05:18+00:00",
    "primera_deteccion": "2026-11-27T17:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo",
-   "cambio_estado": "2026-12-01T18:05:11+00:00"
+   "cambio_estado": "2026-12-21T17:05:18+00:00",
+   "resultado": {
+    "ofertas": 14,
+    "oferta_minima": 1416100.0,
+    "ganador": {
+     "nombre": "KRAKEN SPA",
+     "monto": 1416100.0,
+     "es_aereo": false
+    }
+   }
   },
   {
    "id": "CA:1976-167-COT26",
@@ -20408,7 +20374,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T07:05:18+00:00",
+   "ultima_actualizacion": "2026-12-21T17:05:18+00:00",
    "primera_deteccion": "2026-12-03T15:05:12+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -20422,7 +20388,7 @@
    "adjuntos": [
     "ESPECIFICACIONES TECNICAS.pdf"
    ],
-   "detalle_actualizado": "2026-12-21T07:05:18+00:00",
+   "detalle_actualizado": "2026-12-21T17:05:18+00:00",
    "cambio_estado": "2026-12-07T12:05:13+00:00"
   },
   {
@@ -20952,8 +20918,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T07:05:18+00:00",
-   "detalle_actualizado": "2026-12-21T07:05:18+00:00",
+   "ultima_actualizacion": "2026-12-21T17:05:18+00:00",
+   "detalle_actualizado": "2026-12-21T17:05:18+00:00",
    "primera_deteccion": "2026-12-04T18:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -20993,8 +20959,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T07:05:18+00:00",
-   "detalle_actualizado": "2026-12-21T07:05:18+00:00",
+   "ultima_actualizacion": "2026-12-21T17:05:18+00:00",
+   "detalle_actualizado": "2026-12-21T17:05:18+00:00",
    "primera_deteccion": "2026-12-04T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21805,8 +21771,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T07:05:18+00:00",
-   "detalle_actualizado": "2026-12-21T07:05:18+00:00",
+   "ultima_actualizacion": "2026-12-21T17:05:18+00:00",
+   "detalle_actualizado": "2026-12-21T17:05:18+00:00",
    "primera_deteccion": "2026-12-07T18:05:15+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -23809,8 +23775,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T16:05:16+00:00",
-   "detalle_actualizado": "2026-12-21T16:05:16+00:00",
+   "ultima_actualizacion": "2026-12-21T17:05:18+00:00",
+   "detalle_actualizado": "2026-12-21T17:05:18+00:00",
    "primera_deteccion": "2026-12-18T18:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23859,6 +23825,48 @@
    "relevancia": "alta",
    "coincide_en": "titulo",
    "cambio_estado": "2026-12-21T16:05:16+00:00"
+  },
+  {
+   "id": "CA:4629-70-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "4629-70-COT26",
+   "nombre": "Adquisición por renovación de pólizas de seguro de responsabilidad civil para la operación de 2 drones modelo Dron DJI Mini 4 Pro Fly More Combo Plus institucionales.",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-11T12:20:00-03:00",
+   "fecha_cierre": "2026-12-21T14:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-21 14:05",
+   "organismo": "DIRECCION DEL TRABAJO",
+   "unidad": "Nivel Central Santiago",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 12.0,
+   "moneda": "CLF",
+   "ofertas": 1,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=4629-70-COT26",
+   "descripcion": "La Dirección del Trabajo, requiere adquirir (renovar) póliza de seguro de responsabilidad civil para 2 drones institucionales modelo Dron DJI Mini 4 Pro Fly More Combo Plus, para operar sobre áreas pobladas, debido a que resulta ser obligatorio contar con una póliza de seguro de responsabilidad civil por daños a terceros.",
+   "direccion_entrega": " Agustinas N°1253",
+   "plazo_entrega_dias": 2,
+   "productos": [
+    "Seguro por responsabilidad civil — Las 2 pólizas de seguro, deben cumplir con las características señaladas en el numeral III. del Requerimiento Tecnico adjunto."
+   ],
+   "adjuntos": [
+    "RT Seguros Drones.pdf"
+   ],
+   "terminos": [
+    "Dron",
+    "Marcas (DJI, Autel…)"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-21T17:05:18+00:00",
+   "detalle_actualizado": "2026-12-21T17:05:18+00:00",
+   "primera_deteccion": "2026-12-11T16:05:12+00:00",
+   "area": "otros",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-21T17:05:18+00:00"
   }
  ]
 }
