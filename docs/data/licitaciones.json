@@ -1,28 +1,30 @@
 {
- "generado": "2026-12-21T19:05:16+00:00",
- "proxima_actualizacion": "2026-12-21T20:05:16+00:00",
+ "generado": "2026-12-21T20:05:15+00:00",
+ "proxima_actualizacion": "2026-12-21T21:05:15+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-21T19:05:16+00:00",
-   "errores_detalle": 23,
+   "ultima_ok": "2026-12-21T20:05:15+00:00",
+   "errores_detalle": 25,
    "advertencias": [],
-   "revisadas": 3751,
-   "detalles_consultados": 28,
-   "pendientes_por_revisar": 599
+   "revisadas": 3729,
+   "detalles_consultados": 33,
+   "pendientes_por_revisar": 637
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-21T19:05:16+00:00",
+   "ultima_ok": "2026-12-21T20:05:15+00:00",
    "errores_detalle": 0,
-   "advertencias": [],
-   "revisadas": 2,
-   "detalles_consultados": 8,
+   "advertencias": [
+    "La API limitó las consultas (HTTP 429). Se continuará en la próxima ejecución."
+   ],
+   "revisadas": 4,
+   "detalles_consultados": 5,
    "segunda_pasada": 0,
-   "pendientes_segunda_pasada": 0,
+   "pendientes_segunda_pasada": 5,
    "modo": "recientes"
   }
  },
@@ -76,59 +78,12 @@
    "categoria": "derivado"
   }
  ],
- "nuevas_en_esta_ejecucion": [],
- "por_revisar": [
-  {
-   "id": "CA:673440-18-COT26",
-   "codigo": "673440-18-COT26",
-   "nombre": "Mantencion de Extintores",
-   "organismo": "SERVICIO NACIONAL PARA LA PREVENCION Y REHABILITACION DEL CONSUMO DE D",
-   "region": "Región de Antofagasta ",
-   "fecha_publicacion": "2026-12-16T18:07:00-03:00",
-   "fecha_cierre": "2026-12-21T17:00:00-03:00",
-   "monto": 400000.0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=673440-18-COT26",
-   "adjuntos": [
-    "REQUERIMIENTO DE SERVICIO DE MANTENCION DE EXTINTORES 2026.docx"
-   ]
-  }
+ "nuevas_en_esta_ejecucion": [
+  "CA:591-66-COT26",
+  "CA:4609-369-COT26"
  ],
+ "por_revisar": [],
  "items": [
-  {
-   "id": "LIC:2343-39-LE26",
-   "fuente": "licitacion",
-   "codigo": "2343-39-LE26",
-   "nombre": "2 AERONAVES PILOTEADAS A DISTANCIA",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_cierre": "2026-12-21T17:00:00-03:00",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2343-39-LE26",
-   "descripcion": "La Ilustre Municipalidad de Santiago, en adelante la “Municipalidad”, en el cumplimiento de sus funciones establecidas en la Ley N°18.695, Orgánica Constitucional de Municipalidades, requiere contratar la “ADQUISICIÓN DE DOS 2 AERONAVES PILOTADAS A DISTANCIA”.",
-   "organismo": "I MUNICIPALIDAD DE SANTIAGO",
-   "unidad": "DEPARTAMENTO DE COMPRAS",
-   "region": "Región Metropolitana de Santiago",
-   "comuna": "Santiago",
-   "fecha_publicacion": "2026-12-11T16:08:49-03:00",
-   "fecha_adjudicacion": "2027-01-15T16:30:00-03:00",
-   "monto": 16500000.0,
-   "moneda": "CLP",
-   "tipo": "LE",
-   "productos": [
-    "Aeronave de reconocimiento o vigilancia — Aeronaves piloteadas a distancia según lo establecido en las bases."
-   ],
-   "terminos": [
-    "Aeronave no tripulada"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-21T19:05:16+00:00",
-   "detalle_actualizado": "2026-12-21T14:53:45+00:00",
-   "primera_deteccion": "2026-12-11T20:05:18+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
   {
    "id": "LIC:4404-78-LE26",
    "fuente": "licitacion",
@@ -155,7 +110,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T19:05:16+00:00",
+   "ultima_actualizacion": "2026-12-21T20:05:15+00:00",
    "detalle_actualizado": "2026-12-21T14:53:45+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
@@ -236,7 +191,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T19:05:16+00:00",
+   "ultima_actualizacion": "2026-12-21T20:05:15+00:00",
    "detalle_actualizado": "2026-12-21T14:53:45+00:00",
    "primera_deteccion": "2026-12-14T12:05:23+00:00",
    "area": "tienda",
@@ -319,12 +274,53 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T19:05:16+00:00",
-   "detalle_actualizado": "2026-12-21T19:05:16+00:00",
+   "ultima_actualizacion": "2026-12-21T20:05:15+00:00",
+   "detalle_actualizado": "2026-12-21T20:05:15+00:00",
    "primera_deteccion": "2026-12-21T16:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:4609-369-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "4609-369-COT26",
+   "nombre": "SERVICIO DE CAPACITACION",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-21T17:13:00-03:00",
+   "fecha_cierre": "2026-12-22T17:15:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-21 17:15",
+   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
+   "unidad": "Finanzas",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 3200000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=4609-369-COT26",
+   "descripcion": "COTIZACION SERVICIO DE CAPACITACION OPERACION DE DRONES AGRICOLAS",
+   "direccion_entrega": "MALLIN GRANDE, Chile Chico, Región Aysén del General Carlos Ibáñez del Campo",
+   "plazo_entrega_dias": 10,
+   "productos": [
+    "Capacitaciones directas en el concesionario — SERVICIO DE CAPACITACION EN OPERACION DE DRONES AGRICOLAS, INCLUYENDO ALIMENTACION Y TRASLADO. (Detalle en TDR adjunto)."
+   ],
+   "adjuntos": [
+    "Solicitud Orden de Compra N° 00002-2026.pdf",
+    "Términos de Referencia N° 00094-2026.pdf"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-21T20:05:15+00:00",
+   "detalle_actualizado": "2026-12-21T20:05:15+00:00",
+   "primera_deteccion": "2026-12-21T20:05:15+00:00",
+   "area": "capacitacion",
+   "relevancia": "alta",
+   "coincide_en": "detalle"
   },
   {
    "id": "CA:2273-1110-COT26",
@@ -364,8 +360,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T19:05:16+00:00",
-   "detalle_actualizado": "2026-12-21T19:05:16+00:00",
+   "ultima_actualizacion": "2026-12-21T20:05:15+00:00",
+   "detalle_actualizado": "2026-12-21T20:05:15+00:00",
    "primera_deteccion": "2026-12-21T14:53:45+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -407,7 +403,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T19:05:16+00:00",
+   "ultima_actualizacion": "2026-12-21T20:05:15+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
@@ -442,10 +438,45 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T19:05:16+00:00",
+   "ultima_actualizacion": "2026-12-21T20:05:15+00:00",
    "detalle_actualizado": "2026-12-21T14:53:45+00:00",
    "primera_deteccion": "2026-12-17T22:05:13+00:00",
    "area": "capacitacion",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
+   "id": "LIC:2343-39-LE26",
+   "fuente": "licitacion",
+   "codigo": "2343-39-LE26",
+   "nombre": "2 AERONAVES PILOTEADAS A DISTANCIA",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_cierre": "2026-12-23T17:00:00-03:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2343-39-LE26",
+   "descripcion": "La Ilustre Municipalidad de Santiago, en adelante la “Municipalidad”, en el cumplimiento de sus funciones establecidas en la Ley N°18.695, Orgánica Constitucional de Municipalidades, requiere contratar la “ADQUISICIÓN DE DOS 2 AERONAVES PILOTADAS A DISTANCIA”.",
+   "organismo": "I MUNICIPALIDAD DE SANTIAGO",
+   "unidad": "DEPARTAMENTO DE COMPRAS",
+   "region": "Región Metropolitana de Santiago",
+   "comuna": "Santiago",
+   "fecha_publicacion": "2026-12-11T16:08:49-03:00",
+   "fecha_adjudicacion": "2027-01-15T16:30:00-03:00",
+   "monto": 16500000.0,
+   "moneda": "CLP",
+   "tipo": "LE",
+   "productos": [
+    "Aeronave de reconocimiento o vigilancia — Aeronaves piloteadas a distancia según lo establecido en las bases."
+   ],
+   "terminos": [
+    "Aeronave no tripulada"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-21T20:05:15+00:00",
+   "detalle_actualizado": "2026-12-21T14:53:45+00:00",
+   "primera_deteccion": "2026-12-11T20:05:18+00:00",
+   "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo"
   },
@@ -526,7 +557,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T19:05:16+00:00",
+   "ultima_actualizacion": "2026-12-21T20:05:15+00:00",
    "detalle_actualizado": "2026-12-18T09:05:15+00:00",
    "primera_deteccion": "2026-12-14T14:05:24+00:00",
    "area": "tienda",
@@ -560,12 +591,52 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T19:05:16+00:00",
+   "ultima_actualizacion": "2026-12-21T20:05:15+00:00",
    "detalle_actualizado": "2026-12-21T14:53:45+00:00",
    "primera_deteccion": "2026-12-18T21:02:25+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:591-66-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "591-66-COT26",
+   "nombre": "ADQUISICIÓN DE EQUIPAMIENTO Y ACCESORIOS FOTOGRÁFICOS PARA FONASA",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-21T16:33:00-03:00",
+   "fecha_cierre": "2026-12-24T11:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-21 16:35",
+   "organismo": "FONDO NACIONAL DE SALUD",
+   "unidad": "FONASA, Nivel Central",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 6500000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=591-66-COT26",
+   "descripcion": "El objetivo de esta compra es adquirir cámaras fotográficas digitales, un lente, accesorios fotográficos y un dron con cámara para documentar el estado de los inmuebles del Fondo Nacional de Salud (FONASA) mediante fotografías terrestres, panorámicas de 360° y aéreas.",
+   "direccion_entrega": "MIRAFLORES 383, PISO 7 SANTIAGO CENTRO",
+   "plazo_entrega_dias": 5,
+   "productos": [
+    "Película para instantáneas — VER DETALLE DE LO REQUERIDO EN ARCHIVO ADJUNTO. APEGARSE A CARACTERISRICAS SOLICITADAS"
+   ],
+   "adjuntos": [
+    "ANTECEDENTES TÉCNICOS CAMARAS FOTOGRÁFICAS.pdf"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-21T20:05:15+00:00",
+   "detalle_actualizado": "2026-12-21T20:05:15+00:00",
+   "primera_deteccion": "2026-12-21T20:05:15+00:00",
+   "area": "tienda",
+   "relevancia": "baja",
+   "coincide_en": "mencion"
   },
   {
    "id": "LIC:877-3-LE26",
@@ -595,7 +666,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T19:05:16+00:00",
+   "ultima_actualizacion": "2026-12-21T20:05:15+00:00",
    "detalle_actualizado": "2026-12-21T19:05:16+00:00",
    "primera_deteccion": "2026-12-18T18:05:16+00:00",
    "area": "servicios",
@@ -642,7 +713,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T19:05:16+00:00",
+   "ultima_actualizacion": "2026-12-21T20:05:15+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-16T14:05:11+00:00",
    "area": "tienda",
@@ -677,7 +748,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T19:05:16+00:00",
+   "ultima_actualizacion": "2026-12-21T20:05:15+00:00",
    "detalle_actualizado": "2026-12-18T16:44:00+00:00",
    "primera_deteccion": "2026-12-17T21:05:17+00:00",
    "area": "servicios",
