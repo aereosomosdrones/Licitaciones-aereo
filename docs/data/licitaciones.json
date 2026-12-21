@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-21T12:05:14+00:00",
- "proxima_actualizacion": "2026-12-21T13:05:14+00:00",
+ "generado": "2026-12-21T13:05:15+00:00",
+ "proxima_actualizacion": "2026-12-21T14:05:15+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-21T12:05:14+00:00",
-   "errores_detalle": 24,
+   "ultima_ok": "2026-12-21T13:05:15+00:00",
+   "errores_detalle": 22,
    "advertencias": [],
-   "revisadas": 4123,
-   "detalles_consultados": 26,
-   "pendientes_por_revisar": 433
+   "revisadas": 4142,
+   "detalles_consultados": 25,
+   "pendientes_por_revisar": 452
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-21T12:05:14+00:00",
+   "ultima_ok": "2026-12-21T13:05:15+00:00",
    "errores_detalle": 0,
    "advertencias": [],
    "revisadas": 5,
-   "detalles_consultados": 4,
+   "detalles_consultados": 7,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -94,46 +94,6 @@
   }
  ],
  "items": [
-  {
-   "id": "CA:645-55-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "645-55-COT26",
-   "nombre": "ADQUISICIÓN ACCESORIOS DE DRON",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-18T13:32:00-03:00",
-   "fecha_cierre": "2026-12-21T10:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-18 13:35",
-   "organismo": "Ministerio de Vivienda y Urbanismo",
-   "unidad": "SEREMI MINVU III REGION",
-   "region": "Región de Atacama ",
-   "monto": 700000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=645-55-COT26",
-   "descripcion": "La contratación tiene por objeto adquirir los seis productos indicados en el numeral 3 para apoyar las labores de inspección técnica, levantamiento de información territorial y registro audiovisual de la SEREMI.",
-   "direccion_entrega": "ATACAMA 711",
-   "plazo_entrega_dias": 5,
-   "productos": [
-    "Aeronave de reconocimiento o vigilancia — segun terminos de referencias adjuntos"
-   ],
-   "adjuntos": [
-    "TERMINOS DE REFERENCIA ACCESORIOS DRON.pdf"
-   ],
-   "terminos": [
-    "Dron"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-21T12:05:14+00:00",
-   "detalle_actualizado": "2026-12-21T12:05:14+00:00",
-   "primera_deteccion": "2026-12-18T16:44:00+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
   {
    "id": "CA:1305541-33-COT26",
    "fuente": "compra_agil",
@@ -245,7 +205,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T12:05:14+00:00",
+   "ultima_actualizacion": "2026-12-21T13:05:15+00:00",
    "detalle_actualizado": "2026-12-21T08:05:15+00:00",
    "primera_deteccion": "2026-12-11T20:05:18+00:00",
    "area": "tienda",
@@ -278,7 +238,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T12:05:14+00:00",
+   "ultima_actualizacion": "2026-12-21T13:05:15+00:00",
    "detalle_actualizado": "2026-12-21T08:05:15+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
@@ -359,7 +319,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T12:05:14+00:00",
+   "ultima_actualizacion": "2026-12-21T13:05:15+00:00",
    "detalle_actualizado": "2026-12-21T08:05:15+00:00",
    "primera_deteccion": "2026-12-14T12:05:23+00:00",
    "area": "tienda",
@@ -402,8 +362,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T12:05:14+00:00",
-   "detalle_actualizado": "2026-12-21T12:05:14+00:00",
+   "ultima_actualizacion": "2026-12-21T13:05:15+00:00",
+   "detalle_actualizado": "2026-12-21T13:05:15+00:00",
    "primera_deteccion": "2026-12-18T16:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -445,7 +405,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T12:05:14+00:00",
+   "ultima_actualizacion": "2026-12-21T13:05:15+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
@@ -480,7 +440,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T12:05:14+00:00",
+   "ultima_actualizacion": "2026-12-21T13:05:15+00:00",
    "detalle_actualizado": "2026-12-21T08:05:15+00:00",
    "primera_deteccion": "2026-12-17T22:05:13+00:00",
    "area": "capacitacion",
@@ -523,7 +483,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T12:05:14+00:00",
+   "ultima_actualizacion": "2026-12-21T13:05:15+00:00",
    "detalle_actualizado": "2026-12-18T09:05:15+00:00",
    "primera_deteccion": "2026-12-14T14:05:24+00:00",
    "area": "tienda",
@@ -557,7 +517,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T12:05:14+00:00",
+   "ultima_actualizacion": "2026-12-21T13:05:15+00:00",
    "detalle_actualizado": "2026-12-21T08:05:15+00:00",
    "primera_deteccion": "2026-12-18T21:02:25+00:00",
    "area": "tienda",
@@ -578,7 +538,7 @@
    "unidad": "Intendencia Region Metropolitana",
    "region": "Región Metropolitana de Santiago",
    "comuna": "Santiago",
-   "fecha_publicacion": "2026-12-18T14:54:52-03:00",
+   "fecha_publicacion": "2026-12-18T14:54:00-03:00",
    "fecha_adjudicacion": "2027-01-12T18:00:00-03:00",
    "moneda": "CLP",
    "tipo": "LE",
@@ -592,8 +552,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T12:05:14+00:00",
-   "detalle_actualizado": "2026-12-21T06:05:18+00:00",
+   "ultima_actualizacion": "2026-12-21T13:05:15+00:00",
+   "detalle_actualizado": "2026-12-21T13:05:15+00:00",
    "primera_deteccion": "2026-12-18T18:05:16+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -639,7 +599,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T12:05:14+00:00",
+   "ultima_actualizacion": "2026-12-21T13:05:15+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-16T14:05:11+00:00",
    "area": "tienda",
@@ -674,7 +634,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T12:05:14+00:00",
+   "ultima_actualizacion": "2026-12-21T13:05:15+00:00",
    "detalle_actualizado": "2026-12-18T16:44:00+00:00",
    "primera_deteccion": "2026-12-17T21:05:17+00:00",
    "area": "servicios",
@@ -23646,8 +23606,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T12:05:14+00:00",
-   "detalle_actualizado": "2026-12-21T12:05:14+00:00",
+   "ultima_actualizacion": "2026-12-21T13:05:15+00:00",
+   "detalle_actualizado": "2026-12-21T13:05:15+00:00",
    "primera_deteccion": "2026-12-18T16:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23744,13 +23704,54 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T12:05:14+00:00",
-   "detalle_actualizado": "2026-12-21T12:05:14+00:00",
+   "ultima_actualizacion": "2026-12-21T13:05:15+00:00",
+   "detalle_actualizado": "2026-12-21T13:05:15+00:00",
    "primera_deteccion": "2026-12-18T18:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo",
    "cambio_estado": "2026-12-20T11:05:14+00:00"
+  },
+  {
+   "id": "CA:645-55-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "645-55-COT26",
+   "nombre": "ADQUISICIÓN ACCESORIOS DE DRON",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-18T13:32:00-03:00",
+   "fecha_cierre": "2026-12-21T10:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-21 10:05",
+   "organismo": "Ministerio de Vivienda y Urbanismo",
+   "unidad": "SEREMI MINVU III REGION",
+   "region": "Región de Atacama ",
+   "monto": 700000.0,
+   "moneda": "CLP",
+   "ofertas": 1,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=645-55-COT26",
+   "descripcion": "La contratación tiene por objeto adquirir los seis productos indicados en el numeral 3 para apoyar las labores de inspección técnica, levantamiento de información territorial y registro audiovisual de la SEREMI.",
+   "direccion_entrega": "ATACAMA 711",
+   "plazo_entrega_dias": 5,
+   "productos": [
+    "Aeronave de reconocimiento o vigilancia — segun terminos de referencias adjuntos"
+   ],
+   "adjuntos": [
+    "TERMINOS DE REFERENCIA ACCESORIOS DRON.pdf"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-21T13:05:15+00:00",
+   "detalle_actualizado": "2026-12-21T13:05:15+00:00",
+   "primera_deteccion": "2026-12-18T16:44:00+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-21T13:05:15+00:00"
   }
  ]
 }
