@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-22T12:05:16+00:00",
- "proxima_actualizacion": "2026-12-22T13:05:16+00:00",
+ "generado": "2026-12-22T13:05:16+00:00",
+ "proxima_actualizacion": "2026-12-22T14:05:16+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-22T12:05:16+00:00",
-   "errores_detalle": 23,
+   "ultima_ok": "2026-12-22T13:05:16+00:00",
+   "errores_detalle": 22,
    "advertencias": [],
-   "revisadas": 3693,
+   "revisadas": 3703,
    "detalles_consultados": 25,
-   "pendientes_por_revisar": 697
+   "pendientes_por_revisar": 729
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-22T12:05:16+00:00",
+   "ultima_ok": "2026-12-22T13:05:16+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 4,
-   "detalles_consultados": 5,
+   "revisadas": 6,
+   "detalles_consultados": 11,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -76,7 +76,10 @@
    "categoria": "derivado"
   }
  ],
- "nuevas_en_esta_ejecucion": [],
+ "nuevas_en_esta_ejecucion": [
+  "CA:2981-536-COT26",
+  "CA:728-93-COT26"
+ ],
  "por_revisar": [],
  "items": [
   {
@@ -109,7 +112,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T12:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T13:05:16+00:00",
    "detalle_actualizado": "2026-12-22T09:05:14+00:00",
    "primera_deteccion": "2026-12-14T12:05:23+00:00",
    "area": "tienda",
@@ -192,8 +195,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T12:05:16+00:00",
-   "detalle_actualizado": "2026-12-22T12:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T13:05:16+00:00",
+   "detalle_actualizado": "2026-12-22T13:05:16+00:00",
    "primera_deteccion": "2026-12-21T16:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -233,12 +236,55 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T12:05:16+00:00",
-   "detalle_actualizado": "2026-12-22T12:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T13:05:16+00:00",
+   "detalle_actualizado": "2026-12-22T13:05:16+00:00",
    "primera_deteccion": "2026-12-21T20:05:15+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
    "coincide_en": "detalle"
+  },
+  {
+   "id": "CA:728-93-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "728-93-COT26",
+   "nombre": "Batería para Dron",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-22T09:29:00-03:00",
+   "fecha_cierre": "2026-12-23T09:40:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-22 09:30",
+   "organismo": "INSTITUTO NACIONAL DE HIDRAULICA",
+   "unidad": "Instituto Nacional de Hidráulicas - INH",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 3689000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=728-93-COT26",
+   "descripcion": "Se requiere Batería para Dron",
+   "direccion_entrega": "Av. Concordia 0620 Peñaflor",
+   "plazo_entrega_dias": 5,
+   "productos": [
+    "Baterías de litio — Batería inteligente TB100 para dron Matrice 400, revisar especificaciones técnicas y anexos adjuntos."
+   ],
+   "adjuntos": [
+    "ANEXO N° 8 Prohibiciones de contratación Art. 35 Qárter.docx",
+    "ANEXO N° 1  Compra Agil Administrativos .docx",
+    "Especificaciones Técnicas Baterias para Dron.pdf"
+   ],
+   "terminos": [
+    "Dron",
+    "Marcas (DJI, Autel…)"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-22T13:05:16+00:00",
+   "detalle_actualizado": "2026-12-22T13:05:16+00:00",
+   "primera_deteccion": "2026-12-22T13:05:16+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
   },
   {
    "id": "CA:2273-1110-COT26",
@@ -278,8 +324,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T12:05:16+00:00",
-   "detalle_actualizado": "2026-12-22T12:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T13:05:16+00:00",
+   "detalle_actualizado": "2026-12-22T13:05:16+00:00",
    "primera_deteccion": "2026-12-21T14:53:45+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -321,12 +367,53 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T12:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T13:05:16+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
    "relevancia": "baja",
    "coincide_en": "mencion"
+  },
+  {
+   "id": "CA:2981-536-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "2981-536-COT26",
+   "nombre": "DRONE DE ENTRENAMIENTO - PLAN FRONTERA",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-22T09:41:00-03:00",
+   "fecha_cierre": "2026-12-23T15:30:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-22 09:45",
+   "organismo": "POLICIA DE INVESTIGACIONES DE CHILE",
+   "unidad": "DEPARTAMENTO ADMINISTRATIVO",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 2000000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=2981-536-COT26",
+   "descripcion": "Se requiere la adquisición de 01 dron de entrenamiento, similar o equivalente al DJI Mini 5 Pro, destinado a capacitaciones y operaciones, CARACTERISTICAS Y DETALLES EN ARCHIVO ADJUNTO PARA OFERTAR DEBE ADJUNTAR FICHA Y COTIZACION FORMAR PARA VERIFICAR EL CUMPLIMIENTO DE LO SOLICITADO PLAZO MAXIMO DE ENTREGA 2 DIAS HABILES",
+   "direccion_entrega": "AVENIDA GENERAL MACKENNA 1370 ",
+   "plazo_entrega_dias": 2,
+   "productos": [
+    "Aeronave agrícola de alas fijas — Se requiere la adquisición de 01 dron de entrenamiento, similar o equivalente al DJI Mini 5 Pro, destinado a capacitaciones y operaciones, CARACTERISTICAS Y DETALLES EN ARCHIVO ADJUNTO PARA OFERTAR DEBE ADJUNTAR FICHA Y COTIZACION FORMAR PARA VERIFICAR EL CUMPLIMIENTO DE LO SOLICITADO PLAZO MAXIMO DE ENTREGA 2 DIAS HABILES "
+   ],
+   "adjuntos": [
+    "REQUERIMIENTO DE DRON DE ENTRENAMIENTO FIRMADO.pdf"
+   ],
+   "terminos": [
+    "Dron",
+    "Marcas (DJI, Autel…)"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-22T13:05:16+00:00",
+   "detalle_actualizado": "2026-12-22T13:05:16+00:00",
+   "primera_deteccion": "2026-12-22T13:05:16+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
   },
   {
    "id": "LIC:633-93-LE26",
@@ -356,7 +443,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T12:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T13:05:16+00:00",
    "detalle_actualizado": "2026-12-22T09:05:14+00:00",
    "primera_deteccion": "2026-12-17T22:05:13+00:00",
    "area": "capacitacion",
@@ -391,7 +478,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T12:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T13:05:16+00:00",
    "detalle_actualizado": "2026-12-22T09:05:14+00:00",
    "primera_deteccion": "2026-12-11T20:05:18+00:00",
    "area": "tienda",
@@ -520,7 +607,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T12:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T13:05:16+00:00",
    "detalle_actualizado": "2026-12-18T09:05:15+00:00",
    "primera_deteccion": "2026-12-14T14:05:24+00:00",
    "area": "tienda",
@@ -554,7 +641,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T12:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T13:05:16+00:00",
    "detalle_actualizado": "2026-12-22T09:05:14+00:00",
    "primera_deteccion": "2026-12-18T21:02:25+00:00",
    "area": "tienda",
@@ -594,8 +681,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T12:05:16+00:00",
-   "detalle_actualizado": "2026-12-22T12:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T13:05:16+00:00",
+   "detalle_actualizado": "2026-12-22T13:05:16+00:00",
    "primera_deteccion": "2026-12-21T20:05:15+00:00",
    "area": "tienda",
    "relevancia": "baja",
@@ -629,7 +716,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T12:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T13:05:16+00:00",
    "detalle_actualizado": "2026-12-22T07:05:34+00:00",
    "primera_deteccion": "2026-12-18T18:05:16+00:00",
    "area": "servicios",
@@ -676,7 +763,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T12:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T13:05:16+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-16T14:05:11+00:00",
    "area": "tienda",
@@ -711,7 +798,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T12:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T13:05:16+00:00",
    "detalle_actualizado": "2026-12-18T16:44:00+00:00",
    "primera_deteccion": "2026-12-17T21:05:17+00:00",
    "area": "servicios",
