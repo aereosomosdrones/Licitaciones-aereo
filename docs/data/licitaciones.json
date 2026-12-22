@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-22T09:05:14+00:00",
- "proxima_actualizacion": "2026-12-22T10:05:14+00:00",
+ "generado": "2026-12-22T10:05:17+00:00",
+ "proxima_actualizacion": "2026-12-22T11:05:17+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-22T09:05:14+00:00",
-   "errores_detalle": 27,
+   "ultima_ok": "2026-12-22T10:05:17+00:00",
+   "errores_detalle": 25,
    "advertencias": [],
    "revisadas": 3704,
-   "detalles_consultados": 31,
-   "pendientes_por_revisar": 688
+   "detalles_consultados": 25,
+   "pendientes_por_revisar": 690
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-22T09:05:14+00:00",
+   "ultima_ok": "2026-12-22T10:05:17+00:00",
    "errores_detalle": 0,
    "advertencias": [],
    "revisadas": 4,
-   "detalles_consultados": 4,
+   "detalles_consultados": 5,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -80,50 +80,6 @@
  "por_revisar": [],
  "items": [
   {
-   "id": "CA:1431841-1682-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "1431841-1682-COT26",
-   "nombre": "SM 46958   MANTENCION PREVENTIVA Y CALIBRACION DE DRON",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-10T12:59:00-03:00",
-   "fecha_cierre": "2026-12-22T07:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-16 10:05",
-   "organismo": "MUNICIPALIDAD DE RECOLETA",
-   "unidad": "DIRECCION  DE COMPRAS PUBLICAS",
-   "region": "Región Metropolitana de Santiago",
-   "monto": 100000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=1431841-1682-COT26",
-   "descripcion": "Se adjudicará al pack completo, obligación adjuntar cotización propia valorizada por item,\nLa empresa debe contar con giro comercial acorde a la naturaleza del requerimiento, no obstante lo anterior la municipalidad,en resguardo de sus intereses,\npodrá adjudicar la compra a un oferente que, no contando con el giro comercial ofrezca lo requerido a un menor valor respecto de quienes eventualmente cumplan con lo solicitado, ver anexo con lo requerido.",
-   "direccion_entrega": "AV  RECOLETA  2774    DISEHU ",
-   "plazo_entrega_dias": 3,
-   "productos": [
-    "Servicios de fotografía aérea — Se adjudicará al pack completo, obligación adjuntar cotización propia valorizada por item,\nLa empresa debe contar con giro comercial acorde a la naturaleza del requerimiento, no obstante lo anterior la municipalidad,en resguardo de sus intereses,\npodrá adjudicar la compra a un oferente que, no contando con el giro comercial ofrezca lo requerido a un menor valor respecto de quienes eventualmente cumplan con lo solicitado, ver anexo con lo requerido.\n\n"
-   ],
-   "adjuntos": [
-    "FORMULARIO ANTECEDENTES PAGO TRANSFERENCIA ELECTRONICA.pdf",
-    "EFECTOS DERIVADOS INCUMPLIMIENTO DEL PROVEEDOR.pdf",
-    "SM  46958  Calibracion  y mantencion de DRON.pdf"
-   ],
-   "terminos": [
-    "Dron",
-    "Servicios aéreos"
-   ],
-   "categorias": [
-    "derivado",
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-22T07:05:34+00:00",
-   "detalle_actualizado": "2026-12-22T07:05:34+00:00",
-   "primera_deteccion": "2026-12-10T16:05:12+00:00",
-   "area": "gestion",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
-  {
    "id": "LIC:4473-28-LE26",
    "fuente": "licitacion",
    "codigo": "4473-28-LE26",
@@ -153,7 +109,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T09:05:14+00:00",
+   "ultima_actualizacion": "2026-12-22T10:05:17+00:00",
    "detalle_actualizado": "2026-12-22T09:05:14+00:00",
    "primera_deteccion": "2026-12-14T12:05:23+00:00",
    "area": "tienda",
@@ -236,8 +192,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T09:05:14+00:00",
-   "detalle_actualizado": "2026-12-22T09:05:14+00:00",
+   "ultima_actualizacion": "2026-12-22T10:05:17+00:00",
+   "detalle_actualizado": "2026-12-22T10:05:17+00:00",
    "primera_deteccion": "2026-12-21T16:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -277,8 +233,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T09:05:14+00:00",
-   "detalle_actualizado": "2026-12-22T09:05:14+00:00",
+   "ultima_actualizacion": "2026-12-22T10:05:17+00:00",
+   "detalle_actualizado": "2026-12-22T10:05:17+00:00",
    "primera_deteccion": "2026-12-21T20:05:15+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -322,8 +278,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T09:05:14+00:00",
-   "detalle_actualizado": "2026-12-22T09:05:14+00:00",
+   "ultima_actualizacion": "2026-12-22T10:05:17+00:00",
+   "detalle_actualizado": "2026-12-22T10:05:17+00:00",
    "primera_deteccion": "2026-12-21T14:53:45+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -365,7 +321,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T09:05:14+00:00",
+   "ultima_actualizacion": "2026-12-22T10:05:17+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
@@ -400,7 +356,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T09:05:14+00:00",
+   "ultima_actualizacion": "2026-12-22T10:05:17+00:00",
    "detalle_actualizado": "2026-12-22T09:05:14+00:00",
    "primera_deteccion": "2026-12-17T22:05:13+00:00",
    "area": "capacitacion",
@@ -435,7 +391,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T09:05:14+00:00",
+   "ultima_actualizacion": "2026-12-22T10:05:17+00:00",
    "detalle_actualizado": "2026-12-22T09:05:14+00:00",
    "primera_deteccion": "2026-12-11T20:05:18+00:00",
    "area": "tienda",
@@ -564,7 +520,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T09:05:14+00:00",
+   "ultima_actualizacion": "2026-12-22T10:05:17+00:00",
    "detalle_actualizado": "2026-12-18T09:05:15+00:00",
    "primera_deteccion": "2026-12-14T14:05:24+00:00",
    "area": "tienda",
@@ -598,7 +554,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T09:05:14+00:00",
+   "ultima_actualizacion": "2026-12-22T10:05:17+00:00",
    "detalle_actualizado": "2026-12-22T09:05:14+00:00",
    "primera_deteccion": "2026-12-18T21:02:25+00:00",
    "area": "tienda",
@@ -638,8 +594,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T09:05:14+00:00",
-   "detalle_actualizado": "2026-12-22T09:05:14+00:00",
+   "ultima_actualizacion": "2026-12-22T10:05:17+00:00",
+   "detalle_actualizado": "2026-12-22T10:05:17+00:00",
    "primera_deteccion": "2026-12-21T20:05:15+00:00",
    "area": "tienda",
    "relevancia": "baja",
@@ -673,7 +629,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T09:05:14+00:00",
+   "ultima_actualizacion": "2026-12-22T10:05:17+00:00",
    "detalle_actualizado": "2026-12-22T07:05:34+00:00",
    "primera_deteccion": "2026-12-18T18:05:16+00:00",
    "area": "servicios",
@@ -720,7 +676,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T09:05:14+00:00",
+   "ultima_actualizacion": "2026-12-22T10:05:17+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-16T14:05:11+00:00",
    "area": "tienda",
@@ -755,7 +711,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T09:05:14+00:00",
+   "ultima_actualizacion": "2026-12-22T10:05:17+00:00",
    "detalle_actualizado": "2026-12-18T16:44:00+00:00",
    "primera_deteccion": "2026-12-17T21:05:17+00:00",
    "area": "servicios",
@@ -7904,8 +7860,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T02:05:16+00:00",
-   "detalle_actualizado": "2026-12-22T02:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T10:05:17+00:00",
+   "detalle_actualizado": "2026-12-22T10:05:17+00:00",
    "primera_deteccion": "2026-10-15T20:05:12+00:00",
    "cambio_estado": "2026-10-17T20:05:10+00:00",
    "origen": "api",
@@ -23971,6 +23927,50 @@
    "detalle_actualizado": "2026-12-21T14:53:45+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:1431841-1682-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "1431841-1682-COT26",
+   "nombre": "SM 46958   MANTENCION PREVENTIVA Y CALIBRACION DE DRON",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada (plazo vencido)",
+   "fecha_publicacion": "2026-12-10T12:59:00-03:00",
+   "fecha_cierre": "2026-12-22T07:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-16 10:05",
+   "organismo": "MUNICIPALIDAD DE RECOLETA",
+   "unidad": "DIRECCION  DE COMPRAS PUBLICAS",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 100000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=1431841-1682-COT26",
+   "descripcion": "Se adjudicará al pack completo, obligación adjuntar cotización propia valorizada por item,\nLa empresa debe contar con giro comercial acorde a la naturaleza del requerimiento, no obstante lo anterior la municipalidad,en resguardo de sus intereses,\npodrá adjudicar la compra a un oferente que, no contando con el giro comercial ofrezca lo requerido a un menor valor respecto de quienes eventualmente cumplan con lo solicitado, ver anexo con lo requerido.",
+   "direccion_entrega": "AV  RECOLETA  2774    DISEHU ",
+   "plazo_entrega_dias": 3,
+   "productos": [
+    "Servicios de fotografía aérea — Se adjudicará al pack completo, obligación adjuntar cotización propia valorizada por item,\nLa empresa debe contar con giro comercial acorde a la naturaleza del requerimiento, no obstante lo anterior la municipalidad,en resguardo de sus intereses,\npodrá adjudicar la compra a un oferente que, no contando con el giro comercial ofrezca lo requerido a un menor valor respecto de quienes eventualmente cumplan con lo solicitado, ver anexo con lo requerido.\n\n"
+   ],
+   "adjuntos": [
+    "FORMULARIO ANTECEDENTES PAGO TRANSFERENCIA ELECTRONICA.pdf",
+    "EFECTOS DERIVADOS INCUMPLIMIENTO DEL PROVEEDOR.pdf",
+    "SM  46958  Calibracion  y mantencion de DRON.pdf"
+   ],
+   "terminos": [
+    "Dron",
+    "Servicios aéreos"
+   ],
+   "categorias": [
+    "derivado",
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-22T07:05:34+00:00",
+   "detalle_actualizado": "2026-12-22T07:05:34+00:00",
+   "primera_deteccion": "2026-12-10T16:05:12+00:00",
+   "area": "gestion",
    "relevancia": "alta",
    "coincide_en": "titulo"
   }
