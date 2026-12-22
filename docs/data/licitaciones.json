@@ -1,12 +1,12 @@
 {
- "generado": "2026-12-22T00:05:15+00:00",
- "proxima_actualizacion": "2026-12-22T01:05:15+00:00",
+ "generado": "2026-12-22T01:05:18+00:00",
+ "proxima_actualizacion": "2026-12-22T02:05:18+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-22T00:05:15+00:00",
+   "ultima_ok": "2026-12-22T01:05:18+00:00",
    "errores_detalle": 27,
    "advertencias": [],
    "revisadas": 3704,
@@ -16,11 +16,11 @@
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-22T00:05:15+00:00",
+   "ultima_ok": "2026-12-22T01:05:18+00:00",
    "errores_detalle": 0,
    "advertencias": [],
    "revisadas": 4,
-   "detalles_consultados": 4,
+   "detalles_consultados": 30,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -153,7 +153,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T00:05:15+00:00",
+   "ultima_actualizacion": "2026-12-22T01:05:18+00:00",
    "detalle_actualizado": "2026-12-21T21:05:13+00:00",
    "primera_deteccion": "2026-12-14T12:05:23+00:00",
    "area": "tienda",
@@ -236,8 +236,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T00:05:15+00:00",
-   "detalle_actualizado": "2026-12-22T00:05:15+00:00",
+   "ultima_actualizacion": "2026-12-22T01:05:18+00:00",
+   "detalle_actualizado": "2026-12-22T01:05:18+00:00",
    "primera_deteccion": "2026-12-21T16:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -277,8 +277,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T00:05:15+00:00",
-   "detalle_actualizado": "2026-12-22T00:05:15+00:00",
+   "ultima_actualizacion": "2026-12-22T01:05:18+00:00",
+   "detalle_actualizado": "2026-12-22T01:05:18+00:00",
    "primera_deteccion": "2026-12-21T20:05:15+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -322,8 +322,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T00:05:15+00:00",
-   "detalle_actualizado": "2026-12-22T00:05:15+00:00",
+   "ultima_actualizacion": "2026-12-22T01:05:18+00:00",
+   "detalle_actualizado": "2026-12-22T01:05:18+00:00",
    "primera_deteccion": "2026-12-21T14:53:45+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -365,7 +365,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T00:05:15+00:00",
+   "ultima_actualizacion": "2026-12-22T01:05:18+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
@@ -400,7 +400,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T00:05:15+00:00",
+   "ultima_actualizacion": "2026-12-22T01:05:18+00:00",
    "detalle_actualizado": "2026-12-21T21:05:13+00:00",
    "primera_deteccion": "2026-12-17T22:05:13+00:00",
    "area": "capacitacion",
@@ -435,12 +435,57 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T00:05:15+00:00",
+   "ultima_actualizacion": "2026-12-22T01:05:18+00:00",
    "detalle_actualizado": "2026-12-21T21:05:13+00:00",
    "primera_deteccion": "2026-12-11T20:05:18+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:4032-38-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "4032-38-COT26",
+   "nombre": "FOTOGRAMETRÍA AÉREA HUILLINCÓ",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-15T09:37:00-03:00",
+   "fecha_cierre": "2026-12-23T17:49:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-21 15:30",
+   "organismo": "I MUNICIPALIDAD DE CANETE",
+   "unidad": "Secplan",
+   "region": "Región del Biobío ",
+   "monto": 5000000.0,
+   "moneda": "CLP",
+   "ofertas": 3,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=4032-38-COT26",
+   "descripcion": "Contratación del servicio de levantamiento aerofotogramétrico mediante aeronaves pilotadas a distancia (RPAS), con apoyo terrestre GNSS o avión tripulado, según extensión, para el sector rural de Huillinco",
+   "direccion_entrega": "Arturo Prat 220",
+   "plazo_entrega_dias": 22,
+   "productos": [
+    "Fotogrametría — CONSULTORÍA SERVICIO DE FOTOGRAMETRIA AEREA HUILLINCO, COMUNA DE CAÑETE (de acuerdo a Términos de Referencia adjuntos)"
+   ],
+   "adjuntos": [
+    "Ubicación.pdf",
+    "TDR--CONSULTORÍA--SERVICIO-DE-FOTOGRAMETRIA--AEREA-HUILLINCO-vb-i.pdf"
+   ],
+   "terminos": [
+    "RPA / RPAS",
+    "Aeronave no tripulada",
+    "Fotogrametría / ortomosaico"
+   ],
+   "categorias": [
+    "derivado",
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-22T01:05:18+00:00",
+   "detalle_actualizado": "2026-12-22T01:05:18+00:00",
+   "primera_deteccion": "2026-12-15T13:05:15+00:00",
+   "area": "servicios",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-22T01:05:18+00:00"
   },
   {
    "id": "CA:645-55-COT26",
@@ -519,7 +564,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T00:05:15+00:00",
+   "ultima_actualizacion": "2026-12-22T01:05:18+00:00",
    "detalle_actualizado": "2026-12-18T09:05:15+00:00",
    "primera_deteccion": "2026-12-14T14:05:24+00:00",
    "area": "tienda",
@@ -553,7 +598,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T00:05:15+00:00",
+   "ultima_actualizacion": "2026-12-22T01:05:18+00:00",
    "detalle_actualizado": "2026-12-21T21:05:13+00:00",
    "primera_deteccion": "2026-12-18T21:02:25+00:00",
    "area": "tienda",
@@ -593,8 +638,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T00:05:15+00:00",
-   "detalle_actualizado": "2026-12-22T00:05:15+00:00",
+   "ultima_actualizacion": "2026-12-22T01:05:18+00:00",
+   "detalle_actualizado": "2026-12-22T01:05:18+00:00",
    "primera_deteccion": "2026-12-21T20:05:15+00:00",
    "area": "tienda",
    "relevancia": "baja",
@@ -628,8 +673,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T00:05:15+00:00",
-   "detalle_actualizado": "2026-12-21T19:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T01:05:18+00:00",
+   "detalle_actualizado": "2026-12-22T01:05:18+00:00",
    "primera_deteccion": "2026-12-18T18:05:16+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -675,7 +720,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T00:05:15+00:00",
+   "ultima_actualizacion": "2026-12-22T01:05:18+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-16T14:05:11+00:00",
    "area": "tienda",
@@ -710,7 +755,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T00:05:15+00:00",
+   "ultima_actualizacion": "2026-12-22T01:05:18+00:00",
    "detalle_actualizado": "2026-12-18T16:44:00+00:00",
    "primera_deteccion": "2026-12-17T21:05:17+00:00",
    "area": "servicios",
@@ -17381,11 +17426,11 @@
    "origen": "api",
    "codigo": "4609-330-COT26",
    "nombre": "SERVICIO DE CAPACITACION",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "desierta",
+   "estado_glosa": "Desierta",
    "fecha_publicacion": "2026-11-24T14:56:00-03:00",
    "fecha_cierre": "2026-11-25T15:30:00-03:00",
-   "fecha_ultimo_cambio": "2026-11-25 15:35",
+   "fecha_ultimo_cambio": "2026-12-21 17:10",
    "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
    "unidad": "Finanzas",
    "region": "Región Aysén del General Carlos Ibáñez del Campo",
@@ -17409,13 +17454,17 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T17:05:18+00:00",
-   "detalle_actualizado": "2026-12-21T17:05:18+00:00",
+   "ultima_actualizacion": "2026-12-22T01:05:18+00:00",
+   "detalle_actualizado": "2026-12-22T01:05:18+00:00",
    "primera_deteccion": "2026-11-24T18:05:12+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
    "coincide_en": "detalle",
-   "cambio_estado": "2026-11-25T19:05:12+00:00"
+   "cambio_estado": "2026-12-22T01:05:18+00:00",
+   "resultado": {
+    "ofertas": 2,
+    "oferta_minima": 3199999.0
+   }
   },
   {
    "id": "LIC:4290-83-LE26",
@@ -18213,8 +18262,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T17:05:18+00:00",
-   "detalle_actualizado": "2026-12-21T17:05:18+00:00",
+   "ultima_actualizacion": "2026-12-22T01:05:18+00:00",
+   "detalle_actualizado": "2026-12-22T01:05:18+00:00",
    "primera_deteccion": "2026-11-25T21:05:20+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -20407,7 +20456,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T17:05:18+00:00",
+   "ultima_actualizacion": "2026-12-22T01:05:18+00:00",
    "primera_deteccion": "2026-12-03T15:05:12+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -20421,7 +20470,7 @@
    "adjuntos": [
     "ESPECIFICACIONES TECNICAS.pdf"
    ],
-   "detalle_actualizado": "2026-12-21T17:05:18+00:00",
+   "detalle_actualizado": "2026-12-22T01:05:18+00:00",
    "cambio_estado": "2026-12-07T12:05:13+00:00"
   },
   {
@@ -20951,8 +21000,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T17:05:18+00:00",
-   "detalle_actualizado": "2026-12-21T17:05:18+00:00",
+   "ultima_actualizacion": "2026-12-22T01:05:18+00:00",
+   "detalle_actualizado": "2026-12-22T01:05:18+00:00",
    "primera_deteccion": "2026-12-04T18:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -20992,8 +21041,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T17:05:18+00:00",
-   "detalle_actualizado": "2026-12-21T17:05:18+00:00",
+   "ultima_actualizacion": "2026-12-22T01:05:18+00:00",
+   "detalle_actualizado": "2026-12-22T01:05:18+00:00",
    "primera_deteccion": "2026-12-04T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21804,8 +21853,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T17:05:18+00:00",
-   "detalle_actualizado": "2026-12-21T17:05:18+00:00",
+   "ultima_actualizacion": "2026-12-22T01:05:18+00:00",
+   "detalle_actualizado": "2026-12-22T01:05:18+00:00",
    "primera_deteccion": "2026-12-07T18:05:15+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -22097,8 +22146,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T16:05:16+00:00",
-   "detalle_actualizado": "2026-12-21T16:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T01:05:18+00:00",
+   "detalle_actualizado": "2026-12-22T01:05:18+00:00",
    "primera_deteccion": "2026-12-02T16:05:14+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22387,8 +22436,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T16:05:16+00:00",
-   "detalle_actualizado": "2026-12-21T16:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T01:05:18+00:00",
+   "detalle_actualizado": "2026-12-22T01:05:18+00:00",
    "primera_deteccion": "2026-12-11T17:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22479,8 +22528,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T16:05:16+00:00",
-   "detalle_actualizado": "2026-12-21T16:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T01:05:18+00:00",
+   "detalle_actualizado": "2026-12-22T01:05:18+00:00",
    "primera_deteccion": "2026-12-11T14:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22529,8 +22578,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T16:05:16+00:00",
-   "detalle_actualizado": "2026-12-21T16:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T01:05:18+00:00",
+   "detalle_actualizado": "2026-12-22T01:05:18+00:00",
    "primera_deteccion": "2026-12-11T19:05:21+00:00",
    "area": "tienda",
    "relevancia": "baja",
@@ -22665,8 +22714,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T16:05:16+00:00",
-   "detalle_actualizado": "2026-12-21T16:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T01:05:18+00:00",
+   "detalle_actualizado": "2026-12-22T01:05:18+00:00",
    "primera_deteccion": "2026-12-15T14:05:10+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22708,8 +22757,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T16:05:16+00:00",
-   "detalle_actualizado": "2026-12-21T16:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T01:05:18+00:00",
+   "detalle_actualizado": "2026-12-22T01:05:18+00:00",
    "primera_deteccion": "2026-12-04T12:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22831,11 +22880,11 @@
    "origen": "api",
    "codigo": "2676-991-COT26",
    "nombre": "DRON DJI AIR 3S O EQUIVALENTE - COMUNICACIONES",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "adjudicada",
+   "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-16T11:45:00-03:00",
    "fecha_cierre": "2026-12-17T11:50:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-17 11:55",
+   "fecha_ultimo_cambio": "2026-12-21 16:35",
    "organismo": "I MUNICIPALIDAD DE INDEPENDENCIA",
    "unidad": "DEPARTAMENTO DE ADQUISICIONES",
    "region": "Región Metropolitana de Santiago",
@@ -22859,58 +22908,22 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T16:05:16+00:00",
-   "detalle_actualizado": "2026-12-21T16:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T01:05:18+00:00",
+   "detalle_actualizado": "2026-12-22T01:05:18+00:00",
    "primera_deteccion": "2026-12-16T15:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo",
-   "cambio_estado": "2026-12-17T15:05:13+00:00"
-  },
-  {
-   "id": "CA:4032-38-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "4032-38-COT26",
-   "nombre": "FOTOGRAMETRÍA AÉREA HUILLINCÓ",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
-   "fecha_publicacion": "2026-12-15T09:37:00-03:00",
-   "fecha_cierre": "2026-12-17T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-17 12:05",
-   "organismo": "I MUNICIPALIDAD DE CANETE",
-   "unidad": "Secplan",
-   "region": "Región del Biobío ",
-   "monto": 5000000.0,
-   "moneda": "CLP",
-   "ofertas": 3,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=4032-38-COT26",
-   "descripcion": "Contratación del servicio de levantamiento aerofotogramétrico mediante aeronaves pilotadas a distancia (RPAS), con apoyo terrestre GNSS o avión tripulado, según extensión, para el sector rural de Huillinco",
-   "direccion_entrega": "Arturo Prat 220",
-   "plazo_entrega_dias": 22,
-   "productos": [
-    "Fotogrametría — CONSULTORÍA SERVICIO DE FOTOGRAMETRIA AEREA HUILLINCO, COMUNA DE CAÑETE (de acuerdo a Términos de Referencia adjuntos)"
-   ],
-   "adjuntos": [
-    "Ubicación.pdf",
-    "TDR--CONSULTORÍA--SERVICIO-DE-FOTOGRAMETRIA--AEREA-HUILLINCO-vb-i.pdf"
-   ],
-   "terminos": [
-    "RPA / RPAS",
-    "Aeronave no tripulada",
-    "Fotogrametría / ortomosaico"
-   ],
-   "categorias": [
-    "derivado",
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-21T16:05:16+00:00",
-   "detalle_actualizado": "2026-12-21T16:05:16+00:00",
-   "primera_deteccion": "2026-12-15T13:05:15+00:00",
-   "area": "servicios",
-   "relevancia": "alta",
-   "coincide_en": "titulo",
-   "cambio_estado": "2026-12-17T15:05:13+00:00"
+   "cambio_estado": "2026-12-22T01:05:18+00:00",
+   "resultado": {
+    "ofertas": 11,
+    "oferta_minima": 1993250.0,
+    "ganador": {
+     "nombre": "INMOBILIARIA INNOVA SPA",
+     "monto": 1993250.0,
+     "es_aereo": false
+    }
+   }
   },
   {
    "id": "CA:1158-118-COT26",
@@ -23047,8 +23060,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T16:05:16+00:00",
-   "detalle_actualizado": "2026-12-21T16:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T01:05:18+00:00",
+   "detalle_actualizado": "2026-12-22T01:05:18+00:00",
    "primera_deteccion": "2026-12-16T18:05:38+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23061,11 +23074,11 @@
    "origen": "api",
    "codigo": "696954-101-COT26",
    "nombre": "Pack accesorios compatibles con DRON DJI MATRICE 4TD",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "adjudicada",
+   "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-15T12:28:00-03:00",
    "fecha_cierre": "2026-12-17T16:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-17 16:05",
+   "fecha_ultimo_cambio": "2026-12-21 18:25",
    "organismo": "MINISTERIO PUBLICO",
    "unidad": "FISCALIA LOS LAGOS",
    "region": "Región de los Lagos ",
@@ -23089,13 +23102,22 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T16:05:16+00:00",
-   "detalle_actualizado": "2026-12-21T16:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T01:05:18+00:00",
+   "detalle_actualizado": "2026-12-22T01:05:18+00:00",
    "primera_deteccion": "2026-12-15T16:05:14+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo",
-   "cambio_estado": "2026-12-17T19:05:11+00:00"
+   "cambio_estado": "2026-12-22T01:05:18+00:00",
+   "resultado": {
+    "ofertas": 3,
+    "oferta_minima": 3103288.0,
+    "ganador": {
+     "nombre": "FLYDRONE SPA",
+     "monto": 3103288.0,
+     "es_aereo": false
+    }
+   }
   },
   {
    "id": "CA:696954-100-COT26",
@@ -23103,11 +23125,11 @@
    "origen": "api",
    "codigo": "696954-100-COT26",
    "nombre": "1 Dron modelo DJI Matrice 4TD",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "adjudicada",
+   "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-15T12:17:00-03:00",
    "fecha_cierre": "2026-12-17T16:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-17 16:05",
+   "fecha_ultimo_cambio": "2026-12-21 18:20",
    "organismo": "MINISTERIO PUBLICO",
    "unidad": "FISCALIA LOS LAGOS",
    "region": "Región de los Lagos ",
@@ -23133,13 +23155,22 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T16:05:16+00:00",
-   "detalle_actualizado": "2026-12-21T16:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T01:05:18+00:00",
+   "detalle_actualizado": "2026-12-22T01:05:18+00:00",
    "primera_deteccion": "2026-12-15T16:05:14+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo",
-   "cambio_estado": "2026-12-17T19:05:11+00:00"
+   "cambio_estado": "2026-12-22T01:05:18+00:00",
+   "resultado": {
+    "ofertas": 6,
+    "oferta_minima": 4760000.0,
+    "ganador": {
+     "nombre": "FLYDRONE SPA",
+     "monto": 7059488.0,
+     "es_aereo": false
+    }
+   }
   },
   {
    "id": "CA:5038-79-COT26",
@@ -23176,8 +23207,8 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-21T16:05:16+00:00",
-   "detalle_actualizado": "2026-12-21T16:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T01:05:18+00:00",
+   "detalle_actualizado": "2026-12-22T01:05:18+00:00",
    "primera_deteccion": "2026-12-15T20:05:14+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -23252,8 +23283,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T16:05:16+00:00",
-   "detalle_actualizado": "2026-12-21T16:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T01:05:18+00:00",
+   "detalle_actualizado": "2026-12-22T01:05:18+00:00",
    "primera_deteccion": "2026-12-14T15:05:22+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -23454,8 +23485,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T16:05:16+00:00",
-   "detalle_actualizado": "2026-12-21T16:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T01:05:18+00:00",
+   "detalle_actualizado": "2026-12-22T01:05:18+00:00",
    "primera_deteccion": "2026-12-16T18:49:21+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23543,8 +23574,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T16:05:16+00:00",
-   "detalle_actualizado": "2026-12-21T16:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T01:05:18+00:00",
+   "detalle_actualizado": "2026-12-22T01:05:18+00:00",
    "primera_deteccion": "2026-12-17T14:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23586,8 +23617,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T16:05:16+00:00",
-   "detalle_actualizado": "2026-12-21T16:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T01:05:18+00:00",
+   "detalle_actualizado": "2026-12-22T01:05:18+00:00",
    "primera_deteccion": "2026-12-15T21:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23638,11 +23669,11 @@
    "origen": "api",
    "codigo": "1070997-62-COT26",
    "nombre": "ADQUISICIÓN DE DRON PROFESIONAL INSTITUCIONAL CON KIT DE ACCESORIOS",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "adjudicada",
+   "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-17T17:05:00-03:00",
    "fecha_cierre": "2026-12-18T18:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-18 18:05",
+   "fecha_ultimo_cambio": "2026-12-21 15:25",
    "organismo": "SEREMI ÑUBLE-REGIÓN XVI",
    "unidad": "SEREMI ÑUBLE-REGIÓN XVI",
    "region": "Región del Ñuble",
@@ -23665,13 +23696,22 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T16:05:16+00:00",
-   "detalle_actualizado": "2026-12-21T16:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T01:05:18+00:00",
+   "detalle_actualizado": "2026-12-22T01:05:18+00:00",
    "primera_deteccion": "2026-12-17T20:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo",
-   "cambio_estado": "2026-12-18T21:02:25+00:00"
+   "cambio_estado": "2026-12-22T01:05:18+00:00",
+   "resultado": {
+    "ofertas": 14,
+    "oferta_minima": 2470001.0,
+    "ganador": {
+     "nombre": "ELECTRONICA MIRNA GONZALEZ IBACETA E.I.R.L.",
+     "monto": 3858482.0,
+     "es_aereo": false
+    }
+   }
   },
   {
    "id": "CA:1142-252-COT26",
@@ -23808,8 +23848,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T17:05:18+00:00",
-   "detalle_actualizado": "2026-12-21T17:05:18+00:00",
+   "ultima_actualizacion": "2026-12-22T01:05:18+00:00",
+   "detalle_actualizado": "2026-12-22T01:05:18+00:00",
    "primera_deteccion": "2026-12-18T18:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23851,8 +23891,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T16:05:16+00:00",
-   "detalle_actualizado": "2026-12-21T16:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T01:05:18+00:00",
+   "detalle_actualizado": "2026-12-22T01:05:18+00:00",
    "primera_deteccion": "2026-12-17T17:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23893,8 +23933,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-21T17:05:18+00:00",
-   "detalle_actualizado": "2026-12-21T17:05:18+00:00",
+   "ultima_actualizacion": "2026-12-22T01:05:18+00:00",
+   "detalle_actualizado": "2026-12-22T01:05:18+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "otros",
    "relevancia": "alta",
