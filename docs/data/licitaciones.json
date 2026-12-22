@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-22T13:05:16+00:00",
- "proxima_actualizacion": "2026-12-22T14:05:16+00:00",
+ "generado": "2026-12-22T14:05:15+00:00",
+ "proxima_actualizacion": "2026-12-22T15:05:15+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-22T13:05:16+00:00",
-   "errores_detalle": 22,
+   "ultima_ok": "2026-12-22T14:05:15+00:00",
+   "errores_detalle": 21,
    "advertencias": [],
-   "revisadas": 3703,
-   "detalles_consultados": 25,
-   "pendientes_por_revisar": 729
+   "revisadas": 3717,
+   "detalles_consultados": 24,
+   "pendientes_por_revisar": 751
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-22T13:05:16+00:00",
+   "ultima_ok": "2026-12-22T14:05:15+00:00",
    "errores_detalle": 0,
    "advertencias": [],
    "revisadas": 6,
-   "detalles_consultados": 11,
+   "detalles_consultados": 8,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -76,49 +76,9 @@
    "categoria": "derivado"
   }
  ],
- "nuevas_en_esta_ejecucion": [
-  "CA:2981-536-COT26",
-  "CA:728-93-COT26"
- ],
+ "nuevas_en_esta_ejecucion": [],
  "por_revisar": [],
  "items": [
-  {
-   "id": "LIC:4473-28-LE26",
-   "fuente": "licitacion",
-   "codigo": "4473-28-LE26",
-   "nombre": "SISTEMA DE AERONAVE NO TRIPULADA Y EQUIPAMIENTO",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_cierre": "2026-12-22T11:00:00-03:00",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4473-28-LE26",
-   "descripcion": "SISTEMA DE AERONAVE NO TRIPULADA Y EQUIPAMIENTO, CONFORME A LO INDICADO EN BASES ADMINISTRATIVAS Y TÉCNICAS",
-   "organismo": "I.MUNICIPALIDAD DE ROMERAL",
-   "unidad": "Municipalidad",
-   "region": "Región del Maule",
-   "comuna": "Romeral",
-   "fecha_publicacion": "2026-12-14T08:55:52-03:00",
-   "fecha_adjudicacion": "2026-12-31T18:38:00-03:00",
-   "monto": 20000000.0,
-   "moneda": "CLP",
-   "tipo": "LE",
-   "productos": [
-    "Aviones objetivo o de reconocimiento — ADQUISICIÓN DE SISTEMA DE AERONAVE NO TRIPULADA (DRON) TÁCTICO",
-    "Monitores de pantalla táctil — MONITOR INTELIGENTE TÁCTIL"
-   ],
-   "terminos": [
-    "Dron",
-    "Aeronave no tripulada"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-22T13:05:16+00:00",
-   "detalle_actualizado": "2026-12-22T09:05:14+00:00",
-   "primera_deteccion": "2026-12-14T12:05:23+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
   {
    "id": "CA:2736-571-COT26",
    "fuente": "compra_agil",
@@ -195,8 +155,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T13:05:16+00:00",
-   "detalle_actualizado": "2026-12-22T13:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T14:05:15+00:00",
+   "detalle_actualizado": "2026-12-22T14:05:15+00:00",
    "primera_deteccion": "2026-12-21T16:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -236,8 +196,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T13:05:16+00:00",
-   "detalle_actualizado": "2026-12-22T13:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T14:05:15+00:00",
+   "detalle_actualizado": "2026-12-22T14:05:15+00:00",
    "primera_deteccion": "2026-12-21T20:05:15+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -279,8 +239,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T13:05:16+00:00",
-   "detalle_actualizado": "2026-12-22T13:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T14:05:15+00:00",
+   "detalle_actualizado": "2026-12-22T14:05:15+00:00",
    "primera_deteccion": "2026-12-22T13:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -324,8 +284,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T13:05:16+00:00",
-   "detalle_actualizado": "2026-12-22T13:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T14:05:15+00:00",
+   "detalle_actualizado": "2026-12-22T14:05:15+00:00",
    "primera_deteccion": "2026-12-21T14:53:45+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -367,7 +327,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T13:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T14:05:15+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
@@ -408,8 +368,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T13:05:16+00:00",
-   "detalle_actualizado": "2026-12-22T13:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T14:05:15+00:00",
+   "detalle_actualizado": "2026-12-22T14:05:15+00:00",
    "primera_deteccion": "2026-12-22T13:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -443,7 +403,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T13:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T14:05:15+00:00",
    "detalle_actualizado": "2026-12-22T09:05:14+00:00",
    "primera_deteccion": "2026-12-17T22:05:13+00:00",
    "area": "capacitacion",
@@ -478,7 +438,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T13:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T14:05:15+00:00",
    "detalle_actualizado": "2026-12-22T09:05:14+00:00",
    "primera_deteccion": "2026-12-11T20:05:18+00:00",
    "area": "tienda",
@@ -607,7 +567,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T13:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T14:05:15+00:00",
    "detalle_actualizado": "2026-12-18T09:05:15+00:00",
    "primera_deteccion": "2026-12-14T14:05:24+00:00",
    "area": "tienda",
@@ -641,7 +601,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T13:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T14:05:15+00:00",
    "detalle_actualizado": "2026-12-22T09:05:14+00:00",
    "primera_deteccion": "2026-12-18T21:02:25+00:00",
    "area": "tienda",
@@ -681,8 +641,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T13:05:16+00:00",
-   "detalle_actualizado": "2026-12-22T13:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T14:05:15+00:00",
+   "detalle_actualizado": "2026-12-22T14:05:15+00:00",
    "primera_deteccion": "2026-12-21T20:05:15+00:00",
    "area": "tienda",
    "relevancia": "baja",
@@ -716,8 +676,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T13:05:16+00:00",
-   "detalle_actualizado": "2026-12-22T07:05:34+00:00",
+   "ultima_actualizacion": "2026-12-22T14:05:15+00:00",
+   "detalle_actualizado": "2026-12-22T14:05:15+00:00",
    "primera_deteccion": "2026-12-18T18:05:16+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -763,7 +723,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T13:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T14:05:15+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-16T14:05:11+00:00",
    "area": "tienda",
@@ -798,7 +758,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T13:05:16+00:00",
+   "ultima_actualizacion": "2026-12-22T14:05:15+00:00",
    "detalle_actualizado": "2026-12-18T16:44:00+00:00",
    "primera_deteccion": "2026-12-17T21:05:17+00:00",
    "area": "servicios",
@@ -24058,6 +24018,43 @@
    "detalle_actualizado": "2026-12-22T07:05:34+00:00",
    "primera_deteccion": "2026-12-10T16:05:12+00:00",
    "area": "gestion",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
+   "id": "LIC:4473-28-LE26",
+   "fuente": "licitacion",
+   "codigo": "4473-28-LE26",
+   "nombre": "SISTEMA DE AERONAVE NO TRIPULADA Y EQUIPAMIENTO",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada (plazo vencido)",
+   "fecha_cierre": "2026-12-22T11:00:00-03:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4473-28-LE26",
+   "descripcion": "SISTEMA DE AERONAVE NO TRIPULADA Y EQUIPAMIENTO, CONFORME A LO INDICADO EN BASES ADMINISTRATIVAS Y TÉCNICAS",
+   "organismo": "I.MUNICIPALIDAD DE ROMERAL",
+   "unidad": "Municipalidad",
+   "region": "Región del Maule",
+   "comuna": "Romeral",
+   "fecha_publicacion": "2026-12-14T08:55:52-03:00",
+   "fecha_adjudicacion": "2026-12-31T18:38:00-03:00",
+   "monto": 20000000.0,
+   "moneda": "CLP",
+   "tipo": "LE",
+   "productos": [
+    "Aviones objetivo o de reconocimiento — ADQUISICIÓN DE SISTEMA DE AERONAVE NO TRIPULADA (DRON) TÁCTICO",
+    "Monitores de pantalla táctil — MONITOR INTELIGENTE TÁCTIL"
+   ],
+   "terminos": [
+    "Dron",
+    "Aeronave no tripulada"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-22T13:05:16+00:00",
+   "detalle_actualizado": "2026-12-22T09:05:14+00:00",
+   "primera_deteccion": "2026-12-14T12:05:23+00:00",
+   "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo"
   }
