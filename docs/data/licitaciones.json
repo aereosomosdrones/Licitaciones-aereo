@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-22T17:05:17+00:00",
- "proxima_actualizacion": "2026-12-22T18:05:17+00:00",
+ "generado": "2026-12-22T18:05:34+00:00",
+ "proxima_actualizacion": "2026-12-22T19:05:34+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-22T17:05:17+00:00",
-   "errores_detalle": 21,
+   "ultima_ok": "2026-12-22T18:05:34+00:00",
+   "errores_detalle": 20,
    "advertencias": [],
-   "revisadas": 3760,
-   "detalles_consultados": 22,
-   "pendientes_por_revisar": 828
+   "revisadas": 3690,
+   "detalles_consultados": 23,
+   "pendientes_por_revisar": 842
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-22T17:05:17+00:00",
+   "ultima_ok": "2026-12-22T18:05:34+00:00",
    "errores_detalle": 0,
    "advertencias": [],
    "revisadas": 8,
-   "detalles_consultados": 14,
+   "detalles_consultados": 10,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -80,46 +80,6 @@
  "por_revisar": [],
  "items": [
   {
-   "id": "CA:2981-529-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "2981-529-COT26",
-   "nombre": "8 BATERIAS PARA DRONE - PLAN FRONTERA INTERNA",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-21T12:16:00-03:00",
-   "fecha_cierre": "2026-12-22T15:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-21 12:20",
-   "organismo": "POLICIA DE INVESTIGACIONES DE CHILE",
-   "unidad": "DEPARTAMENTO ADMINISTRATIVO",
-   "region": "Región Metropolitana de Santiago",
-   "monto": 7000000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=2981-529-COT26",
-   "descripcion": "SE REQUIERE ADQUIRIR UN SET DE 8 BATERIAS PARA DRON, DESCRIPCION Y DETALLES EN ARCHIVO ADJUNTO. PARA OFERTAR ADJUNTAR COTIZACION Y FICHA DEL PRODUCTO OFERTADO",
-   "direccion_entrega": "AVENIDA GENERAL MACKENNA 1370",
-   "plazo_entrega_dias": 2,
-   "productos": [
-    "Aeronave de reconocimiento o vigilancia — SE REQUIERE ADQUIRIR UN SET DE 8 BATERIAS PARA DRON, DESCRIPCION Y DETALLES EN ARCHIVO ADJUNTO. PARA OFERTAR ADJUNTAR COTIZACION Y FICHA DEL PRODUCTO OFERTADO "
-   ],
-   "adjuntos": [
-    "REQUERIMIENTO DE BATERIAS DRONES PARA PUBLICAR.pdf"
-   ],
-   "terminos": [
-    "Dron"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-22T17:05:17+00:00",
-   "detalle_actualizado": "2026-12-22T17:05:17+00:00",
-   "primera_deteccion": "2026-12-21T16:05:16+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
-  {
    "id": "CA:4609-369-COT26",
    "fuente": "compra_agil",
    "origen": "api",
@@ -153,8 +113,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T17:05:17+00:00",
-   "detalle_actualizado": "2026-12-22T17:05:17+00:00",
+   "ultima_actualizacion": "2026-12-22T18:05:34+00:00",
+   "detalle_actualizado": "2026-12-22T18:05:34+00:00",
    "primera_deteccion": "2026-12-21T20:05:15+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -196,8 +156,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T17:05:17+00:00",
-   "detalle_actualizado": "2026-12-22T17:05:17+00:00",
+   "ultima_actualizacion": "2026-12-22T18:05:34+00:00",
+   "detalle_actualizado": "2026-12-22T18:05:34+00:00",
    "primera_deteccion": "2026-12-22T13:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -240,8 +200,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T17:05:17+00:00",
-   "detalle_actualizado": "2026-12-22T17:05:17+00:00",
+   "ultima_actualizacion": "2026-12-22T18:05:34+00:00",
+   "detalle_actualizado": "2026-12-22T18:05:34+00:00",
    "primera_deteccion": "2026-12-22T15:05:21+00:00",
    "area": "servicios",
    "relevancia": "baja",
@@ -285,8 +245,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T17:05:17+00:00",
-   "detalle_actualizado": "2026-12-22T17:05:17+00:00",
+   "ultima_actualizacion": "2026-12-22T18:05:34+00:00",
+   "detalle_actualizado": "2026-12-22T18:05:34+00:00",
    "primera_deteccion": "2026-12-21T14:53:45+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -326,8 +286,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T17:05:17+00:00",
-   "detalle_actualizado": "2026-12-22T17:05:17+00:00",
+   "ultima_actualizacion": "2026-12-22T18:05:34+00:00",
+   "detalle_actualizado": "2026-12-22T18:05:34+00:00",
    "primera_deteccion": "2026-12-22T16:05:20+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -369,7 +329,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T17:05:17+00:00",
+   "ultima_actualizacion": "2026-12-22T18:05:34+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
@@ -410,8 +370,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T17:05:17+00:00",
-   "detalle_actualizado": "2026-12-22T17:05:17+00:00",
+   "ultima_actualizacion": "2026-12-22T18:05:34+00:00",
+   "detalle_actualizado": "2026-12-22T18:05:34+00:00",
    "primera_deteccion": "2026-12-22T13:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -445,7 +405,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T17:05:17+00:00",
+   "ultima_actualizacion": "2026-12-22T18:05:34+00:00",
    "detalle_actualizado": "2026-12-22T15:05:21+00:00",
    "primera_deteccion": "2026-12-17T22:05:13+00:00",
    "area": "capacitacion",
@@ -480,7 +440,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T17:05:17+00:00",
+   "ultima_actualizacion": "2026-12-22T18:05:34+00:00",
    "detalle_actualizado": "2026-12-22T15:05:21+00:00",
    "primera_deteccion": "2026-12-11T20:05:18+00:00",
    "area": "tienda",
@@ -609,7 +569,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T17:05:17+00:00",
+   "ultima_actualizacion": "2026-12-22T18:05:34+00:00",
    "detalle_actualizado": "2026-12-18T09:05:15+00:00",
    "primera_deteccion": "2026-12-14T14:05:24+00:00",
    "area": "tienda",
@@ -643,7 +603,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T17:05:17+00:00",
+   "ultima_actualizacion": "2026-12-22T18:05:34+00:00",
    "detalle_actualizado": "2026-12-22T15:05:21+00:00",
    "primera_deteccion": "2026-12-18T21:02:25+00:00",
    "area": "tienda",
@@ -683,8 +643,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T17:05:17+00:00",
-   "detalle_actualizado": "2026-12-22T17:05:17+00:00",
+   "ultima_actualizacion": "2026-12-22T18:05:34+00:00",
+   "detalle_actualizado": "2026-12-22T18:05:34+00:00",
    "primera_deteccion": "2026-12-21T20:05:15+00:00",
    "area": "tienda",
    "relevancia": "baja",
@@ -718,7 +678,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T17:05:17+00:00",
+   "ultima_actualizacion": "2026-12-22T18:05:34+00:00",
    "detalle_actualizado": "2026-12-22T14:05:15+00:00",
    "primera_deteccion": "2026-12-18T18:05:16+00:00",
    "area": "servicios",
@@ -765,7 +725,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T17:05:17+00:00",
+   "ultima_actualizacion": "2026-12-22T18:05:34+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-16T14:05:11+00:00",
    "area": "tienda",
@@ -800,7 +760,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T17:05:17+00:00",
+   "ultima_actualizacion": "2026-12-22T18:05:34+00:00",
    "detalle_actualizado": "2026-12-18T16:44:00+00:00",
    "primera_deteccion": "2026-12-17T21:05:17+00:00",
    "area": "servicios",
@@ -7949,8 +7909,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T10:05:17+00:00",
-   "detalle_actualizado": "2026-12-22T10:05:17+00:00",
+   "ultima_actualizacion": "2026-12-22T18:05:34+00:00",
+   "detalle_actualizado": "2026-12-22T18:05:34+00:00",
    "primera_deteccion": "2026-10-15T20:05:12+00:00",
    "cambio_estado": "2026-10-17T20:05:10+00:00",
    "origen": "api",
@@ -24179,6 +24139,47 @@
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:2981-529-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "2981-529-COT26",
+   "nombre": "8 BATERIAS PARA DRONE - PLAN FRONTERA INTERNA",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-21T12:16:00-03:00",
+   "fecha_cierre": "2026-12-22T15:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-22 15:05",
+   "organismo": "POLICIA DE INVESTIGACIONES DE CHILE",
+   "unidad": "DEPARTAMENTO ADMINISTRATIVO",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 7000000.0,
+   "moneda": "CLP",
+   "ofertas": 5,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=2981-529-COT26",
+   "descripcion": "SE REQUIERE ADQUIRIR UN SET DE 8 BATERIAS PARA DRON, DESCRIPCION Y DETALLES EN ARCHIVO ADJUNTO. PARA OFERTAR ADJUNTAR COTIZACION Y FICHA DEL PRODUCTO OFERTADO",
+   "direccion_entrega": "AVENIDA GENERAL MACKENNA 1370",
+   "plazo_entrega_dias": 2,
+   "productos": [
+    "Aeronave de reconocimiento o vigilancia — SE REQUIERE ADQUIRIR UN SET DE 8 BATERIAS PARA DRON, DESCRIPCION Y DETALLES EN ARCHIVO ADJUNTO. PARA OFERTAR ADJUNTAR COTIZACION Y FICHA DEL PRODUCTO OFERTADO "
+   ],
+   "adjuntos": [
+    "REQUERIMIENTO DE BATERIAS DRONES PARA PUBLICAR.pdf"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-22T18:05:34+00:00",
+   "detalle_actualizado": "2026-12-22T18:05:34+00:00",
+   "primera_deteccion": "2026-12-21T16:05:16+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-22T18:05:34+00:00"
   }
  ]
 }
