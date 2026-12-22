@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-22T15:05:21+00:00",
- "proxima_actualizacion": "2026-12-22T16:05:21+00:00",
+ "generado": "2026-12-22T16:05:20+00:00",
+ "proxima_actualizacion": "2026-12-22T17:05:20+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-22T15:05:21+00:00",
+   "ultima_ok": "2026-12-22T16:05:20+00:00",
    "errores_detalle": 23,
    "advertencias": [],
-   "revisadas": 3721,
-   "detalles_consultados": 27,
-   "pendientes_por_revisar": 776
+   "revisadas": 3753,
+   "detalles_consultados": 29,
+   "pendientes_por_revisar": 809
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-22T15:05:21+00:00",
-   "errores_detalle": 0,
+   "ultima_ok": "2026-12-22T16:05:20+00:00",
+   "errores_detalle": 1,
    "advertencias": [],
-   "revisadas": 7,
-   "detalles_consultados": 7,
+   "revisadas": 8,
+   "detalles_consultados": 26,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -77,7 +77,7 @@
   }
  ],
  "nuevas_en_esta_ejecucion": [
-  "CA:1232837-155-COT26"
+  "CA:3499-41-COT26"
  ],
  "por_revisar": [],
  "items": [
@@ -114,8 +114,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T15:05:21+00:00",
-   "detalle_actualizado": "2026-12-22T15:05:21+00:00",
+   "ultima_actualizacion": "2026-12-22T16:05:20+00:00",
+   "detalle_actualizado": "2026-12-22T16:05:20+00:00",
    "primera_deteccion": "2026-12-21T16:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -155,8 +155,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T15:05:21+00:00",
-   "detalle_actualizado": "2026-12-22T15:05:21+00:00",
+   "ultima_actualizacion": "2026-12-22T16:05:20+00:00",
+   "detalle_actualizado": "2026-12-22T16:05:20+00:00",
    "primera_deteccion": "2026-12-21T20:05:15+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -198,8 +198,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T15:05:21+00:00",
-   "detalle_actualizado": "2026-12-22T15:05:21+00:00",
+   "ultima_actualizacion": "2026-12-22T16:05:20+00:00",
+   "detalle_actualizado": "2026-12-22T16:05:20+00:00",
    "primera_deteccion": "2026-12-22T13:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -242,8 +242,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T15:05:21+00:00",
-   "detalle_actualizado": "2026-12-22T15:05:21+00:00",
+   "ultima_actualizacion": "2026-12-22T16:05:20+00:00",
+   "detalle_actualizado": "2026-12-22T16:05:20+00:00",
    "primera_deteccion": "2026-12-22T15:05:21+00:00",
    "area": "servicios",
    "relevancia": "baja",
@@ -287,12 +287,53 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T15:05:21+00:00",
-   "detalle_actualizado": "2026-12-22T15:05:21+00:00",
+   "ultima_actualizacion": "2026-12-22T16:05:20+00:00",
+   "detalle_actualizado": "2026-12-22T16:05:20+00:00",
    "primera_deteccion": "2026-12-21T14:53:45+00:00",
    "area": "gestion",
    "relevancia": "alta",
    "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:3499-41-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "3499-41-COT26",
+   "nombre": "LEVANTAMIENTO TOPOGRÁFICO Y ESTABLECIMIENTO DE DESLINDES, CERRO LA GRUTA DE GUACARHUE, COMUNA DE QUINTA DE TILCOCO",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-22T12:57:00-03:00",
+   "fecha_cierre": "2026-12-23T14:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-22 13:00",
+   "organismo": "I MUNICIPALIDAD DE QUINTA DE TILCOCO",
+   "unidad": "SECPLAN",
+   "region": "Región del Libertador General Bernardo O´Higgins",
+   "monto": 1000000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=3499-41-COT26",
+   "descripcion": "Levantamiento topográfico con estación y dron, para aclarar y establecer deslindes de terreno municipal en Cerro La Gruta, sector Guacarhue, según TDR adjuntos.",
+   "direccion_entrega": "Manuel Flores 50",
+   "plazo_entrega_dias": 4,
+   "productos": [
+    "Topografía — Se deberá desarrollar un levantamiento topográfico con estación y dron, para aclarar y establecer deslindes de terreno municipal en Cerro La Gruta, sector Guacarhue, según TDR adjuntos."
+   ],
+   "adjuntos": [
+    "TDR LEVANTAMIENTO TOPOGRAFICO CERRO LA GRUTA.pdf",
+    "ANEXO N°1 OFERTA ECONOMICA Y PLAZO.docx"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-22T16:05:20+00:00",
+   "detalle_actualizado": "2026-12-22T16:05:20+00:00",
+   "primera_deteccion": "2026-12-22T16:05:20+00:00",
+   "area": "servicios",
+   "relevancia": "alta",
+   "coincide_en": "detalle"
   },
   {
    "id": "LIC:4284-217-LE26",
@@ -330,7 +371,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T15:05:21+00:00",
+   "ultima_actualizacion": "2026-12-22T16:05:20+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
@@ -371,8 +412,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T15:05:21+00:00",
-   "detalle_actualizado": "2026-12-22T15:05:21+00:00",
+   "ultima_actualizacion": "2026-12-22T16:05:20+00:00",
+   "detalle_actualizado": "2026-12-22T16:05:20+00:00",
    "primera_deteccion": "2026-12-22T13:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -406,7 +447,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T15:05:21+00:00",
+   "ultima_actualizacion": "2026-12-22T16:05:20+00:00",
    "detalle_actualizado": "2026-12-22T15:05:21+00:00",
    "primera_deteccion": "2026-12-17T22:05:13+00:00",
    "area": "capacitacion",
@@ -441,7 +482,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T15:05:21+00:00",
+   "ultima_actualizacion": "2026-12-22T16:05:20+00:00",
    "detalle_actualizado": "2026-12-22T15:05:21+00:00",
    "primera_deteccion": "2026-12-11T20:05:18+00:00",
    "area": "tienda",
@@ -570,7 +611,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T15:05:21+00:00",
+   "ultima_actualizacion": "2026-12-22T16:05:20+00:00",
    "detalle_actualizado": "2026-12-18T09:05:15+00:00",
    "primera_deteccion": "2026-12-14T14:05:24+00:00",
    "area": "tienda",
@@ -604,7 +645,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T15:05:21+00:00",
+   "ultima_actualizacion": "2026-12-22T16:05:20+00:00",
    "detalle_actualizado": "2026-12-22T15:05:21+00:00",
    "primera_deteccion": "2026-12-18T21:02:25+00:00",
    "area": "tienda",
@@ -644,8 +685,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T15:05:21+00:00",
-   "detalle_actualizado": "2026-12-22T15:05:21+00:00",
+   "ultima_actualizacion": "2026-12-22T16:05:20+00:00",
+   "detalle_actualizado": "2026-12-22T16:05:20+00:00",
    "primera_deteccion": "2026-12-21T20:05:15+00:00",
    "area": "tienda",
    "relevancia": "baja",
@@ -679,7 +720,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T15:05:21+00:00",
+   "ultima_actualizacion": "2026-12-22T16:05:20+00:00",
    "detalle_actualizado": "2026-12-22T14:05:15+00:00",
    "primera_deteccion": "2026-12-18T18:05:16+00:00",
    "area": "servicios",
@@ -726,7 +767,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T15:05:21+00:00",
+   "ultima_actualizacion": "2026-12-22T16:05:20+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-16T14:05:11+00:00",
    "area": "tienda",
@@ -761,7 +802,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T15:05:21+00:00",
+   "ultima_actualizacion": "2026-12-22T16:05:20+00:00",
    "detalle_actualizado": "2026-12-18T16:44:00+00:00",
    "primera_deteccion": "2026-12-17T21:05:17+00:00",
    "area": "servicios",
@@ -21859,8 +21900,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T07:05:34+00:00",
-   "detalle_actualizado": "2026-12-22T07:05:34+00:00",
+   "ultima_actualizacion": "2026-12-22T16:05:20+00:00",
+   "detalle_actualizado": "2026-12-22T16:05:20+00:00",
    "primera_deteccion": "2026-12-07T18:05:15+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -22152,8 +22193,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T07:05:34+00:00",
-   "detalle_actualizado": "2026-12-22T07:05:34+00:00",
+   "ultima_actualizacion": "2026-12-22T16:05:20+00:00",
+   "detalle_actualizado": "2026-12-22T16:05:20+00:00",
    "primera_deteccion": "2026-12-02T16:05:14+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22442,8 +22483,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T07:05:34+00:00",
-   "detalle_actualizado": "2026-12-22T07:05:34+00:00",
+   "ultima_actualizacion": "2026-12-22T16:05:20+00:00",
+   "detalle_actualizado": "2026-12-22T16:05:20+00:00",
    "primera_deteccion": "2026-12-11T17:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22534,8 +22575,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T07:05:34+00:00",
-   "detalle_actualizado": "2026-12-22T07:05:34+00:00",
+   "ultima_actualizacion": "2026-12-22T16:05:20+00:00",
+   "detalle_actualizado": "2026-12-22T16:05:20+00:00",
    "primera_deteccion": "2026-12-11T14:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22548,11 +22589,11 @@
    "origen": "api",
    "codigo": "48-155-COT26",
    "nombre": "Adquisición de equipos de audio, vídeo y tecnología.",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "adjudicada",
+   "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-11T15:45:00-03:00",
    "fecha_cierre": "2026-12-15T18:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-15 18:05",
+   "fecha_ultimo_cambio": "2026-12-22 11:00",
    "organismo": "SERVICIO DE VIVIENDA Y URBANIZACION AREA METROPOLITANA",
    "unidad": "SERVIU Metropolitano",
    "region": "Región Metropolitana de Santiago",
@@ -22584,13 +22625,22 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T07:05:34+00:00",
-   "detalle_actualizado": "2026-12-22T07:05:34+00:00",
+   "ultima_actualizacion": "2026-12-22T16:05:20+00:00",
+   "detalle_actualizado": "2026-12-22T16:05:20+00:00",
    "primera_deteccion": "2026-12-11T19:05:21+00:00",
    "area": "tienda",
    "relevancia": "baja",
    "coincide_en": "mencion",
-   "cambio_estado": "2026-12-15T21:05:12+00:00"
+   "cambio_estado": "2026-12-22T16:05:20+00:00",
+   "resultado": {
+    "ofertas": 10,
+    "oferta_minima": 3722211.0,
+    "ganador": {
+     "nombre": "SERVICIOS MAPUE SPA",
+     "monto": 6033300.0,
+     "es_aereo": false
+    }
+   }
   },
   {
    "id": "CA:638-118-COT26",
@@ -22720,8 +22770,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T07:05:34+00:00",
-   "detalle_actualizado": "2026-12-22T07:05:34+00:00",
+   "ultima_actualizacion": "2026-12-22T16:05:20+00:00",
+   "detalle_actualizado": "2026-12-22T16:05:20+00:00",
    "primera_deteccion": "2026-12-15T14:05:10+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22763,8 +22813,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T07:05:34+00:00",
-   "detalle_actualizado": "2026-12-22T07:05:34+00:00",
+   "ultima_actualizacion": "2026-12-22T16:05:20+00:00",
+   "detalle_actualizado": "2026-12-22T16:05:20+00:00",
    "primera_deteccion": "2026-12-04T12:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23036,11 +23086,11 @@
    "origen": "api",
    "codigo": "1602-156-COT26",
    "nombre": "Adquisición de un (01) sistema aéreo no tripulado (RPAS) con sistema de posicionamiento (207 dgv)",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "adjudicada",
+   "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-16T14:40:00-03:00",
    "fecha_cierre": "2026-12-17T15:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-17 15:05",
+   "fecha_ultimo_cambio": "2026-12-22 09:10",
    "organismo": "DIRECCION GENERAL DE AERONAUTICA CIVIL",
    "unidad": "UNIDAD DE COMPRA SERVICIOS GENERALES",
    "region": "Región Metropolitana de Santiago",
@@ -23066,13 +23116,22 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T07:05:34+00:00",
-   "detalle_actualizado": "2026-12-22T07:05:34+00:00",
+   "ultima_actualizacion": "2026-12-22T16:05:20+00:00",
+   "detalle_actualizado": "2026-12-22T16:05:20+00:00",
    "primera_deteccion": "2026-12-16T18:05:38+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo",
-   "cambio_estado": "2026-12-17T18:05:13+00:00"
+   "cambio_estado": "2026-12-22T16:05:20+00:00",
+   "resultado": {
+    "ofertas": 3,
+    "oferta_minima": 6394363.0,
+    "ganador": {
+     "nombre": "FLYDRONE SPA",
+     "monto": 6394363.0,
+     "es_aereo": false
+    }
+   }
   },
   {
    "id": "CA:696954-101-COT26",
@@ -23213,8 +23272,8 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-22T07:05:34+00:00",
-   "detalle_actualizado": "2026-12-22T07:05:34+00:00",
+   "ultima_actualizacion": "2026-12-22T16:05:20+00:00",
+   "detalle_actualizado": "2026-12-22T16:05:20+00:00",
    "primera_deteccion": "2026-12-15T20:05:14+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -23491,8 +23550,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T07:05:34+00:00",
-   "detalle_actualizado": "2026-12-22T07:05:34+00:00",
+   "ultima_actualizacion": "2026-12-22T16:05:20+00:00",
+   "detalle_actualizado": "2026-12-22T16:05:20+00:00",
    "primera_deteccion": "2026-12-16T18:49:21+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23580,8 +23639,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T07:05:34+00:00",
-   "detalle_actualizado": "2026-12-22T07:05:34+00:00",
+   "ultima_actualizacion": "2026-12-22T16:05:20+00:00",
+   "detalle_actualizado": "2026-12-22T16:05:20+00:00",
    "primera_deteccion": "2026-12-17T14:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23623,8 +23682,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T07:05:34+00:00",
-   "detalle_actualizado": "2026-12-22T07:05:34+00:00",
+   "ultima_actualizacion": "2026-12-22T16:05:20+00:00",
+   "detalle_actualizado": "2026-12-22T16:05:20+00:00",
    "primera_deteccion": "2026-12-15T21:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23854,8 +23913,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T07:05:34+00:00",
-   "detalle_actualizado": "2026-12-22T07:05:34+00:00",
+   "ultima_actualizacion": "2026-12-22T16:05:20+00:00",
+   "detalle_actualizado": "2026-12-22T16:05:20+00:00",
    "primera_deteccion": "2026-12-18T18:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23868,11 +23927,11 @@
    "origen": "api",
    "codigo": "1305541-33-COT26",
    "nombre": "ADQUISICIÓN DE DRON Y CAPACITACIÓN PARA LA UNIDAD DE COMUNICACIONES DEL SERVICIO LOCAL DE EDUCACIÓN PÚBLICA LOS LIBERTADORES",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "adjudicada",
+   "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-17T13:16:00-03:00",
    "fecha_cierre": "2026-12-21T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-21 12:05",
+   "fecha_ultimo_cambio": "2026-12-22 12:50",
    "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA LOS LIBERTADORES",
    "unidad": "COMPRAS Y LICITACIONES",
    "region": "Región Metropolitana de Santiago",
@@ -23897,13 +23956,22 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T07:05:34+00:00",
-   "detalle_actualizado": "2026-12-22T07:05:34+00:00",
+   "ultima_actualizacion": "2026-12-22T16:05:20+00:00",
+   "detalle_actualizado": "2026-12-22T16:05:20+00:00",
    "primera_deteccion": "2026-12-17T17:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo",
-   "cambio_estado": "2026-12-21T16:05:16+00:00"
+   "cambio_estado": "2026-12-22T16:05:20+00:00",
+   "resultado": {
+    "ofertas": 2,
+    "oferta_minima": 1600000.0,
+    "ganador": {
+     "nombre": "GEOSERENA SPA",
+     "monto": 1600000.0,
+     "es_aereo": false
+    }
+   }
   },
   {
    "id": "CA:4629-70-COT26",
@@ -23939,8 +24007,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T07:05:34+00:00",
-   "detalle_actualizado": "2026-12-22T07:05:34+00:00",
+   "ultima_actualizacion": "2026-12-22T16:05:20+00:00",
+   "detalle_actualizado": "2026-12-22T16:05:20+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -23986,17 +24054,17 @@
    "origen": "api",
    "codigo": "1431841-1682-COT26",
    "nombre": "SM 46958   MANTENCION PREVENTIVA Y CALIBRACION DE DRON",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada (plazo vencido)",
+   "estado": "adjudicada",
+   "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-10T12:59:00-03:00",
    "fecha_cierre": "2026-12-22T07:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-16 10:05",
+   "fecha_ultimo_cambio": "2026-12-22 12:40",
    "organismo": "MUNICIPALIDAD DE RECOLETA",
    "unidad": "DIRECCION  DE COMPRAS PUBLICAS",
    "region": "Región Metropolitana de Santiago",
    "monto": 100000.0,
    "moneda": "CLP",
-   "ofertas": 0,
+   "ofertas": 1,
    "url": "https://buscador.mercadopublico.cl/ficha?code=1431841-1682-COT26",
    "descripcion": "Se adjudicará al pack completo, obligación adjuntar cotización propia valorizada por item,\nLa empresa debe contar con giro comercial acorde a la naturaleza del requerimiento, no obstante lo anterior la municipalidad,en resguardo de sus intereses,\npodrá adjudicar la compra a un oferente que, no contando con el giro comercial ofrezca lo requerido a un menor valor respecto de quienes eventualmente cumplan con lo solicitado, ver anexo con lo requerido.",
    "direccion_entrega": "AV  RECOLETA  2774    DISEHU ",
@@ -24017,12 +24085,22 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T07:05:34+00:00",
-   "detalle_actualizado": "2026-12-22T07:05:34+00:00",
+   "ultima_actualizacion": "2026-12-22T16:05:20+00:00",
+   "detalle_actualizado": "2026-12-22T16:05:20+00:00",
    "primera_deteccion": "2026-12-10T16:05:12+00:00",
    "area": "gestion",
    "relevancia": "alta",
-   "coincide_en": "titulo"
+   "coincide_en": "titulo",
+   "resultado": {
+    "ofertas": 1,
+    "oferta_minima": 41650.0,
+    "ganador": {
+     "nombre": "GEOCOM S A",
+     "monto": 41650.0,
+     "es_aereo": false
+    }
+   },
+   "cambio_estado": "2026-12-22T16:05:20+00:00"
   },
   {
    "id": "LIC:4473-28-LE26",
@@ -24068,16 +24146,16 @@
    "codigo": "2736-571-COT26",
    "nombre": "Paracaida Dron",
    "estado": "cerrada",
-   "estado_glosa": "Cerrada (plazo vencido)",
+   "estado_glosa": "Cerrada",
    "fecha_publicacion": "2026-12-18T12:56:00-03:00",
    "fecha_cierre": "2026-12-22T11:11:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-18 13:00",
+   "fecha_ultimo_cambio": "2026-12-22 11:15",
    "organismo": "I MUNICIPALIDAD DE ANGOL",
    "unidad": "MUNICIPAL",
    "region": "Región de la Araucanía ",
    "monto": 2200000.0,
    "moneda": "CLP",
-   "ofertas": 0,
+   "ofertas": 5,
    "url": "https://buscador.mercadopublico.cl/ficha?code=2736-571-COT26",
    "descripcion": "Paracaida para Dron de la Oficina de Seguridad Pública. Solicita Sr. Felipe Fernández Pineda Encargado Oficina de Seguridad Pública. OC CALM.",
    "direccion_entrega": "Caupolicán 49",
@@ -24097,8 +24175,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T07:05:34+00:00",
-   "detalle_actualizado": "2026-12-22T07:05:34+00:00",
+   "ultima_actualizacion": "2026-12-22T16:05:20+00:00",
+   "detalle_actualizado": "2026-12-22T16:05:20+00:00",
    "primera_deteccion": "2026-12-18T16:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
