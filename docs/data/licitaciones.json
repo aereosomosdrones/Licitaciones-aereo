@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-22T20:05:15+00:00",
- "proxima_actualizacion": "2026-12-22T21:05:15+00:00",
+ "generado": "2026-12-22T21:05:16+00:00",
+ "proxima_actualizacion": "2026-12-22T22:05:16+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-22T20:05:15+00:00",
-   "errores_detalle": 21,
+   "ultima_ok": "2026-12-22T21:05:16+00:00",
+   "errores_detalle": 25,
    "advertencias": [],
-   "revisadas": 3715,
-   "detalles_consultados": 28,
-   "pendientes_por_revisar": 929
+   "revisadas": 3741,
+   "detalles_consultados": 27,
+   "pendientes_por_revisar": 959
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-22T20:05:15+00:00",
+   "ultima_ok": "2026-12-22T21:05:16+00:00",
    "errores_detalle": 0,
    "advertencias": [],
    "revisadas": 8,
-   "detalles_consultados": 13,
+   "detalles_consultados": 9,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -80,47 +80,6 @@
  "por_revisar": [],
  "items": [
   {
-   "id": "CA:4609-369-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "4609-369-COT26",
-   "nombre": "SERVICIO DE CAPACITACION",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-21T17:13:00-03:00",
-   "fecha_cierre": "2026-12-22T17:15:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-21 17:15",
-   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
-   "unidad": "Finanzas",
-   "region": "Región Aysén del General Carlos Ibáñez del Campo",
-   "monto": 3200000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=4609-369-COT26",
-   "descripcion": "COTIZACION SERVICIO DE CAPACITACION OPERACION DE DRONES AGRICOLAS",
-   "direccion_entrega": "MALLIN GRANDE, Chile Chico, Región Aysén del General Carlos Ibáñez del Campo",
-   "plazo_entrega_dias": 10,
-   "productos": [
-    "Capacitaciones directas en el concesionario — SERVICIO DE CAPACITACION EN OPERACION DE DRONES AGRICOLAS, INCLUYENDO ALIMENTACION Y TRASLADO. (Detalle en TDR adjunto)."
-   ],
-   "adjuntos": [
-    "Solicitud Orden de Compra N° 00002-2026.pdf",
-    "Términos de Referencia N° 00094-2026.pdf"
-   ],
-   "terminos": [
-    "Dron"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-22T20:05:15+00:00",
-   "detalle_actualizado": "2026-12-22T20:05:15+00:00",
-   "primera_deteccion": "2026-12-21T20:05:15+00:00",
-   "area": "capacitacion",
-   "relevancia": "alta",
-   "coincide_en": "detalle"
-  },
-  {
    "id": "CA:728-93-COT26",
    "fuente": "compra_agil",
    "origen": "api",
@@ -156,8 +115,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T20:05:15+00:00",
-   "detalle_actualizado": "2026-12-22T20:05:15+00:00",
+   "ultima_actualizacion": "2026-12-22T21:05:16+00:00",
+   "detalle_actualizado": "2026-12-22T21:05:16+00:00",
    "primera_deteccion": "2026-12-22T13:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -200,8 +159,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T20:05:15+00:00",
-   "detalle_actualizado": "2026-12-22T20:05:15+00:00",
+   "ultima_actualizacion": "2026-12-22T21:05:16+00:00",
+   "detalle_actualizado": "2026-12-22T21:05:16+00:00",
    "primera_deteccion": "2026-12-22T15:05:21+00:00",
    "area": "servicios",
    "relevancia": "baja",
@@ -245,8 +204,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T20:05:15+00:00",
-   "detalle_actualizado": "2026-12-22T20:05:15+00:00",
+   "ultima_actualizacion": "2026-12-22T21:05:16+00:00",
+   "detalle_actualizado": "2026-12-22T21:05:16+00:00",
    "primera_deteccion": "2026-12-21T14:53:45+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -286,8 +245,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T20:05:15+00:00",
-   "detalle_actualizado": "2026-12-22T20:05:15+00:00",
+   "ultima_actualizacion": "2026-12-22T21:05:16+00:00",
+   "detalle_actualizado": "2026-12-22T21:05:16+00:00",
    "primera_deteccion": "2026-12-22T16:05:20+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -329,7 +288,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T20:05:15+00:00",
+   "ultima_actualizacion": "2026-12-22T21:05:16+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
@@ -370,8 +329,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T20:05:15+00:00",
-   "detalle_actualizado": "2026-12-22T20:05:15+00:00",
+   "ultima_actualizacion": "2026-12-22T21:05:16+00:00",
+   "detalle_actualizado": "2026-12-22T21:05:16+00:00",
    "primera_deteccion": "2026-12-22T13:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -405,7 +364,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T20:05:15+00:00",
+   "ultima_actualizacion": "2026-12-22T21:05:16+00:00",
    "detalle_actualizado": "2026-12-22T15:05:21+00:00",
    "primera_deteccion": "2026-12-17T22:05:13+00:00",
    "area": "capacitacion",
@@ -440,12 +399,53 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T20:05:15+00:00",
+   "ultima_actualizacion": "2026-12-22T21:05:16+00:00",
    "detalle_actualizado": "2026-12-22T15:05:21+00:00",
    "primera_deteccion": "2026-12-11T20:05:18+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:4609-369-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "4609-369-COT26",
+   "nombre": "SERVICIO DE CAPACITACION",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-21T17:13:00-03:00",
+   "fecha_cierre": "2026-12-23T17:16:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-22 17:20",
+   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
+   "unidad": "Finanzas",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 3200000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=4609-369-COT26",
+   "descripcion": "COTIZACION SERVICIO DE CAPACITACION OPERACION DE DRONES AGRICOLAS",
+   "direccion_entrega": "MALLIN GRANDE, Chile Chico, Región Aysén del General Carlos Ibáñez del Campo",
+   "plazo_entrega_dias": 10,
+   "productos": [
+    "Capacitaciones directas en el concesionario — SERVICIO DE CAPACITACION EN OPERACION DE DRONES AGRICOLAS, INCLUYENDO ALIMENTACION Y TRASLADO. (Detalle en TDR adjunto)."
+   ],
+   "adjuntos": [
+    "Solicitud Orden de Compra N° 00002-2026.pdf",
+    "Términos de Referencia N° 00094-2026.pdf"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-22T21:05:16+00:00",
+   "detalle_actualizado": "2026-12-22T21:05:16+00:00",
+   "primera_deteccion": "2026-12-21T20:05:15+00:00",
+   "area": "capacitacion",
+   "relevancia": "alta",
+   "coincide_en": "detalle"
   },
   {
    "id": "CA:4032-38-COT26",
@@ -569,7 +569,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T20:05:15+00:00",
+   "ultima_actualizacion": "2026-12-22T21:05:16+00:00",
    "detalle_actualizado": "2026-12-18T09:05:15+00:00",
    "primera_deteccion": "2026-12-14T14:05:24+00:00",
    "area": "tienda",
@@ -603,7 +603,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T20:05:15+00:00",
+   "ultima_actualizacion": "2026-12-22T21:05:16+00:00",
    "detalle_actualizado": "2026-12-22T15:05:21+00:00",
    "primera_deteccion": "2026-12-18T21:02:25+00:00",
    "area": "tienda",
@@ -643,8 +643,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T20:05:15+00:00",
-   "detalle_actualizado": "2026-12-22T20:05:15+00:00",
+   "ultima_actualizacion": "2026-12-22T21:05:16+00:00",
+   "detalle_actualizado": "2026-12-22T21:05:16+00:00",
    "primera_deteccion": "2026-12-21T20:05:15+00:00",
    "area": "tienda",
    "relevancia": "baja",
@@ -678,7 +678,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T20:05:15+00:00",
+   "ultima_actualizacion": "2026-12-22T21:05:16+00:00",
    "detalle_actualizado": "2026-12-22T20:05:15+00:00",
    "primera_deteccion": "2026-12-18T18:05:16+00:00",
    "area": "servicios",
@@ -725,7 +725,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T20:05:15+00:00",
+   "ultima_actualizacion": "2026-12-22T21:05:16+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-16T14:05:11+00:00",
    "area": "tienda",
@@ -760,7 +760,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T20:05:15+00:00",
+   "ultima_actualizacion": "2026-12-22T21:05:16+00:00",
    "detalle_actualizado": "2026-12-18T16:44:00+00:00",
    "primera_deteccion": "2026-12-17T21:05:17+00:00",
    "area": "servicios",
@@ -24173,8 +24173,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-22T20:05:15+00:00",
-   "detalle_actualizado": "2026-12-22T20:05:15+00:00",
+   "ultima_actualizacion": "2026-12-22T21:05:16+00:00",
+   "detalle_actualizado": "2026-12-22T21:05:16+00:00",
    "primera_deteccion": "2026-12-21T16:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
