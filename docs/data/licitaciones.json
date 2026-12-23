@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-23T19:52:41+00:00",
- "proxima_actualizacion": "2026-12-23T20:52:41+00:00",
+ "generado": "2026-12-23T21:05:36+00:00",
+ "proxima_actualizacion": "2026-12-23T22:05:36+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-23T19:52:41+00:00",
+   "ultima_ok": "2026-12-23T21:05:36+00:00",
    "errores_detalle": 24,
    "advertencias": [],
-   "revisadas": 3772,
-   "detalles_consultados": 29,
-   "pendientes_por_revisar": 1191
+   "revisadas": 3807,
+   "detalles_consultados": 25,
+   "pendientes_por_revisar": 1249
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-23T19:52:41+00:00",
+   "ultima_ok": "2026-12-23T21:05:36+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 13,
-   "detalles_consultados": 15,
+   "revisadas": 14,
+   "detalles_consultados": 18,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -76,7 +76,9 @@
    "categoria": "derivado"
   }
  ],
- "nuevas_en_esta_ejecucion": [],
+ "nuevas_en_esta_ejecucion": [
+  "CA:2460-1231-COT26"
+ ],
  "por_revisar": [
   {
    "id": "CA:898-1407-COT26",
@@ -105,130 +107,23 @@
    "adjuntos": [
     "Requerimiento_Compra_Agil_.pdf"
    ]
+  },
+  {
+   "id": "CA:4907-27-COT26",
+   "codigo": "4907-27-COT26",
+   "nombre": "JORNADA DE CAPACITACION E INTEGRACION",
+   "organismo": "SERVICIO NACIONAL DEL PATRIMONIO CULTURAL",
+   "region": "Región Metropolitana de Santiago",
+   "fecha_publicacion": "2026-12-23T17:12:00-03:00",
+   "fecha_cierre": "2026-12-24T17:15:00-03:00",
+   "monto": 2000000.0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=4907-27-COT26",
+   "adjuntos": [
+    "Requerimiento_Compra_Agil_2.0.pdf"
+   ]
   }
  ],
  "items": [
-  {
-   "id": "LIC:2343-39-LE26",
-   "fuente": "licitacion",
-   "codigo": "2343-39-LE26",
-   "nombre": "2 AERONAVES PILOTEADAS A DISTANCIA",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_cierre": "2026-12-23T17:00:00-03:00",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2343-39-LE26",
-   "descripcion": "La Ilustre Municipalidad de Santiago, en adelante la “Municipalidad”, en el cumplimiento de sus funciones establecidas en la Ley N°18.695, Orgánica Constitucional de Municipalidades, requiere contratar la “ADQUISICIÓN DE DOS 2 AERONAVES PILOTADAS A DISTANCIA”.",
-   "organismo": "I MUNICIPALIDAD DE SANTIAGO",
-   "unidad": "DEPARTAMENTO DE COMPRAS",
-   "region": "Región Metropolitana de Santiago",
-   "comuna": "Santiago",
-   "fecha_publicacion": "2026-12-11T16:08:49-03:00",
-   "fecha_adjudicacion": "2027-01-19T16:30:00-03:00",
-   "monto": 16500000.0,
-   "moneda": "CLP",
-   "tipo": "LE",
-   "productos": [
-    "Aeronave de reconocimiento o vigilancia — Aeronaves piloteadas a distancia según lo establecido en las bases."
-   ],
-   "terminos": [
-    "Aeronave no tripulada"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-23T19:52:41+00:00",
-   "detalle_actualizado": "2026-12-23T19:05:16+00:00",
-   "primera_deteccion": "2026-12-11T20:05:18+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
-  {
-   "id": "CA:4609-369-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "4609-369-COT26",
-   "nombre": "SERVICIO DE CAPACITACION",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-21T17:13:00-03:00",
-   "fecha_cierre": "2026-12-23T17:16:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-22 17:20",
-   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
-   "unidad": "Finanzas",
-   "region": "Región Aysén del General Carlos Ibáñez del Campo",
-   "monto": 3200000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=4609-369-COT26",
-   "descripcion": "COTIZACION SERVICIO DE CAPACITACION OPERACION DE DRONES AGRICOLAS",
-   "direccion_entrega": "MALLIN GRANDE, Chile Chico, Región Aysén del General Carlos Ibáñez del Campo",
-   "plazo_entrega_dias": 10,
-   "productos": [
-    "Capacitaciones directas en el concesionario — SERVICIO DE CAPACITACION EN OPERACION DE DRONES AGRICOLAS, INCLUYENDO ALIMENTACION Y TRASLADO. (Detalle en TDR adjunto)."
-   ],
-   "adjuntos": [
-    "Solicitud Orden de Compra N° 00002-2026.pdf",
-    "Términos de Referencia N° 00094-2026.pdf"
-   ],
-   "terminos": [
-    "Dron"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-23T19:52:41+00:00",
-   "detalle_actualizado": "2026-12-23T19:52:41+00:00",
-   "primera_deteccion": "2026-12-21T20:05:15+00:00",
-   "area": "capacitacion",
-   "relevancia": "alta",
-   "coincide_en": "detalle"
-  },
-  {
-   "id": "CA:4032-38-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "4032-38-COT26",
-   "nombre": "FOTOGRAMETRÍA AÉREA HUILLINCÓ",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-15T09:37:00-03:00",
-   "fecha_cierre": "2026-12-23T17:49:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-21T15:30:00.813Z",
-   "organismo": "I MUNICIPALIDAD DE CANETE",
-   "unidad": "Secplan",
-   "region": "Región del Biobío ",
-   "monto": 5000000.0,
-   "moneda": "CLP",
-   "ofertas": 3,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=4032-38-COT26",
-   "descripcion": "Contratación del servicio de levantamiento aerofotogramétrico mediante aeronaves pilotadas a distancia (RPAS), con apoyo terrestre GNSS o avión tripulado, según extensión, para el sector rural de Huillinco",
-   "direccion_entrega": "Arturo Prat 220",
-   "plazo_entrega_dias": 22,
-   "productos": [
-    "Fotogrametría — CONSULTORÍA SERVICIO DE FOTOGRAMETRIA AEREA HUILLINCO, COMUNA DE CAÑETE (de acuerdo a Términos de Referencia adjuntos)"
-   ],
-   "adjuntos": [
-    "Ubicación.pdf",
-    "TDR--CONSULTORÍA--SERVICIO-DE-FOTOGRAMETRIA--AEREA-HUILLINCO-vb-i.pdf"
-   ],
-   "terminos": [
-    "RPA / RPAS",
-    "Aeronave no tripulada",
-    "Fotogrametría / ortomosaico"
-   ],
-   "categorias": [
-    "derivado",
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-23T08:05:35+00:00",
-   "detalle_actualizado": "2026-12-22T07:05:34+00:00",
-   "primera_deteccion": "2026-12-15T13:05:15+00:00",
-   "area": "servicios",
-   "relevancia": "alta",
-   "coincide_en": "titulo",
-   "cambio_estado": "2026-12-22T01:05:18+00:00"
-  },
   {
    "id": "CA:645-55-COT26",
    "fuente": "compra_agil",
@@ -306,7 +201,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T19:52:41+00:00",
+   "ultima_actualizacion": "2026-12-23T21:05:36+00:00",
    "detalle_actualizado": "2026-12-18T09:05:15+00:00",
    "primera_deteccion": "2026-12-14T14:05:24+00:00",
    "area": "tienda",
@@ -340,7 +235,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T19:52:41+00:00",
+   "ultima_actualizacion": "2026-12-23T21:05:36+00:00",
    "detalle_actualizado": "2026-12-23T19:05:16+00:00",
    "primera_deteccion": "2026-12-18T21:02:25+00:00",
    "area": "tienda",
@@ -387,8 +282,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T19:52:41+00:00",
-   "detalle_actualizado": "2026-12-23T19:52:41+00:00",
+   "ultima_actualizacion": "2026-12-23T21:05:36+00:00",
+   "detalle_actualizado": "2026-12-23T21:05:36+00:00",
    "primera_deteccion": "2026-12-23T13:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -427,8 +322,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T19:52:41+00:00",
-   "detalle_actualizado": "2026-12-23T19:52:41+00:00",
+   "ultima_actualizacion": "2026-12-23T21:05:36+00:00",
+   "detalle_actualizado": "2026-12-23T21:05:36+00:00",
    "primera_deteccion": "2026-12-21T20:05:15+00:00",
    "area": "tienda",
    "relevancia": "baja",
@@ -468,8 +363,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T19:52:41+00:00",
-   "detalle_actualizado": "2026-12-23T19:52:41+00:00",
+   "ultima_actualizacion": "2026-12-23T21:05:36+00:00",
+   "detalle_actualizado": "2026-12-23T21:05:36+00:00",
    "primera_deteccion": "2026-12-23T15:05:32+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -511,8 +406,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T19:52:41+00:00",
-   "detalle_actualizado": "2026-12-23T19:52:41+00:00",
+   "ultima_actualizacion": "2026-12-23T21:05:36+00:00",
+   "detalle_actualizado": "2026-12-23T21:05:36+00:00",
    "primera_deteccion": "2026-12-23T14:05:17+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -554,8 +449,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T19:52:41+00:00",
-   "detalle_actualizado": "2026-12-23T19:52:41+00:00",
+   "ultima_actualizacion": "2026-12-23T21:05:36+00:00",
+   "detalle_actualizado": "2026-12-23T21:05:36+00:00",
    "primera_deteccion": "2026-12-22T13:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -597,10 +492,51 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T19:52:41+00:00",
-   "detalle_actualizado": "2026-12-23T19:52:41+00:00",
+   "ultima_actualizacion": "2026-12-23T21:05:36+00:00",
+   "detalle_actualizado": "2026-12-23T21:05:36+00:00",
    "primera_deteccion": "2026-12-23T16:05:17+00:00",
    "area": "otros",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:2460-1231-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "2460-1231-COT26",
+   "nombre": "Adquisición de Batería de Dron para Comunicaciones",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-23T17:14:00-03:00",
+   "fecha_cierre": "2026-12-28T10:30:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-23 17:15",
+   "organismo": "I MUNICIPALIDAD DE PROVIDENCIA",
+   "unidad": "Dirección de Administración y Finanzas",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 224990.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=2460-1231-COT26",
+   "descripcion": "El oferente deberá indicar plazo de entrega (días hábiles), adjuntar ficha técnica del producto ofertado o cotización propia con detalle o bien indicar marca y modelo. Considera Condiciones Administrativas. El valor ofertado debe incluir el despacho de los producto. Los productos se recepcionarán con Guía de Despacho. Los proveedores seleccionados sólo podrá facturar una vez que la Orden de Compra correspondiente se encuentre en estado \"Recepción Conforme” en el Portal.",
+   "direccion_entrega": " Pedro de Valdivia N°963",
+   "plazo_entrega_dias": 10,
+   "productos": [
+    "Baterías de litio — Batería para Dron, según Ficha técnica adjunta y Condiciones Administrativas adjuntas."
+   ],
+   "adjuntos": [
+    "Condiciones administrativas.docx",
+    "FICHA TÉCNICA BATERÍA PARA DRON.docx"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-23T21:05:36+00:00",
+   "detalle_actualizado": "2026-12-23T21:05:36+00:00",
+   "primera_deteccion": "2026-12-23T21:05:36+00:00",
+   "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo"
   },
@@ -642,8 +578,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T19:52:41+00:00",
-   "detalle_actualizado": "2026-12-23T19:52:41+00:00",
+   "ultima_actualizacion": "2026-12-23T21:05:36+00:00",
+   "detalle_actualizado": "2026-12-23T21:05:36+00:00",
    "primera_deteccion": "2026-12-21T14:53:45+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -677,8 +613,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T19:52:41+00:00",
-   "detalle_actualizado": "2026-12-23T15:05:32+00:00",
+   "ultima_actualizacion": "2026-12-23T21:05:36+00:00",
+   "detalle_actualizado": "2026-12-23T21:05:36+00:00",
    "primera_deteccion": "2026-12-18T18:05:16+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -724,7 +660,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T19:52:41+00:00",
+   "ultima_actualizacion": "2026-12-23T21:05:36+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-16T14:05:11+00:00",
    "area": "tienda",
@@ -759,7 +695,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T19:52:41+00:00",
+   "ultima_actualizacion": "2026-12-23T21:05:36+00:00",
    "detalle_actualizado": "2026-12-18T16:44:00+00:00",
    "primera_deteccion": "2026-12-17T21:05:17+00:00",
    "area": "servicios",
@@ -781,7 +717,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T19:52:41+00:00",
+   "ultima_actualizacion": "2026-12-23T21:05:36+00:00",
    "primera_deteccion": "2026-12-23T19:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -7929,8 +7865,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T13:05:15+00:00",
-   "detalle_actualizado": "2026-12-23T13:05:15+00:00",
+   "ultima_actualizacion": "2026-12-23T21:05:36+00:00",
+   "detalle_actualizado": "2026-12-23T21:05:36+00:00",
    "primera_deteccion": "2026-10-15T20:05:12+00:00",
    "cambio_estado": "2026-10-17T20:05:10+00:00",
    "origen": "api",
@@ -24184,7 +24120,7 @@
    "estado_glosa": "Cerrada",
    "fecha_publicacion": "2026-12-21T12:16:00-03:00",
    "fecha_cierre": "2026-12-22T15:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-22T15:05:01.070Z",
+   "fecha_ultimo_cambio": "2026-12-22 15:05",
    "organismo": "POLICIA DE INVESTIGACIONES DE CHILE",
    "unidad": "DEPARTAMENTO ADMINISTRATIVO",
    "region": "Región Metropolitana de Santiago",
@@ -24207,8 +24143,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T19:52:41+00:00",
-   "detalle_actualizado": "2026-12-23T12:05:17+00:00",
+   "ultima_actualizacion": "2026-12-23T21:05:36+00:00",
+   "detalle_actualizado": "2026-12-23T21:05:36+00:00",
    "primera_deteccion": "2026-12-21T16:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -24252,8 +24188,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T19:52:41+00:00",
-   "detalle_actualizado": "2026-12-23T19:52:41+00:00",
+   "ultima_actualizacion": "2026-12-23T21:05:36+00:00",
+   "detalle_actualizado": "2026-12-23T21:05:36+00:00",
    "primera_deteccion": "2026-12-22T15:05:21+00:00",
    "area": "servicios",
    "relevancia": "baja",
@@ -24303,8 +24239,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T19:52:41+00:00",
-   "detalle_actualizado": "2026-12-23T19:52:41+00:00",
+   "ultima_actualizacion": "2026-12-23T21:05:36+00:00",
+   "detalle_actualizado": "2026-12-23T21:05:36+00:00",
    "primera_deteccion": "2026-12-22T16:05:20+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -24388,8 +24324,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T19:52:41+00:00",
-   "detalle_actualizado": "2026-12-23T19:52:41+00:00",
+   "ultima_actualizacion": "2026-12-23T21:05:36+00:00",
+   "detalle_actualizado": "2026-12-23T21:05:36+00:00",
    "primera_deteccion": "2026-12-22T13:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -24432,6 +24368,132 @@
    "coincide_en": "titulo"
   },
   {
+   "id": "LIC:2343-39-LE26",
+   "fuente": "licitacion",
+   "codigo": "2343-39-LE26",
+   "nombre": "2 AERONAVES PILOTEADAS A DISTANCIA",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada (plazo vencido)",
+   "fecha_cierre": "2026-12-23T17:00:00-03:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2343-39-LE26",
+   "descripcion": "La Ilustre Municipalidad de Santiago, en adelante la “Municipalidad”, en el cumplimiento de sus funciones establecidas en la Ley N°18.695, Orgánica Constitucional de Municipalidades, requiere contratar la “ADQUISICIÓN DE DOS 2 AERONAVES PILOTADAS A DISTANCIA”.",
+   "organismo": "I MUNICIPALIDAD DE SANTIAGO",
+   "unidad": "DEPARTAMENTO DE COMPRAS",
+   "region": "Región Metropolitana de Santiago",
+   "comuna": "Santiago",
+   "fecha_publicacion": "2026-12-11T16:08:49-03:00",
+   "fecha_adjudicacion": "2027-01-19T16:30:00-03:00",
+   "monto": 16500000.0,
+   "moneda": "CLP",
+   "tipo": "LE",
+   "productos": [
+    "Aeronave de reconocimiento o vigilancia — Aeronaves piloteadas a distancia según lo establecido en las bases."
+   ],
+   "terminos": [
+    "Aeronave no tripulada"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-23T19:52:41+00:00",
+   "detalle_actualizado": "2026-12-23T19:05:16+00:00",
+   "primera_deteccion": "2026-12-11T20:05:18+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:4609-369-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "4609-369-COT26",
+   "nombre": "SERVICIO DE CAPACITACION",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-21T17:13:00-03:00",
+   "fecha_cierre": "2026-12-23T17:16:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-23 17:20",
+   "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
+   "unidad": "Finanzas",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": 3200000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=4609-369-COT26",
+   "descripcion": "COTIZACION SERVICIO DE CAPACITACION OPERACION DE DRONES AGRICOLAS",
+   "direccion_entrega": "MALLIN GRANDE, Chile Chico, Región Aysén del General Carlos Ibáñez del Campo",
+   "plazo_entrega_dias": 10,
+   "productos": [
+    "Capacitaciones directas en el concesionario — SERVICIO DE CAPACITACION EN OPERACION DE DRONES AGRICOLAS, INCLUYENDO ALIMENTACION Y TRASLADO. (Detalle en TDR adjunto)."
+   ],
+   "adjuntos": [
+    "Solicitud Orden de Compra N° 00002-2026.pdf",
+    "Términos de Referencia N° 00094-2026.pdf"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-23T21:05:36+00:00",
+   "detalle_actualizado": "2026-12-23T21:05:36+00:00",
+   "primera_deteccion": "2026-12-21T20:05:15+00:00",
+   "area": "capacitacion",
+   "relevancia": "alta",
+   "coincide_en": "detalle",
+   "cambio_estado": "2026-12-23T21:05:36+00:00"
+  },
+  {
+   "id": "CA:4032-38-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "4032-38-COT26",
+   "nombre": "FOTOGRAMETRÍA AÉREA HUILLINCÓ",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-15T09:37:00-03:00",
+   "fecha_cierre": "2026-12-23T17:49:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-23 17:55",
+   "organismo": "I MUNICIPALIDAD DE CANETE",
+   "unidad": "Secplan",
+   "region": "Región del Biobío ",
+   "monto": 5000000.0,
+   "moneda": "CLP",
+   "ofertas": 7,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=4032-38-COT26",
+   "descripcion": "Contratación del servicio de levantamiento aerofotogramétrico mediante aeronaves pilotadas a distancia (RPAS), con apoyo terrestre GNSS o avión tripulado, según extensión, para el sector rural de Huillinco",
+   "direccion_entrega": "Arturo Prat 220",
+   "plazo_entrega_dias": 22,
+   "productos": [
+    "Fotogrametría — CONSULTORÍA SERVICIO DE FOTOGRAMETRIA AEREA HUILLINCO, COMUNA DE CAÑETE (de acuerdo a Términos de Referencia adjuntos)"
+   ],
+   "adjuntos": [
+    "Ubicación.pdf",
+    "TDR--CONSULTORÍA--SERVICIO-DE-FOTOGRAMETRIA--AEREA-HUILLINCO-vb-i.pdf"
+   ],
+   "terminos": [
+    "RPA / RPAS",
+    "Aeronave no tripulada",
+    "Fotogrametría / ortomosaico"
+   ],
+   "categorias": [
+    "derivado",
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-23T21:05:36+00:00",
+   "detalle_actualizado": "2026-12-23T21:05:36+00:00",
+   "primera_deteccion": "2026-12-15T13:05:15+00:00",
+   "area": "servicios",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-23T21:05:36+00:00",
+   "resultado": {
+    "ofertas": 4,
+    "oferta_minima": 3689000.0
+   }
+  },
+  {
    "id": "CA:3384-209-COT26",
    "fuente": "compra_agil",
    "origen": "api",
@@ -24465,8 +24527,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T19:52:41+00:00",
-   "detalle_actualizado": "2026-12-23T19:52:41+00:00",
+   "ultima_actualizacion": "2026-12-23T21:05:36+00:00",
+   "detalle_actualizado": "2026-12-23T21:05:36+00:00",
    "primera_deteccion": "2026-12-23T13:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
