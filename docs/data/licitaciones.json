@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-23T16:05:17+00:00",
- "proxima_actualizacion": "2026-12-23T17:05:17+00:00",
+ "generado": "2026-12-23T17:05:16+00:00",
+ "proxima_actualizacion": "2026-12-23T18:05:16+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-23T16:05:17+00:00",
-   "errores_detalle": 16,
+   "ultima_ok": "2026-12-23T17:05:16+00:00",
+   "errores_detalle": 25,
    "advertencias": [],
-   "revisadas": 3828,
-   "detalles_consultados": 19,
-   "pendientes_por_revisar": 1106
+   "revisadas": 3840,
+   "detalles_consultados": 25,
+   "pendientes_por_revisar": 1119
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-23T16:05:17+00:00",
+   "ultima_ok": "2026-12-23T17:05:16+00:00",
    "errores_detalle": 0,
    "advertencias": [],
    "revisadas": 13,
-   "detalles_consultados": 13,
+   "detalles_consultados": 29,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -76,52 +76,24 @@
    "categoria": "derivado"
   }
  ],
- "nuevas_en_esta_ejecucion": [
-  "CA:645-57-COT26"
- ],
- "por_revisar": [],
- "items": [
+ "nuevas_en_esta_ejecucion": [],
+ "por_revisar": [
   {
-   "id": "CA:3499-41-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "3499-41-COT26",
-   "nombre": "LEVANTAMIENTO TOPOGRÁFICO Y ESTABLECIMIENTO DE DESLINDES, CERRO LA GRUTA DE GUACARHUE, COMUNA DE QUINTA DE TILCOCO",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-22T12:57:00-03:00",
-   "fecha_cierre": "2026-12-23T14:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-22 13:00",
-   "organismo": "I MUNICIPALIDAD DE QUINTA DE TILCOCO",
-   "unidad": "SECPLAN",
-   "region": "Región del Libertador General Bernardo O´Higgins",
-   "monto": 1000000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=3499-41-COT26",
-   "descripcion": "Levantamiento topográfico con estación y dron, para aclarar y establecer deslindes de terreno municipal en Cerro La Gruta, sector Guacarhue, según TDR adjuntos.",
-   "direccion_entrega": "Manuel Flores 50",
-   "plazo_entrega_dias": 4,
-   "productos": [
-    "Topografía — Se deberá desarrollar un levantamiento topográfico con estación y dron, para aclarar y establecer deslindes de terreno municipal en Cerro La Gruta, sector Guacarhue, según TDR adjuntos."
-   ],
+   "id": "CA:898-1407-COT26",
+   "codigo": "898-1407-COT26",
+   "nombre": "Curso Ley Karin en Servicios Públicos (Ley N° 21.643)",
+   "organismo": "HOSPITAL CLAUDIO VICUNA",
+   "region": "Región de Valparaíso ",
+   "fecha_publicacion": "2026-12-23T13:37:00-03:00",
+   "fecha_cierre": "2026-12-24T14:00:00-03:00",
+   "monto": 1230000.0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=898-1407-COT26",
    "adjuntos": [
-    "TDR LEVANTAMIENTO TOPOGRAFICO CERRO LA GRUTA.pdf",
-    "ANEXO N°1 OFERTA ECONOMICA Y PLAZO.docx"
-   ],
-   "terminos": [
-    "Dron"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-23T16:05:17+00:00",
-   "detalle_actualizado": "2026-12-23T16:05:17+00:00",
-   "primera_deteccion": "2026-12-22T16:05:20+00:00",
-   "area": "servicios",
-   "relevancia": "alta",
-   "coincide_en": "detalle"
-  },
+    "LEY KARIN.docx"
+   ]
+  }
+ ],
+ "items": [
   {
    "id": "LIC:4284-217-LE26",
    "fuente": "licitacion",
@@ -158,7 +130,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T16:05:17+00:00",
+   "ultima_actualizacion": "2026-12-23T17:05:16+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
@@ -199,8 +171,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T16:05:17+00:00",
-   "detalle_actualizado": "2026-12-23T16:05:17+00:00",
+   "ultima_actualizacion": "2026-12-23T17:05:16+00:00",
+   "detalle_actualizado": "2026-12-23T17:05:16+00:00",
    "primera_deteccion": "2026-12-22T13:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -234,7 +206,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T16:05:17+00:00",
+   "ultima_actualizacion": "2026-12-23T17:05:16+00:00",
    "detalle_actualizado": "2026-12-23T12:05:17+00:00",
    "primera_deteccion": "2026-12-17T22:05:13+00:00",
    "area": "capacitacion",
@@ -269,7 +241,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T16:05:17+00:00",
+   "ultima_actualizacion": "2026-12-23T17:05:16+00:00",
    "detalle_actualizado": "2026-12-23T12:05:17+00:00",
    "primera_deteccion": "2026-12-11T20:05:18+00:00",
    "area": "tienda",
@@ -310,8 +282,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T16:05:17+00:00",
-   "detalle_actualizado": "2026-12-23T16:05:17+00:00",
+   "ultima_actualizacion": "2026-12-23T17:05:16+00:00",
+   "detalle_actualizado": "2026-12-23T17:05:16+00:00",
    "primera_deteccion": "2026-12-21T20:05:15+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -439,7 +411,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T16:05:17+00:00",
+   "ultima_actualizacion": "2026-12-23T17:05:16+00:00",
    "detalle_actualizado": "2026-12-18T09:05:15+00:00",
    "primera_deteccion": "2026-12-14T14:05:24+00:00",
    "area": "tienda",
@@ -473,7 +445,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T16:05:17+00:00",
+   "ultima_actualizacion": "2026-12-23T17:05:16+00:00",
    "detalle_actualizado": "2026-12-23T12:05:17+00:00",
    "primera_deteccion": "2026-12-18T21:02:25+00:00",
    "area": "tienda",
@@ -520,8 +492,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T16:05:17+00:00",
-   "detalle_actualizado": "2026-12-23T16:05:17+00:00",
+   "ultima_actualizacion": "2026-12-23T17:05:16+00:00",
+   "detalle_actualizado": "2026-12-23T17:05:16+00:00",
    "primera_deteccion": "2026-12-23T13:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -560,8 +532,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T16:05:17+00:00",
-   "detalle_actualizado": "2026-12-23T16:05:17+00:00",
+   "ultima_actualizacion": "2026-12-23T17:05:16+00:00",
+   "detalle_actualizado": "2026-12-23T17:05:16+00:00",
    "primera_deteccion": "2026-12-21T20:05:15+00:00",
    "area": "tienda",
    "relevancia": "baja",
@@ -601,8 +573,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T16:05:17+00:00",
-   "detalle_actualizado": "2026-12-23T16:05:17+00:00",
+   "ultima_actualizacion": "2026-12-23T17:05:16+00:00",
+   "detalle_actualizado": "2026-12-23T17:05:16+00:00",
    "primera_deteccion": "2026-12-23T15:05:32+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -644,8 +616,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T16:05:17+00:00",
-   "detalle_actualizado": "2026-12-23T16:05:17+00:00",
+   "ultima_actualizacion": "2026-12-23T17:05:16+00:00",
+   "detalle_actualizado": "2026-12-23T17:05:16+00:00",
    "primera_deteccion": "2026-12-23T14:05:17+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -686,8 +658,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T16:05:17+00:00",
-   "detalle_actualizado": "2026-12-23T16:05:17+00:00",
+   "ultima_actualizacion": "2026-12-23T17:05:16+00:00",
+   "detalle_actualizado": "2026-12-23T17:05:16+00:00",
    "primera_deteccion": "2026-12-23T16:05:17+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -731,8 +703,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T16:05:17+00:00",
-   "detalle_actualizado": "2026-12-23T16:05:17+00:00",
+   "ultima_actualizacion": "2026-12-23T17:05:16+00:00",
+   "detalle_actualizado": "2026-12-23T17:05:16+00:00",
    "primera_deteccion": "2026-12-21T14:53:45+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -766,7 +738,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T16:05:17+00:00",
+   "ultima_actualizacion": "2026-12-23T17:05:16+00:00",
    "detalle_actualizado": "2026-12-23T15:05:32+00:00",
    "primera_deteccion": "2026-12-18T18:05:16+00:00",
    "area": "servicios",
@@ -813,7 +785,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T16:05:17+00:00",
+   "ultima_actualizacion": "2026-12-23T17:05:16+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-16T14:05:11+00:00",
    "area": "tienda",
@@ -848,7 +820,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T16:05:17+00:00",
+   "ultima_actualizacion": "2026-12-23T17:05:16+00:00",
    "detalle_actualizado": "2026-12-18T16:44:00+00:00",
    "primera_deteccion": "2026-12-17T21:05:17+00:00",
    "area": "servicios",
@@ -18355,8 +18327,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T08:05:35+00:00",
-   "detalle_actualizado": "2026-12-23T08:05:35+00:00",
+   "ultima_actualizacion": "2026-12-23T17:05:16+00:00",
+   "detalle_actualizado": "2026-12-23T17:05:16+00:00",
    "primera_deteccion": "2026-11-25T21:05:20+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21093,8 +21065,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T08:05:35+00:00",
-   "detalle_actualizado": "2026-12-23T08:05:35+00:00",
+   "ultima_actualizacion": "2026-12-23T17:05:16+00:00",
+   "detalle_actualizado": "2026-12-23T17:05:16+00:00",
    "primera_deteccion": "2026-12-04T18:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21134,8 +21106,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T08:05:35+00:00",
-   "detalle_actualizado": "2026-12-23T08:05:35+00:00",
+   "ultima_actualizacion": "2026-12-23T17:05:16+00:00",
+   "detalle_actualizado": "2026-12-23T17:05:16+00:00",
    "primera_deteccion": "2026-12-04T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21946,8 +21918,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T08:05:35+00:00",
-   "detalle_actualizado": "2026-12-23T08:05:35+00:00",
+   "ultima_actualizacion": "2026-12-23T17:05:16+00:00",
+   "detalle_actualizado": "2026-12-23T17:05:16+00:00",
    "primera_deteccion": "2026-12-07T18:05:15+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -22529,8 +22501,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T08:05:35+00:00",
-   "detalle_actualizado": "2026-12-23T08:05:35+00:00",
+   "ultima_actualizacion": "2026-12-23T17:05:16+00:00",
+   "detalle_actualizado": "2026-12-23T17:05:16+00:00",
    "primera_deteccion": "2026-12-11T17:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22621,8 +22593,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T08:05:35+00:00",
-   "detalle_actualizado": "2026-12-23T08:05:35+00:00",
+   "ultima_actualizacion": "2026-12-23T17:05:16+00:00",
+   "detalle_actualizado": "2026-12-23T17:05:16+00:00",
    "primera_deteccion": "2026-12-11T14:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22816,8 +22788,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T08:05:35+00:00",
-   "detalle_actualizado": "2026-12-23T08:05:35+00:00",
+   "ultima_actualizacion": "2026-12-23T17:05:16+00:00",
+   "detalle_actualizado": "2026-12-23T17:05:16+00:00",
    "primera_deteccion": "2026-12-15T14:05:10+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22859,8 +22831,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T08:05:35+00:00",
-   "detalle_actualizado": "2026-12-23T08:05:35+00:00",
+   "ultima_actualizacion": "2026-12-23T17:05:16+00:00",
+   "detalle_actualizado": "2026-12-23T17:05:16+00:00",
    "primera_deteccion": "2026-12-04T12:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23596,8 +23568,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T08:05:35+00:00",
-   "detalle_actualizado": "2026-12-23T08:05:35+00:00",
+   "ultima_actualizacion": "2026-12-23T17:05:16+00:00",
+   "detalle_actualizado": "2026-12-23T17:05:16+00:00",
    "primera_deteccion": "2026-12-16T18:49:21+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23685,8 +23657,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T08:05:35+00:00",
-   "detalle_actualizado": "2026-12-23T08:05:35+00:00",
+   "ultima_actualizacion": "2026-12-23T17:05:16+00:00",
+   "detalle_actualizado": "2026-12-23T17:05:16+00:00",
    "primera_deteccion": "2026-12-17T14:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23728,8 +23700,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T08:05:35+00:00",
-   "detalle_actualizado": "2026-12-23T08:05:35+00:00",
+   "ultima_actualizacion": "2026-12-23T17:05:16+00:00",
+   "detalle_actualizado": "2026-12-23T17:05:16+00:00",
    "primera_deteccion": "2026-12-15T21:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23959,8 +23931,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T08:05:35+00:00",
-   "detalle_actualizado": "2026-12-23T08:05:35+00:00",
+   "ultima_actualizacion": "2026-12-23T17:05:16+00:00",
+   "detalle_actualizado": "2026-12-23T17:05:16+00:00",
    "primera_deteccion": "2026-12-18T18:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -24025,11 +23997,11 @@
    "origen": "api",
    "codigo": "4629-70-COT26",
    "nombre": "Adquisición por renovación de pólizas de seguro de responsabilidad civil para la operación de 2 drones modelo Dron DJI Mini 4 Pro Fly More Combo Plus institucionales.",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "adjudicada",
+   "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-11T12:20:00-03:00",
    "fecha_cierre": "2026-12-21T14:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-21 14:05",
+   "fecha_ultimo_cambio": "2026-12-23 11:25",
    "organismo": "DIRECCION DEL TRABAJO",
    "unidad": "Nivel Central Santiago",
    "region": "Región Metropolitana de Santiago",
@@ -24053,13 +24025,22 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T08:05:35+00:00",
-   "detalle_actualizado": "2026-12-23T08:05:35+00:00",
+   "ultima_actualizacion": "2026-12-23T17:05:16+00:00",
+   "detalle_actualizado": "2026-12-23T17:05:16+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "otros",
    "relevancia": "alta",
    "coincide_en": "titulo",
-   "cambio_estado": "2026-12-21T17:05:18+00:00"
+   "cambio_estado": "2026-12-23T17:05:16+00:00",
+   "resultado": {
+    "ofertas": 1,
+    "oferta_minima": 11.9,
+    "ganador": {
+     "nombre": "BIDASSOA CONSULTORES LIMITADA",
+     "monto": 11.9,
+     "es_aereo": false
+    }
+   }
   },
   {
    "id": "LIC:4404-78-LE26",
@@ -24191,11 +24172,11 @@
    "origen": "api",
    "codigo": "2736-571-COT26",
    "nombre": "Paracaida Dron",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "desierta",
+   "estado_glosa": "Desierta",
    "fecha_publicacion": "2026-12-18T12:56:00-03:00",
    "fecha_cierre": "2026-12-22T11:11:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-22 11:15",
+   "fecha_ultimo_cambio": "2026-12-23 11:00",
    "organismo": "I MUNICIPALIDAD DE ANGOL",
    "unidad": "MUNICIPAL",
    "region": "Región de la Araucanía ",
@@ -24221,12 +24202,17 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T08:05:35+00:00",
-   "detalle_actualizado": "2026-12-23T08:05:35+00:00",
+   "ultima_actualizacion": "2026-12-23T17:05:16+00:00",
+   "detalle_actualizado": "2026-12-23T17:05:16+00:00",
    "primera_deteccion": "2026-12-18T16:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
-   "coincide_en": "titulo"
+   "coincide_en": "titulo",
+   "resultado": {
+    "ofertas": 5,
+    "oferta_minima": 2377620.0
+   },
+   "cambio_estado": "2026-12-23T17:05:16+00:00"
   },
   {
    "id": "CA:2981-529-COT26",
@@ -24261,7 +24247,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T16:05:17+00:00",
+   "ultima_actualizacion": "2026-12-23T17:05:16+00:00",
    "detalle_actualizado": "2026-12-23T12:05:17+00:00",
    "primera_deteccion": "2026-12-21T16:05:16+00:00",
    "area": "tienda",
@@ -24305,8 +24291,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T16:05:17+00:00",
-   "detalle_actualizado": "2026-12-23T16:05:17+00:00",
+   "ultima_actualizacion": "2026-12-23T17:05:16+00:00",
+   "detalle_actualizado": "2026-12-23T17:05:16+00:00",
    "primera_deteccion": "2026-12-22T13:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -24350,8 +24336,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T16:05:17+00:00",
-   "detalle_actualizado": "2026-12-23T16:05:17+00:00",
+   "ultima_actualizacion": "2026-12-23T17:05:16+00:00",
+   "detalle_actualizado": "2026-12-23T17:05:16+00:00",
    "primera_deteccion": "2026-12-22T15:05:21+00:00",
    "area": "servicios",
    "relevancia": "baja",
@@ -24366,6 +24352,48 @@
     }
    },
    "cambio_estado": "2026-12-23T15:05:32+00:00"
+  },
+  {
+   "id": "CA:3499-41-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "3499-41-COT26",
+   "nombre": "LEVANTAMIENTO TOPOGRÁFICO Y ESTABLECIMIENTO DE DESLINDES, CERRO LA GRUTA DE GUACARHUE, COMUNA DE QUINTA DE TILCOCO",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-22T12:57:00-03:00",
+   "fecha_cierre": "2026-12-23T14:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-23 14:05",
+   "organismo": "I MUNICIPALIDAD DE QUINTA DE TILCOCO",
+   "unidad": "SECPLAN",
+   "region": "Región del Libertador General Bernardo O´Higgins",
+   "monto": 1000000.0,
+   "moneda": "CLP",
+   "ofertas": 3,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=3499-41-COT26",
+   "descripcion": "Levantamiento topográfico con estación y dron, para aclarar y establecer deslindes de terreno municipal en Cerro La Gruta, sector Guacarhue, según TDR adjuntos.",
+   "direccion_entrega": "Manuel Flores 50",
+   "plazo_entrega_dias": 4,
+   "productos": [
+    "Topografía — Se deberá desarrollar un levantamiento topográfico con estación y dron, para aclarar y establecer deslindes de terreno municipal en Cerro La Gruta, sector Guacarhue, según TDR adjuntos."
+   ],
+   "adjuntos": [
+    "TDR LEVANTAMIENTO TOPOGRAFICO CERRO LA GRUTA.pdf",
+    "ANEXO N°1 OFERTA ECONOMICA Y PLAZO.docx"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-23T17:05:16+00:00",
+   "detalle_actualizado": "2026-12-23T17:05:16+00:00",
+   "primera_deteccion": "2026-12-22T16:05:20+00:00",
+   "area": "servicios",
+   "relevancia": "alta",
+   "coincide_en": "detalle",
+   "cambio_estado": "2026-12-23T17:05:16+00:00"
   },
   {
    "id": "CA:3384-209-COT26",
@@ -24401,8 +24429,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T16:05:17+00:00",
-   "detalle_actualizado": "2026-12-23T16:05:17+00:00",
+   "ultima_actualizacion": "2026-12-23T17:05:16+00:00",
+   "detalle_actualizado": "2026-12-23T17:05:16+00:00",
    "primera_deteccion": "2026-12-23T13:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
