@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-23T18:05:16+00:00",
- "proxima_actualizacion": "2026-12-23T19:05:16+00:00",
+ "generado": "2026-12-23T19:05:16+00:00",
+ "proxima_actualizacion": "2026-12-23T20:05:16+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-23T18:05:16+00:00",
-   "errores_detalle": 22,
+   "ultima_ok": "2026-12-23T19:05:16+00:00",
+   "errores_detalle": 21,
    "advertencias": [],
-   "revisadas": 3770,
-   "detalles_consultados": 23,
-   "pendientes_por_revisar": 1131
+   "revisadas": 3741,
+   "detalles_consultados": 27,
+   "pendientes_por_revisar": 1162
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-23T18:05:16+00:00",
+   "ultima_ok": "2026-12-23T19:05:16+00:00",
    "errores_detalle": 0,
    "advertencias": [],
    "revisadas": 13,
-   "detalles_consultados": 17,
+   "detalles_consultados": 15,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -76,7 +76,9 @@
    "categoria": "derivado"
   }
  ],
- "nuevas_en_esta_ejecucion": [],
+ "nuevas_en_esta_ejecucion": [
+  "LIC:752-53-LP26"
+ ],
  "por_revisar": [
   {
    "id": "CA:898-1407-COT26",
@@ -94,82 +96,6 @@
   }
  ],
  "items": [
-  {
-   "id": "CA:2981-536-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "2981-536-COT26",
-   "nombre": "DRONE DE ENTRENAMIENTO - PLAN FRONTERA",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-22T09:41:00-03:00",
-   "fecha_cierre": "2026-12-23T15:30:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-22 09:45",
-   "organismo": "POLICIA DE INVESTIGACIONES DE CHILE",
-   "unidad": "DEPARTAMENTO ADMINISTRATIVO",
-   "region": "Región Metropolitana de Santiago",
-   "monto": 2000000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=2981-536-COT26",
-   "descripcion": "Se requiere la adquisición de 01 dron de entrenamiento, similar o equivalente al DJI Mini 5 Pro, destinado a capacitaciones y operaciones, CARACTERISTICAS Y DETALLES EN ARCHIVO ADJUNTO PARA OFERTAR DEBE ADJUNTAR FICHA Y COTIZACION FORMAR PARA VERIFICAR EL CUMPLIMIENTO DE LO SOLICITADO PLAZO MAXIMO DE ENTREGA 2 DIAS HABILES",
-   "direccion_entrega": "AVENIDA GENERAL MACKENNA 1370 ",
-   "plazo_entrega_dias": 2,
-   "productos": [
-    "Aeronave agrícola de alas fijas — Se requiere la adquisición de 01 dron de entrenamiento, similar o equivalente al DJI Mini 5 Pro, destinado a capacitaciones y operaciones, CARACTERISTICAS Y DETALLES EN ARCHIVO ADJUNTO PARA OFERTAR DEBE ADJUNTAR FICHA Y COTIZACION FORMAR PARA VERIFICAR EL CUMPLIMIENTO DE LO SOLICITADO PLAZO MAXIMO DE ENTREGA 2 DIAS HABILES "
-   ],
-   "adjuntos": [
-    "REQUERIMIENTO DE DRON DE ENTRENAMIENTO FIRMADO.pdf"
-   ],
-   "terminos": [
-    "Dron",
-    "Marcas (DJI, Autel…)"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-23T18:05:16+00:00",
-   "detalle_actualizado": "2026-12-23T18:05:16+00:00",
-   "primera_deteccion": "2026-12-22T13:05:16+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
-  {
-   "id": "LIC:633-93-LE26",
-   "fuente": "licitacion",
-   "codigo": "633-93-LE26",
-   "nombre": "SERVICIO CURSO PROFESIONAL TEÓRICO-PRÁCTICO DE OPERACIÓN DE RPAS DRONES",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_cierre": "2026-12-23T16:00:00-03:00",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=633-93-LE26",
-   "descripcion": "La Corporación Nacional Forestal, en adelante “CONAF” o la “Corporación”, indistintamente, invita a los oferentes inscritos en el portal de compras del Estado www.mercadopublico.cl, a participar en la licitación pública denominada “SERVICIO CURSO PROFESIONAL TEÓRICO-PRÁCTICO DE OPERACIÓN DE RPAS (DRONES)”, según especificaciones incluidas en las presentes Bases de licitación.",
-   "organismo": "CORP NACIONAL FORESTAL",
-   "unidad": "Conaf - Oficina Central - Abastecimiento",
-   "region": "Región Metropolitana de Santiago",
-   "fecha_publicacion": "2026-12-17T18:07:00-03:00",
-   "fecha_adjudicacion": "2026-12-31T12:00:00-03:00",
-   "monto": 8000000.0,
-   "moneda": "CLP",
-   "tipo": "LE",
-   "productos": [
-    "Formación, capacitación y entrenamiento de personal — CURSO PROFESIONAL TEÓRICO-PRÁCTICO DE OPERACIÓN DE RPAS (DRONES)"
-   ],
-   "terminos": [
-    "Dron",
-    "RPA / RPAS"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-23T18:05:16+00:00",
-   "detalle_actualizado": "2026-12-23T12:05:17+00:00",
-   "primera_deteccion": "2026-12-17T22:05:13+00:00",
-   "area": "capacitacion",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
   {
    "id": "LIC:2343-39-LE26",
    "fuente": "licitacion",
@@ -198,8 +124,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T18:05:16+00:00",
-   "detalle_actualizado": "2026-12-23T12:05:17+00:00",
+   "ultima_actualizacion": "2026-12-23T19:05:16+00:00",
+   "detalle_actualizado": "2026-12-23T19:05:16+00:00",
    "primera_deteccion": "2026-12-11T20:05:18+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -239,8 +165,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T18:05:16+00:00",
-   "detalle_actualizado": "2026-12-23T18:05:16+00:00",
+   "ultima_actualizacion": "2026-12-23T19:05:16+00:00",
+   "detalle_actualizado": "2026-12-23T19:05:16+00:00",
    "primera_deteccion": "2026-12-21T20:05:15+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -368,7 +294,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T18:05:16+00:00",
+   "ultima_actualizacion": "2026-12-23T19:05:16+00:00",
    "detalle_actualizado": "2026-12-18T09:05:15+00:00",
    "primera_deteccion": "2026-12-14T14:05:24+00:00",
    "area": "tienda",
@@ -402,8 +328,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T18:05:16+00:00",
-   "detalle_actualizado": "2026-12-23T12:05:17+00:00",
+   "ultima_actualizacion": "2026-12-23T19:05:16+00:00",
+   "detalle_actualizado": "2026-12-23T19:05:16+00:00",
    "primera_deteccion": "2026-12-18T21:02:25+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -449,8 +375,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T18:05:16+00:00",
-   "detalle_actualizado": "2026-12-23T18:05:16+00:00",
+   "ultima_actualizacion": "2026-12-23T19:05:16+00:00",
+   "detalle_actualizado": "2026-12-23T19:05:16+00:00",
    "primera_deteccion": "2026-12-23T13:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -489,8 +415,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T18:05:16+00:00",
-   "detalle_actualizado": "2026-12-23T18:05:16+00:00",
+   "ultima_actualizacion": "2026-12-23T19:05:16+00:00",
+   "detalle_actualizado": "2026-12-23T19:05:16+00:00",
    "primera_deteccion": "2026-12-21T20:05:15+00:00",
    "area": "tienda",
    "relevancia": "baja",
@@ -530,8 +456,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T18:05:16+00:00",
-   "detalle_actualizado": "2026-12-23T18:05:16+00:00",
+   "ultima_actualizacion": "2026-12-23T19:05:16+00:00",
+   "detalle_actualizado": "2026-12-23T19:05:16+00:00",
    "primera_deteccion": "2026-12-23T15:05:32+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -573,12 +499,56 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T18:05:16+00:00",
-   "detalle_actualizado": "2026-12-23T18:05:16+00:00",
+   "ultima_actualizacion": "2026-12-23T19:05:16+00:00",
+   "detalle_actualizado": "2026-12-23T19:05:16+00:00",
    "primera_deteccion": "2026-12-23T14:05:17+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:728-93-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "728-93-COT26",
+   "nombre": "Batería para Dron",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-22T09:29:00-03:00",
+   "fecha_cierre": "2026-12-24T16:14:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-23 16:05",
+   "organismo": "INSTITUTO NACIONAL DE HIDRAULICA",
+   "unidad": "Instituto Nacional de Hidráulicas - INH",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 3689000.0,
+   "moneda": "CLP",
+   "ofertas": 9,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=728-93-COT26",
+   "descripcion": "Se requiere Batería para Dron",
+   "direccion_entrega": "Av. Concordia 0620 Peñaflor",
+   "plazo_entrega_dias": 5,
+   "productos": [
+    "Baterías de litio — Batería inteligente TB100 para dron Matrice 400, revisar especificaciones técnicas y anexos adjuntos."
+   ],
+   "adjuntos": [
+    "ANEXO N° 8 Prohibiciones de contratación Art. 35 Qárter.docx",
+    "ANEXO N° 1  Compra Agil Administrativos .docx",
+    "Especificaciones Técnicas Baterias para Dron.pdf"
+   ],
+   "terminos": [
+    "Dron",
+    "Marcas (DJI, Autel…)"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-23T19:05:16+00:00",
+   "detalle_actualizado": "2026-12-23T19:05:16+00:00",
+   "primera_deteccion": "2026-12-22T13:05:16+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-23T19:05:16+00:00"
   },
   {
    "id": "CA:645-57-COT26",
@@ -615,8 +585,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T18:05:16+00:00",
-   "detalle_actualizado": "2026-12-23T18:05:16+00:00",
+   "ultima_actualizacion": "2026-12-23T19:05:16+00:00",
+   "detalle_actualizado": "2026-12-23T19:05:16+00:00",
    "primera_deteccion": "2026-12-23T16:05:17+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -660,8 +630,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T18:05:16+00:00",
-   "detalle_actualizado": "2026-12-23T18:05:16+00:00",
+   "ultima_actualizacion": "2026-12-23T19:05:16+00:00",
+   "detalle_actualizado": "2026-12-23T19:05:16+00:00",
    "primera_deteccion": "2026-12-21T14:53:45+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -695,7 +665,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T18:05:16+00:00",
+   "ultima_actualizacion": "2026-12-23T19:05:16+00:00",
    "detalle_actualizado": "2026-12-23T15:05:32+00:00",
    "primera_deteccion": "2026-12-18T18:05:16+00:00",
    "area": "servicios",
@@ -742,7 +712,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T18:05:16+00:00",
+   "ultima_actualizacion": "2026-12-23T19:05:16+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-16T14:05:11+00:00",
    "area": "tienda",
@@ -777,12 +747,33 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T18:05:16+00:00",
+   "ultima_actualizacion": "2026-12-23T19:05:16+00:00",
    "detalle_actualizado": "2026-12-18T16:44:00+00:00",
    "primera_deteccion": "2026-12-17T21:05:17+00:00",
    "area": "servicios",
    "relevancia": "alta",
    "coincide_en": "detalle"
+  },
+  {
+   "id": "LIC:752-53-LP26",
+   "fuente": "licitacion",
+   "codigo": "752-53-LP26",
+   "nombre": "Adquisición de Drones y Camionetas",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_cierre": "2027-01-18T15:30:00-03:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=752-53-LP26",
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-23T19:05:16+00:00",
+   "primera_deteccion": "2026-12-23T19:05:16+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
   },
   {
    "id": "CA:614-39-COT26",
@@ -24204,57 +24195,13 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T18:05:16+00:00",
+   "ultima_actualizacion": "2026-12-23T19:05:16+00:00",
    "detalle_actualizado": "2026-12-23T12:05:17+00:00",
    "primera_deteccion": "2026-12-21T16:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo",
    "cambio_estado": "2026-12-22T18:05:34+00:00"
-  },
-  {
-   "id": "CA:728-93-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "728-93-COT26",
-   "nombre": "Batería para Dron",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
-   "fecha_publicacion": "2026-12-22T09:29:00-03:00",
-   "fecha_cierre": "2026-12-23T09:40:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-23 09:50",
-   "organismo": "INSTITUTO NACIONAL DE HIDRAULICA",
-   "unidad": "Instituto Nacional de Hidráulicas - INH",
-   "region": "Región Metropolitana de Santiago",
-   "monto": 3689000.0,
-   "moneda": "CLP",
-   "ofertas": 9,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=728-93-COT26",
-   "descripcion": "Se requiere Batería para Dron",
-   "direccion_entrega": "Av. Concordia 0620 Peñaflor",
-   "plazo_entrega_dias": 5,
-   "productos": [
-    "Baterías de litio — Batería inteligente TB100 para dron Matrice 400, revisar especificaciones técnicas y anexos adjuntos."
-   ],
-   "adjuntos": [
-    "ANEXO N° 8 Prohibiciones de contratación Art. 35 Qárter.docx",
-    "ANEXO N° 1  Compra Agil Administrativos .docx",
-    "Especificaciones Técnicas Baterias para Dron.pdf"
-   ],
-   "terminos": [
-    "Dron",
-    "Marcas (DJI, Autel…)"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-23T18:05:16+00:00",
-   "detalle_actualizado": "2026-12-23T18:05:16+00:00",
-   "primera_deteccion": "2026-12-22T13:05:16+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo",
-   "cambio_estado": "2026-12-23T13:05:15+00:00"
   },
   {
    "id": "CA:1232837-155-COT26",
@@ -24293,8 +24240,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T18:05:16+00:00",
-   "detalle_actualizado": "2026-12-23T18:05:16+00:00",
+   "ultima_actualizacion": "2026-12-23T19:05:16+00:00",
+   "detalle_actualizado": "2026-12-23T19:05:16+00:00",
    "primera_deteccion": "2026-12-22T15:05:21+00:00",
    "area": "servicios",
    "relevancia": "baja",
@@ -24344,8 +24291,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T18:05:16+00:00",
-   "detalle_actualizado": "2026-12-23T18:05:16+00:00",
+   "ultima_actualizacion": "2026-12-23T19:05:16+00:00",
+   "detalle_actualizado": "2026-12-23T19:05:16+00:00",
    "primera_deteccion": "2026-12-22T16:05:20+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -24396,6 +24343,83 @@
    "coincide_en": "mencion"
   },
   {
+   "id": "CA:2981-536-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "2981-536-COT26",
+   "nombre": "DRONE DE ENTRENAMIENTO - PLAN FRONTERA",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-22T09:41:00-03:00",
+   "fecha_cierre": "2026-12-23T15:30:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-23 15:35",
+   "organismo": "POLICIA DE INVESTIGACIONES DE CHILE",
+   "unidad": "DEPARTAMENTO ADMINISTRATIVO",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 2000000.0,
+   "moneda": "CLP",
+   "ofertas": 9,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=2981-536-COT26",
+   "descripcion": "Se requiere la adquisición de 01 dron de entrenamiento, similar o equivalente al DJI Mini 5 Pro, destinado a capacitaciones y operaciones, CARACTERISTICAS Y DETALLES EN ARCHIVO ADJUNTO PARA OFERTAR DEBE ADJUNTAR FICHA Y COTIZACION FORMAR PARA VERIFICAR EL CUMPLIMIENTO DE LO SOLICITADO PLAZO MAXIMO DE ENTREGA 2 DIAS HABILES",
+   "direccion_entrega": "AVENIDA GENERAL MACKENNA 1370 ",
+   "plazo_entrega_dias": 2,
+   "productos": [
+    "Aeronave agrícola de alas fijas — Se requiere la adquisición de 01 dron de entrenamiento, similar o equivalente al DJI Mini 5 Pro, destinado a capacitaciones y operaciones, CARACTERISTICAS Y DETALLES EN ARCHIVO ADJUNTO PARA OFERTAR DEBE ADJUNTAR FICHA Y COTIZACION FORMAR PARA VERIFICAR EL CUMPLIMIENTO DE LO SOLICITADO PLAZO MAXIMO DE ENTREGA 2 DIAS HABILES "
+   ],
+   "adjuntos": [
+    "REQUERIMIENTO DE DRON DE ENTRENAMIENTO FIRMADO.pdf"
+   ],
+   "terminos": [
+    "Dron",
+    "Marcas (DJI, Autel…)"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-23T19:05:16+00:00",
+   "detalle_actualizado": "2026-12-23T19:05:16+00:00",
+   "primera_deteccion": "2026-12-22T13:05:16+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-23T19:05:16+00:00"
+  },
+  {
+   "id": "LIC:633-93-LE26",
+   "fuente": "licitacion",
+   "codigo": "633-93-LE26",
+   "nombre": "SERVICIO CURSO PROFESIONAL TEÓRICO-PRÁCTICO DE OPERACIÓN DE RPAS DRONES",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada (plazo vencido)",
+   "fecha_cierre": "2026-12-23T16:00:00-03:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=633-93-LE26",
+   "descripcion": "La Corporación Nacional Forestal, en adelante “CONAF” o la “Corporación”, indistintamente, invita a los oferentes inscritos en el portal de compras del Estado www.mercadopublico.cl, a participar en la licitación pública denominada “SERVICIO CURSO PROFESIONAL TEÓRICO-PRÁCTICO DE OPERACIÓN DE RPAS (DRONES)”, según especificaciones incluidas en las presentes Bases de licitación.",
+   "organismo": "CORP NACIONAL FORESTAL",
+   "unidad": "Conaf - Oficina Central - Abastecimiento",
+   "region": "Región Metropolitana de Santiago",
+   "fecha_publicacion": "2026-12-17T18:07:00-03:00",
+   "fecha_adjudicacion": "2026-12-31T12:00:00-03:00",
+   "monto": 8000000.0,
+   "moneda": "CLP",
+   "tipo": "LE",
+   "productos": [
+    "Formación, capacitación y entrenamiento de personal — CURSO PROFESIONAL TEÓRICO-PRÁCTICO DE OPERACIÓN DE RPAS (DRONES)"
+   ],
+   "terminos": [
+    "Dron",
+    "RPA / RPAS"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-23T18:05:16+00:00",
+   "detalle_actualizado": "2026-12-23T12:05:17+00:00",
+   "primera_deteccion": "2026-12-17T22:05:13+00:00",
+   "area": "capacitacion",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
    "id": "CA:3384-209-COT26",
    "fuente": "compra_agil",
    "origen": "api",
@@ -24429,8 +24453,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-23T18:05:16+00:00",
-   "detalle_actualizado": "2026-12-23T18:05:16+00:00",
+   "ultima_actualizacion": "2026-12-23T19:05:16+00:00",
+   "detalle_actualizado": "2026-12-23T19:05:16+00:00",
    "primera_deteccion": "2026-12-23T13:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
