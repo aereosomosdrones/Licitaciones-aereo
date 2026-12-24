@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-24T12:05:15+00:00",
- "proxima_actualizacion": "2026-12-24T13:05:15+00:00",
+ "generado": "2026-12-24T13:05:21+00:00",
+ "proxima_actualizacion": "2026-12-24T14:05:21+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-24T12:05:15+00:00",
+   "ultima_ok": "2026-12-24T13:05:21+00:00",
    "errores_detalle": 21,
    "advertencias": [],
-   "revisadas": 3806,
-   "detalles_consultados": 25,
-   "pendientes_por_revisar": 1276
+   "revisadas": 3799,
+   "detalles_consultados": 23,
+   "pendientes_por_revisar": 1294
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-24T12:05:15+00:00",
+   "ultima_ok": "2026-12-24T13:05:21+00:00",
    "errores_detalle": 0,
    "advertencias": [],
    "revisadas": 14,
-   "detalles_consultados": 12,
+   "detalles_consultados": 15,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -123,83 +123,6 @@
  ],
  "items": [
   {
-   "id": "LIC:2778-45-LE26",
-   "fuente": "licitacion",
-   "codigo": "2778-45-LE26",
-   "nombre": "INSUMOS DE ROBÓTICA INFORMÁTICA Y ELECTRÓNICA DIF. ESTABLECIMIENTOS",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_cierre": "2026-12-24T10:00:00-03:00",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2778-45-LE26",
-   "descripcion": "ADQUISICIÓN DE INSUMOS PARA ESCUELA MANUEL FRANCISCO CORREA, LICEO INDUSTRIAL ESTEBAN LEYTON SOTO Y LICEO BICENTENARIO ORIENTE DE LA CMUNA E RENGO, FINANCIAMIENTO SUBVENCIÓN ESCOLAR PREFERENCIAL SEP.",
-   "organismo": "I MUNICIPALIDAD DE RENGO",
-   "unidad": "ADQUISICION MUNI-EDUCACION",
-   "region": "Región del Libertador General Bernardo O´Higgins",
-   "comuna": "Chépica",
-   "fecha_publicacion": "2026-12-14T10:58:58-03:00",
-   "fecha_adjudicacion": "2026-12-31T18:00:00-03:00",
-   "moneda": "CLP",
-   "tipo": "LE",
-   "productos": [
-    "Materiales de enseñanza de robótica — INSUMOS DE ROBÓTICA PARA LICEO BICENTENARIO ORIENTE, SEGÚN ANEXOS.",
-    "Conector de fibra óptica — INSUMOS PARA LABORATORIO DE CONECTIVIDAD DE ESCUELA MANUEL FRANCISCO CORREA DE LA COMUNA DE RENGO, SEGÚN ANEXOS.",
-    "Accesorios de cable — INSUMOS DE ELECTRÓNICA PARA LICEO INDUSTRIAL ESTEBAN LEYTON SOTO DE LA COMUNA DE RENGO, SEGÚN ANEXOS.",
-    "Destornilladores — HERRAMIENTAS PARA ESPECIALIDADES DE LICEO INDUSTRIAL ESTEBAN LEYTON SOTO DE LA COMUNA DE RENGO, SEGÚN ANEXOS.",
-    "Notebook, laptop o computador portátil excepto Tablet PC — NOTEBOOK PARA LICEO INDUSTRIAL ESTEBAN LEYTON SOTO DE LA COMUNA DE RENGO, SEGÚN ANEXOS.",
-    "Guantes médicos de examen o para usos no quirúrgicos — INSUMOS DE ASEO PARA LIMPIEZA EN TALLERES DE LICEO INDUSTRIAL ESTEBAN LEYTON SOTO DE LA COMUNA DE RENGO, SEGÚN ANEXOS.",
-    "Plancha de plástico — PLANCHAS DE ACRÍLICO PARA LICEO INDUSTRIAL ESTEBAN LEYTON SOTO DE LA COMUNA DE RENGO, SEGÚN ANEXOS.",
-    "Tablero de partículas — TABLEROS MDF PARA LICEO INDUSTRIAL ESTEBAN LEYTON SOTO DE LA COMUNA DE RENGO, SEGÚN ANEXOS.",
-    "Materiales de enseñanza de robótica — DRONE TIPO DJI MINI 5 PRO FLY MORE COMBO - DJI RC2 PARA LICEO BICENTENARIO ORIENTE DE LA COMUNA DE RENGO, SEGÚN ANEXOS.\t"
-   ],
-   "terminos": [
-    "Dron",
-    "Marcas (DJI, Autel…)"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-24T12:05:15+00:00",
-   "detalle_actualizado": "2026-12-18T09:05:15+00:00",
-   "primera_deteccion": "2026-12-14T14:05:24+00:00",
-   "area": "tienda",
-   "relevancia": "baja",
-   "coincide_en": "mencion"
-  },
-  {
-   "id": "LIC:3693-200-LE26",
-   "fuente": "licitacion",
-   "codigo": "3693-200-LE26",
-   "nombre": "ADQUISICIÓN DE EQUIPAMIENTO ACCESORIOS Y SERVICIOS PARA ACTUALIZACIÓN DE FLOTA RPAS DE LA MUNICIPALIDAD DE EL QUISCO",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_cierre": "2026-12-24T10:00:00-03:00",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3693-200-LE26",
-   "descripcion": "ADQUISICIÓN DE EQUIPAMIENTO, ACCESORIOS Y SERVICIOS PARA ACTUALIZACIÓN DE FLOTA RPAS DE LA MUNICIPALIDAD DE EL QUISCO",
-   "organismo": "I MUNICIPALIDAD DE EL QUISCO",
-   "unidad": "Departamento SECPLA",
-   "region": "Región de Valparaíso",
-   "comuna": "El Quisco",
-   "fecha_publicacion": "2026-12-18T15:19:36-03:00",
-   "fecha_adjudicacion": "2027-01-29T19:48:00-03:00",
-   "moneda": "CLP",
-   "tipo": "LE",
-   "productos": [
-    "Aviones objetivo o de reconocimiento — ADQUISICIÓN DE EQUIPAMIENTO, ACCESORIOS Y SERVICIOS PARA ACTUALIZACIÓN DE FLOTA RPAS DE LA MUNICIPALIDAD DE EL QUISCO"
-   ],
-   "terminos": [
-    "RPA / RPAS"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-24T12:05:15+00:00",
-   "detalle_actualizado": "2026-12-24T08:05:14+00:00",
-   "primera_deteccion": "2026-12-18T21:02:25+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
-  {
    "id": "CA:3384-210-COT26",
    "fuente": "compra_agil",
    "origen": "api",
@@ -239,8 +162,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T12:05:15+00:00",
-   "detalle_actualizado": "2026-12-24T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T13:05:21+00:00",
+   "detalle_actualizado": "2026-12-24T13:05:21+00:00",
    "primera_deteccion": "2026-12-23T13:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -279,8 +202,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T12:05:15+00:00",
-   "detalle_actualizado": "2026-12-24T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T13:05:21+00:00",
+   "detalle_actualizado": "2026-12-24T13:05:21+00:00",
    "primera_deteccion": "2026-12-21T20:05:15+00:00",
    "area": "tienda",
    "relevancia": "baja",
@@ -320,8 +243,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T12:05:15+00:00",
-   "detalle_actualizado": "2026-12-24T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T13:05:21+00:00",
+   "detalle_actualizado": "2026-12-24T13:05:21+00:00",
    "primera_deteccion": "2026-12-23T15:05:32+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -363,8 +286,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T12:05:15+00:00",
-   "detalle_actualizado": "2026-12-24T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T13:05:21+00:00",
+   "detalle_actualizado": "2026-12-24T13:05:21+00:00",
    "primera_deteccion": "2026-12-23T14:05:17+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -406,8 +329,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T12:05:15+00:00",
-   "detalle_actualizado": "2026-12-24T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T13:05:21+00:00",
+   "detalle_actualizado": "2026-12-24T13:05:21+00:00",
    "primera_deteccion": "2026-12-22T13:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -449,7 +372,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T13:05:21+00:00",
    "detalle_actualizado": "2026-12-24T08:05:14+00:00",
    "primera_deteccion": "2026-12-23T16:05:17+00:00",
    "area": "otros",
@@ -490,8 +413,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T12:05:15+00:00",
-   "detalle_actualizado": "2026-12-24T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T13:05:21+00:00",
+   "detalle_actualizado": "2026-12-24T13:05:21+00:00",
    "primera_deteccion": "2026-12-23T21:05:36+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -535,7 +458,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T13:05:21+00:00",
    "detalle_actualizado": "2026-12-24T08:05:14+00:00",
    "primera_deteccion": "2026-12-21T14:53:45+00:00",
    "area": "gestion",
@@ -570,7 +493,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T13:05:21+00:00",
    "detalle_actualizado": "2026-12-24T10:05:15+00:00",
    "primera_deteccion": "2026-12-18T18:05:16+00:00",
    "area": "servicios",
@@ -617,7 +540,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T13:05:21+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-16T14:05:11+00:00",
    "area": "tienda",
@@ -652,7 +575,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T13:05:21+00:00",
    "detalle_actualizado": "2026-12-18T16:44:00+00:00",
    "primera_deteccion": "2026-12-17T21:05:17+00:00",
    "area": "servicios",
@@ -674,7 +597,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T13:05:21+00:00",
    "primera_deteccion": "2026-12-23T19:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -24109,8 +24032,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T12:05:15+00:00",
-   "detalle_actualizado": "2026-12-24T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T13:05:21+00:00",
+   "detalle_actualizado": "2026-12-24T13:05:21+00:00",
    "primera_deteccion": "2026-12-21T16:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -24154,8 +24077,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T12:05:15+00:00",
-   "detalle_actualizado": "2026-12-24T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T13:05:21+00:00",
+   "detalle_actualizado": "2026-12-24T13:05:21+00:00",
    "primera_deteccion": "2026-12-22T15:05:21+00:00",
    "area": "servicios",
    "relevancia": "baja",
@@ -24205,8 +24128,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T12:05:15+00:00",
-   "detalle_actualizado": "2026-12-24T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T13:05:21+00:00",
+   "detalle_actualizado": "2026-12-24T13:05:21+00:00",
    "primera_deteccion": "2026-12-22T16:05:20+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -24262,11 +24185,11 @@
    "origen": "api",
    "codigo": "2981-536-COT26",
    "nombre": "DRONE DE ENTRENAMIENTO - PLAN FRONTERA",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "adjudicada",
+   "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-22T09:41:00-03:00",
    "fecha_cierre": "2026-12-23T15:30:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-23 15:35",
+   "fecha_ultimo_cambio": "2026-12-24 09:25",
    "organismo": "POLICIA DE INVESTIGACIONES DE CHILE",
    "unidad": "DEPARTAMENTO ADMINISTRATIVO",
    "region": "Región Metropolitana de Santiago",
@@ -24290,13 +24213,22 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T12:05:15+00:00",
-   "detalle_actualizado": "2026-12-24T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T13:05:21+00:00",
+   "detalle_actualizado": "2026-12-24T13:05:21+00:00",
    "primera_deteccion": "2026-12-22T13:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo",
-   "cambio_estado": "2026-12-23T19:05:16+00:00"
+   "cambio_estado": "2026-12-24T13:05:21+00:00",
+   "resultado": {
+    "ofertas": 9,
+    "oferta_minima": 1700510.0,
+    "ganador": {
+     "nombre": "INMOBILIARIA INNOVA SPA",
+     "monto": 1700510.0,
+     "es_aereo": false
+    }
+   }
   },
   {
    "id": "LIC:633-93-LE26",
@@ -24402,8 +24334,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T12:05:15+00:00",
-   "detalle_actualizado": "2026-12-24T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T13:05:21+00:00",
+   "detalle_actualizado": "2026-12-24T13:05:21+00:00",
    "primera_deteccion": "2026-12-21T20:05:15+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -24501,6 +24433,83 @@
    "cambio_estado": "2026-12-21T14:53:45+00:00"
   },
   {
+   "id": "LIC:2778-45-LE26",
+   "fuente": "licitacion",
+   "codigo": "2778-45-LE26",
+   "nombre": "INSUMOS DE ROBÓTICA INFORMÁTICA Y ELECTRÓNICA DIF. ESTABLECIMIENTOS",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada (plazo vencido)",
+   "fecha_cierre": "2026-12-24T10:00:00-03:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2778-45-LE26",
+   "descripcion": "ADQUISICIÓN DE INSUMOS PARA ESCUELA MANUEL FRANCISCO CORREA, LICEO INDUSTRIAL ESTEBAN LEYTON SOTO Y LICEO BICENTENARIO ORIENTE DE LA CMUNA E RENGO, FINANCIAMIENTO SUBVENCIÓN ESCOLAR PREFERENCIAL SEP.",
+   "organismo": "I MUNICIPALIDAD DE RENGO",
+   "unidad": "ADQUISICION MUNI-EDUCACION",
+   "region": "Región del Libertador General Bernardo O´Higgins",
+   "comuna": "Chépica",
+   "fecha_publicacion": "2026-12-14T10:58:58-03:00",
+   "fecha_adjudicacion": "2026-12-31T18:00:00-03:00",
+   "moneda": "CLP",
+   "tipo": "LE",
+   "productos": [
+    "Materiales de enseñanza de robótica — INSUMOS DE ROBÓTICA PARA LICEO BICENTENARIO ORIENTE, SEGÚN ANEXOS.",
+    "Conector de fibra óptica — INSUMOS PARA LABORATORIO DE CONECTIVIDAD DE ESCUELA MANUEL FRANCISCO CORREA DE LA COMUNA DE RENGO, SEGÚN ANEXOS.",
+    "Accesorios de cable — INSUMOS DE ELECTRÓNICA PARA LICEO INDUSTRIAL ESTEBAN LEYTON SOTO DE LA COMUNA DE RENGO, SEGÚN ANEXOS.",
+    "Destornilladores — HERRAMIENTAS PARA ESPECIALIDADES DE LICEO INDUSTRIAL ESTEBAN LEYTON SOTO DE LA COMUNA DE RENGO, SEGÚN ANEXOS.",
+    "Notebook, laptop o computador portátil excepto Tablet PC — NOTEBOOK PARA LICEO INDUSTRIAL ESTEBAN LEYTON SOTO DE LA COMUNA DE RENGO, SEGÚN ANEXOS.",
+    "Guantes médicos de examen o para usos no quirúrgicos — INSUMOS DE ASEO PARA LIMPIEZA EN TALLERES DE LICEO INDUSTRIAL ESTEBAN LEYTON SOTO DE LA COMUNA DE RENGO, SEGÚN ANEXOS.",
+    "Plancha de plástico — PLANCHAS DE ACRÍLICO PARA LICEO INDUSTRIAL ESTEBAN LEYTON SOTO DE LA COMUNA DE RENGO, SEGÚN ANEXOS.",
+    "Tablero de partículas — TABLEROS MDF PARA LICEO INDUSTRIAL ESTEBAN LEYTON SOTO DE LA COMUNA DE RENGO, SEGÚN ANEXOS.",
+    "Materiales de enseñanza de robótica — DRONE TIPO DJI MINI 5 PRO FLY MORE COMBO - DJI RC2 PARA LICEO BICENTENARIO ORIENTE DE LA COMUNA DE RENGO, SEGÚN ANEXOS.\t"
+   ],
+   "terminos": [
+    "Dron",
+    "Marcas (DJI, Autel…)"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-24T12:05:15+00:00",
+   "detalle_actualizado": "2026-12-18T09:05:15+00:00",
+   "primera_deteccion": "2026-12-14T14:05:24+00:00",
+   "area": "tienda",
+   "relevancia": "baja",
+   "coincide_en": "mencion"
+  },
+  {
+   "id": "LIC:3693-200-LE26",
+   "fuente": "licitacion",
+   "codigo": "3693-200-LE26",
+   "nombre": "ADQUISICIÓN DE EQUIPAMIENTO ACCESORIOS Y SERVICIOS PARA ACTUALIZACIÓN DE FLOTA RPAS DE LA MUNICIPALIDAD DE EL QUISCO",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada (plazo vencido)",
+   "fecha_cierre": "2026-12-24T10:00:00-03:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3693-200-LE26",
+   "descripcion": "ADQUISICIÓN DE EQUIPAMIENTO, ACCESORIOS Y SERVICIOS PARA ACTUALIZACIÓN DE FLOTA RPAS DE LA MUNICIPALIDAD DE EL QUISCO",
+   "organismo": "I MUNICIPALIDAD DE EL QUISCO",
+   "unidad": "Departamento SECPLA",
+   "region": "Región de Valparaíso",
+   "comuna": "El Quisco",
+   "fecha_publicacion": "2026-12-18T15:19:36-03:00",
+   "fecha_adjudicacion": "2027-01-29T19:48:00-03:00",
+   "moneda": "CLP",
+   "tipo": "LE",
+   "productos": [
+    "Aviones objetivo o de reconocimiento — ADQUISICIÓN DE EQUIPAMIENTO, ACCESORIOS Y SERVICIOS PARA ACTUALIZACIÓN DE FLOTA RPAS DE LA MUNICIPALIDAD DE EL QUISCO"
+   ],
+   "terminos": [
+    "RPA / RPAS"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-24T12:05:15+00:00",
+   "detalle_actualizado": "2026-12-24T08:05:14+00:00",
+   "primera_deteccion": "2026-12-18T21:02:25+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
    "id": "CA:3384-209-COT26",
    "fuente": "compra_agil",
    "origen": "api",
@@ -24534,8 +24543,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T12:05:15+00:00",
-   "detalle_actualizado": "2026-12-24T12:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T13:05:21+00:00",
+   "detalle_actualizado": "2026-12-24T13:05:21+00:00",
    "primera_deteccion": "2026-12-23T13:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
