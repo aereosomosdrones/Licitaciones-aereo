@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-24T10:05:15+00:00",
- "proxima_actualizacion": "2026-12-24T11:05:15+00:00",
+ "generado": "2026-12-24T11:05:14+00:00",
+ "proxima_actualizacion": "2026-12-24T12:05:14+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-24T10:05:15+00:00",
-   "errores_detalle": 26,
+   "ultima_ok": "2026-12-24T11:05:14+00:00",
+   "errores_detalle": 19,
    "advertencias": [],
-   "revisadas": 3822,
-   "detalles_consultados": 27,
-   "pendientes_por_revisar": 1271
+   "revisadas": 3824,
+   "detalles_consultados": 20,
+   "pendientes_por_revisar": 1279
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-24T10:05:15+00:00",
+   "ultima_ok": "2026-12-24T11:05:14+00:00",
    "errores_detalle": 0,
    "advertencias": [],
    "revisadas": 14,
-   "detalles_consultados": 11,
+   "detalles_consultados": 15,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -123,47 +123,6 @@
  ],
  "items": [
   {
-   "id": "CA:645-55-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "645-55-COT26",
-   "nombre": "ADQUISICIÓN ACCESORIOS DE DRON",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-18T13:32:00-03:00",
-   "fecha_cierre": "2026-12-24T07:49:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-21 11:25",
-   "organismo": "Ministerio de Vivienda y Urbanismo",
-   "unidad": "SEREMI MINVU III REGION",
-   "region": "Región de Atacama ",
-   "monto": 700000.0,
-   "moneda": "CLP",
-   "ofertas": 1,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=645-55-COT26",
-   "descripcion": "La contratación tiene por objeto adquirir los seis productos indicados en el numeral 3 para apoyar las labores de inspección técnica, levantamiento de información territorial y registro audiovisual de la SEREMI.",
-   "direccion_entrega": "ATACAMA 711",
-   "plazo_entrega_dias": 5,
-   "productos": [
-    "Aeronave de reconocimiento o vigilancia — segun terminos de referencias adjuntos"
-   ],
-   "adjuntos": [
-    "TERMINOS DE REFERENCIA ACCESORIOS DRON.pdf"
-   ],
-   "terminos": [
-    "Dron"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-24T09:05:18+00:00",
-   "detalle_actualizado": "2026-12-24T09:05:18+00:00",
-   "primera_deteccion": "2026-12-18T16:44:00+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo",
-   "cambio_estado": "2026-12-21T14:53:45+00:00"
-  },
-  {
    "id": "LIC:2778-45-LE26",
    "fuente": "licitacion",
    "codigo": "2778-45-LE26",
@@ -199,7 +158,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T10:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T11:05:14+00:00",
    "detalle_actualizado": "2026-12-18T09:05:15+00:00",
    "primera_deteccion": "2026-12-14T14:05:24+00:00",
    "area": "tienda",
@@ -233,7 +192,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T10:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T11:05:14+00:00",
    "detalle_actualizado": "2026-12-24T08:05:14+00:00",
    "primera_deteccion": "2026-12-18T21:02:25+00:00",
    "area": "tienda",
@@ -280,8 +239,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T10:05:15+00:00",
-   "detalle_actualizado": "2026-12-24T10:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T11:05:14+00:00",
+   "detalle_actualizado": "2026-12-24T11:05:14+00:00",
    "primera_deteccion": "2026-12-23T13:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -320,8 +279,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T10:05:15+00:00",
-   "detalle_actualizado": "2026-12-24T10:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T11:05:14+00:00",
+   "detalle_actualizado": "2026-12-24T11:05:14+00:00",
    "primera_deteccion": "2026-12-21T20:05:15+00:00",
    "area": "tienda",
    "relevancia": "baja",
@@ -361,8 +320,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T10:05:15+00:00",
-   "detalle_actualizado": "2026-12-24T10:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T11:05:14+00:00",
+   "detalle_actualizado": "2026-12-24T11:05:14+00:00",
    "primera_deteccion": "2026-12-23T15:05:32+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -404,8 +363,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T10:05:15+00:00",
-   "detalle_actualizado": "2026-12-24T10:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T11:05:14+00:00",
+   "detalle_actualizado": "2026-12-24T11:05:14+00:00",
    "primera_deteccion": "2026-12-23T14:05:17+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -447,8 +406,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T10:05:15+00:00",
-   "detalle_actualizado": "2026-12-24T10:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T11:05:14+00:00",
+   "detalle_actualizado": "2026-12-24T11:05:14+00:00",
    "primera_deteccion": "2026-12-22T13:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -490,7 +449,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T10:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T11:05:14+00:00",
    "detalle_actualizado": "2026-12-24T08:05:14+00:00",
    "primera_deteccion": "2026-12-23T16:05:17+00:00",
    "area": "otros",
@@ -531,8 +490,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T10:05:15+00:00",
-   "detalle_actualizado": "2026-12-24T10:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T11:05:14+00:00",
+   "detalle_actualizado": "2026-12-24T11:05:14+00:00",
    "primera_deteccion": "2026-12-23T21:05:36+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -576,7 +535,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T10:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T11:05:14+00:00",
    "detalle_actualizado": "2026-12-24T08:05:14+00:00",
    "primera_deteccion": "2026-12-21T14:53:45+00:00",
    "area": "gestion",
@@ -611,7 +570,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T10:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T11:05:14+00:00",
    "detalle_actualizado": "2026-12-24T10:05:15+00:00",
    "primera_deteccion": "2026-12-18T18:05:16+00:00",
    "area": "servicios",
@@ -658,7 +617,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T10:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T11:05:14+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-16T14:05:11+00:00",
    "area": "tienda",
@@ -693,7 +652,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T10:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T11:05:14+00:00",
    "detalle_actualizado": "2026-12-18T16:44:00+00:00",
    "primera_deteccion": "2026-12-17T21:05:17+00:00",
    "area": "servicios",
@@ -715,7 +674,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T10:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T11:05:14+00:00",
    "primera_deteccion": "2026-12-23T19:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -8585,8 +8544,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T02:05:37+00:00",
-   "detalle_actualizado": "2026-12-24T02:05:37+00:00",
+   "ultima_actualizacion": "2026-12-24T11:05:14+00:00",
+   "detalle_actualizado": "2026-12-24T11:05:14+00:00",
    "primera_deteccion": "2026-10-19T12:05:13+00:00",
    "cambio_estado": "2026-10-21T12:05:12+00:00",
    "origen": "api",
@@ -20399,7 +20358,7 @@
    "estado_glosa": "Cerrada",
    "fecha_publicacion": "2026-12-03T11:44:00-03:00",
    "fecha_cierre": "2026-12-07T08:45:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-07T08:50:01.120Z",
+   "fecha_ultimo_cambio": "2026-12-07 08:50",
    "organismo": "I MUNICIPALIDAD DE ARICA",
    "unidad": "FINANZAS IMA",
    "region": "Región de Arica y Parinacota",
@@ -20415,7 +20374,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T09:05:18+00:00",
+   "ultima_actualizacion": "2026-12-24T11:05:14+00:00",
    "primera_deteccion": "2026-12-03T15:05:12+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -20429,7 +20388,7 @@
    "adjuntos": [
     "ESPECIFICACIONES TECNICAS.pdf"
    ],
-   "detalle_actualizado": "2026-12-24T02:05:37+00:00",
+   "detalle_actualizado": "2026-12-24T11:05:14+00:00",
    "cambio_estado": "2026-12-07T12:05:13+00:00"
   },
   {
@@ -23159,7 +23118,7 @@
    "estado_glosa": "Cerrada",
    "fecha_publicacion": "2026-12-15T15:52:00-03:00",
    "fecha_cierre": "2026-12-17T16:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-17T16:05:01.197Z",
+   "fecha_ultimo_cambio": "2026-12-17 16:05",
    "organismo": "I MUNICIPALIDAD RIO IBANEZ",
    "unidad": "Administración Municipal",
    "region": "Región Aysén del General Carlos Ibáñez del Campo",
@@ -23184,8 +23143,8 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-24T09:05:18+00:00",
-   "detalle_actualizado": "2026-12-24T02:05:37+00:00",
+   "ultima_actualizacion": "2026-12-24T11:05:14+00:00",
+   "detalle_actualizado": "2026-12-24T11:05:14+00:00",
    "primera_deteccion": "2026-12-15T20:05:14+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -24150,8 +24109,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T10:05:15+00:00",
-   "detalle_actualizado": "2026-12-24T10:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T11:05:14+00:00",
+   "detalle_actualizado": "2026-12-24T11:05:14+00:00",
    "primera_deteccion": "2026-12-21T16:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -24195,8 +24154,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T10:05:15+00:00",
-   "detalle_actualizado": "2026-12-24T10:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T11:05:14+00:00",
+   "detalle_actualizado": "2026-12-24T11:05:14+00:00",
    "primera_deteccion": "2026-12-22T15:05:21+00:00",
    "area": "servicios",
    "relevancia": "baja",
@@ -24246,8 +24205,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T10:05:15+00:00",
-   "detalle_actualizado": "2026-12-24T10:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T11:05:14+00:00",
+   "detalle_actualizado": "2026-12-24T11:05:14+00:00",
    "primera_deteccion": "2026-12-22T16:05:20+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -24331,8 +24290,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T10:05:15+00:00",
-   "detalle_actualizado": "2026-12-24T10:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T11:05:14+00:00",
+   "detalle_actualizado": "2026-12-24T11:05:14+00:00",
    "primera_deteccion": "2026-12-22T13:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -24415,11 +24374,11 @@
    "origen": "api",
    "codigo": "4609-369-COT26",
    "nombre": "SERVICIO DE CAPACITACION",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "desierta",
+   "estado_glosa": "Desierta",
    "fecha_publicacion": "2026-12-21T17:13:00-03:00",
    "fecha_cierre": "2026-12-23T17:16:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-23T17:20:01.327Z",
+   "fecha_ultimo_cambio": "2026-12-24 08:10",
    "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
    "unidad": "Finanzas",
    "region": "Región Aysén del General Carlos Ibáñez del Campo",
@@ -24443,13 +24402,13 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T10:05:15+00:00",
-   "detalle_actualizado": "2026-12-24T08:05:14+00:00",
+   "ultima_actualizacion": "2026-12-24T11:05:14+00:00",
+   "detalle_actualizado": "2026-12-24T11:05:14+00:00",
    "primera_deteccion": "2026-12-21T20:05:15+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
    "coincide_en": "detalle",
-   "cambio_estado": "2026-12-23T21:05:36+00:00"
+   "cambio_estado": "2026-12-24T11:05:14+00:00"
   },
   {
    "id": "CA:4032-38-COT26",
@@ -24501,6 +24460,47 @@
    }
   },
   {
+   "id": "CA:645-55-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "645-55-COT26",
+   "nombre": "ADQUISICIÓN ACCESORIOS DE DRON",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada (plazo vencido)",
+   "fecha_publicacion": "2026-12-18T13:32:00-03:00",
+   "fecha_cierre": "2026-12-24T07:49:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-21 11:25",
+   "organismo": "Ministerio de Vivienda y Urbanismo",
+   "unidad": "SEREMI MINVU III REGION",
+   "region": "Región de Atacama ",
+   "monto": 700000.0,
+   "moneda": "CLP",
+   "ofertas": 1,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=645-55-COT26",
+   "descripcion": "La contratación tiene por objeto adquirir los seis productos indicados en el numeral 3 para apoyar las labores de inspección técnica, levantamiento de información territorial y registro audiovisual de la SEREMI.",
+   "direccion_entrega": "ATACAMA 711",
+   "plazo_entrega_dias": 5,
+   "productos": [
+    "Aeronave de reconocimiento o vigilancia — segun terminos de referencias adjuntos"
+   ],
+   "adjuntos": [
+    "TERMINOS DE REFERENCIA ACCESORIOS DRON.pdf"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-24T09:05:18+00:00",
+   "detalle_actualizado": "2026-12-24T09:05:18+00:00",
+   "primera_deteccion": "2026-12-18T16:44:00+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-21T14:53:45+00:00"
+  },
+  {
    "id": "CA:3384-209-COT26",
    "fuente": "compra_agil",
    "origen": "api",
@@ -24534,8 +24534,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T10:05:15+00:00",
-   "detalle_actualizado": "2026-12-24T10:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T11:05:14+00:00",
+   "detalle_actualizado": "2026-12-24T11:05:14+00:00",
    "primera_deteccion": "2026-12-23T13:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
