@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-24T14:05:15+00:00",
- "proxima_actualizacion": "2026-12-24T15:05:15+00:00",
+ "generado": "2026-12-24T15:05:35+00:00",
+ "proxima_actualizacion": "2026-12-24T16:05:35+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-24T14:05:15+00:00",
-   "errores_detalle": 19,
+   "ultima_ok": "2026-12-24T15:05:35+00:00",
+   "errores_detalle": 18,
    "advertencias": [],
-   "revisadas": 3787,
-   "detalles_consultados": 24,
-   "pendientes_por_revisar": 1316
+   "revisadas": 3750,
+   "detalles_consultados": 22,
+   "pendientes_por_revisar": 1358
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-24T14:05:15+00:00",
+   "ultima_ok": "2026-12-24T15:05:35+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 14,
-   "detalles_consultados": 18,
+   "revisadas": 13,
+   "detalles_consultados": 17,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -123,90 +123,6 @@
  ],
  "items": [
   {
-   "id": "CA:5520-986-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "5520-986-COT26",
-   "nombre": "Servicio mantención Dron equipo modelo 48_DJI - M-350// 48_DJI",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-23T11:37:00-03:00",
-   "fecha_cierre": "2026-12-24T11:45:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-23 11:40",
-   "organismo": "UNIVERSIDAD DE CHILE",
-   "unidad": "FCFM IDIEM",
-   "region": "Región Metropolitana de Santiago",
-   "monto": 7200000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=5520-986-COT26",
-   "descripcion": "IDIEM - Universidad de Chile, requiere mantención de nuestro dron ya que presenta una antena RC defectuosa y se encuentra desactualizado. Cuando supera las 300 horas de vuelo se recomienda realizar mantenimiento preventivo de la aeronave y realizar el reemplazo de las baterías. Se debe adjuntar cotización y contacto para coordinación de la entrega de los productos. Pago con OC a 30 días. La vigencia del suministro se extenderá hasta el agotamiento total de los recursos presupuestarios asignados.",
-   "direccion_entrega": "Plaza Ercilla 883",
-   "plazo_entrega_dias": 15,
-   "productos": [
-    "Firmware y software de conmutación de WAN — Servicio de Mantención de Dron; Evaluación y Mantenimiento de Firmware-Reparación, Certificación; Insumos de reparación; Propulsion Motor (CCW); Propulsion Motor (CW); Upper Cover Fan; Repuesto-Lower Cover Fan. Adjuntar cotización. Solicitudes parcializadas según demanda del servicio. POSTULAR INDICANDO EL VALOR TOTAL DEL PRESUPUESTO, ADJUNTANDO COTIZACIÓN QUE INCLUYA EL VALOR UNITARIO DEL PRODUCTO."
-   ],
-   "adjuntos": [
-    "CDC COMPRA ÁGIL.pdf"
-   ],
-   "terminos": [
-    "Dron",
-    "Marcas (DJI, Autel…)"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-24T14:05:15+00:00",
-   "detalle_actualizado": "2026-12-24T14:05:15+00:00",
-   "primera_deteccion": "2026-12-23T15:05:32+00:00",
-   "area": "gestion",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
-  {
-   "id": "CA:2736-574-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "2736-574-COT26",
-   "nombre": "Paracaida Dron",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-23T11:04:00-03:00",
-   "fecha_cierre": "2026-12-24T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-23 11:05",
-   "organismo": "I MUNICIPALIDAD DE ANGOL",
-   "unidad": "MUNICIPAL",
-   "region": "Región de la Araucanía ",
-   "monto": 2200000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=2736-574-COT26",
-   "descripcion": "Paracaida para Dron de la Oficina de Seguridad Pública. Solicita Sr. Felipe Fernández Pineda Encargado Oficina de Seguridad Pública. OC CALM.",
-   "direccion_entrega": "Caupolicán 49",
-   "plazo_entrega_dias": 3,
-   "productos": [
-    "Equipo de paracaídas — Paracaídas para Dron. Según Anexo de Requerimiento Adjuntas. Se Adjudicará por Total, Oferta Dentro del Presupuesto Indicado. Producto Puesto en Piso Municipalidad de Angol. (marcas solo de referencia, deben ser igual o superior a estas)."
-   ],
-   "adjuntos": [
-    "Declaración jurada de interes con Municipalidad (1).pdf",
-    "EVALUACIÓN.doc",
-    "Cláusula de oferta, facturación y postventa.docx",
-    "Document_261218_115558 (1).pdf"
-   ],
-   "terminos": [
-    "Dron"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-24T14:05:15+00:00",
-   "detalle_actualizado": "2026-12-24T14:05:15+00:00",
-   "primera_deteccion": "2026-12-23T14:05:17+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
-  {
    "id": "CA:728-93-COT26",
    "fuente": "compra_agil",
    "origen": "api",
@@ -242,8 +158,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T14:05:15+00:00",
-   "detalle_actualizado": "2026-12-24T14:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T15:05:35+00:00",
+   "detalle_actualizado": "2026-12-24T15:05:35+00:00",
    "primera_deteccion": "2026-12-22T13:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -285,7 +201,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T14:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T15:05:35+00:00",
    "detalle_actualizado": "2026-12-24T08:05:14+00:00",
    "primera_deteccion": "2026-12-23T16:05:17+00:00",
    "area": "otros",
@@ -326,8 +242,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T14:05:15+00:00",
-   "detalle_actualizado": "2026-12-24T14:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T15:05:35+00:00",
+   "detalle_actualizado": "2026-12-24T15:05:35+00:00",
    "primera_deteccion": "2026-12-23T21:05:36+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -379,6 +295,47 @@
    "coincide_en": "titulo"
   },
   {
+   "id": "CA:5520-986-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "5520-986-COT26",
+   "nombre": "Servicio mantención Dron equipo modelo 48_DJI - M-350// 48_DJI",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-23T11:37:00-03:00",
+   "fecha_cierre": "2026-12-28T11:10:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-24 11:50",
+   "organismo": "UNIVERSIDAD DE CHILE",
+   "unidad": "FCFM IDIEM",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 7200000.0,
+   "moneda": "CLP",
+   "ofertas": 1,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=5520-986-COT26",
+   "descripcion": "IDIEM - Universidad de Chile, requiere mantención de nuestro dron ya que presenta una antena RC defectuosa y se encuentra desactualizado. Cuando supera las 300 horas de vuelo se recomienda realizar mantenimiento preventivo de la aeronave y realizar el reemplazo de las baterías. Se debe adjuntar cotización y contacto para coordinación de la entrega de los productos. Pago con OC a 30 días. La vigencia del suministro se extenderá hasta el agotamiento total de los recursos presupuestarios asignados.",
+   "direccion_entrega": "Plaza Ercilla 883",
+   "plazo_entrega_dias": 15,
+   "productos": [
+    "Firmware y software de conmutación de WAN — Servicio de Mantención de Dron; Evaluación y Mantenimiento de Firmware-Reparación, Certificación; Insumos de reparación; Propulsion Motor (CCW); Propulsion Motor (CW); Upper Cover Fan; Repuesto-Lower Cover Fan. Adjuntar cotización. Solicitudes parcializadas según demanda del servicio. POSTULAR INDICANDO EL VALOR TOTAL DEL PRESUPUESTO, ADJUNTANDO COTIZACIÓN QUE INCLUYA EL VALOR UNITARIO DEL PRODUCTO."
+   ],
+   "adjuntos": [
+    "CDC COMPRA ÁGIL.pdf"
+   ],
+   "terminos": [
+    "Dron",
+    "Marcas (DJI, Autel…)"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-24T15:05:35+00:00",
+   "detalle_actualizado": "2026-12-24T15:05:35+00:00",
+   "primera_deteccion": "2026-12-23T15:05:32+00:00",
+   "area": "gestion",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
+  },
+  {
    "id": "LIC:877-3-LE26",
    "fuente": "licitacion",
    "codigo": "877-3-LE26",
@@ -406,7 +363,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T14:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T15:05:35+00:00",
    "detalle_actualizado": "2026-12-24T10:05:15+00:00",
    "primera_deteccion": "2026-12-18T18:05:16+00:00",
    "area": "servicios",
@@ -453,7 +410,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T14:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T15:05:35+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-16T14:05:11+00:00",
    "area": "tienda",
@@ -488,7 +445,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T14:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T15:05:35+00:00",
    "detalle_actualizado": "2026-12-18T16:44:00+00:00",
    "primera_deteccion": "2026-12-17T21:05:17+00:00",
    "area": "servicios",
@@ -510,7 +467,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T14:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T15:05:35+00:00",
    "primera_deteccion": "2026-12-23T19:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -7658,8 +7615,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T06:05:19+00:00",
-   "detalle_actualizado": "2026-12-24T06:05:19+00:00",
+   "ultima_actualizacion": "2026-12-24T15:05:35+00:00",
+   "detalle_actualizado": "2026-12-24T15:05:35+00:00",
    "primera_deteccion": "2026-10-15T20:05:12+00:00",
    "cambio_estado": "2026-10-17T20:05:10+00:00",
    "origen": "api",
@@ -23945,8 +23902,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T14:05:15+00:00",
-   "detalle_actualizado": "2026-12-24T14:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T15:05:35+00:00",
+   "detalle_actualizado": "2026-12-24T15:05:35+00:00",
    "primera_deteccion": "2026-12-21T16:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23990,8 +23947,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T14:05:15+00:00",
-   "detalle_actualizado": "2026-12-24T14:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T15:05:35+00:00",
+   "detalle_actualizado": "2026-12-24T15:05:35+00:00",
    "primera_deteccion": "2026-12-22T15:05:21+00:00",
    "area": "servicios",
    "relevancia": "baja",
@@ -24041,8 +23998,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T14:05:15+00:00",
-   "detalle_actualizado": "2026-12-24T14:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T15:05:35+00:00",
+   "detalle_actualizado": "2026-12-24T15:05:35+00:00",
    "primera_deteccion": "2026-12-22T16:05:20+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -24126,8 +24083,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T14:05:15+00:00",
-   "detalle_actualizado": "2026-12-24T14:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T15:05:35+00:00",
+   "detalle_actualizado": "2026-12-24T15:05:35+00:00",
    "primera_deteccion": "2026-12-22T13:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -24247,8 +24204,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T14:05:15+00:00",
-   "detalle_actualizado": "2026-12-24T14:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T15:05:35+00:00",
+   "detalle_actualizado": "2026-12-24T15:05:35+00:00",
    "primera_deteccion": "2026-12-21T20:05:15+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -24265,7 +24222,7 @@
    "estado_glosa": "Cerrada",
    "fecha_publicacion": "2026-12-15T09:37:00-03:00",
    "fecha_cierre": "2026-12-23T17:49:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-23T17:55:00.613Z",
+   "fecha_ultimo_cambio": "2026-12-23 17:55",
    "organismo": "I MUNICIPALIDAD DE CANETE",
    "unidad": "Secplan",
    "region": "Región del Biobío ",
@@ -24292,8 +24249,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T09:05:18+00:00",
-   "detalle_actualizado": "2026-12-24T06:05:19+00:00",
+   "ultima_actualizacion": "2026-12-24T15:05:35+00:00",
+   "detalle_actualizado": "2026-12-24T15:05:35+00:00",
    "primera_deteccion": "2026-12-15T13:05:15+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -24456,8 +24413,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T14:05:15+00:00",
-   "detalle_actualizado": "2026-12-24T14:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T15:05:35+00:00",
+   "detalle_actualizado": "2026-12-24T15:05:35+00:00",
    "primera_deteccion": "2026-12-23T13:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -24503,8 +24460,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T14:05:15+00:00",
-   "detalle_actualizado": "2026-12-24T14:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T15:05:35+00:00",
+   "detalle_actualizado": "2026-12-24T15:05:35+00:00",
    "primera_deteccion": "2026-12-23T13:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -24544,13 +24501,57 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T14:05:15+00:00",
-   "detalle_actualizado": "2026-12-24T14:05:15+00:00",
+   "ultima_actualizacion": "2026-12-24T15:05:35+00:00",
+   "detalle_actualizado": "2026-12-24T15:05:35+00:00",
    "primera_deteccion": "2026-12-21T20:05:15+00:00",
    "area": "tienda",
    "relevancia": "baja",
    "coincide_en": "mencion",
    "cambio_estado": "2026-12-24T14:05:15+00:00"
+  },
+  {
+   "id": "CA:2736-574-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "2736-574-COT26",
+   "nombre": "Paracaida Dron",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-23T11:04:00-03:00",
+   "fecha_cierre": "2026-12-24T12:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-24 12:05",
+   "organismo": "I MUNICIPALIDAD DE ANGOL",
+   "unidad": "MUNICIPAL",
+   "region": "Región de la Araucanía ",
+   "monto": 2200000.0,
+   "moneda": "CLP",
+   "ofertas": 2,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=2736-574-COT26",
+   "descripcion": "Paracaida para Dron de la Oficina de Seguridad Pública. Solicita Sr. Felipe Fernández Pineda Encargado Oficina de Seguridad Pública. OC CALM.",
+   "direccion_entrega": "Caupolicán 49",
+   "plazo_entrega_dias": 3,
+   "productos": [
+    "Equipo de paracaídas — Paracaídas para Dron. Según Anexo de Requerimiento Adjuntas. Se Adjudicará por Total, Oferta Dentro del Presupuesto Indicado. Producto Puesto en Piso Municipalidad de Angol. (marcas solo de referencia, deben ser igual o superior a estas)."
+   ],
+   "adjuntos": [
+    "Declaración jurada de interes con Municipalidad (1).pdf",
+    "EVALUACIÓN.doc",
+    "Cláusula de oferta, facturación y postventa.docx",
+    "Document_261218_115558 (1).pdf"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-24T15:05:35+00:00",
+   "detalle_actualizado": "2026-12-24T15:05:35+00:00",
+   "primera_deteccion": "2026-12-23T14:05:17+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-24T15:05:35+00:00"
   }
  ]
 }
