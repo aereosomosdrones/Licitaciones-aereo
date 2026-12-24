@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-24T13:05:21+00:00",
- "proxima_actualizacion": "2026-12-24T14:05:21+00:00",
+ "generado": "2026-12-24T14:05:15+00:00",
+ "proxima_actualizacion": "2026-12-24T15:05:15+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-24T13:05:21+00:00",
-   "errores_detalle": 21,
+   "ultima_ok": "2026-12-24T14:05:15+00:00",
+   "errores_detalle": 19,
    "advertencias": [],
-   "revisadas": 3799,
-   "detalles_consultados": 23,
-   "pendientes_por_revisar": 1294
+   "revisadas": 3787,
+   "detalles_consultados": 24,
+   "pendientes_por_revisar": 1316
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-24T13:05:21+00:00",
+   "ultima_ok": "2026-12-24T14:05:15+00:00",
    "errores_detalle": 0,
    "advertencias": [],
    "revisadas": 14,
-   "detalles_consultados": 15,
+   "detalles_consultados": 18,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -123,93 +123,6 @@
  ],
  "items": [
   {
-   "id": "CA:3384-210-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "3384-210-COT26",
-   "nombre": "Adquisición de accesorios para el dron DJI Matrice 4E RTK del IGM",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-23T10:10:00-03:00",
-   "fecha_cierre": "2026-12-24T10:30:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-23 10:15",
-   "organismo": "INSTITUTO GEOGRAFICO MILITAR",
-   "unidad": "Instituto Geográfico Militar",
-   "region": "Región Metropolitana de Santiago",
-   "monto": 898450.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=3384-210-COT26",
-   "descripcion": "Adquisición de accesorios para el dron DJI Matrice 4E RTK del IGM, baterías y protección para el control remoto RC Plus 2, paracaídas de seguridad requerido por la norma DAN 151 de la DGAC y helipuerto. Se informa a los oferentes a esta compra ágil que no deben ser incluidos costos de despacho o envíos en su oferta, quien incluya algún costo extra no será evaluado y declarada inadmisible su oferta.",
-   "direccion_entrega": "Avenida Santa Isabel 1651",
-   "plazo_entrega_dias": 2,
-   "productos": [
-    "Aviones objetivo o de reconocimiento — Mica protectora para pantalla del control remoto DJI RC Plus 2, conforme a requerimientos técnicos adjuntos.",
-    "Aviones objetivo o de reconocimiento — Kit correa y soporte (strap) para control remoto DJI RC Plus 2, conforme a requerimientos técnicos adjuntos.",
-    "Aviones objetivo o de reconocimiento — Helipuerto (plataforma de aterrizaje) plegable para dron, conforme a requerimientos técnicos adjuntos.",
-    "Paracaídas — Paracaídas de seguridad FlyFire Manti IV para DJI Matrice 4 series, conforme a requerimientos técnicos adjuntos.",
-    "Kits de batería — Batería inteligente DJI WB37 (4.920 mAh) para control remoto DJI RC Plus 2, conforme a requerimientos técnicos adjuntos.",
-    "Kits de batería — Batería inteligente de vuelo para DJI Matrice 4 Series (Matrice 4E), conforme a requerimientos técnicos adjuntos."
-   ],
-   "adjuntos": [
-    "Req. tec. 210.pdf"
-   ],
-   "terminos": [
-    "Dron",
-    "Marcas (DJI, Autel…)",
-    "Credencial / piloto"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-24T13:05:21+00:00",
-   "detalle_actualizado": "2026-12-24T13:05:21+00:00",
-   "primera_deteccion": "2026-12-23T13:05:15+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
-  {
-   "id": "CA:591-66-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "591-66-COT26",
-   "nombre": "ADQUISICIÓN DE EQUIPAMIENTO Y ACCESORIOS FOTOGRÁFICOS PARA FONASA",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-21T16:33:00-03:00",
-   "fecha_cierre": "2026-12-24T11:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-21 16:35",
-   "organismo": "FONDO NACIONAL DE SALUD",
-   "unidad": "FONASA, Nivel Central",
-   "region": "Región Metropolitana de Santiago",
-   "monto": 6500000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=591-66-COT26",
-   "descripcion": "El objetivo de esta compra es adquirir cámaras fotográficas digitales, un lente, accesorios fotográficos y un dron con cámara para documentar el estado de los inmuebles del Fondo Nacional de Salud (FONASA) mediante fotografías terrestres, panorámicas de 360° y aéreas.",
-   "direccion_entrega": "MIRAFLORES 383, PISO 7 SANTIAGO CENTRO",
-   "plazo_entrega_dias": 5,
-   "productos": [
-    "Película para instantáneas — VER DETALLE DE LO REQUERIDO EN ARCHIVO ADJUNTO. APEGARSE A CARACTERISRICAS SOLICITADAS"
-   ],
-   "adjuntos": [
-    "ANTECEDENTES TÉCNICOS CAMARAS FOTOGRÁFICAS.pdf"
-   ],
-   "terminos": [
-    "Dron"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-24T13:05:21+00:00",
-   "detalle_actualizado": "2026-12-24T13:05:21+00:00",
-   "primera_deteccion": "2026-12-21T20:05:15+00:00",
-   "area": "tienda",
-   "relevancia": "baja",
-   "coincide_en": "mencion"
-  },
-  {
    "id": "CA:5520-986-COT26",
    "fuente": "compra_agil",
    "origen": "api",
@@ -243,8 +156,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T13:05:21+00:00",
-   "detalle_actualizado": "2026-12-24T13:05:21+00:00",
+   "ultima_actualizacion": "2026-12-24T14:05:15+00:00",
+   "detalle_actualizado": "2026-12-24T14:05:15+00:00",
    "primera_deteccion": "2026-12-23T15:05:32+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -286,8 +199,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T13:05:21+00:00",
-   "detalle_actualizado": "2026-12-24T13:05:21+00:00",
+   "ultima_actualizacion": "2026-12-24T14:05:15+00:00",
+   "detalle_actualizado": "2026-12-24T14:05:15+00:00",
    "primera_deteccion": "2026-12-23T14:05:17+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -329,8 +242,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T13:05:21+00:00",
-   "detalle_actualizado": "2026-12-24T13:05:21+00:00",
+   "ultima_actualizacion": "2026-12-24T14:05:15+00:00",
+   "detalle_actualizado": "2026-12-24T14:05:15+00:00",
    "primera_deteccion": "2026-12-22T13:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -372,7 +285,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T13:05:21+00:00",
+   "ultima_actualizacion": "2026-12-24T14:05:15+00:00",
    "detalle_actualizado": "2026-12-24T08:05:14+00:00",
    "primera_deteccion": "2026-12-23T16:05:17+00:00",
    "area": "otros",
@@ -413,8 +326,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T13:05:21+00:00",
-   "detalle_actualizado": "2026-12-24T13:05:21+00:00",
+   "ultima_actualizacion": "2026-12-24T14:05:15+00:00",
+   "detalle_actualizado": "2026-12-24T14:05:15+00:00",
    "primera_deteccion": "2026-12-23T21:05:36+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -458,7 +371,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T13:05:21+00:00",
+   "ultima_actualizacion": "2026-12-24T14:05:15+00:00",
    "detalle_actualizado": "2026-12-24T08:05:14+00:00",
    "primera_deteccion": "2026-12-21T14:53:45+00:00",
    "area": "gestion",
@@ -493,7 +406,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T13:05:21+00:00",
+   "ultima_actualizacion": "2026-12-24T14:05:15+00:00",
    "detalle_actualizado": "2026-12-24T10:05:15+00:00",
    "primera_deteccion": "2026-12-18T18:05:16+00:00",
    "area": "servicios",
@@ -540,7 +453,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T13:05:21+00:00",
+   "ultima_actualizacion": "2026-12-24T14:05:15+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-16T14:05:11+00:00",
    "area": "tienda",
@@ -575,7 +488,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T13:05:21+00:00",
+   "ultima_actualizacion": "2026-12-24T14:05:15+00:00",
    "detalle_actualizado": "2026-12-18T16:44:00+00:00",
    "primera_deteccion": "2026-12-17T21:05:17+00:00",
    "area": "servicios",
@@ -597,7 +510,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T13:05:21+00:00",
+   "ultima_actualizacion": "2026-12-24T14:05:15+00:00",
    "primera_deteccion": "2026-12-23T19:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -24032,8 +23945,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T13:05:21+00:00",
-   "detalle_actualizado": "2026-12-24T13:05:21+00:00",
+   "ultima_actualizacion": "2026-12-24T14:05:15+00:00",
+   "detalle_actualizado": "2026-12-24T14:05:15+00:00",
    "primera_deteccion": "2026-12-21T16:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -24077,8 +23990,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T13:05:21+00:00",
-   "detalle_actualizado": "2026-12-24T13:05:21+00:00",
+   "ultima_actualizacion": "2026-12-24T14:05:15+00:00",
+   "detalle_actualizado": "2026-12-24T14:05:15+00:00",
    "primera_deteccion": "2026-12-22T15:05:21+00:00",
    "area": "servicios",
    "relevancia": "baja",
@@ -24128,8 +24041,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T13:05:21+00:00",
-   "detalle_actualizado": "2026-12-24T13:05:21+00:00",
+   "ultima_actualizacion": "2026-12-24T14:05:15+00:00",
+   "detalle_actualizado": "2026-12-24T14:05:15+00:00",
    "primera_deteccion": "2026-12-22T16:05:20+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -24213,8 +24126,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T13:05:21+00:00",
-   "detalle_actualizado": "2026-12-24T13:05:21+00:00",
+   "ultima_actualizacion": "2026-12-24T14:05:15+00:00",
+   "detalle_actualizado": "2026-12-24T14:05:15+00:00",
    "primera_deteccion": "2026-12-22T13:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -24334,8 +24247,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T13:05:21+00:00",
-   "detalle_actualizado": "2026-12-24T13:05:21+00:00",
+   "ultima_actualizacion": "2026-12-24T14:05:15+00:00",
+   "detalle_actualizado": "2026-12-24T14:05:15+00:00",
    "primera_deteccion": "2026-12-21T20:05:15+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -24543,12 +24456,101 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-24T13:05:21+00:00",
-   "detalle_actualizado": "2026-12-24T13:05:21+00:00",
+   "ultima_actualizacion": "2026-12-24T14:05:15+00:00",
+   "detalle_actualizado": "2026-12-24T14:05:15+00:00",
    "primera_deteccion": "2026-12-23T13:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:3384-210-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "3384-210-COT26",
+   "nombre": "Adquisición de accesorios para el dron DJI Matrice 4E RTK del IGM",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-23T10:10:00-03:00",
+   "fecha_cierre": "2026-12-24T10:30:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-24 10:35",
+   "organismo": "INSTITUTO GEOGRAFICO MILITAR",
+   "unidad": "Instituto Geográfico Militar",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 898450.0,
+   "moneda": "CLP",
+   "ofertas": 1,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=3384-210-COT26",
+   "descripcion": "Adquisición de accesorios para el dron DJI Matrice 4E RTK del IGM, baterías y protección para el control remoto RC Plus 2, paracaídas de seguridad requerido por la norma DAN 151 de la DGAC y helipuerto. Se informa a los oferentes a esta compra ágil que no deben ser incluidos costos de despacho o envíos en su oferta, quien incluya algún costo extra no será evaluado y declarada inadmisible su oferta.",
+   "direccion_entrega": "Avenida Santa Isabel 1651",
+   "plazo_entrega_dias": 2,
+   "productos": [
+    "Aviones objetivo o de reconocimiento — Mica protectora para pantalla del control remoto DJI RC Plus 2, conforme a requerimientos técnicos adjuntos.",
+    "Aviones objetivo o de reconocimiento — Kit correa y soporte (strap) para control remoto DJI RC Plus 2, conforme a requerimientos técnicos adjuntos.",
+    "Aviones objetivo o de reconocimiento — Helipuerto (plataforma de aterrizaje) plegable para dron, conforme a requerimientos técnicos adjuntos.",
+    "Paracaídas — Paracaídas de seguridad FlyFire Manti IV para DJI Matrice 4 series, conforme a requerimientos técnicos adjuntos.",
+    "Kits de batería — Batería inteligente DJI WB37 (4.920 mAh) para control remoto DJI RC Plus 2, conforme a requerimientos técnicos adjuntos.",
+    "Kits de batería — Batería inteligente de vuelo para DJI Matrice 4 Series (Matrice 4E), conforme a requerimientos técnicos adjuntos."
+   ],
+   "adjuntos": [
+    "Req. tec. 210.pdf"
+   ],
+   "terminos": [
+    "Dron",
+    "Marcas (DJI, Autel…)",
+    "Credencial / piloto"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-24T14:05:15+00:00",
+   "detalle_actualizado": "2026-12-24T14:05:15+00:00",
+   "primera_deteccion": "2026-12-23T13:05:15+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-24T14:05:15+00:00"
+  },
+  {
+   "id": "CA:591-66-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "591-66-COT26",
+   "nombre": "ADQUISICIÓN DE EQUIPAMIENTO Y ACCESORIOS FOTOGRÁFICOS PARA FONASA",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-21T16:33:00-03:00",
+   "fecha_cierre": "2026-12-24T11:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-24 11:05",
+   "organismo": "FONDO NACIONAL DE SALUD",
+   "unidad": "FONASA, Nivel Central",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 6500000.0,
+   "moneda": "CLP",
+   "ofertas": 6,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=591-66-COT26",
+   "descripcion": "El objetivo de esta compra es adquirir cámaras fotográficas digitales, un lente, accesorios fotográficos y un dron con cámara para documentar el estado de los inmuebles del Fondo Nacional de Salud (FONASA) mediante fotografías terrestres, panorámicas de 360° y aéreas.",
+   "direccion_entrega": "MIRAFLORES 383, PISO 7 SANTIAGO CENTRO",
+   "plazo_entrega_dias": 5,
+   "productos": [
+    "Película para instantáneas — VER DETALLE DE LO REQUERIDO EN ARCHIVO ADJUNTO. APEGARSE A CARACTERISRICAS SOLICITADAS"
+   ],
+   "adjuntos": [
+    "ANTECEDENTES TÉCNICOS CAMARAS FOTOGRÁFICAS.pdf"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-24T14:05:15+00:00",
+   "detalle_actualizado": "2026-12-24T14:05:15+00:00",
+   "primera_deteccion": "2026-12-21T20:05:15+00:00",
+   "area": "tienda",
+   "relevancia": "baja",
+   "coincide_en": "mencion",
+   "cambio_estado": "2026-12-24T14:05:15+00:00"
   }
  ]
 }
