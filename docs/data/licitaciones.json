@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-28T18:05:17+00:00",
- "proxima_actualizacion": "2026-12-28T19:05:17+00:00",
+ "generado": "2026-12-28T19:05:16+00:00",
+ "proxima_actualizacion": "2026-12-28T20:05:16+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-28T18:05:17+00:00",
-   "errores_detalle": 24,
+   "ultima_ok": "2026-12-28T19:05:16+00:00",
+   "errores_detalle": 23,
    "advertencias": [],
-   "revisadas": 3671,
-   "detalles_consultados": 30,
-   "pendientes_por_revisar": 1523
+   "revisadas": 3345,
+   "detalles_consultados": 39,
+   "pendientes_por_revisar": 1484
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-28T18:05:17+00:00",
+   "ultima_ok": "2026-12-28T19:05:16+00:00",
    "errores_detalle": 0,
    "advertencias": [],
    "revisadas": 1,
-   "detalles_consultados": 3,
+   "detalles_consultados": 26,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -80,39 +80,52 @@
  "por_revisar": [],
  "items": [
   {
-   "id": "LIC:877-3-LE26",
-   "fuente": "licitacion",
-   "codigo": "877-3-LE26",
-   "nombre": "Servicio de arriendo de horas de vuelo de RPAS",
+   "id": "CA:3384-210-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "3384-210-COT26",
+   "nombre": "Adquisición de accesorios para el dron DJI Matrice 4E RTK del IGM",
    "estado": "abierta",
    "estado_glosa": "Publicada",
-   "fecha_cierre": "2026-12-28T15:30:00-03:00",
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=877-3-LE26",
-   "descripcion": "Contratar el servicio integral de arriendo de horas de vuelo de una o más aeronaves hasta seis simultaneas remotamente pilotada RPA o DRON con su operador en la Región Metropolitana, con la finalidad de obtener información para comunicarla y transmitirla a la central de monitoreo ubicada en dependencias de la Delegación Presidencial Regional de Santiago. Lo anterior, en el marco del Plan Calle Segura, específicamente, del proyecto de “Televigilancia Móvil” que impulsa la Subsecretaría de Prevención del Delito, con fines de seguridad y prevención delictual.",
-   "organismo": "DELEGACIÓN PRESIDENCIAL REGIONAL METROPOLITANA DE SANTIAGO",
-   "unidad": "Intendencia Region Metropolitana",
+   "fecha_publicacion": "2026-12-23T10:10:00-03:00",
+   "fecha_cierre": "2026-12-29T08:14:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-28 07:55",
+   "organismo": "INSTITUTO GEOGRAFICO MILITAR",
+   "unidad": "Instituto Geográfico Militar",
    "region": "Región Metropolitana de Santiago",
-   "comuna": "Santiago",
-   "fecha_publicacion": "2026-12-18T14:54:00-03:00",
-   "fecha_adjudicacion": "2027-01-12T18:00:00-03:00",
+   "monto": 898450.0,
    "moneda": "CLP",
-   "tipo": "LE",
+   "ofertas": 1,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=3384-210-COT26",
+   "descripcion": "Adquisición de accesorios para el dron DJI Matrice 4E RTK del IGM, baterías y protección para el control remoto RC Plus 2, paracaídas de seguridad requerido por la norma DAN 151 de la DGAC y helipuerto. Se informa a los oferentes a esta compra ágil que no deben ser incluidos costos de despacho o envíos en su oferta, quien incluya algún costo extra no será evaluado y declarada inadmisible su oferta.",
+   "direccion_entrega": "Avenida Santa Isabel 1651",
+   "plazo_entrega_dias": 2,
    "productos": [
-    "Aviones objetivo o de reconocimiento — Contratar el servicio integral de arriendo de horas de vuelo de una o más aeronaves (hasta seis simultaneas) remotamente pilotada (RPA o DRON) con su operador en la Región Metropolitana, con la finalidad de obtener información para comunicarla y transmiti"
+    "Aviones objetivo o de reconocimiento — Mica protectora para pantalla del control remoto DJI RC Plus 2, conforme a requerimientos técnicos adjuntos.",
+    "Aviones objetivo o de reconocimiento — Kit correa y soporte (strap) para control remoto DJI RC Plus 2, conforme a requerimientos técnicos adjuntos.",
+    "Aviones objetivo o de reconocimiento — Helipuerto (plataforma de aterrizaje) plegable para dron, conforme a requerimientos técnicos adjuntos.",
+    "Paracaídas — Paracaídas de seguridad FlyFire Manti IV para DJI Matrice 4 series, conforme a requerimientos técnicos adjuntos.",
+    "Kits de batería — Batería inteligente DJI WB37 (4.920 mAh) para control remoto DJI RC Plus 2, conforme a requerimientos técnicos adjuntos.",
+    "Kits de batería — Batería inteligente de vuelo para DJI Matrice 4 Series (Matrice 4E), conforme a requerimientos técnicos adjuntos."
+   ],
+   "adjuntos": [
+    "Req. tec. 210.pdf"
    ],
    "terminos": [
     "Dron",
-    "RPA / RPAS"
+    "Marcas (DJI, Autel…)",
+    "Credencial / piloto"
    ],
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T18:05:17+00:00",
-   "detalle_actualizado": "2026-12-28T18:05:17+00:00",
-   "primera_deteccion": "2026-12-18T18:05:16+00:00",
-   "area": "servicios",
+   "ultima_actualizacion": "2026-12-28T19:05:16+00:00",
+   "detalle_actualizado": "2026-12-28T19:05:16+00:00",
+   "primera_deteccion": "2026-12-23T13:05:15+00:00",
+   "area": "tienda",
    "relevancia": "alta",
-   "coincide_en": "titulo"
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-28T19:05:16+00:00"
   },
   {
    "id": "CA:2460-1260-COT26",
@@ -148,8 +161,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T18:05:17+00:00",
-   "detalle_actualizado": "2026-12-28T18:05:17+00:00",
+   "ultima_actualizacion": "2026-12-28T19:05:16+00:00",
+   "detalle_actualizado": "2026-12-28T19:05:16+00:00",
    "primera_deteccion": "2026-12-28T15:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -244,7 +257,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T18:05:17+00:00",
+   "ultima_actualizacion": "2026-12-28T19:05:16+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-16T14:05:11+00:00",
    "area": "tienda",
@@ -279,7 +292,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T18:05:17+00:00",
+   "ultima_actualizacion": "2026-12-28T19:05:16+00:00",
    "detalle_actualizado": "2026-12-18T16:44:00+00:00",
    "primera_deteccion": "2026-12-17T21:05:17+00:00",
    "area": "servicios",
@@ -301,7 +314,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T18:05:17+00:00",
+   "ultima_actualizacion": "2026-12-28T19:05:16+00:00",
    "primera_deteccion": "2026-12-23T19:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19952,7 +19965,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-28T19:05:16+00:00",
    "primera_deteccion": "2026-12-03T15:05:12+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -19966,7 +19979,7 @@
    "adjuntos": [
     "ESPECIFICACIONES TECNICAS.pdf"
    ],
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "detalle_actualizado": "2026-12-28T19:05:16+00:00",
    "cambio_estado": "2026-12-07T12:05:13+00:00"
   },
   {
@@ -20496,8 +20509,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-28T19:05:16+00:00",
+   "detalle_actualizado": "2026-12-28T19:05:16+00:00",
    "primera_deteccion": "2026-12-04T18:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -20537,8 +20550,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-28T19:05:16+00:00",
+   "detalle_actualizado": "2026-12-28T19:05:16+00:00",
    "primera_deteccion": "2026-12-04T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21349,8 +21362,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-28T19:05:16+00:00",
+   "detalle_actualizado": "2026-12-28T19:05:16+00:00",
    "primera_deteccion": "2026-12-07T18:05:15+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -21932,8 +21945,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-28T19:05:16+00:00",
+   "detalle_actualizado": "2026-12-28T19:05:16+00:00",
    "primera_deteccion": "2026-12-11T17:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22024,8 +22037,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-28T19:05:16+00:00",
+   "detalle_actualizado": "2026-12-28T19:05:16+00:00",
    "primera_deteccion": "2026-12-11T14:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22219,8 +22232,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-28T19:05:16+00:00",
+   "detalle_actualizado": "2026-12-28T19:05:16+00:00",
    "primera_deteccion": "2026-12-15T14:05:10+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22262,8 +22275,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-28T19:05:16+00:00",
+   "detalle_actualizado": "2026-12-28T19:05:16+00:00",
    "primera_deteccion": "2026-12-04T12:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22721,8 +22734,8 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-28T19:05:16+00:00",
+   "detalle_actualizado": "2026-12-28T19:05:16+00:00",
    "primera_deteccion": "2026-12-15T20:05:14+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -22999,8 +23012,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-28T19:05:16+00:00",
+   "detalle_actualizado": "2026-12-28T19:05:16+00:00",
    "primera_deteccion": "2026-12-16T18:49:21+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23088,8 +23101,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-28T19:05:16+00:00",
+   "detalle_actualizado": "2026-12-28T19:05:16+00:00",
    "primera_deteccion": "2026-12-17T14:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23665,11 +23678,11 @@
    "origen": "api",
    "codigo": "2981-529-COT26",
    "nombre": "8 BATERIAS PARA DRONE - PLAN FRONTERA INTERNA",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "adjudicada",
+   "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-21T12:16:00-03:00",
    "fecha_cierre": "2026-12-22T15:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-22 15:05",
+   "fecha_ultimo_cambio": "2026-12-28 10:05",
    "organismo": "POLICIA DE INVESTIGACIONES DE CHILE",
    "unidad": "DEPARTAMENTO ADMINISTRATIVO",
    "region": "Región Metropolitana de Santiago",
@@ -23692,13 +23705,22 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-28T19:05:16+00:00",
+   "detalle_actualizado": "2026-12-28T19:05:16+00:00",
    "primera_deteccion": "2026-12-21T16:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo",
-   "cambio_estado": "2026-12-22T18:05:34+00:00"
+   "cambio_estado": "2026-12-28T19:05:16+00:00",
+   "resultado": {
+    "ofertas": 5,
+    "oferta_minima": 4724300.0,
+    "ganador": {
+     "nombre": "DISTRIBUIDORA DE PRODUCTOS ELECTRÓNICOS Y MAQUINARIA SPA",
+     "monto": 4724300.0,
+     "es_aereo": false
+    }
+   }
   },
   {
    "id": "CA:1232837-155-COT26",
@@ -23788,8 +23810,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-28T19:05:16+00:00",
+   "detalle_actualizado": "2026-12-28T19:05:16+00:00",
    "primera_deteccion": "2026-12-22T16:05:20+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -24039,8 +24061,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-28T19:05:16+00:00",
+   "detalle_actualizado": "2026-12-28T19:05:16+00:00",
    "primera_deteccion": "2026-12-15T13:05:15+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -24084,8 +24106,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-28T19:05:16+00:00",
+   "detalle_actualizado": "2026-12-28T19:05:16+00:00",
    "primera_deteccion": "2026-12-18T16:44:00+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -24215,54 +24237,6 @@
    "coincide_en": "titulo"
   },
   {
-   "id": "CA:3384-210-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "3384-210-COT26",
-   "nombre": "Adquisición de accesorios para el dron DJI Matrice 4E RTK del IGM",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
-   "fecha_publicacion": "2026-12-23T10:10:00-03:00",
-   "fecha_cierre": "2026-12-24T10:30:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-24 10:35",
-   "organismo": "INSTITUTO GEOGRAFICO MILITAR",
-   "unidad": "Instituto Geográfico Militar",
-   "region": "Región Metropolitana de Santiago",
-   "monto": 898450.0,
-   "moneda": "CLP",
-   "ofertas": 1,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=3384-210-COT26",
-   "descripcion": "Adquisición de accesorios para el dron DJI Matrice 4E RTK del IGM, baterías y protección para el control remoto RC Plus 2, paracaídas de seguridad requerido por la norma DAN 151 de la DGAC y helipuerto. Se informa a los oferentes a esta compra ágil que no deben ser incluidos costos de despacho o envíos en su oferta, quien incluya algún costo extra no será evaluado y declarada inadmisible su oferta.",
-   "direccion_entrega": "Avenida Santa Isabel 1651",
-   "plazo_entrega_dias": 2,
-   "productos": [
-    "Aviones objetivo o de reconocimiento — Mica protectora para pantalla del control remoto DJI RC Plus 2, conforme a requerimientos técnicos adjuntos.",
-    "Aviones objetivo o de reconocimiento — Kit correa y soporte (strap) para control remoto DJI RC Plus 2, conforme a requerimientos técnicos adjuntos.",
-    "Aviones objetivo o de reconocimiento — Helipuerto (plataforma de aterrizaje) plegable para dron, conforme a requerimientos técnicos adjuntos.",
-    "Paracaídas — Paracaídas de seguridad FlyFire Manti IV para DJI Matrice 4 series, conforme a requerimientos técnicos adjuntos.",
-    "Kits de batería — Batería inteligente DJI WB37 (4.920 mAh) para control remoto DJI RC Plus 2, conforme a requerimientos técnicos adjuntos.",
-    "Kits de batería — Batería inteligente de vuelo para DJI Matrice 4 Series (Matrice 4E), conforme a requerimientos técnicos adjuntos."
-   ],
-   "adjuntos": [
-    "Req. tec. 210.pdf"
-   ],
-   "terminos": [
-    "Dron",
-    "Marcas (DJI, Autel…)",
-    "Credencial / piloto"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
-   "primera_deteccion": "2026-12-23T13:05:15+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo",
-   "cambio_estado": "2026-12-24T14:05:15+00:00"
-  },
-  {
    "id": "CA:591-66-COT26",
    "fuente": "compra_agil",
    "origen": "api",
@@ -24295,8 +24269,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-28T19:05:16+00:00",
+   "detalle_actualizado": "2026-12-28T19:05:16+00:00",
    "primera_deteccion": "2026-12-21T20:05:15+00:00",
    "area": "tienda",
    "relevancia": "baja",
@@ -24309,11 +24283,11 @@
    "origen": "api",
    "codigo": "2736-574-COT26",
    "nombre": "Paracaida Dron",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "adjudicada",
+   "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-23T11:04:00-03:00",
    "fecha_cierre": "2026-12-24T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-24 12:05",
+   "fecha_ultimo_cambio": "2026-12-28 08:50",
    "organismo": "I MUNICIPALIDAD DE ANGOL",
    "unidad": "MUNICIPAL",
    "region": "Región de la Araucanía ",
@@ -24339,13 +24313,22 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-28T19:05:16+00:00",
+   "detalle_actualizado": "2026-12-28T19:05:16+00:00",
    "primera_deteccion": "2026-12-23T14:05:17+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo",
-   "cambio_estado": "2026-12-24T15:05:35+00:00"
+   "cambio_estado": "2026-12-28T19:05:16+00:00",
+   "resultado": {
+    "ofertas": 2,
+    "oferta_minima": 2199999.0,
+    "ganador": {
+     "nombre": "STEAM GAMES SPA",
+     "monto": 2199999.0,
+     "es_aereo": false
+    }
+   }
   },
   {
    "id": "CA:728-93-COT26",
@@ -24383,8 +24366,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-28T19:05:16+00:00",
+   "detalle_actualizado": "2026-12-28T19:05:16+00:00",
    "primera_deteccion": "2026-12-22T13:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -24401,11 +24384,11 @@
    "origen": "api",
    "codigo": "645-57-COT26",
    "nombre": "SEGURO RESPONSABILIDAD CICIVIL PARA DRONES",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "adjudicada",
+   "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-23T12:23:00-03:00",
    "fecha_cierre": "2026-12-26T10:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-26 10:05",
+   "fecha_ultimo_cambio": "2026-12-28 11:00",
    "organismo": "Ministerio de Vivienda y Urbanismo",
    "unidad": "SEREMI MINVU III REGION",
    "region": "Región de Atacama ",
@@ -24430,13 +24413,22 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-28T19:05:16+00:00",
+   "detalle_actualizado": "2026-12-28T19:05:16+00:00",
    "primera_deteccion": "2026-12-23T16:05:17+00:00",
    "area": "otros",
    "relevancia": "alta",
    "coincide_en": "titulo",
-   "cambio_estado": "2026-12-26T13:05:15+00:00"
+   "cambio_estado": "2026-12-28T19:05:16+00:00",
+   "resultado": {
+    "ofertas": 1,
+    "oferta_minima": 607000.0,
+    "ganador": {
+     "nombre": "BIDASSOA CONSULTORES LIMITADA",
+     "monto": 607000.0,
+     "es_aereo": false
+    }
+   }
   },
   {
    "id": "CA:2460-1231-COT26",
@@ -24444,17 +24436,17 @@
    "origen": "api",
    "codigo": "2460-1231-COT26",
    "nombre": "Adquisición de Batería de Dron para Comunicaciones",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada (plazo vencido)",
+   "estado": "desierta",
+   "estado_glosa": "Desierta",
    "fecha_publicacion": "2026-12-23T17:14:00-03:00",
    "fecha_cierre": "2026-12-28T10:30:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-23 17:15",
+   "fecha_ultimo_cambio": "2026-12-28 11:25",
    "organismo": "I MUNICIPALIDAD DE PROVIDENCIA",
    "unidad": "Dirección de Administración y Finanzas",
    "region": "Región Metropolitana de Santiago",
    "monto": 224990.0,
    "moneda": "CLP",
-   "ofertas": 0,
+   "ofertas": 9,
    "url": "https://buscador.mercadopublico.cl/ficha?code=2460-1231-COT26",
    "descripcion": "El oferente deberá indicar plazo de entrega (días hábiles), adjuntar ficha técnica del producto ofertado o cotización propia con detalle o bien indicar marca y modelo. Considera Condiciones Administrativas. El valor ofertado debe incluir el despacho de los producto. Los productos se recepcionarán con Guía de Despacho. Los proveedores seleccionados sólo podrá facturar una vez que la Orden de Compra correspondiente se encuentre en estado \"Recepción Conforme” en el Portal.",
    "direccion_entrega": " Pedro de Valdivia N°963",
@@ -24472,12 +24464,17 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-28T19:05:16+00:00",
+   "detalle_actualizado": "2026-12-28T19:05:16+00:00",
    "primera_deteccion": "2026-12-23T21:05:36+00:00",
    "area": "tienda",
    "relevancia": "alta",
-   "coincide_en": "titulo"
+   "coincide_en": "titulo",
+   "resultado": {
+    "ofertas": 9,
+    "oferta_minima": 125800.0
+   },
+   "cambio_estado": "2026-12-28T19:05:16+00:00"
   },
   {
    "id": "CA:2273-1110-COT26",
@@ -24532,16 +24529,16 @@
    "codigo": "5520-986-COT26",
    "nombre": "Servicio mantención Dron equipo modelo 48_DJI - M-350// 48_DJI",
    "estado": "cerrada",
-   "estado_glosa": "Cerrada (plazo vencido)",
+   "estado_glosa": "Cerrada",
    "fecha_publicacion": "2026-12-23T11:37:00-03:00",
    "fecha_cierre": "2026-12-28T11:10:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-24 11:50",
+   "fecha_ultimo_cambio": "2026-12-28 11:15",
    "organismo": "UNIVERSIDAD DE CHILE",
    "unidad": "FCFM IDIEM",
    "region": "Región Metropolitana de Santiago",
    "monto": 7200000.0,
    "moneda": "CLP",
-   "ofertas": 1,
+   "ofertas": 2,
    "url": "https://buscador.mercadopublico.cl/ficha?code=5520-986-COT26",
    "descripcion": "IDIEM - Universidad de Chile, requiere mantención de nuestro dron ya que presenta una antena RC defectuosa y se encuentra desactualizado. Cuando supera las 300 horas de vuelo se recomienda realizar mantenimiento preventivo de la aeronave y realizar el reemplazo de las baterías. Se debe adjuntar cotización y contacto para coordinación de la entrega de los productos. Pago con OC a 30 días. La vigencia del suministro se extenderá hasta el agotamiento total de los recursos presupuestarios asignados.",
    "direccion_entrega": "Plaza Ercilla 883",
@@ -24559,10 +24556,49 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-28T19:05:16+00:00",
+   "detalle_actualizado": "2026-12-28T19:05:16+00:00",
    "primera_deteccion": "2026-12-23T15:05:32+00:00",
    "area": "gestion",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "resultado": {
+    "ofertas": 1,
+    "oferta_minima": 1576253.0
+   }
+  },
+  {
+   "id": "LIC:877-3-LE26",
+   "fuente": "licitacion",
+   "codigo": "877-3-LE26",
+   "nombre": "Servicio de arriendo de horas de vuelo de RPAS",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada (plazo vencido)",
+   "fecha_cierre": "2026-12-28T15:30:00-03:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=877-3-LE26",
+   "descripcion": "Contratar el servicio integral de arriendo de horas de vuelo de una o más aeronaves hasta seis simultaneas remotamente pilotada RPA o DRON con su operador en la Región Metropolitana, con la finalidad de obtener información para comunicarla y transmitirla a la central de monitoreo ubicada en dependencias de la Delegación Presidencial Regional de Santiago. Lo anterior, en el marco del Plan Calle Segura, específicamente, del proyecto de “Televigilancia Móvil” que impulsa la Subsecretaría de Prevención del Delito, con fines de seguridad y prevención delictual.",
+   "organismo": "DELEGACIÓN PRESIDENCIAL REGIONAL METROPOLITANA DE SANTIAGO",
+   "unidad": "Intendencia Region Metropolitana",
+   "region": "Región Metropolitana de Santiago",
+   "comuna": "Santiago",
+   "fecha_publicacion": "2026-12-18T14:54:00-03:00",
+   "fecha_adjudicacion": "2027-01-12T18:00:00-03:00",
+   "moneda": "CLP",
+   "tipo": "LE",
+   "productos": [
+    "Aviones objetivo o de reconocimiento — Contratar el servicio integral de arriendo de horas de vuelo de una o más aeronaves (hasta seis simultaneas) remotamente pilotada (RPA o DRON) con su operador en la Región Metropolitana, con la finalidad de obtener información para comunicarla y transmiti"
+   ],
+   "terminos": [
+    "Dron",
+    "RPA / RPAS"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-28T18:05:17+00:00",
+   "detalle_actualizado": "2026-12-28T18:05:17+00:00",
+   "primera_deteccion": "2026-12-18T18:05:16+00:00",
+   "area": "servicios",
    "relevancia": "alta",
    "coincide_en": "titulo"
   }
