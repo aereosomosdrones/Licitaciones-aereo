@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-29T18:05:17+00:00",
- "proxima_actualizacion": "2026-12-29T19:05:17+00:00",
+ "generado": "2026-12-29T19:05:16+00:00",
+ "proxima_actualizacion": "2026-12-29T20:05:16+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-29T18:05:17+00:00",
-   "errores_detalle": 5,
+   "ultima_ok": "2026-12-29T19:05:16+00:00",
+   "errores_detalle": 23,
    "advertencias": [],
-   "revisadas": 3264,
-   "detalles_consultados": 6,
-   "pendientes_por_revisar": 1614
+   "revisadas": 3231,
+   "detalles_consultados": 30,
+   "pendientes_por_revisar": 1606
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-29T18:05:17+00:00",
+   "ultima_ok": "2026-12-29T19:05:16+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 3,
-   "detalles_consultados": 4,
+   "revisadas": 4,
+   "detalles_consultados": 3,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -76,7 +76,9 @@
    "categoria": "derivado"
   }
  ],
- "nuevas_en_esta_ejecucion": [],
+ "nuevas_en_esta_ejecucion": [
+  "CA:5520-997-COT26"
+ ],
  "por_revisar": [
   {
    "id": "CA:2297-1700-COT26",
@@ -127,12 +129,53 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-29T18:05:17+00:00",
-   "detalle_actualizado": "2026-12-29T18:05:17+00:00",
+   "ultima_actualizacion": "2026-12-29T19:05:16+00:00",
+   "detalle_actualizado": "2026-12-29T19:05:16+00:00",
    "primera_deteccion": "2026-12-29T16:25:55+00:00",
    "area": "servicios",
    "relevancia": "baja",
    "coincide_en": "mencion"
+  },
+  {
+   "id": "CA:5520-997-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "5520-997-COT26",
+   "nombre": "Servicio mantención Dron equipo modelo 48_DJI - M-350// 48_DJI",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-29T16:01:00-03:00",
+   "fecha_cierre": "2026-12-30T16:10:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-29 16:05",
+   "organismo": "UNIVERSIDAD DE CHILE",
+   "unidad": "FCFM IDIEM",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 7200000.0,
+   "moneda": "CLP",
+   "ofertas": 0,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=5520-997-COT26",
+   "descripcion": "IDIEM - Universidad de Chile, requiere mantención de nuestro dron ya que presenta una antena RC defectuosa y se encuentra desactualizado. Cuando supera las 300 horas de vuelo se recomienda realizar mantenimiento preventivo de la aeronave y realizar el reemplazo de las baterías. Se debe adjuntar cotización y contacto para coordinación de la entrega de los productos. Pago con OC a 30 días. La vigencia del suministro se extenderá hasta el agotamiento total de los recursos presupuestarios asignados.",
+   "direccion_entrega": "Plaza Ercilla 883",
+   "plazo_entrega_dias": 15,
+   "productos": [
+    "Firmware y software de conmutación de WAN — Servicio de Mantención de Dron; Evaluación y Mantenimiento de Firmware-Reparación, Certificación; Insumos de reparación; Propulsion Motor (CCW); Propulsion Motor (CW); Upper Cover Fan; Repuesto-Lower Cover Fan. Adjuntar cotización. Solicitudes parcializadas según demanda del servicio. POSTULAR INDICANDO EL VALOR TOTAL DEL PRESUPUESTO, ADJUNTANDO COTIZACIÓN QUE INCLUYA EL VALOR UNITARIO DEL PRODUCTO."
+   ],
+   "adjuntos": [
+    "CDC COMPRA ÁGIL.pdf"
+   ],
+   "terminos": [
+    "Dron",
+    "Marcas (DJI, Autel…)"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-29T19:05:16+00:00",
+   "detalle_actualizado": "2026-12-29T19:05:16+00:00",
+   "primera_deteccion": "2026-12-29T19:05:16+00:00",
+   "area": "gestion",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
   },
   {
    "id": "CA:2859-1516-COT26",
@@ -223,7 +266,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-29T18:05:17+00:00",
+   "ultima_actualizacion": "2026-12-29T19:05:16+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-16T14:05:11+00:00",
    "area": "tienda",
@@ -258,7 +301,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-29T18:05:17+00:00",
+   "ultima_actualizacion": "2026-12-29T19:05:16+00:00",
    "detalle_actualizado": "2026-12-18T16:44:00+00:00",
    "primera_deteccion": "2026-12-17T21:05:17+00:00",
    "area": "servicios",
@@ -280,7 +323,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-29T18:05:17+00:00",
+   "ultima_actualizacion": "2026-12-29T19:05:16+00:00",
    "primera_deteccion": "2026-12-23T19:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -24654,8 +24697,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-29T18:05:17+00:00",
-   "detalle_actualizado": "2026-12-29T18:05:17+00:00",
+   "ultima_actualizacion": "2026-12-29T19:05:16+00:00",
+   "detalle_actualizado": "2026-12-29T19:05:16+00:00",
    "primera_deteccion": "2026-12-28T15:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
