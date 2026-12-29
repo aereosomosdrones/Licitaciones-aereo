@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-29T14:05:29+00:00",
- "proxima_actualizacion": "2026-12-29T15:05:29+00:00",
+ "generado": "2026-12-29T15:05:16+00:00",
+ "proxima_actualizacion": "2026-12-29T16:05:16+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-29T14:05:29+00:00",
-   "errores_detalle": 25,
+   "ultima_ok": "2026-12-29T15:05:16+00:00",
+   "errores_detalle": 13,
    "advertencias": [],
-   "revisadas": 3273,
-   "detalles_consultados": 33,
-   "pendientes_por_revisar": 1522
+   "revisadas": 3291,
+   "detalles_consultados": 18,
+   "pendientes_por_revisar": 1564
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-29T14:05:29+00:00",
+   "ultima_ok": "2026-12-29T15:05:16+00:00",
    "errores_detalle": 0,
    "advertencias": [],
    "revisadas": 2,
-   "detalles_consultados": 1,
+   "detalles_consultados": 3,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
    "modo": "recientes"
@@ -79,47 +79,6 @@
  "nuevas_en_esta_ejecucion": [],
  "por_revisar": [],
  "items": [
-  {
-   "id": "CA:2460-1260-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "2460-1260-COT26",
-   "nombre": "Adquisición de Batería de Dron para Comunicaciones",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-28T11:45:00-03:00",
-   "fecha_cierre": "2026-12-29T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-28T11:50:01.183Z",
-   "organismo": "I MUNICIPALIDAD DE PROVIDENCIA",
-   "unidad": "Dirección de Administración y Finanzas",
-   "region": "Región Metropolitana de Santiago",
-   "monto": 224990.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=2460-1260-COT26",
-   "descripcion": "El oferente deberá indicar plazo de entrega (días hábiles), adjuntar ficha técnica del producto ofertado o cotización propia con detalle o bien indicar marca y modelo. Considera Condiciones Administrativas. El valor ofertado debe incluir el despacho de los producto. Los productos se recepcionarán con Guía de Despacho. Los proveedores seleccionados sólo podrá facturar una vez que la Orden de Compra correspondiente se encuentre en estado \"Recepción Conforme” en el Portal.",
-   "direccion_entrega": " Pedro de Valdivia N°963, Providencia, Región Metropolitana de Santiago",
-   "plazo_entrega_dias": 10,
-   "productos": [
-    "Baterías de litio — Batería para Dron, según Ficha técnica adjunta y Condiciones Administrativas adjuntas."
-   ],
-   "adjuntos": [
-    "FICHA TÉCNICA BATERÍA PARA DRON.docx",
-    "Condiciones administrativas.docx"
-   ],
-   "terminos": [
-    "Dron"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-29T14:05:29+00:00",
-   "detalle_actualizado": "2026-12-29T10:05:16+00:00",
-   "primera_deteccion": "2026-12-28T15:05:15+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
   {
    "id": "CA:2859-1516-COT26",
    "fuente": "compra_agil",
@@ -209,7 +168,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-29T14:05:29+00:00",
+   "ultima_actualizacion": "2026-12-29T15:05:16+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-16T14:05:11+00:00",
    "area": "tienda",
@@ -244,7 +203,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-29T14:05:29+00:00",
+   "ultima_actualizacion": "2026-12-29T15:05:16+00:00",
    "detalle_actualizado": "2026-12-18T16:44:00+00:00",
    "primera_deteccion": "2026-12-17T21:05:17+00:00",
    "area": "servicios",
@@ -266,7 +225,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-29T14:05:29+00:00",
+   "ultima_actualizacion": "2026-12-29T15:05:16+00:00",
    "primera_deteccion": "2026-12-23T19:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -7414,8 +7373,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-29T06:56:08+00:00",
-   "detalle_actualizado": "2026-12-29T06:56:08+00:00",
+   "ultima_actualizacion": "2026-12-29T15:05:16+00:00",
+   "detalle_actualizado": "2026-12-29T15:05:16+00:00",
    "primera_deteccion": "2026-10-15T20:05:12+00:00",
    "cambio_estado": "2026-10-17T20:05:10+00:00",
    "origen": "api",
@@ -24605,6 +24564,48 @@
     "ofertas": 6,
     "oferta_minima": 808011.0
    }
+  },
+  {
+   "id": "CA:2460-1260-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "2460-1260-COT26",
+   "nombre": "Adquisición de Batería de Dron para Comunicaciones",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-28T11:45:00-03:00",
+   "fecha_cierre": "2026-12-29T12:00:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-29 12:05",
+   "organismo": "I MUNICIPALIDAD DE PROVIDENCIA",
+   "unidad": "Dirección de Administración y Finanzas",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 224990.0,
+   "moneda": "CLP",
+   "ofertas": 7,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=2460-1260-COT26",
+   "descripcion": "El oferente deberá indicar plazo de entrega (días hábiles), adjuntar ficha técnica del producto ofertado o cotización propia con detalle o bien indicar marca y modelo. Considera Condiciones Administrativas. El valor ofertado debe incluir el despacho de los producto. Los productos se recepcionarán con Guía de Despacho. Los proveedores seleccionados sólo podrá facturar una vez que la Orden de Compra correspondiente se encuentre en estado \"Recepción Conforme” en el Portal.",
+   "direccion_entrega": " Pedro de Valdivia N°963, Providencia, Región Metropolitana de Santiago",
+   "plazo_entrega_dias": 10,
+   "productos": [
+    "Baterías de litio — Batería para Dron, según Ficha técnica adjunta y Condiciones Administrativas adjuntas."
+   ],
+   "adjuntos": [
+    "FICHA TÉCNICA BATERÍA PARA DRON.docx",
+    "Condiciones administrativas.docx"
+   ],
+   "terminos": [
+    "Dron"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-29T15:05:16+00:00",
+   "detalle_actualizado": "2026-12-29T15:05:16+00:00",
+   "primera_deteccion": "2026-12-28T15:05:15+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-29T15:05:16+00:00"
   }
  ]
 }
