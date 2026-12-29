@@ -1,29 +1,29 @@
 {
- "generado": "2026-12-29T10:05:16+00:00",
- "proxima_actualizacion": "2026-12-29T11:05:16+00:00",
+ "generado": "2026-12-29T11:05:17+00:00",
+ "proxima_actualizacion": "2026-12-29T12:05:17+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-29T10:05:16+00:00",
+   "ultima_ok": "2026-12-29T11:05:17+00:00",
    "errores_detalle": 27,
    "advertencias": [],
-   "revisadas": 3278,
+   "revisadas": 3277,
    "detalles_consultados": 27,
    "pendientes_por_revisar": 1498
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-29T10:05:16+00:00",
-   "errores_detalle": 0,
+   "ultima_ok": "2026-12-29T11:05:17+00:00",
+   "errores_detalle": 2,
    "advertencias": [],
-   "revisadas": 1,
-   "detalles_consultados": 1,
+   "revisadas": 174,
+   "detalles_consultados": 46,
    "segunda_pasada": 0,
-   "pendientes_segunda_pasada": 0,
-   "modo": "recientes"
+   "pendientes_segunda_pasada": 1,
+   "modo": "completo"
   }
  },
  "terminos": [
@@ -80,54 +80,6 @@
  "por_revisar": [],
  "items": [
   {
-   "id": "CA:3384-210-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "3384-210-COT26",
-   "nombre": "Adquisición de accesorios para el dron DJI Matrice 4E RTK del IGM",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-23T10:10:00-03:00",
-   "fecha_cierre": "2026-12-29T08:14:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-28 07:55",
-   "organismo": "INSTITUTO GEOGRAFICO MILITAR",
-   "unidad": "Instituto Geográfico Militar",
-   "region": "Región Metropolitana de Santiago",
-   "monto": 898450.0,
-   "moneda": "CLP",
-   "ofertas": 1,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=3384-210-COT26",
-   "descripcion": "Adquisición de accesorios para el dron DJI Matrice 4E RTK del IGM, baterías y protección para el control remoto RC Plus 2, paracaídas de seguridad requerido por la norma DAN 151 de la DGAC y helipuerto. Se informa a los oferentes a esta compra ágil que no deben ser incluidos costos de despacho o envíos en su oferta, quien incluya algún costo extra no será evaluado y declarada inadmisible su oferta.",
-   "direccion_entrega": "Avenida Santa Isabel 1651",
-   "plazo_entrega_dias": 2,
-   "productos": [
-    "Aviones objetivo o de reconocimiento — Mica protectora para pantalla del control remoto DJI RC Plus 2, conforme a requerimientos técnicos adjuntos.",
-    "Aviones objetivo o de reconocimiento — Kit correa y soporte (strap) para control remoto DJI RC Plus 2, conforme a requerimientos técnicos adjuntos.",
-    "Aviones objetivo o de reconocimiento — Helipuerto (plataforma de aterrizaje) plegable para dron, conforme a requerimientos técnicos adjuntos.",
-    "Paracaídas — Paracaídas de seguridad FlyFire Manti IV para DJI Matrice 4 series, conforme a requerimientos técnicos adjuntos.",
-    "Kits de batería — Batería inteligente DJI WB37 (4.920 mAh) para control remoto DJI RC Plus 2, conforme a requerimientos técnicos adjuntos.",
-    "Kits de batería — Batería inteligente de vuelo para DJI Matrice 4 Series (Matrice 4E), conforme a requerimientos técnicos adjuntos."
-   ],
-   "adjuntos": [
-    "Req. tec. 210.pdf"
-   ],
-   "terminos": [
-    "Dron",
-    "Marcas (DJI, Autel…)",
-    "Credencial / piloto"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-28T19:05:16+00:00",
-   "detalle_actualizado": "2026-12-28T19:05:16+00:00",
-   "primera_deteccion": "2026-12-23T13:05:15+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo",
-   "cambio_estado": "2026-12-28T19:05:16+00:00"
-  },
-  {
    "id": "CA:2460-1260-COT26",
    "fuente": "compra_agil",
    "origen": "api",
@@ -137,7 +89,7 @@
    "estado_glosa": "Publicada",
    "fecha_publicacion": "2026-12-28T11:45:00-03:00",
    "fecha_cierre": "2026-12-29T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-28 11:50",
+   "fecha_ultimo_cambio": "2026-12-28T11:50:01.183Z",
    "organismo": "I MUNICIPALIDAD DE PROVIDENCIA",
    "unidad": "Dirección de Administración y Finanzas",
    "region": "Región Metropolitana de Santiago",
@@ -161,7 +113,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-29T10:05:16+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-29T10:05:16+00:00",
    "primera_deteccion": "2026-12-28T15:05:15+00:00",
    "area": "tienda",
@@ -257,7 +209,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-29T10:05:16+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-16T14:05:11+00:00",
    "area": "tienda",
@@ -292,7 +244,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-29T10:05:16+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-18T16:44:00+00:00",
    "primera_deteccion": "2026-12-17T21:05:17+00:00",
    "area": "servicios",
@@ -314,7 +266,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-29T10:05:16+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-12-23T19:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -14468,7 +14420,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-11-22T18:05:11+00:00",
    "primera_deteccion": "2026-11-14T20:05:09+00:00",
    "area": "tienda",
@@ -14743,7 +14695,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-11-22T18:05:11+00:00",
    "primera_deteccion": "2026-11-17T14:05:13+00:00",
    "area": "tienda",
@@ -14796,7 +14748,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-11-23T10:05:13+00:00",
    "primera_deteccion": "2026-11-16T15:05:11+00:00",
    "area": "gestion",
@@ -14862,7 +14814,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-11-17T12:49:00-03:00",
    "fecha_cierre": "2026-11-18T12:50:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-17 09:55",
+   "fecha_ultimo_cambio": "2026-12-17T09:55:00.540Z",
    "organismo": "UNIVERSIDAD DE TALCA",
    "unidad": "Universidad de Talca",
    "region": "Región del Maule ",
@@ -14885,7 +14837,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-11-17T16:05:12+00:00",
    "area": "tienda",
@@ -14976,7 +14928,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-18T06:05:18+00:00",
    "primera_deteccion": "2026-11-16T16:05:13+00:00",
    "area": "capacitacion",
@@ -15027,7 +14979,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-11-22T18:05:11+00:00",
    "primera_deteccion": "2026-11-16T19:13:02+00:00",
    "area": "capacitacion",
@@ -15081,7 +15033,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-11-25T11:05:12+00:00",
    "primera_deteccion": "2026-11-17T13:04:15+00:00",
    "area": "otros",
@@ -15196,7 +15148,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-11-17T09:16:00-03:00",
    "fecha_cierre": "2026-11-19T09:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-11-26 07:15",
+   "fecha_ultimo_cambio": "2026-11-26T07:15:00.573Z",
    "organismo": "SERVICIO AGRICOLA Y GANADERO",
    "unidad": "SAG - Valparaíso",
    "region": "Región de Valparaíso ",
@@ -15221,7 +15173,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-11-17T13:04:15+00:00",
    "area": "capacitacion",
@@ -15329,7 +15281,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-09T00:05:18+00:00",
    "primera_deteccion": "2026-11-16T19:13:02+00:00",
    "area": "servicios",
@@ -15476,7 +15428,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-11-22T18:05:11+00:00",
    "primera_deteccion": "2026-11-18T16:05:12+00:00",
    "area": "servicios",
@@ -15503,7 +15455,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-11-18T14:55:00-03:00",
    "fecha_cierre": "2026-11-19T15:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-11-25 10:05",
+   "fecha_ultimo_cambio": "2026-11-25T10:05:01.320Z",
    "organismo": "DIRECCION GENERAL DE AERONAUTICA CIVIL",
    "unidad": "UNIDAD DE COMPRA SERVICIOS GENERALES",
    "region": "Región Metropolitana de Santiago",
@@ -15530,7 +15482,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-11-18T18:05:12+00:00",
    "area": "tienda",
@@ -15708,7 +15660,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-11-24T18:05:12+00:00",
    "primera_deteccion": "2026-11-19T14:05:13+00:00",
    "area": "tienda",
@@ -15787,7 +15739,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-11-17T15:38:00-03:00",
    "fecha_cierre": "2026-11-20T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-11-24 08:10",
+   "fecha_ultimo_cambio": "2026-11-24T08:10:00.427Z",
    "organismo": "SEREMI Bienes Nacionales IV Región",
    "unidad": "SEREMI de Coquimbo",
    "region": "Región de Coquimbo ",
@@ -15810,7 +15762,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-11-17T19:05:14+00:00",
    "area": "tienda",
@@ -15861,7 +15813,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-11-23T13:05:16+00:00",
    "primera_deteccion": "2026-11-19T21:05:12+00:00",
    "area": "gestion",
@@ -15888,7 +15840,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-11-19T10:29:00-03:00",
    "fecha_cierre": "2026-11-20T20:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-11-26 16:15",
+   "fecha_ultimo_cambio": "2026-11-26T16:15:00.563Z",
    "organismo": "SERVICIO REGIONAL DE LA VIVIENDA Y URBAN",
    "unidad": "Sección Compras y Servicios Generales",
    "region": "Región de Arica y Parinacota",
@@ -15922,7 +15874,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-11-19T14:05:13+00:00",
    "area": "tienda",
@@ -15994,7 +15946,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-11-20T11:14:00-03:00",
    "fecha_cierre": "2026-11-21T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-11-26 16:50",
+   "fecha_ultimo_cambio": "2026-11-26T16:50:00.980Z",
    "organismo": "UNIVERSIDAD DE CHILE",
    "unidad": "FAC.CS.AGRONOMICAS Dirección Económ. y Adm",
    "region": "Región Metropolitana de Santiago",
@@ -16018,7 +15970,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-11-20T15:05:15+00:00",
    "area": "tienda",
@@ -16158,7 +16110,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-11-18T16:05:12+00:00",
    "primera_deteccion": "2026-11-18T16:05:12+00:00",
    "area": "servicios",
@@ -16200,7 +16152,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-11-25T11:05:12+00:00",
    "primera_deteccion": "2026-11-18T15:05:14+00:00",
    "area": "tienda",
@@ -16218,7 +16170,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-11-20T15:57:00-03:00",
    "fecha_cierre": "2026-11-23T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-11-25 17:25",
+   "fecha_ultimo_cambio": "2026-11-25T17:25:00.840Z",
    "organismo": "I MUNICIPALIDAD DE CONCEPCION",
    "unidad": "DIRECCION MEDIO AMBIENTE",
    "region": "Región del Biobío ",
@@ -16244,7 +16196,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-11-20T19:05:12+00:00",
    "area": "servicios",
@@ -16271,7 +16223,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-11-20T11:18:00-03:00",
    "fecha_cierre": "2026-11-23T13:30:00-03:00",
-   "fecha_ultimo_cambio": "2026-11-24 13:20",
+   "fecha_ultimo_cambio": "2026-11-24T13:20:00.630Z",
    "organismo": "IMunicipalidad de San Pablo - Educación",
    "unidad": "Educación",
    "region": "Región de los Lagos ",
@@ -16293,7 +16245,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-11-20T15:05:15+00:00",
    "area": "servicios",
@@ -16320,7 +16272,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-11-20T13:28:00-03:00",
    "fecha_cierre": "2026-11-23T15:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-03 13:05",
+   "fecha_ultimo_cambio": "2026-12-03T13:05:01.407Z",
    "organismo": "I MUNICIPALIDAD DE QUELLON",
    "unidad": "ADQUISICIONES",
    "region": "Región de los Lagos ",
@@ -16344,7 +16296,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-11-20T17:05:17+00:00",
    "area": "tienda",
@@ -16519,7 +16471,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-11-24T18:05:12+00:00",
    "primera_deteccion": "2026-11-16T19:13:02+00:00",
    "area": "gestion",
@@ -16575,7 +16527,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-11-18T11:52:00-03:00",
    "fecha_cierre": "2026-11-24T10:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-11-25 12:30",
+   "fecha_ultimo_cambio": "2026-11-25T12:30:01.040Z",
    "organismo": "I MUNICIPALIDAD DE ALGARROBO",
    "unidad": "MUNICIPALIDAD DE ALGARROBO-ADQUISICIONES",
    "region": "Región de Valparaíso ",
@@ -16605,7 +16557,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-11-18T15:05:14+00:00",
    "area": "tienda",
@@ -16662,7 +16614,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-09T00:05:18+00:00",
    "primera_deteccion": "2026-11-19T17:05:13+00:00",
    "area": "tienda",
@@ -16730,7 +16682,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-11-19T15:48:00-03:00",
    "fecha_cierre": "2026-11-25T11:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-04 16:15",
+   "fecha_ultimo_cambio": "2026-12-04T16:15:00.577Z",
    "organismo": "SERVICIO NACIONAL DE GEOLOGIA Y MINERIA",
    "unidad": "OVDAS",
    "region": "Región de la Araucanía ",
@@ -16755,7 +16707,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-11-19T19:05:11+00:00",
    "area": "otros",
@@ -16806,7 +16758,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-09T00:05:18+00:00",
    "primera_deteccion": "2026-11-23T14:05:11+00:00",
    "area": "otros",
@@ -16859,8 +16811,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-11-24T16:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -16912,8 +16864,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-11-24T17:27:56+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -16963,7 +16915,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-22T07:05:34+00:00",
    "primera_deteccion": "2026-11-24T18:05:12+00:00",
    "area": "capacitacion",
@@ -17084,7 +17036,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-11-27T14:05:11+00:00",
    "primera_deteccion": "2026-11-23T22:05:20+00:00",
    "area": "tienda",
@@ -17129,8 +17081,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-11-24T14:05:13+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -17181,7 +17133,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-09T21:05:24+00:00",
    "primera_deteccion": "2026-11-24T18:05:12+00:00",
    "area": "gestion",
@@ -17233,7 +17185,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-07T00:05:11+00:00",
    "primera_deteccion": "2026-11-25T15:05:14+00:00",
    "area": "capacitacion",
@@ -17290,8 +17242,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-11-25T16:05:17+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -17340,8 +17292,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-11-25T19:05:12+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -17392,7 +17344,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-07T00:05:11+00:00",
    "primera_deteccion": "2026-11-25T14:05:13+00:00",
    "area": "tienda",
@@ -17444,7 +17396,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-08T00:05:11+00:00",
    "primera_deteccion": "2026-11-25T16:05:17+00:00",
    "area": "tienda",
@@ -17494,7 +17446,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-08T00:05:11+00:00",
    "primera_deteccion": "2026-11-26T20:05:20+00:00",
    "area": "capacitacion",
@@ -17544,7 +17496,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-09T00:05:18+00:00",
    "primera_deteccion": "2026-11-26T21:05:11+00:00",
    "area": "tienda",
@@ -17594,7 +17546,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-09T00:05:18+00:00",
    "primera_deteccion": "2026-11-17T23:05:10+00:00",
    "area": "tienda",
@@ -17640,7 +17592,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-07T00:05:11+00:00",
    "primera_deteccion": "2026-11-18T19:05:12+00:00",
    "area": "gestion",
@@ -17683,7 +17635,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-07T00:05:11+00:00",
    "primera_deteccion": "2026-11-20T12:05:11+00:00",
    "area": "otros",
@@ -17701,7 +17653,7 @@
    "estado_glosa": "Desierta",
    "fecha_publicacion": "2026-11-18T11:21:00-03:00",
    "fecha_cierre": "2026-11-28T20:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-07 11:35",
+   "fecha_ultimo_cambio": "2026-12-07T11:35:01.623Z",
    "organismo": "I MUNICIPALIDAD DE YUNGAY",
    "unidad": "Direccion Administración y Finanzas",
    "region": "Región del Ñuble",
@@ -17725,7 +17677,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-11-18T15:05:14+00:00",
    "area": "tienda",
@@ -17771,8 +17723,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-29T05:05:15+00:00",
-   "detalle_actualizado": "2026-12-29T05:05:15+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-11-25T21:05:20+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -17835,7 +17787,7 @@
    "estado_glosa": "Desierta",
    "fecha_publicacion": "2026-11-20T16:17:00-03:00",
    "fecha_cierre": "2026-11-29T10:41:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-01 11:30",
+   "fecha_ultimo_cambio": "2026-12-01T11:30:00.487Z",
    "organismo": "ASOCIACION DE MUNICIPALIDADES PARQUE CORDILLERA",
    "unidad": "Compras Parque Cordillera",
    "region": "Región Metropolitana de Santiago",
@@ -17858,7 +17810,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-11-20T19:57:18+00:00",
    "area": "tienda",
@@ -17901,8 +17853,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-11-27T16:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -17951,8 +17903,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-11-25T21:05:20+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -18002,8 +17954,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-11-25T21:05:20+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -18054,8 +18006,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-11-26T21:05:11+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -18187,7 +18139,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-09T00:05:18+00:00",
    "primera_deteccion": "2026-11-20T16:05:11+00:00",
    "area": "otros",
@@ -18280,7 +18232,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-22T07:05:34+00:00",
    "primera_deteccion": "2026-11-26T16:05:10+00:00",
    "area": "tienda",
@@ -18331,7 +18283,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-09T19:05:11+00:00",
    "primera_deteccion": "2026-11-27T16:05:12+00:00",
    "area": "tienda",
@@ -18383,7 +18335,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-09T19:05:11+00:00",
    "primera_deteccion": "2026-11-27T17:05:15+00:00",
    "area": "tienda",
@@ -18433,7 +18385,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-22T07:05:34+00:00",
    "primera_deteccion": "2026-11-27T17:05:15+00:00",
    "area": "tienda",
@@ -18484,7 +18436,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-09T19:05:11+00:00",
    "primera_deteccion": "2026-12-01T14:05:13+00:00",
    "area": "capacitacion",
@@ -18541,7 +18493,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-11-30T18:05:11+00:00",
    "area": "otros",
@@ -18586,8 +18538,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-11-30T18:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -18633,7 +18585,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-22T07:05:34+00:00",
    "primera_deteccion": "2026-12-01T15:05:12+00:00",
    "area": "capacitacion",
@@ -18688,7 +18640,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-12-01T19:05:11+00:00",
    "area": "tienda",
@@ -18739,7 +18691,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-12-01T12:05:12+00:00",
    "area": "tienda",
@@ -18788,7 +18740,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-03T14:05:17+00:00",
    "primera_deteccion": "2026-12-01T22:05:13+00:00",
    "area": "otros",
@@ -18805,7 +18757,7 @@
    "estado_glosa": "Desierta",
    "fecha_publicacion": "2026-11-27T18:23:00-03:00",
    "fecha_cierre": "2026-12-03T02:11:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-03 09:15",
+   "fecha_ultimo_cambio": "2026-12-03T09:15:01.110Z",
    "organismo": "I MUNICIPALIDAD DE COYHAIQUE",
    "unidad": "Ilustre Municipalidad de Coyhaique",
    "region": "Región Aysén del General Carlos Ibáñez del Campo",
@@ -18829,7 +18781,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-11-27T22:05:10+00:00",
    "area": "tienda",
@@ -18874,7 +18826,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-09T00:05:18+00:00",
    "primera_deteccion": "2026-11-25T12:33:19+00:00",
    "area": "otros",
@@ -18924,8 +18876,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-12-01T17:05:19+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -18975,8 +18927,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-12-01T14:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19063,8 +19015,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-12-01T16:05:16+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -19261,7 +19213,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-10T17:05:16+00:00",
    "primera_deteccion": "2026-12-01T21:05:19+00:00",
    "area": "otros",
@@ -19313,7 +19265,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-23T08:05:35+00:00",
    "primera_deteccion": "2026-12-01T22:05:13+00:00",
    "area": "otros",
@@ -19364,7 +19316,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-04T15:05:11+00:00",
    "primera_deteccion": "2026-12-03T13:05:16+00:00",
    "area": "tienda",
@@ -19412,7 +19364,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-10T18:05:14+00:00",
    "primera_deteccion": "2026-11-30T21:05:13+00:00",
    "area": "capacitacion",
@@ -19468,7 +19420,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-23T08:05:35+00:00",
    "primera_deteccion": "2026-12-02T16:05:14+00:00",
    "area": "gestion",
@@ -19521,8 +19473,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-12-01T17:05:19+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19572,8 +19524,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-12-03T13:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19622,7 +19574,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-07T00:05:11+00:00",
    "primera_deteccion": "2026-12-03T14:05:17+00:00",
    "area": "tienda",
@@ -19649,7 +19601,7 @@
    "estado_glosa": "Desierta",
    "fecha_publicacion": "2026-11-23T15:33:00-03:00",
    "fecha_cierre": "2026-12-04T11:45:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-10 16:05",
+   "fecha_ultimo_cambio": "2026-12-10T16:05:06.257Z",
    "organismo": "DIRECCION DEL TRABAJO",
    "unidad": "Nivel Central Santiago",
    "region": "Región Metropolitana de Santiago",
@@ -19673,7 +19625,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-11-23T19:05:11+00:00",
    "area": "otros",
@@ -19720,8 +19672,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-12-01T22:05:13+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -19768,7 +19720,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-10T02:05:12+00:00",
    "primera_deteccion": "2026-12-02T12:05:15+00:00",
    "area": "tienda",
@@ -19819,8 +19771,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-12-01T15:05:12+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -19869,8 +19821,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-11-27T19:05:10+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -19922,8 +19874,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-12-01T14:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -19965,7 +19917,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-29T03:05:17+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-12-03T15:05:12+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -19979,7 +19931,7 @@
    "adjuntos": [
     "ESPECIFICACIONES TECNICAS.pdf"
    ],
-   "detalle_actualizado": "2026-12-29T03:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "cambio_estado": "2026-12-07T12:05:13+00:00"
   },
   {
@@ -20016,8 +19968,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-12-03T19:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -20054,7 +20006,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-12-03T15:05:12+00:00",
    "area": "otros",
    "relevancia": "alta",
@@ -20101,8 +20053,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-12-04T20:05:09+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -20148,8 +20100,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-12-02T21:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -20175,7 +20127,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-04T08:27:00-03:00",
    "fecha_cierre": "2026-12-07T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-11 17:35",
+   "fecha_ultimo_cambio": "2026-12-11T17:35:00.833Z",
    "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA LOS VIÑEDOS",
    "unidad": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA LOS VIÑEDOS",
    "region": "Región Metropolitana de Santiago",
@@ -20198,7 +20150,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-12-04T12:05:12+00:00",
    "area": "tienda",
@@ -20250,8 +20202,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-12-02T20:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -20411,7 +20363,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-10T02:05:12+00:00",
    "primera_deteccion": "2026-11-30T20:05:20+00:00",
    "area": "servicios",
@@ -20459,8 +20411,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-12-04T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -20509,8 +20461,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-29T03:05:17+00:00",
-   "detalle_actualizado": "2026-12-29T03:05:17+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-12-04T18:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -20550,8 +20502,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-29T03:05:17+00:00",
-   "detalle_actualizado": "2026-12-29T03:05:17+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-12-04T19:05:11+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -20568,7 +20520,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-07T16:30:00-03:00",
    "fecha_cierre": "2026-12-09T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-16 12:10",
+   "fecha_ultimo_cambio": "2026-12-16T12:10:01.987Z",
    "organismo": "I MUNICIPALIDAD DE YUNGAY",
    "unidad": "Direccion Administración y Finanzas",
    "region": "Región del Ñuble",
@@ -20592,7 +20544,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-12-07T20:05:21+00:00",
    "area": "tienda",
@@ -20645,8 +20597,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-12-04T01:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -20742,7 +20694,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-22T07:05:34+00:00",
    "primera_deteccion": "2026-12-02T12:05:15+00:00",
    "area": "tienda",
@@ -20794,7 +20746,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-23T08:05:35+00:00",
    "primera_deteccion": "2026-12-02T16:05:14+00:00",
    "area": "tienda",
@@ -20816,7 +20768,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-07T10:08:00-03:00",
    "fecha_cierre": "2026-12-10T09:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-10 10:45",
+   "fecha_ultimo_cambio": "2026-12-10T10:45:00.520Z",
    "organismo": "I MUNICIPALIDAD DE COELEMU",
    "unidad": "Adquisiciones",
    "region": "Región del Ñuble",
@@ -20840,7 +20792,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-12-07T14:05:11+00:00",
    "area": "capacitacion",
@@ -20891,7 +20843,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-22T07:05:34+00:00",
    "primera_deteccion": "2026-12-07T13:05:16+00:00",
    "area": "capacitacion",
@@ -20918,7 +20870,7 @@
    "estado_glosa": "Desierta",
    "fecha_publicacion": "2026-12-07T14:52:00-03:00",
    "fecha_cierre": "2026-12-10T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-11 11:20",
+   "fecha_ultimo_cambio": "2026-12-11T11:20:00.873Z",
    "organismo": "Ministerio de Vivienda y Urbanismo",
    "unidad": "SEREMI IX REGION",
    "region": "Región de la Araucanía ",
@@ -20941,7 +20893,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-12-07T18:05:15+00:00",
    "area": "tienda",
@@ -20963,7 +20915,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-09T11:47:00-03:00",
    "fecha_cierre": "2026-12-10T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-10 16:10",
+   "fecha_ultimo_cambio": "2026-12-10T16:10:01.933Z",
    "organismo": "CENTRO DE FORMACIÓN TÉCNICA DE LA REGIÓN DE AYSÉN DEL GENERAL CARLOS I",
    "unidad": "FINANZAS",
    "region": "Región Aysén del General Carlos Ibáñez del Campo",
@@ -20988,7 +20940,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-12-09T15:05:15+00:00",
    "area": "servicios",
@@ -21043,7 +20995,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-16T22:05:21+00:00",
    "primera_deteccion": "2026-12-09T15:05:15+00:00",
    "area": "tienda",
@@ -21183,7 +21135,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-09T15:35:00-03:00",
    "fecha_cierre": "2026-12-10T15:40:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-15 12:55",
+   "fecha_ultimo_cambio": "2026-12-15T12:55:01.120Z",
    "organismo": "SUBSECRETARIA DEL MINISTERIO DE AGRICULT",
    "unidad": "SEREMI I Región",
    "region": "Región de Tarapacá  ",
@@ -21208,7 +21160,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-12-09T19:05:11+00:00",
    "area": "tienda",
@@ -21259,7 +21211,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-23T08:05:35+00:00",
    "primera_deteccion": "2026-12-09T20:05:12+00:00",
    "area": "tienda",
@@ -21286,7 +21238,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-07T14:12:00-03:00",
    "fecha_cierre": "2026-12-11T01:47:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-11 18:00",
+   "fecha_ultimo_cambio": "2026-12-11T18:00:00.297Z",
    "organismo": "CORPORACION MUNICIPAL DE TURISMO VICUNA",
    "unidad": "Corporación Municipal de Turismo de Vicuña",
    "region": "Región de Coquimbo ",
@@ -21311,7 +21263,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-12-07T18:05:15+00:00",
    "area": "servicios",
@@ -21362,8 +21314,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-29T03:05:17+00:00",
-   "detalle_actualizado": "2026-12-29T03:05:17+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-12-07T18:05:15+00:00",
    "area": "capacitacion",
    "relevancia": "alta",
@@ -21384,7 +21336,7 @@
    "estado_glosa": "Desierta",
    "fecha_publicacion": "2026-12-09T12:13:00-03:00",
    "fecha_cierre": "2026-12-11T11:59:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-12 14:15",
+   "fecha_ultimo_cambio": "2026-12-12T14:15:00.440Z",
    "organismo": "INSTITUTO NACIONAL DE HIDRAULICA",
    "unidad": "Instituto Nacional de Hidráulicas - INH",
    "region": "Región Metropolitana de Santiago",
@@ -21410,7 +21362,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-12-09T16:05:13+00:00",
    "area": "gestion",
@@ -21453,7 +21405,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-14T19:05:13+00:00",
    "primera_deteccion": "2026-12-10T18:05:14+00:00",
    "area": "tienda",
@@ -21480,7 +21432,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-09T11:47:00-03:00",
    "fecha_cierre": "2026-12-11T15:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-14 17:05",
+   "fecha_ultimo_cambio": "2026-12-14T17:05:01.793Z",
    "organismo": "SERVICIO NACIONAL DE PESCA Y ACUICULTURA",
    "unidad": "IV Sernapesca Coquimbo Cuenta Extrapresupuestaria",
    "region": "Región de Coquimbo ",
@@ -21507,7 +21459,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-12-09T15:05:15+00:00",
    "area": "tienda",
@@ -21560,7 +21512,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-23T08:05:35+00:00",
    "primera_deteccion": "2026-12-10T16:05:12+00:00",
    "area": "capacitacion",
@@ -21610,7 +21562,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-23T08:05:35+00:00",
    "primera_deteccion": "2026-12-02T13:05:13+00:00",
    "area": "tienda",
@@ -21655,7 +21607,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-23T01:05:17+00:00",
    "primera_deteccion": "2026-12-02T16:05:14+00:00",
    "area": "tienda",
@@ -21677,7 +21629,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-10T10:06:00-03:00",
    "fecha_cierre": "2026-12-12T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-15 15:35",
+   "fecha_ultimo_cambio": "2026-12-15T15:35:01.260Z",
    "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA CHACABUCO",
    "unidad": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA CHACABUCO",
    "region": "Región Metropolitana de Santiago",
@@ -21700,7 +21652,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-12-10T14:05:11+00:00",
    "area": "tienda",
@@ -21727,7 +21679,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-11T17:19:00-03:00",
    "fecha_cierre": "2026-12-12T18:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-15 16:05",
+   "fecha_ultimo_cambio": "2026-12-15T16:05:01.853Z",
    "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA LOS VIÑEDOS",
    "unidad": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA LOS VIÑEDOS",
    "region": "Región Metropolitana de Santiago",
@@ -21750,7 +21702,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-12-11T21:05:10+00:00",
    "area": "tienda",
@@ -21804,7 +21756,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-14T19:05:13+00:00",
    "primera_deteccion": "2026-12-07T19:05:12+00:00",
    "area": "tienda",
@@ -21826,7 +21778,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-11T15:30:00-03:00",
    "fecha_cierre": "2026-12-14T09:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-15 11:45",
+   "fecha_ultimo_cambio": "2026-12-15T11:45:00.813Z",
    "organismo": "UNIVERSIDAD DE TALCA",
    "unidad": "ADMINISTRACIÓN DE CAMPUS",
    "region": "Región del Maule ",
@@ -21852,7 +21804,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-12-11T19:05:21+00:00",
    "area": "servicios",
@@ -21945,8 +21897,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-29T03:05:17+00:00",
-   "detalle_actualizado": "2026-12-29T03:05:17+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-12-11T17:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -21987,7 +21939,7 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-16T18:05:38+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
@@ -22037,8 +21989,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-29T03:05:17+00:00",
-   "detalle_actualizado": "2026-12-29T03:05:17+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-12-11T14:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22087,7 +22039,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-22T16:05:20+00:00",
    "primera_deteccion": "2026-12-11T19:05:21+00:00",
    "area": "tienda",
@@ -22114,7 +22066,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-14T15:33:00-03:00",
    "fecha_cierre": "2026-12-16T10:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-17 10:45",
+   "fecha_ultimo_cambio": "2026-12-17T10:45:01.907Z",
    "organismo": "SERVIU REGION DE MAGALLANES Y DE LA ANTARTICA CHILENA",
    "unidad": "SERVIU XII Región",
    "region": "Región de Magallanes y de la Antártica",
@@ -22139,7 +22091,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-12-14T19:05:13+00:00",
    "area": "tienda",
@@ -22232,8 +22184,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-29T03:05:17+00:00",
-   "detalle_actualizado": "2026-12-29T03:05:17+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-12-15T14:05:10+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22275,8 +22227,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-29T03:05:17+00:00",
-   "detalle_actualizado": "2026-12-29T03:05:17+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-12-04T12:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22323,7 +22275,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-22T07:05:34+00:00",
    "primera_deteccion": "2026-12-11T14:05:12+00:00",
    "area": "tienda",
@@ -22350,7 +22302,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-15T19:51:00-03:00",
    "fecha_cierre": "2026-12-17T10:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-18 09:20",
+   "fecha_ultimo_cambio": "2026-12-18T09:20:01.063Z",
    "organismo": "SUBSECRETARIA DEL MINISTERIO DE AGRICULT",
    "unidad": "SEREMI III Región",
    "region": "Región de Atacama ",
@@ -22375,7 +22327,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-12-15T23:05:11+00:00",
    "area": "tienda",
@@ -22402,7 +22354,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-16T11:45:00-03:00",
    "fecha_cierre": "2026-12-17T11:50:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-21 16:35",
+   "fecha_ultimo_cambio": "2026-12-21T16:35:01.140Z",
    "organismo": "I MUNICIPALIDAD DE INDEPENDENCIA",
    "unidad": "DEPARTAMENTO DE ADQUISICIONES",
    "region": "Región Metropolitana de Santiago",
@@ -22426,7 +22378,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-12-16T15:05:16+00:00",
    "area": "tienda",
@@ -22477,8 +22429,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
-   "detalle_actualizado": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-12-01T17:05:19+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -22504,7 +22456,7 @@
    "estado_glosa": "Desierta",
    "fecha_publicacion": "2026-12-16T13:27:00-03:00",
    "fecha_cierre": "2026-12-17T14:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-18 12:40",
+   "fecha_ultimo_cambio": "2026-12-18T12:40:00.640Z",
    "organismo": "SUBSECRETARIA DEL MINISTERIO DE AGRICULT",
    "unidad": "SEREMI XV Región",
    "region": "Región de Arica y Parinacota",
@@ -22530,7 +22482,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-12-16T17:05:18+00:00",
    "area": "tienda",
@@ -22578,7 +22530,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-23T08:05:35+00:00",
    "primera_deteccion": "2026-12-16T18:05:38+00:00",
    "area": "tienda",
@@ -22605,7 +22557,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-15T12:28:00-03:00",
    "fecha_cierre": "2026-12-17T16:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-21 18:25",
+   "fecha_ultimo_cambio": "2026-12-21T18:25:00.463Z",
    "organismo": "MINISTERIO PUBLICO",
    "unidad": "FISCALIA LOS LAGOS",
    "region": "Región de los Lagos ",
@@ -22629,7 +22581,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-12-15T16:05:14+00:00",
    "area": "tienda",
@@ -22656,7 +22608,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-15T12:17:00-03:00",
    "fecha_cierre": "2026-12-17T16:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-21 18:20",
+   "fecha_ultimo_cambio": "2026-12-21T18:20:01.020Z",
    "organismo": "MINISTERIO PUBLICO",
    "unidad": "FISCALIA LOS LAGOS",
    "region": "Región de los Lagos ",
@@ -22682,7 +22634,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-12-15T16:05:14+00:00",
    "area": "tienda",
@@ -22734,8 +22686,8 @@
    "categorias": [
     "derivado"
    ],
-   "ultima_actualizacion": "2026-12-29T03:05:17+00:00",
-   "detalle_actualizado": "2026-12-29T03:05:17+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-12-15T20:05:14+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -22810,7 +22762,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-23T18:05:16+00:00",
    "primera_deteccion": "2026-12-14T15:05:22+00:00",
    "area": "otros",
@@ -22859,7 +22811,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-22T07:05:34+00:00",
    "primera_deteccion": "2026-12-14T20:05:11+00:00",
    "area": "tienda",
@@ -22886,7 +22838,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-11T12:28:00-03:00",
    "fecha_cierre": "2026-12-18T07:16:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-21 11:55",
+   "fecha_ultimo_cambio": "2026-12-21T11:55:02.580Z",
    "organismo": "Ministerio de Vivienda y Urbanismo",
    "unidad": "SEREMI IX REGION",
    "region": "Región de la Araucanía ",
@@ -22909,7 +22861,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
@@ -22936,7 +22888,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-16T17:40:00-03:00",
    "fecha_cierre": "2026-12-18T09:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-18 11:40",
+   "fecha_ultimo_cambio": "2026-12-18T11:40:01.330Z",
    "organismo": "SUBSECRETARIA DEL MINISTERIO DE AGRICULT",
    "unidad": "SEREMI VI Región",
    "region": "Región del Libertador General Bernardo O´Higgins",
@@ -22962,7 +22914,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-12-16T21:05:11+00:00",
    "area": "tienda",
@@ -23012,8 +22964,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-29T03:05:17+00:00",
-   "detalle_actualizado": "2026-12-29T03:05:17+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-12-16T18:49:21+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23050,7 +23002,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-22T07:05:34+00:00",
    "primera_deteccion": "2026-12-16T18:49:21+00:00",
    "area": "capacitacion",
@@ -23101,8 +23053,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-29T03:05:17+00:00",
-   "detalle_actualizado": "2026-12-29T03:05:17+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-12-17T14:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -23119,7 +23071,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-15T17:28:00-03:00",
    "fecha_cierre": "2026-12-18T14:39:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-24 09:10",
+   "fecha_ultimo_cambio": "2026-12-24T09:10:00.250Z",
    "organismo": "I MUNICIPALIDAD DE LEBU",
    "unidad": "Administración y Finanzas",
    "region": "Región del Biobío ",
@@ -23144,7 +23096,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-12-15T21:05:12+00:00",
    "area": "tienda",
@@ -23205,7 +23157,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-17T17:05:00-03:00",
    "fecha_cierre": "2026-12-18T18:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-21 15:25",
+   "fecha_ultimo_cambio": "2026-12-21T15:25:01.137Z",
    "organismo": "SEREMI ÑUBLE-REGIÓN XVI",
    "unidad": "SEREMI ÑUBLE-REGIÓN XVI",
    "region": "Región del Ñuble",
@@ -23228,7 +23180,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-12-17T20:05:13+00:00",
    "area": "tienda",
@@ -23255,7 +23207,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-18T12:54:00-03:00",
    "fecha_cierre": "2026-12-19T13:15:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-20 07:10",
+   "fecha_ultimo_cambio": "2026-12-20T07:10:00.787Z",
    "organismo": "DELEGACIÓN PRESIDENCIAL REGIONAL DEL MAULE",
    "unidad": "Ministerio del Interior - DPR Maule",
    "region": "Región del Maule ",
@@ -23282,7 +23234,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-12-18T16:05:15+00:00",
    "area": "tienda",
@@ -23309,7 +23261,7 @@
    "estado_glosa": "Desierta",
    "fecha_publicacion": "2026-12-11T12:23:00-03:00",
    "fecha_cierre": "2026-12-19T17:03:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-21 10:35",
+   "fecha_ultimo_cambio": "2026-12-21T10:35:01.497Z",
    "organismo": "I MUNICIPALIDAD DE PROVIDENCIA",
    "unidad": "Dirección de Administración y Finanzas",
    "region": "Región Metropolitana de Santiago",
@@ -23333,7 +23285,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "tienda",
@@ -23355,7 +23307,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-18T15:00:00-03:00",
    "fecha_cierre": "2026-12-20T08:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-23 16:20",
+   "fecha_ultimo_cambio": "2026-12-23T16:20:01.090Z",
    "organismo": "I MUNICIPALIDAD DE PUERTO MONTT",
    "unidad": "Departamento de Licitaciones y gestión de Abastecimiento",
    "region": "Región de los Lagos ",
@@ -23380,7 +23332,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-12-18T18:05:16+00:00",
    "area": "tienda",
@@ -23407,7 +23359,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-17T13:16:00-03:00",
    "fecha_cierre": "2026-12-21T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-22 12:50",
+   "fecha_ultimo_cambio": "2026-12-22T12:50:00.283Z",
    "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA LOS LIBERTADORES",
    "unidad": "COMPRAS Y LICITACIONES",
    "region": "Región Metropolitana de Santiago",
@@ -23432,7 +23384,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-12-17T17:05:11+00:00",
    "area": "tienda",
@@ -23459,7 +23411,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-11T12:20:00-03:00",
    "fecha_cierre": "2026-12-21T14:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-23 11:25",
+   "fecha_ultimo_cambio": "2026-12-23T11:25:00.427Z",
    "organismo": "DIRECCION DEL TRABAJO",
    "unidad": "Nivel Central Santiago",
    "region": "Región Metropolitana de Santiago",
@@ -23483,7 +23435,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-12-11T16:05:12+00:00",
    "area": "otros",
@@ -23543,7 +23495,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-10T12:59:00-03:00",
    "fecha_cierre": "2026-12-22T07:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-22 12:40",
+   "fecha_ultimo_cambio": "2026-12-22T12:40:01.597Z",
    "organismo": "MUNICIPALIDAD DE RECOLETA",
    "unidad": "DIRECCION  DE COMPRAS PUBLICAS",
    "region": "Región Metropolitana de Santiago",
@@ -23570,7 +23522,7 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-12-10T16:05:12+00:00",
    "area": "gestion",
@@ -23634,7 +23586,7 @@
    "estado_glosa": "Desierta",
    "fecha_publicacion": "2026-12-18T12:56:00-03:00",
    "fecha_cierre": "2026-12-22T11:11:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-23 11:00",
+   "fecha_ultimo_cambio": "2026-12-23T11:00:00.933Z",
    "organismo": "I MUNICIPALIDAD DE ANGOL",
    "unidad": "MUNICIPAL",
    "region": "Región de la Araucanía ",
@@ -23660,7 +23612,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-12-18T16:05:15+00:00",
    "area": "tienda",
@@ -23682,7 +23634,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-21T12:16:00-03:00",
    "fecha_cierre": "2026-12-22T15:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-28 10:05",
+   "fecha_ultimo_cambio": "2026-12-28T10:05:05.980Z",
    "organismo": "POLICIA DE INVESTIGACIONES DE CHILE",
    "unidad": "DEPARTAMENTO ADMINISTRATIVO",
    "region": "Región Metropolitana de Santiago",
@@ -23705,7 +23657,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T19:05:16+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T19:05:16+00:00",
    "primera_deteccion": "2026-12-21T16:05:16+00:00",
    "area": "tienda",
@@ -23732,7 +23684,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-22T11:17:00-03:00",
    "fecha_cierre": "2026-12-23T11:20:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-23 11:50",
+   "fecha_ultimo_cambio": "2026-12-23T11:50:00.540Z",
    "organismo": "CORPORACION MUNICIPAL DE FOMENTO   PRODUCTIVO DE ARICA",
    "unidad": "Corporación Municipal de Fomento Productivo de Arica",
    "region": "Región de Arica y Parinacota",
@@ -23759,7 +23711,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-12-22T15:05:21+00:00",
    "area": "servicios",
@@ -23810,8 +23762,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-29T03:05:17+00:00",
-   "detalle_actualizado": "2026-12-29T03:05:17+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-12-22T16:05:20+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -23871,7 +23823,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-22T09:41:00-03:00",
    "fecha_cierre": "2026-12-23T15:30:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-24 09:25",
+   "fecha_ultimo_cambio": "2026-12-24T09:25:00.197Z",
    "organismo": "POLICIA DE INVESTIGACIONES DE CHILE",
    "unidad": "DEPARTAMENTO ADMINISTRATIVO",
    "region": "Región Metropolitana de Santiago",
@@ -23895,7 +23847,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-12-22T13:05:16+00:00",
    "area": "tienda",
@@ -23992,7 +23944,7 @@
    "estado_glosa": "Desierta",
    "fecha_publicacion": "2026-12-21T17:13:00-03:00",
    "fecha_cierre": "2026-12-23T17:16:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-24 08:10",
+   "fecha_ultimo_cambio": "2026-12-24T08:10:00.910Z",
    "organismo": "I MUNICIPALIDAD DE CHILE CHICO",
    "unidad": "Finanzas",
    "region": "Región Aysén del General Carlos Ibáñez del Campo",
@@ -24016,7 +23968,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-12-21T20:05:15+00:00",
    "area": "capacitacion",
@@ -24061,8 +24013,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-29T03:05:17+00:00",
-   "detalle_actualizado": "2026-12-29T03:05:17+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-12-15T13:05:15+00:00",
    "area": "servicios",
    "relevancia": "alta",
@@ -24106,8 +24058,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-29T03:05:17+00:00",
-   "detalle_actualizado": "2026-12-29T03:05:17+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-12-18T16:44:00+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -24205,7 +24157,7 @@
    "estado_glosa": "Cancelada",
    "fecha_publicacion": "2026-12-23T09:55:00-03:00",
    "fecha_cierre": "2026-12-24T10:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-23 10:00",
+   "fecha_ultimo_cambio": "2026-12-23T10:00:00.437Z",
    "organismo": "INSTITUTO GEOGRAFICO MILITAR",
    "unidad": "Instituto Geográfico Militar",
    "region": "Región Metropolitana de Santiago",
@@ -24229,7 +24181,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T10:05:28+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T10:05:28+00:00",
    "primera_deteccion": "2026-12-23T13:05:15+00:00",
    "area": "tienda",
@@ -24269,8 +24221,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-29T03:05:17+00:00",
-   "detalle_actualizado": "2026-12-29T03:05:17+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-12-21T20:05:15+00:00",
    "area": "tienda",
    "relevancia": "baja",
@@ -24287,7 +24239,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-23T11:04:00-03:00",
    "fecha_cierre": "2026-12-24T12:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-28 08:50",
+   "fecha_ultimo_cambio": "2026-12-28T08:50:00.373Z",
    "organismo": "I MUNICIPALIDAD DE ANGOL",
    "unidad": "MUNICIPAL",
    "region": "Región de la Araucanía ",
@@ -24313,7 +24265,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T19:05:16+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T19:05:16+00:00",
    "primera_deteccion": "2026-12-23T14:05:17+00:00",
    "area": "tienda",
@@ -24336,11 +24288,11 @@
    "origen": "api",
    "codigo": "728-93-COT26",
    "nombre": "Batería para Dron",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
+   "estado": "adjudicada",
+   "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-22T09:29:00-03:00",
    "fecha_cierre": "2026-12-24T16:14:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-24 16:20",
+   "fecha_ultimo_cambio": "2026-12-29T08:15:00.803Z",
    "organismo": "INSTITUTO NACIONAL DE HIDRAULICA",
    "unidad": "Instituto Nacional de Hidráulicas - INH",
    "region": "Región Metropolitana de Santiago",
@@ -24366,13 +24318,13 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-29T03:05:17+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-29T03:05:17+00:00",
    "primera_deteccion": "2026-12-22T13:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo",
-   "cambio_estado": "2026-12-24T20:05:14+00:00",
+   "cambio_estado": "2026-12-29T11:05:17+00:00",
    "resultado": {
     "ofertas": 3,
     "oferta_minima": 3561075.0
@@ -24388,7 +24340,7 @@
    "estado_glosa": "Proveedor seleccionado",
    "fecha_publicacion": "2026-12-23T12:23:00-03:00",
    "fecha_cierre": "2026-12-26T10:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-28 11:00",
+   "fecha_ultimo_cambio": "2026-12-28T11:00:01.067Z",
    "organismo": "Ministerio de Vivienda y Urbanismo",
    "unidad": "SEREMI MINVU III REGION",
    "region": "Región de Atacama ",
@@ -24413,7 +24365,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T19:05:16+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T19:05:16+00:00",
    "primera_deteccion": "2026-12-23T16:05:17+00:00",
    "area": "otros",
@@ -24440,7 +24392,7 @@
    "estado_glosa": "Desierta",
    "fecha_publicacion": "2026-12-23T17:14:00-03:00",
    "fecha_cierre": "2026-12-28T10:30:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-28 11:25",
+   "fecha_ultimo_cambio": "2026-12-28T11:25:01.520Z",
    "organismo": "I MUNICIPALIDAD DE PROVIDENCIA",
    "unidad": "Dirección de Administración y Finanzas",
    "region": "Región Metropolitana de Santiago",
@@ -24464,7 +24416,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T19:05:16+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T19:05:16+00:00",
    "primera_deteccion": "2026-12-23T21:05:36+00:00",
    "area": "tienda",
@@ -24486,7 +24438,7 @@
    "estado_glosa": "Desierta",
    "fecha_publicacion": "2026-12-21T11:54:00-03:00",
    "fecha_cierre": "2026-12-28T11:00:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-28 11:30",
+   "fecha_ultimo_cambio": "2026-12-28T11:30:01.237Z",
    "organismo": "I MUNICIPALIDAD DE LA PINTANA",
    "unidad": "DEPARTAMENTO ADQUISICIONES MUNICIPAL",
    "region": "Región Metropolitana de Santiago",
@@ -24514,7 +24466,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-28T23:05:16+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
    "detalle_actualizado": "2026-12-28T23:05:16+00:00",
    "primera_deteccion": "2026-12-21T14:53:45+00:00",
    "area": "gestion",
@@ -24556,8 +24508,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-29T03:05:17+00:00",
-   "detalle_actualizado": "2026-12-29T03:05:17+00:00",
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
    "primera_deteccion": "2026-12-23T15:05:32+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -24601,6 +24553,58 @@
    "area": "servicios",
    "relevancia": "alta",
    "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:3384-210-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "3384-210-COT26",
+   "nombre": "Adquisición de accesorios para el dron DJI Matrice 4E RTK del IGM",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-23T10:10:00-03:00",
+   "fecha_cierre": "2026-12-29T08:14:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-29 08:20",
+   "organismo": "INSTITUTO GEOGRAFICO MILITAR",
+   "unidad": "Instituto Geográfico Militar",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 898450.0,
+   "moneda": "CLP",
+   "ofertas": 7,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=3384-210-COT26",
+   "descripcion": "Adquisición de accesorios para el dron DJI Matrice 4E RTK del IGM, baterías y protección para el control remoto RC Plus 2, paracaídas de seguridad requerido por la norma DAN 151 de la DGAC y helipuerto. Se informa a los oferentes a esta compra ágil que no deben ser incluidos costos de despacho o envíos en su oferta, quien incluya algún costo extra no será evaluado y declarada inadmisible su oferta.",
+   "direccion_entrega": "Avenida Santa Isabel 1651",
+   "plazo_entrega_dias": 2,
+   "productos": [
+    "Aviones objetivo o de reconocimiento — Mica protectora para pantalla del control remoto DJI RC Plus 2, conforme a requerimientos técnicos adjuntos.",
+    "Aviones objetivo o de reconocimiento — Kit correa y soporte (strap) para control remoto DJI RC Plus 2, conforme a requerimientos técnicos adjuntos.",
+    "Aviones objetivo o de reconocimiento — Helipuerto (plataforma de aterrizaje) plegable para dron, conforme a requerimientos técnicos adjuntos.",
+    "Paracaídas — Paracaídas de seguridad FlyFire Manti IV para DJI Matrice 4 series, conforme a requerimientos técnicos adjuntos.",
+    "Kits de batería — Batería inteligente DJI WB37 (4.920 mAh) para control remoto DJI RC Plus 2, conforme a requerimientos técnicos adjuntos.",
+    "Kits de batería — Batería inteligente de vuelo para DJI Matrice 4 Series (Matrice 4E), conforme a requerimientos técnicos adjuntos."
+   ],
+   "adjuntos": [
+    "Req. tec. 210.pdf"
+   ],
+   "terminos": [
+    "Dron",
+    "Marcas (DJI, Autel…)",
+    "Credencial / piloto"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-29T11:05:17+00:00",
+   "detalle_actualizado": "2026-12-29T11:05:17+00:00",
+   "primera_deteccion": "2026-12-23T13:05:15+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-29T11:05:17+00:00",
+   "resultado": {
+    "ofertas": 6,
+    "oferta_minima": 808011.0
+   }
   }
  ]
 }
