@@ -1,29 +1,29 @@
 {
- "generado": "2026-12-31T12:05:31+00:00",
- "proxima_actualizacion": "2026-12-31T13:05:31+00:00",
+ "generado": "2026-12-31T13:05:17+00:00",
+ "proxima_actualizacion": "2026-12-31T14:05:17+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-31T12:05:31+00:00",
-   "errores_detalle": 28,
+   "ultima_ok": "2026-12-31T13:05:17+00:00",
+   "errores_detalle": 27,
    "advertencias": [],
-   "revisadas": 3416,
-   "detalles_consultados": 30,
-   "pendientes_por_revisar": 1918
+   "revisadas": 3417,
+   "detalles_consultados": 31,
+   "pendientes_por_revisar": 1930
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-31T12:05:31+00:00",
+   "ultima_ok": "2026-12-31T13:05:17+00:00",
    "errores_detalle": 0,
    "advertencias": [],
-   "revisadas": 179,
-   "detalles_consultados": 48,
+   "revisadas": 7,
+   "detalles_consultados": 11,
    "segunda_pasada": 0,
    "pendientes_segunda_pasada": 0,
-   "modo": "completo"
+   "modo": "recientes"
   }
  },
  "terminos": [
@@ -80,46 +80,6 @@
  "por_revisar": [],
  "items": [
   {
-   "id": "CA:4968-1044-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "4968-1044-COT26",
-   "nombre": "DRON DJI MINI 5 PRO FLY MORE COMBO PLUS (RC 2)",
-   "estado": "abierta",
-   "estado_glosa": "Publicada",
-   "fecha_publicacion": "2026-12-30T10:09:00-03:00",
-   "fecha_cierre": "2026-12-31T10:10:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-30 10:10",
-   "organismo": "HOSPITAL DE QUILPUE",
-   "unidad": "HOSPITAL DE QUILPUE",
-   "region": "Región de Valparaíso ",
-   "monto": 1500000.0,
-   "moneda": "CLP",
-   "ofertas": 0,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=4968-1044-COT26",
-   "descripcion": "DRON DJI MINI 5 PRO FLY MORE COMBO PLUS (RC 2) O CUALQUIERA SIMILAR\nSENSOR 1 PULGADA, 50MP \nHASTA 52 MIN DE VUELO CON BATERIA PLUS\nDETECCION DE OBSTACULOS EN TODAS LAS DIRECCIONES, CON LIDAR FRONTAL\nENTREGA INMEDIATA\nFACTURACION INMEDIATA\nADJUNTAR CONTACTO",
-   "direccion_entrega": "EL ABANDERADO 961",
-   "plazo_entrega_dias": 1,
-   "productos": [
-    "Tecnología audiovisual — \nDRON DJI MINI 5 PRO FLY MORE COMBO PLUS (RC 2)"
-   ],
-   "terminos": [
-    "Dron",
-    "Marcas (DJI, Autel…)",
-    "LiDAR"
-   ],
-   "categorias": [
-    "derivado",
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-31T12:05:31+00:00",
-   "detalle_actualizado": "2026-12-31T12:05:31+00:00",
-   "primera_deteccion": "2026-12-30T13:05:13+00:00",
-   "area": "tienda",
-   "relevancia": "alta",
-   "coincide_en": "titulo"
-  },
-  {
    "id": "CA:2460-1279-COT26",
    "fuente": "compra_agil",
    "origen": "api",
@@ -153,12 +113,54 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-31T12:05:31+00:00",
-   "detalle_actualizado": "2026-12-31T12:05:31+00:00",
+   "ultima_actualizacion": "2026-12-31T13:05:17+00:00",
+   "detalle_actualizado": "2026-12-31T13:05:17+00:00",
    "primera_deteccion": "2026-12-30T23:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
    "coincide_en": "titulo"
+  },
+  {
+   "id": "CA:5520-997-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "5520-997-COT26",
+   "nombre": "Servicio mantención Dron equipo modelo 48_DJI - M-350// 48_DJI",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_publicacion": "2026-12-29T16:01:00-03:00",
+   "fecha_cierre": "2027-01-04T11:50:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-31 10:10",
+   "organismo": "UNIVERSIDAD DE CHILE",
+   "unidad": "FCFM IDIEM",
+   "region": "Región Metropolitana de Santiago",
+   "monto": 7200000.0,
+   "moneda": "CLP",
+   "ofertas": 2,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=5520-997-COT26",
+   "descripcion": "IDIEM - Universidad de Chile, requiere mantención de nuestro dron ya que presenta una antena RC defectuosa y se encuentra desactualizado. Cuando supera las 300 horas de vuelo se recomienda realizar mantenimiento preventivo de la aeronave y realizar el reemplazo de las baterías. Se debe adjuntar cotización y contacto para coordinación de la entrega de los productos. Pago con OC a 30 días. La vigencia del suministro se extenderá hasta el agotamiento total de los recursos presupuestarios asignados.",
+   "direccion_entrega": "Plaza Ercilla 883",
+   "plazo_entrega_dias": 15,
+   "productos": [
+    "Firmware y software de conmutación de WAN — Servicio de Mantención de Dron; Evaluación y Mantenimiento de Firmware-Reparación, Certificación; Insumos de reparación; Propulsion Motor (CCW); Propulsion Motor (CW); Upper Cover Fan; Repuesto-Lower Cover Fan. Adjuntar cotización. Solicitudes parcializadas según demanda del servicio. POSTULAR INDICANDO EL VALOR TOTAL DEL PRESUPUESTO, ADJUNTANDO COTIZACIÓN QUE INCLUYA EL VALOR UNITARIO DEL PRODUCTO."
+   ],
+   "adjuntos": [
+    "CDC COMPRA ÁGIL.pdf"
+   ],
+   "terminos": [
+    "Dron",
+    "Marcas (DJI, Autel…)"
+   ],
+   "categorias": [
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-31T13:05:17+00:00",
+   "detalle_actualizado": "2026-12-31T13:05:17+00:00",
+   "primera_deteccion": "2026-12-29T19:05:16+00:00",
+   "area": "gestion",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-31T13:05:17+00:00"
   },
   {
    "id": "LIC:2282-143-LP26",
@@ -188,7 +190,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-31T12:05:31+00:00",
+   "ultima_actualizacion": "2026-12-31T13:05:17+00:00",
    "detalle_actualizado": "2026-12-18T16:44:00+00:00",
    "primera_deteccion": "2026-12-17T21:05:17+00:00",
    "area": "servicios",
@@ -235,7 +237,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-31T12:05:31+00:00",
+   "ultima_actualizacion": "2026-12-31T13:05:17+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-16T14:05:11+00:00",
    "area": "tienda",
@@ -257,7 +259,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-31T12:05:31+00:00",
+   "ultima_actualizacion": "2026-12-31T13:05:17+00:00",
    "primera_deteccion": "2026-12-23T19:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -8127,8 +8129,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-31T05:05:17+00:00",
-   "detalle_actualizado": "2026-12-31T05:05:17+00:00",
+   "ultima_actualizacion": "2026-12-31T13:05:17+00:00",
+   "detalle_actualizado": "2026-12-31T13:05:17+00:00",
    "primera_deteccion": "2026-10-19T12:05:13+00:00",
    "cambio_estado": "2026-10-21T12:05:12+00:00",
    "origen": "api",
@@ -24635,54 +24637,12 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-31T12:05:31+00:00",
-   "detalle_actualizado": "2026-12-31T12:05:31+00:00",
+   "ultima_actualizacion": "2026-12-31T13:05:17+00:00",
+   "detalle_actualizado": "2026-12-31T13:05:17+00:00",
    "primera_deteccion": "2026-12-29T16:25:55+00:00",
    "area": "servicios",
    "relevancia": "baja",
    "coincide_en": "mencion",
-   "cambio_estado": "2026-12-30T19:05:17+00:00"
-  },
-  {
-   "id": "CA:5520-997-COT26",
-   "fuente": "compra_agil",
-   "origen": "api",
-   "codigo": "5520-997-COT26",
-   "nombre": "Servicio mantención Dron equipo modelo 48_DJI - M-350// 48_DJI",
-   "estado": "cerrada",
-   "estado_glosa": "Cerrada",
-   "fecha_publicacion": "2026-12-29T16:01:00-03:00",
-   "fecha_cierre": "2026-12-30T16:10:00-03:00",
-   "fecha_ultimo_cambio": "2026-12-30 16:15",
-   "organismo": "UNIVERSIDAD DE CHILE",
-   "unidad": "FCFM IDIEM",
-   "region": "Región Metropolitana de Santiago",
-   "monto": 7200000.0,
-   "moneda": "CLP",
-   "ofertas": 2,
-   "url": "https://buscador.mercadopublico.cl/ficha?code=5520-997-COT26",
-   "descripcion": "IDIEM - Universidad de Chile, requiere mantención de nuestro dron ya que presenta una antena RC defectuosa y se encuentra desactualizado. Cuando supera las 300 horas de vuelo se recomienda realizar mantenimiento preventivo de la aeronave y realizar el reemplazo de las baterías. Se debe adjuntar cotización y contacto para coordinación de la entrega de los productos. Pago con OC a 30 días. La vigencia del suministro se extenderá hasta el agotamiento total de los recursos presupuestarios asignados.",
-   "direccion_entrega": "Plaza Ercilla 883",
-   "plazo_entrega_dias": 15,
-   "productos": [
-    "Firmware y software de conmutación de WAN — Servicio de Mantención de Dron; Evaluación y Mantenimiento de Firmware-Reparación, Certificación; Insumos de reparación; Propulsion Motor (CCW); Propulsion Motor (CW); Upper Cover Fan; Repuesto-Lower Cover Fan. Adjuntar cotización. Solicitudes parcializadas según demanda del servicio. POSTULAR INDICANDO EL VALOR TOTAL DEL PRESUPUESTO, ADJUNTANDO COTIZACIÓN QUE INCLUYA EL VALOR UNITARIO DEL PRODUCTO."
-   ],
-   "adjuntos": [
-    "CDC COMPRA ÁGIL.pdf"
-   ],
-   "terminos": [
-    "Dron",
-    "Marcas (DJI, Autel…)"
-   ],
-   "categorias": [
-    "nucleo"
-   ],
-   "ultima_actualizacion": "2026-12-31T12:05:31+00:00",
-   "detalle_actualizado": "2026-12-31T12:05:31+00:00",
-   "primera_deteccion": "2026-12-29T19:05:16+00:00",
-   "area": "gestion",
-   "relevancia": "alta",
-   "coincide_en": "titulo",
    "cambio_estado": "2026-12-30T19:05:17+00:00"
   },
   {
@@ -24719,8 +24679,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-31T12:05:31+00:00",
-   "detalle_actualizado": "2026-12-31T12:05:31+00:00",
+   "ultima_actualizacion": "2026-12-31T13:05:17+00:00",
+   "detalle_actualizado": "2026-12-31T13:05:17+00:00",
    "primera_deteccion": "2026-12-28T15:05:15+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -24763,8 +24723,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-31T05:05:17+00:00",
-   "detalle_actualizado": "2026-12-31T05:05:17+00:00",
+   "ultima_actualizacion": "2026-12-31T13:05:17+00:00",
+   "detalle_actualizado": "2026-12-31T13:05:17+00:00",
    "primera_deteccion": "2026-11-12T15:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -24774,6 +24734,47 @@
     "ofertas": 3,
     "oferta_minima": 369556.0
    }
+  },
+  {
+   "id": "CA:4968-1044-COT26",
+   "fuente": "compra_agil",
+   "origen": "api",
+   "codigo": "4968-1044-COT26",
+   "nombre": "DRON DJI MINI 5 PRO FLY MORE COMBO PLUS (RC 2)",
+   "estado": "cerrada",
+   "estado_glosa": "Cerrada",
+   "fecha_publicacion": "2026-12-30T10:09:00-03:00",
+   "fecha_cierre": "2026-12-31T10:10:00-03:00",
+   "fecha_ultimo_cambio": "2026-12-31 10:15",
+   "organismo": "HOSPITAL DE QUILPUE",
+   "unidad": "HOSPITAL DE QUILPUE",
+   "region": "Región de Valparaíso ",
+   "monto": 1500000.0,
+   "moneda": "CLP",
+   "ofertas": 27,
+   "url": "https://buscador.mercadopublico.cl/ficha?code=4968-1044-COT26",
+   "descripcion": "DRON DJI MINI 5 PRO FLY MORE COMBO PLUS (RC 2) O CUALQUIERA SIMILAR\nSENSOR 1 PULGADA, 50MP \nHASTA 52 MIN DE VUELO CON BATERIA PLUS\nDETECCION DE OBSTACULOS EN TODAS LAS DIRECCIONES, CON LIDAR FRONTAL\nENTREGA INMEDIATA\nFACTURACION INMEDIATA\nADJUNTAR CONTACTO",
+   "direccion_entrega": "EL ABANDERADO 961",
+   "plazo_entrega_dias": 1,
+   "productos": [
+    "Tecnología audiovisual — \nDRON DJI MINI 5 PRO FLY MORE COMBO PLUS (RC 2)"
+   ],
+   "terminos": [
+    "Dron",
+    "Marcas (DJI, Autel…)",
+    "LiDAR"
+   ],
+   "categorias": [
+    "derivado",
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2026-12-31T13:05:17+00:00",
+   "detalle_actualizado": "2026-12-31T13:05:17+00:00",
+   "primera_deteccion": "2026-12-30T13:05:13+00:00",
+   "area": "tienda",
+   "relevancia": "alta",
+   "coincide_en": "titulo",
+   "cambio_estado": "2026-12-31T13:05:17+00:00"
   }
  ]
 }
