@@ -1,22 +1,22 @@
 {
- "generado": "2026-12-31T23:05:11+00:00",
- "proxima_actualizacion": "2027-01-01T00:05:11+00:00",
+ "generado": "2027-01-01T00:05:11+00:00",
+ "proxima_actualizacion": "2027-01-01T01:05:11+00:00",
  "intervalo_minutos": 60,
  "fuentes": {
   "licitaciones": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-31T23:05:11+00:00",
+   "ultima_ok": "2027-01-01T00:05:11+00:00",
    "errores_detalle": 27,
    "advertencias": [],
    "revisadas": 3533,
    "detalles_consultados": 28,
-   "pendientes_por_revisar": 2049
+   "pendientes_por_revisar": 2048
   },
   "compra_agil": {
    "ok": true,
    "mensaje": "OK",
-   "ultima_ok": "2026-12-31T23:05:11+00:00",
+   "ultima_ok": "2027-01-01T00:05:11+00:00",
    "errores_detalle": 0,
    "advertencias": [],
    "revisadas": 6,
@@ -76,7 +76,9 @@
    "categoria": "derivado"
   }
  ],
- "nuevas_en_esta_ejecucion": [],
+ "nuevas_en_esta_ejecucion": [
+  "LIC:5855-22-LE26"
+ ],
  "por_revisar": [],
  "items": [
   {
@@ -113,8 +115,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-31T23:05:11+00:00",
-   "detalle_actualizado": "2026-12-31T23:05:11+00:00",
+   "ultima_actualizacion": "2027-01-01T00:05:11+00:00",
+   "detalle_actualizado": "2027-01-01T00:05:11+00:00",
    "primera_deteccion": "2026-12-29T19:05:16+00:00",
    "area": "gestion",
    "relevancia": "alta",
@@ -149,12 +151,49 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-31T23:05:11+00:00",
+   "ultima_actualizacion": "2027-01-01T00:05:11+00:00",
    "detalle_actualizado": "2026-12-18T16:44:00+00:00",
    "primera_deteccion": "2026-12-17T21:05:17+00:00",
    "area": "servicios",
    "relevancia": "alta",
    "coincide_en": "detalle"
+  },
+  {
+   "id": "LIC:5855-22-LE26",
+   "fuente": "licitacion",
+   "codigo": "5855-22-LE26",
+   "nombre": "Servicio Integral de Seguridad Privada Vigilancia Preventiva y Televigilancia Aérea ExpoAgrocam 2027",
+   "estado": "abierta",
+   "estado_glosa": "Publicada",
+   "fecha_cierre": "2027-01-08T15:12:00-03:00",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5855-22-LE26",
+   "descripcion": "Para actividad masiva ExpoAgrocam 2027 se requiere la provisión de guardias de seguridad debidamente acreditados y autorizados, supervisión operativa, prevención de riesgos, sistemas de radiocomunicación, equipamiento de protección personal y servicios complementarios de televigilancia aérea mediante aeronaves pilotadas a distancia (RPAS), orientados a fortalecer las capacidades de prevención, monitoreo, detección oportuna de situaciones de riesgo y coordinación frente a eventuales emergencias",
+   "organismo": "Ilustre Municipalidad de Camarones",
+   "unidad": "Unidad de Adquisiciones",
+   "region": "Región de Arica y Parinacota",
+   "comuna": "Camarones",
+   "fecha_publicacion": "2026-12-31T20:20:58-03:00",
+   "fecha_adjudicacion": "2027-01-11T15:13:00-03:00",
+   "moneda": "CLP",
+   "tipo": "LE",
+   "productos": [
+    "Servicios de vigilancia — Servicio integral de seguridad privada, vigilancia preventiva y televigilancia aérea, para la actividad municipal \"EXPOAGROCAM 2027, El Festival del Verano, los días 5, 6 y 7 de febrero de 2027, en el Pueblo de Camarones"
+   ],
+   "terminos": [
+    "RPA / RPAS",
+    "Aeronave no tripulada",
+    "Servicios aéreos"
+   ],
+   "categorias": [
+    "derivado",
+    "nucleo"
+   ],
+   "ultima_actualizacion": "2027-01-01T00:05:11+00:00",
+   "detalle_actualizado": "2027-01-01T00:05:11+00:00",
+   "primera_deteccion": "2027-01-01T00:05:11+00:00",
+   "area": "servicios",
+   "relevancia": "alta",
+   "coincide_en": "titulo"
   },
   {
    "id": "LIC:4309-324-LP26",
@@ -196,7 +235,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-31T23:05:11+00:00",
+   "ultima_actualizacion": "2027-01-01T00:05:11+00:00",
    "detalle_actualizado": "2026-12-17T08:05:19+00:00",
    "primera_deteccion": "2026-12-16T14:05:11+00:00",
    "area": "tienda",
@@ -218,7 +257,7 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-31T23:05:11+00:00",
+   "ultima_actualizacion": "2027-01-01T00:05:11+00:00",
    "primera_deteccion": "2026-12-23T19:05:16+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -24596,8 +24635,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-31T23:05:11+00:00",
-   "detalle_actualizado": "2026-12-31T23:05:11+00:00",
+   "ultima_actualizacion": "2027-01-01T00:05:11+00:00",
+   "detalle_actualizado": "2027-01-01T00:05:11+00:00",
    "primera_deteccion": "2026-12-29T16:25:55+00:00",
    "area": "servicios",
    "relevancia": "baja",
@@ -24727,8 +24766,8 @@
     "derivado",
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-31T23:05:11+00:00",
-   "detalle_actualizado": "2026-12-31T23:05:11+00:00",
+   "ultima_actualizacion": "2027-01-01T00:05:11+00:00",
+   "detalle_actualizado": "2027-01-01T00:05:11+00:00",
    "primera_deteccion": "2026-12-30T13:05:13+00:00",
    "area": "tienda",
    "relevancia": "alta",
@@ -24778,8 +24817,8 @@
    "categorias": [
     "nucleo"
    ],
-   "ultima_actualizacion": "2026-12-31T23:05:11+00:00",
-   "detalle_actualizado": "2026-12-31T23:05:11+00:00",
+   "ultima_actualizacion": "2027-01-01T00:05:11+00:00",
+   "detalle_actualizado": "2027-01-01T00:05:11+00:00",
    "primera_deteccion": "2026-12-30T23:05:12+00:00",
    "area": "tienda",
    "relevancia": "alta",
